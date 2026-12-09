@@ -1,0 +1,40 @@
+name: Render canon HTML through 165
+on:
+  push:
+    branches: [canon-build-html-165]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.10.18"
+      - name: Render HTML
+        run: quarto render --to html
+      - name: Validate HTML
+        run: |
+          set -eu
+          test -s _book/index.html
+          test -s _book/search.json
+          for n in 156 157 158 159 160 161 162 163 164 165; do
+            compgen -G "_book/addenda/addendum-${n}-*.html" >/dev/null
+            grep -q "addendum-${n}-" _book/index.html
+          done
+      - name: Stage HTML only, retaining the existing PDF
+        run: |
+          set -eu
+          git fetch origin gh-pages
+          git worktree add --detach "${RUNNER_TEMP}/canon-site" origin/gh-pages
+          rsync -a --delete --exclude=.git --exclude=r2d-canon-and-addenda.pdf _book/ "${RUNNER_TEMP}/canon-site/"
+          touch "${RUNNER_TEMP}/canon-site/.nojekyll"
+          git -C "${RUNNER_TEMP}/canon-site" config user.name "github-actions[bot]"
+          git -C "${RUNNER_TEMP}/canon-site" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "${RUNNER_TEMP}/canon-site" add -A
+          git -C "${RUNNER_TEMP}/canon-site" commit -m "Render canon HTML through Addendum 165"
+          git -C "${RUNNER_TEMP}/canon-site" push origin HEAD:refs/heads/canon-rendered-html-165
