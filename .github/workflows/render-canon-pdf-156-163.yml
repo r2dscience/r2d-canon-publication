@@ -1,0 +1,48 @@
+name: Render integrated PDF through 163
+on:
+  push:
+    branches: [canon-build-pdf-156-163]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.10.18"
+          tinytex: true
+      - name: Prepare TeX fonts and packages
+        run: |
+          tlmgr install lm-math luacolor lua-ul
+          luaotfload-tool --update --force
+      - name: Normalize legacy math-font notation in render copies only
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          for p in Path('addenda').glob('*.md'):
+              s = p.read_text()
+              t, n = re.subn(r'\\rm\s+([^}\s]+)', lambda m: r'\mathrm{' + m.group(1) + '}', s)
+              if n:
+                  p.write_text(t)
+                  print(p, n)
+          PY
+      - name: Render the PDF
+        run: quarto render --to pdf
+      - name: Validate and stage the PDF
+        run: |
+          set -eu
+          test -s _book/r2d-canon-and-addenda.pdf
+          git fetch origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/canon-pdf" origin/gh-pages
+          cp _book/r2d-canon-and-addenda.pdf "$RUNNER_TEMP/canon-pdf/"
+          git -C "$RUNNER_TEMP/canon-pdf" config user.name "github-actions[bot]"
+          git -C "$RUNNER_TEMP/canon-pdf" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$RUNNER_TEMP/canon-pdf" add r2d-canon-and-addenda.pdf
+          git -C "$RUNNER_TEMP/canon-pdf" commit -m "Render integrated canon PDF through Addendum 163"
+          git -C "$RUNNER_TEMP/canon-pdf" push origin HEAD:refs/heads/canon-rendered-pdf-156-163
