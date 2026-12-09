@@ -1,0 +1,1730 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-11-22">
+
+<title>Addendum 156 — Boundary-Owned Generator-Scale Replacement – R²D Canon and Addenda</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" rel="next">
+<link href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">R²D Canon and Addenda</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-i.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part I — A Theory of Dimensionless Recursive Counting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-ii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part II — Joint Readability of Recurrence and Distinguishability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part III — The Recursive Clock and the Horizons of Readability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iv.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part IV — Projection: The Physics Constructed from What Remains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Addenda</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 1 — Recursive Replacement Precedes the Formal Navier–Stokes Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-002-boundary-mass-occurs-before-relativity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 2 — Boundary Mass Occurs Before Relativity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-003-complementary-readability-occurs-before-phase-and-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 3 — Complementary Readability Occurs Before Phase and Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-004-enclosing-organization-occurs-before-myosin-switch-realization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 4 — Enclosing Organization Occurs Before Myosin Switch Realization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-005-ensemble-replacement-occurs-before-muscle-scale-statehood.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 5 — Ensemble Replacement Occurs Before Muscle-Scale Statehood</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-006-closure-complete-subordinate-dynamics-occur-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 6 — Closure-Complete Subordinate Dynamics Occur Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-007-frequency-selected-readability-occurs-before-cross-scale-spectra.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 7 — Frequency-Selected Readability Occurs Before Cross-Scale Spectra</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-008-biological-function-makes-recursive-replacement-observable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 8 — Biological Function Makes Recursive Replacement Observable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-009-joint-readability-occurs-before-the-quantum-and-gravitational-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 9 — Joint Readability Occurs Before the Quantum and Gravitational Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 10 — Folded Statehood Occurs Before the Folding Trajectory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-011-enclosing-relation-occurs-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 11 — Enclosing Relation Occurs Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-035-the-reference-boundary-occurs-before-lorentz-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 35 — The Reference Boundary Occurs Before Lorentz Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-036-invariant-boundary-coupling-occurs-before-mc2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 36 — Invariant Boundary Coupling Occurs Before mc²</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-037-differential-free-fall-rapidity-occurs-before-curvature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 37 — Differential Free-Fall Rapidity Occurs Before Curvature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-038-tidal-rapidity-occurs-before-the-riemann-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 38 — Tidal Rapidity Occurs Before the Riemann Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-039-source-compatibility-occurs-before-the-einstein-tensor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 39 — Source Compatibility Occurs Before the Einstein Tensor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-040-keplerian-closure-occurs-before-gravitational-force.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 40 — Keplerian Closure Occurs Before Gravitational Force</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 41 — Gravitational Area Occurs Before Areal Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 42 — Gravitational Retention Occurs Before Schwarzschild Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-043-horizon-multiplicity-occurs-before-planck-area-calibration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 43 — Horizon Multiplicity Occurs Before Planck-Area Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-044-entropic-well-depth-occurs-before-maximum-gravitational-mass.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 44 — Entropic-Well Depth Occurs Before Maximum Gravitational Mass</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-045-multiplicity-gap-closure-occurs-before-the-nariai-limit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 45 — Multiplicity-Gap Closure Occurs Before the Nariai Limit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-046-boundary-clock-replacement-occurs-before-nariai-temperature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 46 — Boundary-Clock Replacement Occurs Before Nariai Temperature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-047-horizon-count-clock-calibration-persists-across-boundary-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 47 — Horizon Count–Clock Calibration Persists Across Boundary Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-048-coupled-horizon-retention-occurs-before-kerr-newman-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 48 — Coupled Horizon Retention Occurs Before Kerr–Newman Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-049-horizon-branch-distinguishability-occurs-before-hawking-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 49 — Horizon-Branch Distinguishability Occurs Before Hawking Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-050-recursive-closure-carry-occurs-before-gravitational-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 50 — Recursive Closure Carry Occurs Before Gravitational Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-051-radiative-identity-replacement-occurs-before-the-gravitational-wave-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 51 — Radiative Identity Replacement Occurs Before the Gravitational-Wave Background</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-052-count-to-space-calibration-occurs-before-g.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 52 — Count-to-Space Calibration Occurs Before G</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 53 — Terminal Nonclosure Occurs Before Cosmological Direction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-054-cosmological-state-classification-occurs-before-gravitational-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 54 — Cosmological State Classification Occurs Before Gravitational Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-055-peer-compatibility-occurs-before-gravitational-interaction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 55 — Peer Compatibility Occurs Before Gravitational Interaction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-056-cosmological-boundary-area-occurs-before-the-scale-factor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 56 — Cosmological Boundary Area Occurs Before the Scale Factor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-057-directional-asymmetry-occurs-before-the-friedmann-branch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 57 — Directional Asymmetry Occurs Before the Friedmann Branch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-058-physical-clock-calibration-occurs-before-the-hubble-rate.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 58 — Physical Clock Calibration Occurs Before the Hubble Rate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-059-recursive-throughput-occurs-before-the-friedmann-magnitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 59 — Recursive Throughput Occurs Before the Friedmann Magnitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-060-friedmann-partition-occurs-after-recursive-throughput.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 60 — Friedmann Partition Occurs After Recursive Throughput</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-061-peer-energy-and-boundary-support-occur-before-cosmological-energy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 61 — Peer Energy and Boundary Support Occur Before Cosmological Energy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-062-boundary-geometry-occurs-before-the-friedmann-curvature-term.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 62 — Boundary Geometry Occurs Before the Friedmann Curvature Term</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-063-fixed-reference-area-occurs-before-dark-energy-attribution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 63 — Fixed Reference Area Occurs Before Dark-Energy Attribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-064-source-support-work-occurs-before-cosmological-acceleration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 64 — Source-Support Work Occurs Before Cosmological Acceleration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-065-boundary-area-scaling-occurs-before-cosmological-epochs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 65 — Boundary-Area Scaling Occurs Before Cosmological Epochs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-066-recursive-realization-occurs-before-the-big-bang-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 66 — Recursive Realization Occurs Before the Big-Bang Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-067-sparse-realization-occurs-before-continuum-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 67 — Sparse Realization Occurs Before Continuum Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-068-closure-rate-separation-occurs-before-the-cosmological-ultraviolet-scale.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 68 — Closure-Rate Separation Occurs Before the Cosmological Ultraviolet Scale</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-069-recursive-replacement-occurs-before-the-thermal-quantum-transition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 69 — Recursive Replacement Occurs Before the Thermal–Quantum Transition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-070-subordinate-replacement-occurs-before-blackbody-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 70 — Subordinate Replacement Occurs Before Blackbody Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-071-relative-recurrence-occurs-before-the-compton-shift.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 71 — Relative Recurrence Occurs Before the Compton Shift</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-072-closure-phase-occurs-before-complex-amplitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 72 — Closure Phase Occurs Before Complex Amplitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-073-normalized-realization-occurs-before-the-born-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 73 — Normalized Realization Occurs Before the Born Rule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-074-boundary-preserving-recurrence-occurs-before-unitary-evolution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 74 — Boundary-Preserving Recurrence Occurs Before Unitary Evolution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-075-boundary-preserving-translation-occurs-before-quantum-momentum.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 75 — Boundary-Preserving Translation Occurs Before Quantum Momentum</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-076-residual-mass-recurrence-occurs-before-the-spatial-schrodinger-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 76 — Residual Mass Recurrence Occurs Before the Spatial Schrödinger Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-077-constraint-phase-bias-occurs-before-the-scalar-potential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 77 — Constraint Phase Bias Occurs Before the Scalar Potential</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-078-local-phase-comparison-occurs-before-electromagnetic-minimal-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 78 — Local Phase Comparison Occurs Before Electromagnetic Minimal Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-079-connection-curvature-occurs-before-electric-and-magnetic-fields.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 79 — Connection Curvature Occurs Before Electric and Magnetic Fields</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-080-conserved-oriented-coupling-occurs-before-the-maxwell-source-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 80 — Conserved Oriented Coupling Occurs Before the Maxwell Source Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-081-repeated-subordinate-closure-occurs-before-quantum-interference.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 81 — Repeated Subordinate Closure Occurs Before Quantum Interference</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-082-joint-boundary-statehood-occurs-before-spatial-nonlocality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 82 — Joint Boundary Statehood Occurs Before Spatial Nonlocality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-083-detector-boundary-realization-occurs-before-quantum-measurement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 83 — Detector-Boundary Realization Occurs Before Quantum Measurement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-084-paradox-as-boundary-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 84 - Paradox as Boundary Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-085-local-agency-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 85 - Local Agency and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-086-the-status-of-a-physical-mapping.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 86 - The Status of a Physical Mapping</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-087-possibility-relations-and-the-limits-of-agency-stories.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 87 - Possibility Relations and the Limits of Agency Stories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 88 - Sustained Closure, Experience, and Recursive Surveying</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-089-logical-consistency-before-physical-comparison.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 89 - Logical Consistency Before Physical Comparison</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-090-ecosystems-and-enclosing-sustenance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 90 - Ecosystems and Enclosing Sustenance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-091-societies-and-enclosing-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 91 - Societies and Enclosing Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-092-markets-compatibility-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 92 - Markets, Compatibility, and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-093-institutions-roles-and-sustained-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 93 - Institutions, Roles, and Sustained Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-094-life-and-sustained-viable-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 94 - Life and Sustained Viable Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-095-evolution-as-enclosing-possibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 95 - Evolution as Enclosing Possibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-096-local-laws-and-global-fit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 96: Local Laws and Global Fit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-097-mathematical-structure-before-local-laws.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 97: Mathematical Structure Before Local Laws</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-098-enclosing-compatibility-occurs-before-microscopic-causality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 98: Enclosing Compatibility Occurs Before Microscopic Causality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-099-born-rule-consistency-without-primitive-quantum-causation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 99 — Born-Rule Consistency Without Primitive Quantum Causation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-100-the-empty-vessel-recursive-replacement-observation-and-irreversibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 100 — The Empty Vessel: Recursive Replacement, Observation, and Irreversibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 101 — The Enclosing Relation Before Quantum Representation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-102-particles-are-imagined.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 102 — Particles Are Imagined</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-103-the-causal-implications-of-the-microstate-definition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 103 — The Causal Implications of the Microstate Definition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-104-the-count-relation-survives-before-state-identity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 104 — The Count Relation Survives Before State Identity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-105-the-observational-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 105 — The Observational Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-106-angular-momentum-and-nuclear-spectroscopy-as-boundary-relative-count-projections.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 106 — Angular Momentum and Nuclear Spectroscopy as Boundary-Relative Count Projections</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 107 — Possibilities Pull; Probabilities Do Not Push</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-108-a-branch-is-not-an-occupied-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 108 — A Branch Is Not an Occupied World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-109-charge-classification-occurs-before-causal-strings.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 109 — Charge Classification Occurs Before Causal Strings</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-110-the-inferred-gravitational-source-is-not-an-occupied-object.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 110 — The Inferred Gravitational Source Is Not an Occupied Object</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-111-the-objectification-of-the-unreadable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 111 — The Objectification of the Unreadable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-112-sampled-multiplicity-before-thermal-fluctuations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 112 — Sampled Multiplicity Before Thermal Fluctuations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-113-r2d-and-the-black-hole-information-paradox.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 113 — R²D and the Black Hole Information Paradox</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-115-what-sustains-flow.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 115 — What Sustains Flow?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-116-conservation-before-transport.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 116 — Conservation Before Transport</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-117-pressure-and-viscosity-are-enclosing-constraints.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 117 — Pressure and Viscosity Are Enclosing Constraints</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-118-navier-stokes-as-a-boundary-owned-physical-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 118 — Navier–Stokes as a Boundary-Owned Physical Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-119-navier-stokes-singularity-joint-mechanical-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 119 — The Navier–Stokes Singularity Is a Limit of Joint Mechanical Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-120-boundary-owned-identity-and-the-algebra-of-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 120 — Boundary-Owned Identity and the Algebra of Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-121-nested-wells-compatibility-and-harmonic-structure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 121 — Nested Wells, Compatibility, and Harmonic Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-122-enclosing-compatibility-before-categorical-composition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 122 — Enclosing Compatibility Before Categorical Composition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-123-enclosing-possibility-before-model-based-decision.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 123 — Enclosing Possibility Before Model-Based Decision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-124-enclosing-recurrence-before-competing-closure-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 124 — Enclosing Recurrence Before Competing Closure Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-125-native-occurrence-before-completed-closure-statistics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 125 — Native Occurrence Before Completed-Closure Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 126 — Consciousness, Free Will, and the Projection of Causal Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-127-the-readability-horizon-of-conscious-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 127 — The Readability Horizon of Conscious Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-128-the-hidden-torus-and-the-enclosing-well.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 128 — The Hidden Torus and the Enclosing Well</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 129 — Spinorial Sign Reversal as Boundary-Relative Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 130 — Closure, Recorded Occurrence, and the Quantum Readability Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-131-symmetric-background-before-turbine-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 131 — Symmetric Background Before Turbine Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-132-the-invariant-that-survives-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 132 — The Invariant That Survives Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-133-thermodynamic-doppler-reciprocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 133 — Thermodynamic Doppler Reciprocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-134-symmetric-recurrence-across-the-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 134 — Symmetric Recurrence Across the Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-135-the-admissible-structures-of-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 135 — The Admissible Structures of Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-136-native-identification-constrains-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 136 — Native Identification Constrains Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-137-enclosing-compatibility-determines-cross-stage-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 137 — Enclosing Compatibility Determines Cross-Stage Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-138-enclosing-native-recurrence-before-subordinate-decomposition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 138 — Enclosing-Native Recurrence Before Subordinate Decomposition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-139-observational-coherence-across-recursive-backgrounds.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 139 — Observational Coherence Across Recursive Backgrounds</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-140-compatibility-fingerprints-and-relational-persistence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 140 — Compatibility Fingerprints and Relational Persistence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-141-background-scales-before-motion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 141 — Background Scales Before Motion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-142-relative-motion-before-velocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 142 — Relative Motion Before Velocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 143 — Mass, Light, and Kinetic Energy as Background-Defined Physical Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-144-from-relative-distinguishability-to-energetic-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 144 — From Relative Distinguishability to Energetic Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-145-propagation-as-enclosing-constraint-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 145 — Propagation as Enclosing Constraint and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-146-enclosing-possibility-before-electromagnetic-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 146 — Enclosing Possibility Before Electromagnetic Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-147-electromagnetic-radiation-as-a-background-defined-physical-read.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 147 — Electromagnetic Radiation as a Background-Defined Physical Read</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-148-bound-closure-across-gravitational-and-quantum-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 148 — Bound Closure Across Gravitational and Quantum Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-149-electric-and-magnetic-reads-of-reciprocal-constraint-possibility-propagation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 149 — Electric and Magnetic Reads of Reciprocal Constraint–Possibility Propagation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 150 — One Enclosing Compatibility Across Three Readability Regimes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-151-retained-constraint-as-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 151 — Retained Constraint as Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-152-states-and-processes-as-complementary-reads-of-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 152 — States and Processes as Complementary Reads of Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-153-symplectic-pairing-from-enclosing-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 153 — Symplectic Pairing from Enclosing Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-154-operational-junction-records-and-two-dimensional-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 154 — Operational Junction Records and Two-Dimensional Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 155 — Classical Liouville Measure from Compatible Finite Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 157 — What Closure Carries Across a Boundary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 158 — Bound Closure Occurs Before Force and Gravitational Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-159-bound-closure-compatibility-occurs-before-physical-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 159 — Bound-Closure Compatibility Occurs Before Physical Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 160 — Recursive Scaling Before Fundamental Constants</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 162 — The Relationship That Survives the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 163 — The Ruler and the Clock Across the Horizons</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#r²d-addendum-156-boundary-owned-generator-scale-replacement" id="toc-r²d-addendum-156-boundary-owned-generator-scale-replacement" class="nav-link active" data-scroll-target="#r²d-addendum-156-boundary-owned-generator-scale-replacement">R²D Addendum 156 — Boundary-Owned Generator-Scale Replacement</a>
+  <ul class="collapse">
+  <li><a href="#abstract" id="toc-abstract" class="nav-link" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#the-missing-distinction-in-recursive-replacement" id="toc-the-missing-distinction-in-recursive-replacement" class="nav-link" data-scroll-target="#the-missing-distinction-in-recursive-replacement">156.1. The missing distinction in recursive replacement</a></li>
+  <li><a href="#complete-contextual-factor-types" id="toc-complete-contextual-factor-types" class="nav-link" data-scroll-target="#complete-contextual-factor-types">156.2. Complete contextual factor types</a></li>
+  <li><a href="#finite-theorem-factor-status-is-not-a-numerical-count" id="toc-finite-theorem-factor-status-is-not-a-numerical-count" class="nav-link" data-scroll-target="#finite-theorem-factor-status-is-not-a-numerical-count">156.3. Finite theorem: factor status is not a numerical count</a></li>
+  <li><a href="#new-factors-atoms-and-genuine-generator-scale-replacement" id="toc-new-factors-atoms-and-genuine-generator-scale-replacement" class="nav-link" data-scroll-target="#new-factors-atoms-and-genuine-generator-scale-replacement">156.4. New factors, atoms, and genuine generator-scale replacement</a></li>
+  <li><a href="#counterowner-identical-w-theta-and-p-different-independence" id="toc-counterowner-identical-w-theta-and-p-different-independence" class="nav-link" data-scroll-target="#counterowner-identical-w-theta-and-p-different-independence">156.5. Counterowner: identical <span class="math inline">\(W\)</span>, <span class="math inline">\(\Theta\)</span>, and <span class="math inline">\(P\)</span>, different independence</a></li>
+  <li><a href="#a-five-valued-landscape-assembly-at-one-boundary-generator-at-another" id="toc-a-five-valued-landscape-assembly-at-one-boundary-generator-at-another" class="nav-link" data-scroll-target="#a-five-valued-landscape-assembly-at-one-boundary-generator-at-another">156.6. A five-valued landscape: assembly at one boundary, generator at another</a></li>
+  <li><a href="#prime-integers-as-a-conditional-multiplicative-projection" id="toc-prime-integers-as-a-conditional-multiplicative-projection" class="nav-link" data-scroll-target="#prime-integers-as-a-conditional-multiplicative-projection">156.7. Prime integers as a conditional multiplicative projection</a></li>
+  <li><a href="#the-different-meanings-of-discrete-scale-change" id="toc-the-different-meanings-of-discrete-scale-change" class="nav-link" data-scroll-target="#the-different-meanings-of-discrete-scale-change">156.8. The different meanings of discrete scale change</a></li>
+  <li><a href="#implications-for-area-before-radius-and-the-riemann-hypothesis-investigation" id="toc-implications-for-area-before-radius-and-the-riemann-hypothesis-investigation" class="nav-link" data-scroll-target="#implications-for-area-before-radius-and-the-riemann-hypothesis-investigation">156.9. Implications for area-before-radius and the Riemann-hypothesis investigation</a></li>
+  <li><a href="#results-counterresults-and-next-selection-problem" id="toc-results-counterresults-and-next-selection-problem" class="nav-link" data-scroll-target="#results-counterresults-and-next-selection-problem">156.10. Results, counterresults, and next selection problem</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  <li><a href="#related-canon-and-addenda" id="toc-related-canon-and-addenda" class="nav-link" data-scroll-target="#related-canon-and-addenda">Related canon and addenda</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></h1>
+<p class="subtitle lead">Faithful Multiplicative Compatibility, Contextual Indecomposability, and Discrete Logarithmic Projection</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 22, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="r²d-addendum-156-boundary-owned-generator-scale-replacement" class="level1">
+<h1>R²D Addendum 156 — Boundary-Owned Generator-Scale Replacement</h1>
+<p><em>Faithful Multiplicative Compatibility, Contextual Indecomposability, and Discrete Logarithmic Projection</em></p>
+<p><strong>Status:</strong> Author-approved for canon publication — December 8, 2026 <strong>Canonical basis:</strong> R²D Part I (September 25, 2026); especially Addenda 105, 107, 120, 122, 138–139, and 150–152.<br>
+<strong>Result type:</strong> Exact finite definitions, factor-certification theorem, counterexample, and conditional arithmetic reconstruction. The primitive canon does not, by itself, select the free multiplicative monoid of positive integers or identify prime counts with every physical change of scale.</p>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>R²D defines native multiplicity at an enclosing count boundary and replaces subordinate state identities when the boundary changes. Part I establishes multiplication of compatible independent multiplicities, addition across mutually exclusive admitted alternatives, and the logarithmic projection <span class="math inline">\(S=\ln W\)</span>. Addenda 120 and 122 show that native identity and complete compatibility cannot be inferred from numerical cardinalities or from independently composed comparison records. They leave open a sharper question: <strong>when does a newly readable enclosing count become an independent multiplicative generator of a subsequent counting landscape, rather than merely a new presentation, a regrouped sum, or a newly admitted composite?</strong></p>
+<p>We specify a finite, boundary-owned <strong>factor type</strong> through its native realization domain and complete contextual compatibility. An exact independent-product certificate requires a complete Cartesian joint admission, faithful native identification of every admitted pair, and preservation of all selected enclosing responses. Within one coherent owner, a <em>new indecomposable generator</em> is a nonunit factor type that participates in an independently admitted product, has no certified nontrivial factorization in the current factor system, and has no equivalent predecessor in the certified old system. This criterion is relative to the owner’s actual response and product relations; equality of numerical multiplicities does not supply it.</p>
+<p>A finite counterexample makes the distinction exact. One owner admits a faithful <span class="math inline">\(5\times3\)</span> product. Another admits fifteen pairs between five native alternatives and four peer alternatives, with three admissible continuations per first-factor state but no complete <span class="math inline">\(5\times3\)</span> subproduct with the specified peer read. Both have <span class="math inline">\(W=5\)</span>, <span class="math inline">\(\Theta=15\)</span>, and <span class="math inline">\(P=\ln3\)</span>, yet only the first certifies that product. A complementary witness shows how a five-valued macrostate assembled as <span class="math inline">\(2+3\)</span> at one boundary can be admitted as an independent factor in a subsequent <span class="math inline">\(5\times3\)</span> comparison. Thus assembling a multiplicity and promoting it to an independent factor are different boundary-owned operations.</p>
+<p>In the separately specified free multiplicative arithmetic owner, the new indecomposable numerical generators are exactly the primes; their logarithms form the generators of the additive projection, and their cumulative rank is <span class="math inline">\(\pi(A)\)</span>. This yields an exact <strong>discrete numerical generator staircase</strong>, not a proof that every R²D recursive replacement occurs at a prime, that every prime-valued macrostate creates a new physical scale, or that the Riemann hypothesis follows. The result introduces a precise classification of generator-scale replacement without physical geometry, closure, trajectories, or probability as primitives.</p>
+<hr>
+</section>
+<section id="the-missing-distinction-in-recursive-replacement" class="level2">
+<h2 class="anchored" data-anchor-id="the-missing-distinction-in-recursive-replacement">156.1. The missing distinction in recursive replacement</h2>
+<p>Part I assigns to a count boundary <span class="math inline">\(B\)</span> a native domain <span class="math inline">\(\mathfrak M_B\)</span> of compatible joint peer realizations and a readable map</p>
+<p><span class="math display">\[
+\pi_B:\mathfrak M_B\longrightarrow\mathcal M_B.
+\tag{156.1}
+\]</span></p>
+<p>For a selected readable class <span class="math inline">\(i\)</span> with positive native multiplicity,</p>
+<p><span class="math display">\[
+\boxed{W_{B,i}=|\pi_B^{-1}(i)|,\qquad S_{B,i}=\ln W_{B,i}.}
+\tag{156.2}
+\]</span></p>
+<p>A separately specified enclosing owner <span class="math inline">\(L\)</span> admits distinct <em>enclosing native realizations</em> compatible with <span class="math inline">\(i\)</span>, whose count is <span class="math inline">\(\Theta_{L\mid B,i}\)</span>. The canonical across-boundary possibility is</p>
+<p><span class="math display">\[
+\boxed{P_{B,i}=\ln\frac{\Theta_{L\mid B,i}}{W_{B,i}}.}
+\tag{156.3}
+\]</span></p>
+<p>These quantities count <strong>possible</strong> compatible native records. They are not realized state occurrences <span class="math inline">\(\nu\)</span>, structural occupancy <span class="math inline">\(c\)</span>, completed-recurrence counts, probabilities, or physical scale coordinates.</p>
+<p>The primitive arithmetic of compatible counts includes two different operations:</p>
+<p><span class="math display">\[
+\boxed{
+\begin{aligned}
+W_{\mathrm{joint}}&amp;=\prod_a W_a
+&amp;&amp;\text{for a complete, faithful independent product},\\
+W_{\mathrm{union}}&amp;=\sum_k W_k
+&amp;&amp;\text{for mutually exclusive admitted classes}.
+\end{aligned}}
+\tag{156.4}
+\]</span></p>
+<p>Their logarithmic projections differ:</p>
+<p><span class="math display">\[
+\boxed{
+S_{\mathrm{joint}}=\sum_a S_a,
+\qquad
+S_{\mathrm{union}}=\ln\!\left(\sum_k e^{S_k}\right).
+}
+\tag{156.5}
+\]</span></p>
+<p>A new readable multiplicity can arise from a sum without being a product of the selected subordinate counts. Moreover, when a subsequent boundary replaces that classification, its native identification may preserve the distinct old realizations as independent peer distinctions—or identify the entire old readable class as one parent-relative peer type. Numerical equality of the old and new descriptions is not enough to decide.</p>
+<p>We therefore distinguish:</p>
+<ol type="1">
+<li><strong>Presentation change:</strong> new labels or encodings represent the same target native identities and complete response relationships.</li>
+<li><strong>Native recursive replacement:</strong> a larger boundary establishes its own native realization domain and identification, not necessarily preserving the lower-boundary native identities.</li>
+<li><strong>Newly admissible independent factor:</strong> a native factor class participates faithfully in a complete joint product defined by a larger owner.</li>
+<li><strong>New indecomposable generator:</strong> such a factor is irreducible <em>within the current complete factor system</em> and not equivalent to a previously available generator.</li>
+</ol>
+<p>The third does not imply the fourth. Neither follows automatically from the second.</p>
+</section>
+<section id="complete-contextual-factor-types" class="level2">
+<h2 class="anchored" data-anchor-id="complete-contextual-factor-types">156.2. Complete contextual factor types</h2>
+<p>Fix a finite common comparison owner <span class="math inline">\(J\)</span>. For each selected readable fiber/type <span class="math inline">\(t\)</span>, let</p>
+<p><span class="math display">\[
+\boxed{F_t=\pi_t^{-1}(t),\qquad w(t)=|F_t|&gt;0.}
+\tag{156.6}
+\]</span></p>
+<p>The symbol <span class="math inline">\(F_t\)</span> denotes distinguishable native realizations at the selected boundary. It does not assert that one subordinate object persists across recursive changes of boundary.</p>
+<p>To preserve the enclosing owner’s actual information, associate with <span class="math inline">\(t\)</span> the collection of complete comparison relations and response reads <span class="math inline">\(\mathscr R_J(t)\)</span> needed for the selected question. This collection may include admissibility/rejection, native target identification, visible peer classifications, and contextual continuation comparisons. It must be <strong>specified by <span class="math inline">\(J\)</span></strong>, not inferred from <span class="math inline">\(w(t)\)</span>.</p>
+<p>Two presented factor types are <strong><span class="math inline">\(J\)</span>-equivalent</strong>, written</p>
+<p><span class="math display">\[
+t\simeq_J t',
+\tag{156.7}
+\]</span></p>
+<p>when their complete owner supplies a bijective correspondence of native realizations that preserves the declared readable classes, admitted/rejected contextual comparisons, and response identities. A bijection between bare sets of equal size is not, by itself, such a correspondence. This is the profile-preserving identification discipline of Addendum 120.</p>
+<p><strong>Definition 156.1 — Exact independent-product certificate.</strong> A complete enclosing comparison <span class="math inline">\(J\)</span> certifies <span class="math inline">\(h\simeq_J t\otimes_J u\)</span> if all of the following hold:</p>
+<ol type="1">
+<li>The admitted joint comparison of the selected peer fibers is precisely the Cartesian set <span class="math inline">\(F_t\times F_u\)</span> (every pair is compatible).</li>
+<li>The target native-identification/read map <span class="math inline">\(\lambda_{t,u}:F_t\times F_u\to F_h\)</span> is a bijection (no missing native realization and no counting of multiple presentations as distinct natives).</li>
+<li>The declared complete responses of <span class="math inline">\(h\)</span> are those of the corresponding joint pairs, including the peer/context distinctions required by <span class="math inline">\(J\)</span>; the certificate is not obtained by joining incomplete projections and accepting spurious pairs.</li>
+</ol>
+<p>A certificate includes a comparison owner and its contextual read information. It does not mean that a product is universally admissible in every larger owner or physical context.</p>
+<p>For a certified product,</p>
+<p><span class="math display">\[
+\boxed{w(h)=w(t)w(u),\qquad S(h)=S(t)+S(u).}
+\tag{156.8}
+\]</span></p>
+<p><strong>Proof.</strong> The native-identification bijection sends the <span class="math inline">\(w(t)w(u)\)</span> members of <span class="math inline">\(F_t\times F_u\)</span> to distinct, exhaustive members of <span class="math inline">\(F_h\)</span>. Taking logarithms proves the second equality. <span class="math inline">\(\square\)</span></p>
+<p>Equation (156.8) is a <em>consequence</em> of the certificate, not its definition. The converse fails: the equality <span class="math inline">\(w(h)=w(t)w(u)\)</span> does not establish complete independent compatibility.</p>
+<p><strong>Coherence condition.</strong> To speak of products of three or more factors independent of parenthesization, <span class="math inline">\(J\)</span> must also certify exact association of the full joint relation and its native identification. Addendum 122 shows that ordinary composition of adjacent relations cannot supply this automatically. We use <span class="math inline">\(\otimes_J\)</span> below only for products already certified within one coherent complete comparison system.</p>
+</section>
+<section id="finite-theorem-factor-status-is-not-a-numerical-count" class="level2">
+<h2 class="anchored" data-anchor-id="finite-theorem-factor-status-is-not-a-numerical-count">156.3. Finite theorem: factor status is not a numerical count</h2>
+<p><strong>Theorem 156.1 — Independent-factor criterion and count insufficiency.</strong> Given a complete owner <span class="math inline">\(J\)</span> and a selected peer pair <span class="math inline">\((t,u)\)</span>, the pair is an exact independent multiplicative factorization in the chosen native representation precisely when it possesses the complete Cartesian admission, bijective native identification, and contextual response preservation of Definition 156.1. When certified, (156.8) follows. Neither equality of numerical multiplicity nor equality of canonical <span class="math inline">\(W\)</span>, <span class="math inline">\(\Theta\)</span>, and <span class="math inline">\(P\)</span> establishes that certificate.</p>
+<p><strong>Proof.</strong> The positive implication is the cardinality argument above. For the negative implication it suffices to construct two owners with the same numerical counts but different complete joint compatibility. The construction in Section 156.5 supplies such owners. <span class="math inline">\(\square\)</span></p>
+<p>This is a representation-sensitive criterion: it decides whether the <em>given</em> enclosing owner admits a faithful product of the <em>specified</em> peer distinctions. It does not prohibit an unrelated future owner from giving the same total count another valid factorization.</p>
+</section>
+<section id="new-factors-atoms-and-genuine-generator-scale-replacement" class="level2">
+<h2 class="anchored" data-anchor-id="new-factors-atoms-and-genuine-generator-scale-replacement">156.4. New factors, atoms, and genuine generator-scale replacement</h2>
+<p>Assume <span class="math inline">\(J\)</span> admits a coherent collection <span class="math inline">\(\mathcal T_J\)</span> of contextual factor classes, including a unit type <span class="math inline">\(\mathbf 1\)</span> of native multiplicity one. Where the indicated complete products exist, write their contextual equivalence classes as <span class="math inline">\([t\otimes_J u]\)</span>.</p>
+<p><strong>Definition 156.2 — Contextual atom.</strong> A nonunit type <span class="math inline">\(g\in\mathcal T_J\)</span> is <em>multiplicatively indecomposable at <span class="math inline">\(J\)</span></em> if there are no nonunit <span class="math inline">\(t,u\in\mathcal T_J\)</span> for which <span class="math inline">\(J\)</span> certifies</p>
+<p><span class="math display">\[
+\boxed{g\simeq_J t\otimes_J u.}
+\tag{156.9}
+\]</span></p>
+<p>This is an owner’s factorization property, not an assertion that the native fiber <span class="math inline">\(F_g\)</span> is physically indivisible or lacks subordinate realizations. With an unrestricted coherent commutative monoid of factor types, it is the usual notion of an atom. In a partial system it is relative to the products <span class="math inline">\(J\)</span> actually admits.</p>
+<p><strong>Definition 156.3 — Operational factor admission.</strong> A nonunit type <span class="math inline">\(g\)</span> is <em>independently deployable at <span class="math inline">\(J\)</span></em> if some nonunit peer <span class="math inline">\(u\)</span> participates with <span class="math inline">\(g\)</span> in a certificate <span class="math inline">\(g\otimes_J u\)</span>. An owner may recognize <span class="math inline">\(g\)</span> as a candidate atom without yet admitting any such product. In that case its independent-factor role is not operationally established.</p>
+<p>Now compare two recursively related count boundaries with the help of a specified complete enclosing comparison <span class="math inline">\(L\)</span>. Let <span class="math inline">\(\mathcal I_{\mathrm{old}\to L}\)</span> be the types or certified products of the earlier boundary that <span class="math inline">\(L\)</span> actually identifies with its current contextual factor types. This is a comparison relation or compatible class mapping; it need not be a state-preserving function between subordinate native domains.</p>
+<p>A present factor class <span class="math inline">\(g\)</span> is <strong>inherited</strong> when it is <span class="math inline">\(L\)</span>-equivalent to one of these correctly carried old classes. It is <strong>new to the present factor system</strong> otherwise. If the common comparison cannot establish inheritance or its absence, the generator novelty is <em>undetermined</em>, not automatically new.</p>
+<p><strong>Definition 156.4 — Boundary-owned generator-scale replacement.</strong> A recursively changed boundary admits a <em>new independent generator class</em> <span class="math inline">\(g\)</span> when:</p>
+<ul>
+<li>(G1) <span class="math inline">\(g\)</span> is a nonunit factor type whose independent deployment is certified by the current enclosing owner;</li>
+<li>(G2) <span class="math inline">\(g\)</span> is multiplicatively indecomposable with respect to <strong>all currently certified nontrivial factorizations</strong> in the chosen coherent factor system;</li>
+<li>(G3) the complete across-boundary comparison establishes that <span class="math inline">\(g\)</span> is not equivalent to any inherited old generator or old certified product;</li>
+<li>(G4) the native-identification and contextual response maps preserve this distinction under changes of presentation.</li>
+</ul>
+<p>Condition (G2) is essential. A newly admitted factor can be a product of <em>another newly admitted factor</em> and an old one; then it is a new composite, not a new irreducible generator.</p>
+<p>The decision procedure for a specified finite owner is therefore:</p>
+<p><span class="math display">\[
+\boxed{
+\begin{gathered}
+\text{New native class}\
+\Downarrow\
+\text{Independent-product witness?}\
+\Downarrow\
+\text{No certified nontrivial factorization?}\
+\Downarrow\
+\text{Not equivalent to an inherited class?}\
+\Downarrow\
+\text{New independent generator.}
+\end{gathered}}
+\tag{156.10}
+\]</span></p>
+<p><strong>Theorem 156.2 — Exact contextual classification.</strong> For a finite coherent factor system with a complete cross-boundary comparison, Definitions 156.1–156.4 yield a presentation-invariant distinction among (i) equivalent reclassifications, (ii) new native types without independent product admission, (iii) newly admitted but decomposable factors, and (iv) new indecomposable generator types. In case (iv), every certified product with <span class="math inline">\(g\)</span> has the logarithmic contribution <span class="math inline">\(\ln w(g)\)</span> as an independent multiplicative-count factor.</p>
+<p><strong>Proof.</strong> Exact native/contextual equivalence preserves the set of admitted products and the bijections witnessing each product. Hence it preserves independent deployment and existence or nonexistence of certified nontrivial factorization; it also preserves the comparison-based inherited/new distinction. The four stated cases are separated by these conditions, not by presentation labels. If a product is certified, Theorem 156.1 gives <span class="math inline">\(w(g\otimes_J u)=w(g)w(u)\)</span> and <span class="math inline">\(S(g\otimes_J u)=S(g)+\ln w(u)\)</span>. In particular <span class="math inline">\(\ln w(g)\)</span> contributes as a term of the log projection without requiring that <span class="math inline">\(g\)</span> be a primitive numerical cardinality or that its constituent native alternatives existed as persistent objects before replacement. <span class="math inline">\(\square\)</span></p>
+<p>The four cases identify the selected outcomes of the generator-admission test; they are not an exhaustive partition of every possible partial factor system. For example, an inherited type can acquire new independent deployment, and incomplete contextual comparison can leave novelty or decomposition undetermined. These are separately recorded rather than forced into a new-generator category. The theorem classifies <strong>specified</strong> factor systems. It does not imply that every R²D owner admits a canonical factor system, that a minimal basis is unique in arbitrary partial product algebras, or that the canon determines which products must be admitted.</p>
+</section>
+<section id="counterowner-identical-w-theta-and-p-different-independence" class="level2">
+<h2 class="anchored" data-anchor-id="counterowner-identical-w-theta-and-p-different-independence">156.5. Counterowner: identical <span class="math inline">\(W\)</span>, <span class="math inline">\(\Theta\)</span>, and <span class="math inline">\(P\)</span>, different independence</h2>
+<p>Consider one local fiber</p>
+<p><span class="math display">\[
+F=\{f_1,f_2,f_3,f_4,f_5\},\qquad W_B=5.
+\tag{156.11}
+\]</span></p>
+<p>Construct two complete enclosing owners. In each, every admitted pair is a distinct enclosing native realization compatible with the single readable local class. Therefore each total pair count below is a native enclosing extension count <span class="math inline">\(\Theta\)</span>, not a count of duplicate presentations.</p>
+<p><strong>Owner A — complete independent product.</strong> Let <span class="math inline">\(C_A=\{c_1,c_2,c_3\}\)</span> and admit</p>
+<p><span class="math display">\[
+\boxed{\Gamma_A=F\times C_A,\qquad |\Gamma_A|=15.}
+\tag{156.12}
+\]</span></p>
+<p>The identity map from the admitted pairs to the enclosing native records is faithful. This is a certified <span class="math inline">\(5\times3\)</span> independent product.</p>
+<p><strong>Owner B — context-dependent compatibility.</strong> Let <span class="math inline">\(C_B=\{c_1,c_2,c_3,c_4\}\)</span>. Declare all <span class="math inline">\(20\)</span> pairs candidates, but reject exactly</p>
+<p><span class="math display">\[
+\{(f_1,c_1),(f_2,c_2),(f_3,c_3),(f_4,c_4),(f_5,c_4)\}.
+\]</span></p>
+<p>Thus</p>
+<p><span class="math display">\[
+\boxed{\Gamma_B\subsetneq F\times C_B,\qquad |\Gamma_B|=20-5=15.}
+\tag{156.13}
+\]</span></p>
+<p>Every row <span class="math inline">\(f_i\)</span> has three compatible peer labels. Every column appears in at least one admitted pair, but <strong>no three peer labels are compatible with all five <span class="math inline">\(f_i\)</span></strong>. The column degrees are <span class="math inline">\((4,4,4,3)\)</span> rather than the <span class="math inline">\((5,5,5)\)</span> of a faithful product with a three-valued peer. Keeping the native peer context, Owner B does not certify the <span class="math inline">\(5\times3\)</span> relation.</p>
+<p>Both owners have</p>
+<p><span class="math display">\[
+\boxed{
+W_B=5,\qquad \Theta_{L\mid B}=15,\qquad
+P_B=\ln\frac{15}{5}=\ln3.
+}
+\tag{156.14}
+\]</span></p>
+<p><strong>Theorem 156.3 — Count signatures cannot select independent factors.</strong> The three numerical quantities <span class="math inline">\((W,\Theta,P)\)</span>, even when computed from the correct native counts, do not determine whether the enclosing compatibility admits an independently readable factor of size three.</p>
+<p><strong>Proof.</strong> Equations (156.12)–(156.14) give identical numbers for the two owners. Owner A is a complete Cartesian product. In Owner B no subset of three of the <em>declared peer classes</em> has all fifteen cross-combinations admitted; the incompatibilities remain distinguishable in the complete contextual response. Thus the product certificate differs while the count signature agrees. <span class="math inline">\(\square\)</span></p>
+<p>A set-theoretic bijection between the fifteen admitted native records of Owner B and an abstract <span class="math inline">\(5\times3\)</span> set would not repair the failure: it would discard the original peer compatibility/read relation. Addendum 122’s warning about spurious joins applies directly.</p>
+</section>
+<section id="a-five-valued-landscape-assembly-at-one-boundary-generator-at-another" class="level2">
+<h2 class="anchored" data-anchor-id="a-five-valued-landscape-assembly-at-one-boundary-generator-at-another">156.6. A five-valued landscape: assembly at one boundary, generator at another</h2>
+<p>Let the subordinate owner distinguish two disjoint classes of native alternatives,</p>
+<p><span class="math display">\[
+F_2=\{a_1,a_2\},\qquad
+F_3=\{b_1,b_2,b_3\}.
+\]</span></p>
+<p>Its next enclosing readable class groups these alternatives in a disjoint compatible union:</p>
+<p><span class="math display">\[
+\boxed{F=F_2\sqcup F_3,\qquad w(F)=2+3=5.}
+\tag{156.15}
+\]</span></p>
+<p>The corresponding logarithmic read is</p>
+<p><span class="math display">\[
+\boxed{S(F)=\ln5=\ln(e^{\ln2}+e^{\ln3}),}
+\tag{156.16}
+\]</span></p>
+<p>not <span class="math inline">\(\ln2+\ln3\)</span>. Nothing about the five-valued macrostate requires five primitive subordinate objects or a persistent native identity across boundaries.</p>
+<p>Now declare a subsequent enclosing owner that admits all the pairings between the five native alternatives of <span class="math inline">\(F\)</span> (as its selected peer export) and a three-valued peer <span class="math inline">\(C=\{c_1,c_2,c_3\}\)</span>, with faithful native identification:</p>
+<p><span class="math display">\[
+\boxed{F_L\cong F\times C,\qquad w(F_L)=5\cdot3=15.}
+\tag{156.17}
+\]</span></p>
+<p>The logarithmic projection becomes</p>
+<p><span class="math display">\[
+\boxed{S(F_L)=\ln5+\ln3.}
+\tag{156.18}
+\]</span></p>
+<p>At the earlier boundary, the five possibilities were <strong>assembled by an enclosing sum</strong>. At the later owner, the five-valued classification is <strong>deployed as an independent factor</strong>. If that owner also certifies no contextual decomposition of <span class="math inline">\(F\)</span> into nonunit factors and the preceding comparison establishes its novelty, <span class="math inline">\(F\)</span> is a new generator-scale class under Definition 156.4.</p>
+<p>A different, equally admissible recursive replacement could export only <em>one</em> new native type representing the old five-valued readable class. Joint composition with <span class="math inline">\(C\)</span> would then have three native combinations, not fifteen:</p>
+<p><span class="math display">\[
+\boxed{1\cdot3=3.}
+\tag{156.19}
+\]</span></p>
+<p>The two outcomes belong to distinct enclosing owners. The former retains a five-fold peer distinction for a new independent product; the latter replaces it by one parent-relative distinction. Neither is selected by the old number five alone.</p>
+<p><strong>Proposition 156.4 — Assembly does not determine promotion.</strong> A multiplicity assembled by compatible disjoint addition can subsequently be admitted as an independently multiplicative factor, or it can be identified as one parent-relative peer type. Both outcomes are consistent with recursive replacement; only the subsequent complete enclosing compatibility decides.</p>
+<p><strong>Proof.</strong> Equations (156.15)–(156.19) give the two exact native count owners. Neither construction changes the arithmetic identity <span class="math inline">\(2+3=5\)</span>; they differ in which exported distinctions the larger owner recognizes and jointly admits. <span class="math inline">\(\square\)</span></p>
+</section>
+<section id="prime-integers-as-a-conditional-multiplicative-projection" class="level2">
+<h2 class="anchored" data-anchor-id="prime-integers-as-a-conditional-multiplicative-projection">156.7. Prime integers as a conditional multiplicative projection</h2>
+<p>Now specialize the abstract factor system to the positive integers with unrestricted, faithful multiplication. This is <strong>a selected arithmetic read</strong>, not a consequence that Part I universally requires integer-valued factor classes to form one free multiplicative monoid.</p>
+<p>Let</p>
+<p><span class="math display">\[
+\boxed{\mathcal N=(\mathbb N_{&gt;0},\times,1).}
+\tag{156.20}
+\]</span></p>
+<p>The nonunit atoms of this commutative monoid are precisely the primes. Indeed, an integer <span class="math inline">\(n&gt;1\)</span> is an atom if and only if there are no <span class="math inline">\(a,b&gt;1\)</span> with <span class="math inline">\(n=ab\)</span>.</p>
+<p>Unique prime factorization supplies the free commutative representation</p>
+<p><span class="math display">\[
+\boxed{n=\prod_{p\ \mathrm{prime}}p^{v_p(n)},\qquad v_p(n)\in\mathbb N_0,}
+\tag{156.21}
+\]</span></p>
+<p>with only finitely many nonzero exponents. Under the logarithmic read,</p>
+<p><span class="math display">\[
+\boxed{\ln n=\sum_{p\ \mathrm{prime}}v_p(n)\ln p.}
+\tag{156.22}
+\]</span></p>
+<p>For a prime <span class="math inline">\(p\)</span>, no nontrivial sum of logarithms of <strong>integer multiplicities</strong> can reproduce its logarithm:</p>
+<p><span class="math display">\[
+\ln p\ne\ln a+\ln b\qquad(a,b\in\mathbb N,\ a,b&gt;1).
+\]</span></p>
+<p>This is not a claim about arbitrary real logarithms: allowing freely chosen real factors would remove the arithmetic indecomposability. The projection keeps track of the admissible integer count domain.</p>
+<p><strong>Theorem 156.5 — Prime generator staircase in the complete integer owner.</strong> With <span class="math inline">\(\pi(0)=0\)</span>, at integer count capacity <span class="math inline">\(A\ge1\)</span>, declare all numerical multiplicative generator counts not exceeding <span class="math inline">\(A\)</span> eligible, and let <span class="math inline">\(\mathcal G_A\)</span> denote the irreducible generators of the complete arithmetic monoid among those counts. Then</p>
+<p><span class="math display">\[
+\boxed{
+\mathcal G_A=\{p\le A:p\text{ prime}\},\quad
+K(A):=|\mathcal G_A|=\pi(A),\quad
+K(A)-K(A-1)=\mathbf1_{\{A\ \mathrm{prime}\}}.
+}
+\tag{156.23}
+\]</span></p>
+<p><strong>Proof.</strong> By the definition of atomicity in <span class="math inline">\(\mathcal N\)</span>, the eligible irreducibles through <span class="math inline">\(A\)</span> are exactly the primes at or below <span class="math inline">\(A\)</span>. Their cardinality is <span class="math inline">\(\pi(A)\)</span>. Increasing the capacity from <span class="math inline">\(A-1\)</span> to <span class="math inline">\(A\)</span> changes the set of atoms exactly when <span class="math inline">\(A\)</span> itself is prime. <span class="math inline">\(\square\)</span></p>
+<p>Equivalently, start with the multiplicative unit <span class="math inline">\(1\)</span> and admit a new numerical generator only when the next count <span class="math inline">\(A\)</span> cannot be written as a product of previously admitted generators. Induction proves that each such first-missing count is prime: if <span class="math inline">\(A=bc\)</span> with <span class="math inline">\(1&lt;b,c&lt;A\)</span>, then both factors were previously constructible and so was <span class="math inline">\(A\)</span>; if <span class="math inline">\(A\)</span> is prime, no product of earlier nonunits equals it.</p>
+<p>This theorem has a straightforward but significant R²D interpretation: the integer-multiplicative projection has a <strong>discrete generator-rank staircase</strong>. Between prime capacities the numerical factor vocabulary can construct additional composite counts without a new atom. At prime capacities a new logarithmic generator <span class="math inline">\(\ln p\)</span> is needed.</p>
+<p>The result does <strong>not</strong> equate an increment of arithmetic capacity <span class="math inline">\(A\to A+1\)</span> with a physical recursion step <span class="math inline">\(B_n\to B_{n+1}\)</span>. Operational deployment of a new factor may require a subsequent enclosing owner that admits complete products with nonunit peers. Nor does it show that a prime-valued count cannot be assembled through mutually exclusive additive alternatives as in Section 156.6.</p>
+</section>
+<section id="the-different-meanings-of-discrete-scale-change" class="level2">
+<h2 class="anchored" data-anchor-id="the-different-meanings-of-discrete-scale-change">156.8. The different meanings of discrete scale change</h2>
+<p>A boundary change may have many effects that do not coincide with prime generator admission:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Boundary comparison</th>
+<th>What changes?</th>
+<th>Does a new generator necessarily appear?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Equivalent presentation</td>
+<td>Labels or descriptions of the same native response</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Readable regrouping</td>
+<td>Macrostate partition of a fixed native domain</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Native recursive replacement</td>
+<td>Target native identity, peer roles, or complete compatibility</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>New certified product</td>
+<td>Newly admitted independent factorization</td>
+<td>No: the new product may be composite</td>
+</tr>
+<tr class="odd">
+<td>Generator-scale replacement</td>
+<td>Independent, indecomposable, noninherited factor type</td>
+<td>Yes by the present definition</td>
+</tr>
+<tr class="even">
+<td>Arithmetic capacity crosses a prime</td>
+<td>Generator set of the <strong>complete integer-multiplicative read</strong> expands</td>
+<td>Yes in that selected projection</td>
+</tr>
+</tbody>
+</table>
+<p>Three further restrictions are essential.</p>
+<p><strong>First, generator status is boundary-relative.</strong> A factor type of numerical multiplicity six can be contextually indecomposable if the owner does not admit a faithful <span class="math inline">\(2\times3\)</span> factorization. Conversely, a prime-valued native multiplicity may fail the independent-deployment test entirely. Numerical primality and contextual atomicity are different predicates.</p>
+<p><strong>Second, a generator may be newly readable without being a newly created possible realization.</strong> A five-valued class can arise by assembling earlier alternatives and become a factor only at a later comparison. The larger boundary determines this new identity and compatibility; it need not manufacture or track five persistent lower-boundary objects.</p>
+<p><strong>Third, generator rank need not increase monotonically along arbitrary R²D replacement chains.</strong> A later owner can merge formerly distinguished factors, deny earlier products, or impose different contexts. A monotone rank exists only for a specifically coherent <em>nested</em> factor vocabulary in which previous generator classes and certified products remain admissible and distinguishable. The arithmetic staircase (156.23) is such a selected nested case.</p>
+<p>These distinctions prevent the new terminology from replacing the canon’s existing definition of recursive scale or smuggling in a universal privileged physical scale. In the terminology of Addenda 158–163, an increase of parallel closure amplitude need not admit any new independent generator; a changed physical calibration of a ruler, clock, or scaling coefficient need not alter the underlying factor vocabulary. Conversely, a new generator need not establish a new geometric or physical scale without an independent physical dictionary. The generator-rank staircase concerns the declared arithmetic vocabulary, not a universal physical scaling law.</p>
+</section>
+<section id="implications-for-area-before-radius-and-the-riemann-hypothesis-investigation" class="level2">
+<h2 class="anchored" data-anchor-id="implications-for-area-before-radius-and-the-riemann-hypothesis-investigation">156.9. Implications for area-before-radius and the Riemann-hypothesis investigation</h2>
+<p>The arithmetic specialization gives a count-native projection in which prime numbers are <strong>new indecomposable numerical generators</strong>, and their successive gaps</p>
+<p><span class="math display">\[
+\boxed{p_{j+1}-p_j}
+\tag{156.24}
+\]</span></p>
+<p>measure separations in numerical count capacity between generator admissions. This is compatible with the area-before-radius epistemology if an enclosing area boundary is independently calibrated by this arithmetic count capacity. That identification has not been proved by the primitive count axioms and is not used in Theorems 156.1–156.5.</p>
+<p>Probability is not primitive in the construction. The staircase <span class="math inline">\(K(A)=\pi(A)\)</span> is deterministic. A normalized density or an analytic approximation to it is a downstream read; it is not the mechanism selecting the generator increments. Likewise, the logarithmic arithmetic projection is a statement about <span class="math inline">\(S=\ln W\)</span>, not an automatic replacement of the canonical across-boundary possibility <span class="math inline">\(P=\ln(\Theta/W)\)</span>.</p>
+<p>The construction therefore <strong>does not</strong> prove the Riemann hypothesis. It does not derive the distributional error bounds for <span class="math inline">\(\pi(A)\)</span>, the Mertens function, or zeros of the zeta function. Its novel role within the R²D program is narrower: it specifies the missing predicate by which a recursive count system may distinguish a <em>new independent factor generator</em> from a merely new read of existing compatible possibilities.</p>
+<p>An empirical or mathematical identification of prime-admission events with a specific physical sequence of boundaries would require an independently supplied owner-to-arithmetic read preserving complete compatibility and native identification. An arbitrary assignment of a prime cardinality to a boundary would not suffice.</p>
+</section>
+<section id="results-counterresults-and-next-selection-problem" class="level2">
+<h2 class="anchored" data-anchor-id="results-counterresults-and-next-selection-problem">156.10. Results, counterresults, and next selection problem</h2>
+<p><strong>Established for the specified finite owners:</strong></p>
+<ol type="1">
+<li>A faithful independent-product certificate implies multiplicative native count and additive logarithmic multiplicity, and requires complete Cartesian compatibility plus native/contextual faithfulness.</li>
+<li>Contextual atomicity, independent deployment, and cross-boundary novelty provide distinct tests. A new independent generator is a special kind of recursive replacement, not a synonym for it.</li>
+<li>The two explicit owners of Section 156.5 have identical <span class="math inline">\(W=5\)</span>, <span class="math inline">\(\Theta=15\)</span>, and <span class="math inline">\(P=\ln3\)</span>, but only one admits the specified independent <span class="math inline">\(5\times3\)</span> product.</li>
+<li>A five-valued enclosing count assembled as <span class="math inline">\(2+3\)</span> can be promoted to an independent multiplicative factor in a later <span class="math inline">\(5\times3\)</span> owner, or replaced by one parent-relative peer type in a different owner.</li>
+<li>Under the <strong>separately declared</strong> complete integer-multiplicative specialization, irreducible numerical generators are exactly primes and the generator-rank increments occur at prime count capacities.</li>
+</ol>
+<p><strong>Not established:</strong> that every R²D boundary has a complete independent factorization; that every categorical product in a mathematical representation is a native physical product; that every prime-valued native multiplicity is a new generator; that composite-valued factor types must be decomposable; that new generator counts always increase along arbitrary recursive changes of boundary; or that a count-area read, physical scale sequence, or prime distribution follows from Part I alone.</p>
+<p>The next selection question is:</p>
+<blockquote class="blockquote">
+<p><strong>Which complete enclosing compatibility conditions, if any, select a coherent and nested multiplicative factor vocabulary from the general R²D sum-of-products architecture, rather than merely admit such a vocabulary as one valid finite representation?</strong></p>
+</blockquote>
+<p>This is the necessary step before claiming that the arithmetic prime staircase is an intrinsic scale law of R²D.</p>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>The boundary may assemble a new multiplicity by summing compatible subordinate alternatives, replace its native identity at a larger scale, and subsequently admit that new class as an independent factor of complete joint compatibility. These are three logically different operations. An exact factor certificate concerns <strong>what the owner actually admits and identifies</strong>, not merely which integers can be multiplied to reproduce its cardinality.</p>
+<p>The result is a finite, boundary-owned criterion for a discrete <em>generator-scale replacement</em>:</p>
+<p><span class="math display">\[
+\boxed{
+\begin{gathered}
+\text{enclosing native classification}\
+\Downarrow\
+\text{faithful independently admitted product}\
+\Downarrow\
+\text{contextual indecomposability and noninheritance}\
+\Downarrow\
+\text{new factor generator}\
+\Downarrow\
+\text{additive logarithmic projection }S=\ln W.
+\end{gathered}}
+\tag{156.25}
+\]</span></p>
+<p>The count-insufficiency result also anticipates the distinction in Addenda 158–163 between universal primitive closure, specified occurrence scaling, and background-dependent coefficients. In particular, Addendum 162 shows that relative source–background compatibility may survive a change in absolute multiplicity. The numerical counts alone cannot select that complete relationship or its physical coefficient. This is the same enclosing-first discipline as the independent-product certificate.</p>
+<p>For the complete positive-integer multiplication owner, the generators are primes. For a general R²D owner, factor identity and atomicity belong to its own native compatibility, and the arithmetic identification remains conditional. This explains <em>how</em> primes can mark discrete generator admissions in one exact R²D-compatible projection without asserting that all recursive scale replacements are primes or that the Riemann hypothesis has been derived.</p>
+<hr>
+</section>
+<section id="related-canon-and-addenda" class="level2">
+<h2 class="anchored" data-anchor-id="related-canon-and-addenda">Related canon and addenda</h2>
+<ul>
+<li><strong>R²D Part I:</strong> boundary-relative native multiplicity; independent compatible products versus disjoint compatible sums; <span class="math inline">\(S=\ln W\)</span>; canonical <span class="math inline">\(P=\ln(\Theta/W)\)</span>; recursive replacement and the distinction between possibility and realized occurrence.</li>
+<li><strong>Addendum 105:</strong> enclosing organization has causal/definitional priority over subordinate descriptions.</li>
+<li><strong>Addendum 107:</strong> possible multiplicity and enclosing compatibility are not primitive stochastic probabilities or microscopic forces.</li>
+<li><strong>Addendum 120:</strong> native-identification maps, response-profile sufficiency, exact aggregation, and conditions for preserving target native identity and counts under replacement.</li>
+<li><strong>Addendum 122:</strong> complete enclosing compatibility is not generally recoverable by joining adjacent comparisons; correct counts may hide incorrect compatibility relations.</li>
+<li><strong>Addendum 138:</strong> enclosing-relative indecomposability, contextual primitivity, and nonhereditary complete comparison classes.</li>
+<li><strong>Addendum 139:</strong> conditions for relational readability and survival of comparisons across boundary replacement.</li>
+<li><strong>Addenda 150–152:</strong> explicit finite examples distinguishing compatible count, complete process comparison, and possible/realized readings.</li>
+<li><strong>Standard arithmetic:</strong> uniqueness of prime factorization and the free commutative monoid structure of the positive integers under multiplication. These are mathematical inputs to the specialized arithmetic projection, not consequences of R²D’s generic counting axioms.</li>
+</ul>
+<p><strong>Review status:</strong> Author-approved for canon publication — December 8, 2026. The exact factor certificate, current-system atomicity condition, cross-boundary inheritance comparison, and distinction between <span class="math inline">\(S=\ln W\)</span> and <span class="math inline">\(P=\ln(\Theta/W)\)</span> are essential. Removing them would conflate numerical primality with boundary-owned generator identity.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" class="pagination-link" aria-label="Addendum 155 — Classical Liouville Measure from Compatible Finite Counts">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Addendum 155 — Classical Liouville Measure from Compatible Finite Counts</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" class="pagination-link" aria-label="Addendum 157 — What Closure Carries Across a Boundary">
+        <span class="nav-page-text"><span class="chapter-title">Addendum 157 — What Closure Carries Across a Boundary</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

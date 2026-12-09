@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-08">
+
+<title>Addendum 161 — Thermal Fluctuations Before Physical Scaling – R²D Canon and Addenda</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" rel="next">
+<link href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">R²D Canon and Addenda</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-i.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part I — A Theory of Dimensionless Recursive Counting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-ii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part II — Joint Readability of Recurrence and Distinguishability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part III — The Recursive Clock and the Horizons of Readability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iv.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part IV — Projection: The Physics Constructed from What Remains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Addenda</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 1 — Recursive Replacement Precedes the Formal Navier–Stokes Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-002-boundary-mass-occurs-before-relativity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 2 — Boundary Mass Occurs Before Relativity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-003-complementary-readability-occurs-before-phase-and-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 3 — Complementary Readability Occurs Before Phase and Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-004-enclosing-organization-occurs-before-myosin-switch-realization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 4 — Enclosing Organization Occurs Before Myosin Switch Realization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-005-ensemble-replacement-occurs-before-muscle-scale-statehood.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 5 — Ensemble Replacement Occurs Before Muscle-Scale Statehood</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-006-closure-complete-subordinate-dynamics-occur-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 6 — Closure-Complete Subordinate Dynamics Occur Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-007-frequency-selected-readability-occurs-before-cross-scale-spectra.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 7 — Frequency-Selected Readability Occurs Before Cross-Scale Spectra</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-008-biological-function-makes-recursive-replacement-observable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 8 — Biological Function Makes Recursive Replacement Observable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-009-joint-readability-occurs-before-the-quantum-and-gravitational-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 9 — Joint Readability Occurs Before the Quantum and Gravitational Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 10 — Folded Statehood Occurs Before the Folding Trajectory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-011-enclosing-relation-occurs-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 11 — Enclosing Relation Occurs Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-035-the-reference-boundary-occurs-before-lorentz-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 35 — The Reference Boundary Occurs Before Lorentz Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-036-invariant-boundary-coupling-occurs-before-mc2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 36 — Invariant Boundary Coupling Occurs Before mc²</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-037-differential-free-fall-rapidity-occurs-before-curvature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 37 — Differential Free-Fall Rapidity Occurs Before Curvature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-038-tidal-rapidity-occurs-before-the-riemann-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 38 — Tidal Rapidity Occurs Before the Riemann Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-039-source-compatibility-occurs-before-the-einstein-tensor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 39 — Source Compatibility Occurs Before the Einstein Tensor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-040-keplerian-closure-occurs-before-gravitational-force.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 40 — Keplerian Closure Occurs Before Gravitational Force</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 41 — Gravitational Area Occurs Before Areal Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 42 — Gravitational Retention Occurs Before Schwarzschild Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-043-horizon-multiplicity-occurs-before-planck-area-calibration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 43 — Horizon Multiplicity Occurs Before Planck-Area Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-044-entropic-well-depth-occurs-before-maximum-gravitational-mass.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 44 — Entropic-Well Depth Occurs Before Maximum Gravitational Mass</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-045-multiplicity-gap-closure-occurs-before-the-nariai-limit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 45 — Multiplicity-Gap Closure Occurs Before the Nariai Limit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-046-boundary-clock-replacement-occurs-before-nariai-temperature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 46 — Boundary-Clock Replacement Occurs Before Nariai Temperature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-047-horizon-count-clock-calibration-persists-across-boundary-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 47 — Horizon Count–Clock Calibration Persists Across Boundary Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-048-coupled-horizon-retention-occurs-before-kerr-newman-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 48 — Coupled Horizon Retention Occurs Before Kerr–Newman Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-049-horizon-branch-distinguishability-occurs-before-hawking-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 49 — Horizon-Branch Distinguishability Occurs Before Hawking Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-050-recursive-closure-carry-occurs-before-gravitational-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 50 — Recursive Closure Carry Occurs Before Gravitational Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-051-radiative-identity-replacement-occurs-before-the-gravitational-wave-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 51 — Radiative Identity Replacement Occurs Before the Gravitational-Wave Background</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-052-count-to-space-calibration-occurs-before-g.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 52 — Count-to-Space Calibration Occurs Before G</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 53 — Terminal Nonclosure Occurs Before Cosmological Direction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-054-cosmological-state-classification-occurs-before-gravitational-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 54 — Cosmological State Classification Occurs Before Gravitational Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-055-peer-compatibility-occurs-before-gravitational-interaction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 55 — Peer Compatibility Occurs Before Gravitational Interaction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-056-cosmological-boundary-area-occurs-before-the-scale-factor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 56 — Cosmological Boundary Area Occurs Before the Scale Factor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-057-directional-asymmetry-occurs-before-the-friedmann-branch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 57 — Directional Asymmetry Occurs Before the Friedmann Branch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-058-physical-clock-calibration-occurs-before-the-hubble-rate.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 58 — Physical Clock Calibration Occurs Before the Hubble Rate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-059-recursive-throughput-occurs-before-the-friedmann-magnitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 59 — Recursive Throughput Occurs Before the Friedmann Magnitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-060-friedmann-partition-occurs-after-recursive-throughput.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 60 — Friedmann Partition Occurs After Recursive Throughput</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-061-peer-energy-and-boundary-support-occur-before-cosmological-energy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 61 — Peer Energy and Boundary Support Occur Before Cosmological Energy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-062-boundary-geometry-occurs-before-the-friedmann-curvature-term.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 62 — Boundary Geometry Occurs Before the Friedmann Curvature Term</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-063-fixed-reference-area-occurs-before-dark-energy-attribution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 63 — Fixed Reference Area Occurs Before Dark-Energy Attribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-064-source-support-work-occurs-before-cosmological-acceleration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 64 — Source-Support Work Occurs Before Cosmological Acceleration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-065-boundary-area-scaling-occurs-before-cosmological-epochs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 65 — Boundary-Area Scaling Occurs Before Cosmological Epochs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-066-recursive-realization-occurs-before-the-big-bang-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 66 — Recursive Realization Occurs Before the Big-Bang Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-067-sparse-realization-occurs-before-continuum-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 67 — Sparse Realization Occurs Before Continuum Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-068-closure-rate-separation-occurs-before-the-cosmological-ultraviolet-scale.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 68 — Closure-Rate Separation Occurs Before the Cosmological Ultraviolet Scale</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-069-recursive-replacement-occurs-before-the-thermal-quantum-transition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 69 — Recursive Replacement Occurs Before the Thermal–Quantum Transition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-070-subordinate-replacement-occurs-before-blackbody-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 70 — Subordinate Replacement Occurs Before Blackbody Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-071-relative-recurrence-occurs-before-the-compton-shift.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 71 — Relative Recurrence Occurs Before the Compton Shift</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-072-closure-phase-occurs-before-complex-amplitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 72 — Closure Phase Occurs Before Complex Amplitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-073-normalized-realization-occurs-before-the-born-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 73 — Normalized Realization Occurs Before the Born Rule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-074-boundary-preserving-recurrence-occurs-before-unitary-evolution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 74 — Boundary-Preserving Recurrence Occurs Before Unitary Evolution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-075-boundary-preserving-translation-occurs-before-quantum-momentum.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 75 — Boundary-Preserving Translation Occurs Before Quantum Momentum</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-076-residual-mass-recurrence-occurs-before-the-spatial-schrodinger-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 76 — Residual Mass Recurrence Occurs Before the Spatial Schrödinger Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-077-constraint-phase-bias-occurs-before-the-scalar-potential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 77 — Constraint Phase Bias Occurs Before the Scalar Potential</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-078-local-phase-comparison-occurs-before-electromagnetic-minimal-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 78 — Local Phase Comparison Occurs Before Electromagnetic Minimal Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-079-connection-curvature-occurs-before-electric-and-magnetic-fields.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 79 — Connection Curvature Occurs Before Electric and Magnetic Fields</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-080-conserved-oriented-coupling-occurs-before-the-maxwell-source-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 80 — Conserved Oriented Coupling Occurs Before the Maxwell Source Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-081-repeated-subordinate-closure-occurs-before-quantum-interference.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 81 — Repeated Subordinate Closure Occurs Before Quantum Interference</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-082-joint-boundary-statehood-occurs-before-spatial-nonlocality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 82 — Joint Boundary Statehood Occurs Before Spatial Nonlocality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-083-detector-boundary-realization-occurs-before-quantum-measurement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 83 — Detector-Boundary Realization Occurs Before Quantum Measurement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-084-paradox-as-boundary-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 84 - Paradox as Boundary Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-085-local-agency-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 85 - Local Agency and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-086-the-status-of-a-physical-mapping.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 86 - The Status of a Physical Mapping</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-087-possibility-relations-and-the-limits-of-agency-stories.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 87 - Possibility Relations and the Limits of Agency Stories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 88 - Sustained Closure, Experience, and Recursive Surveying</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-089-logical-consistency-before-physical-comparison.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 89 - Logical Consistency Before Physical Comparison</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-090-ecosystems-and-enclosing-sustenance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 90 - Ecosystems and Enclosing Sustenance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-091-societies-and-enclosing-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 91 - Societies and Enclosing Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-092-markets-compatibility-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 92 - Markets, Compatibility, and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-093-institutions-roles-and-sustained-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 93 - Institutions, Roles, and Sustained Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-094-life-and-sustained-viable-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 94 - Life and Sustained Viable Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-095-evolution-as-enclosing-possibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 95 - Evolution as Enclosing Possibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-096-local-laws-and-global-fit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 96: Local Laws and Global Fit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-097-mathematical-structure-before-local-laws.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 97: Mathematical Structure Before Local Laws</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-098-enclosing-compatibility-occurs-before-microscopic-causality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 98: Enclosing Compatibility Occurs Before Microscopic Causality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-099-born-rule-consistency-without-primitive-quantum-causation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 99 — Born-Rule Consistency Without Primitive Quantum Causation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-100-the-empty-vessel-recursive-replacement-observation-and-irreversibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 100 — The Empty Vessel: Recursive Replacement, Observation, and Irreversibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 101 — The Enclosing Relation Before Quantum Representation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-102-particles-are-imagined.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 102 — Particles Are Imagined</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-103-the-causal-implications-of-the-microstate-definition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 103 — The Causal Implications of the Microstate Definition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-104-the-count-relation-survives-before-state-identity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 104 — The Count Relation Survives Before State Identity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-105-the-observational-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 105 — The Observational Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-106-angular-momentum-and-nuclear-spectroscopy-as-boundary-relative-count-projections.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 106 — Angular Momentum and Nuclear Spectroscopy as Boundary-Relative Count Projections</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 107 — Possibilities Pull; Probabilities Do Not Push</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-108-a-branch-is-not-an-occupied-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 108 — A Branch Is Not an Occupied World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-109-charge-classification-occurs-before-causal-strings.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 109 — Charge Classification Occurs Before Causal Strings</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-110-the-inferred-gravitational-source-is-not-an-occupied-object.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 110 — The Inferred Gravitational Source Is Not an Occupied Object</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-111-the-objectification-of-the-unreadable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 111 — The Objectification of the Unreadable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-112-sampled-multiplicity-before-thermal-fluctuations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 112 — Sampled Multiplicity Before Thermal Fluctuations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-113-r2d-and-the-black-hole-information-paradox.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 113 — R²D and the Black Hole Information Paradox</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-115-what-sustains-flow.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 115 — What Sustains Flow?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-116-conservation-before-transport.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 116 — Conservation Before Transport</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-117-pressure-and-viscosity-are-enclosing-constraints.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 117 — Pressure and Viscosity Are Enclosing Constraints</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-118-navier-stokes-as-a-boundary-owned-physical-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 118 — Navier–Stokes as a Boundary-Owned Physical Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-119-navier-stokes-singularity-joint-mechanical-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 119 — The Navier–Stokes Singularity Is a Limit of Joint Mechanical Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-120-boundary-owned-identity-and-the-algebra-of-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 120 — Boundary-Owned Identity and the Algebra of Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-121-nested-wells-compatibility-and-harmonic-structure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 121 — Nested Wells, Compatibility, and Harmonic Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-122-enclosing-compatibility-before-categorical-composition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 122 — Enclosing Compatibility Before Categorical Composition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-123-enclosing-possibility-before-model-based-decision.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 123 — Enclosing Possibility Before Model-Based Decision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-124-enclosing-recurrence-before-competing-closure-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 124 — Enclosing Recurrence Before Competing Closure Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-125-native-occurrence-before-completed-closure-statistics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 125 — Native Occurrence Before Completed-Closure Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 126 — Consciousness, Free Will, and the Projection of Causal Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-127-the-readability-horizon-of-conscious-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 127 — The Readability Horizon of Conscious Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-128-the-hidden-torus-and-the-enclosing-well.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 128 — The Hidden Torus and the Enclosing Well</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 129 — Spinorial Sign Reversal as Boundary-Relative Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 130 — Closure, Recorded Occurrence, and the Quantum Readability Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-131-symmetric-background-before-turbine-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 131 — Symmetric Background Before Turbine Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-132-the-invariant-that-survives-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 132 — The Invariant That Survives Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-133-thermodynamic-doppler-reciprocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 133 — Thermodynamic Doppler Reciprocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-134-symmetric-recurrence-across-the-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 134 — Symmetric Recurrence Across the Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-135-the-admissible-structures-of-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 135 — The Admissible Structures of Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-136-native-identification-constrains-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 136 — Native Identification Constrains Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-137-enclosing-compatibility-determines-cross-stage-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 137 — Enclosing Compatibility Determines Cross-Stage Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-138-enclosing-native-recurrence-before-subordinate-decomposition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 138 — Enclosing-Native Recurrence Before Subordinate Decomposition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-139-observational-coherence-across-recursive-backgrounds.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 139 — Observational Coherence Across Recursive Backgrounds</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-140-compatibility-fingerprints-and-relational-persistence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 140 — Compatibility Fingerprints and Relational Persistence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-141-background-scales-before-motion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 141 — Background Scales Before Motion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-142-relative-motion-before-velocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 142 — Relative Motion Before Velocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 143 — Mass, Light, and Kinetic Energy as Background-Defined Physical Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-144-from-relative-distinguishability-to-energetic-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 144 — From Relative Distinguishability to Energetic Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-145-propagation-as-enclosing-constraint-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 145 — Propagation as Enclosing Constraint and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-146-enclosing-possibility-before-electromagnetic-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 146 — Enclosing Possibility Before Electromagnetic Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-147-electromagnetic-radiation-as-a-background-defined-physical-read.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 147 — Electromagnetic Radiation as a Background-Defined Physical Read</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-148-bound-closure-across-gravitational-and-quantum-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 148 — Bound Closure Across Gravitational and Quantum Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-149-electric-and-magnetic-reads-of-reciprocal-constraint-possibility-propagation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 149 — Electric and Magnetic Reads of Reciprocal Constraint–Possibility Propagation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 150 — One Enclosing Compatibility Across Three Readability Regimes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-151-retained-constraint-as-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 151 — Retained Constraint as Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-152-states-and-processes-as-complementary-reads-of-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 152 — States and Processes as Complementary Reads of Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-153-symplectic-pairing-from-enclosing-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 153 — Symplectic Pairing from Enclosing Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-154-operational-junction-records-and-two-dimensional-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 154 — Operational Junction Records and Two-Dimensional Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 155 — Classical Liouville Measure from Compatible Finite Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 157 — What Closure Carries Across a Boundary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 158 — Bound Closure Occurs Before Force and Gravitational Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-159-bound-closure-compatibility-occurs-before-physical-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 159 — Bound-Closure Compatibility Occurs Before Physical Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 160 — Recursive Scaling Before Fundamental Constants</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 162 — The Relationship That Survives the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 163 — The Ruler and the Clock Across the Horizons</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#r²d-addendum-161-thermal-fluctuations-before-physical-scaling" id="toc-r²d-addendum-161-thermal-fluctuations-before-physical-scaling" class="nav-link active" data-scroll-target="#r²d-addendum-161-thermal-fluctuations-before-physical-scaling">R²D Addendum 161 — Thermal Fluctuations Before Physical Scaling</a>
+  <ul class="collapse">
+  <li><a href="#abstract" id="toc-abstract" class="nav-link" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#thermal-background-before-friction" id="toc-thermal-background-before-friction" class="nav-link" data-scroll-target="#thermal-background-before-friction">161.1. Thermal background before friction</a></li>
+  <li><a href="#reciprocal-replacement-and-measure-preservation" id="toc-reciprocal-replacement-and-measure-preservation" class="nav-link" data-scroll-target="#reciprocal-replacement-and-measure-preservation">161.2. Reciprocal replacement and measure preservation</a></li>
+  <li><a href="#quadratic-distinguishabilityrecurrence-compatibility" id="toc-quadratic-distinguishabilityrecurrence-compatibility" class="nav-link" data-scroll-target="#quadratic-distinguishabilityrecurrence-compatibility">161.3. Quadratic distinguishability–recurrence compatibility</a></li>
+  <li><a href="#binary-compatibility-as-a-particular-realization" id="toc-binary-compatibility-as-a-particular-realization" class="nav-link" data-scroll-target="#binary-compatibility-as-a-particular-realization">161.4. Binary compatibility as a particular realization</a></li>
+  <li><a href="#independently-identifying-the-native-comparison" id="toc-independently-identifying-the-native-comparison" class="nav-link" data-scroll-target="#independently-identifying-the-native-comparison">161.5. Independently identifying the native comparison</a></li>
+  <li><a href="#thermal-fluctuation-amplitude-before-the-scaling-coefficient" id="toc-thermal-fluctuation-amplitude-before-the-scaling-coefficient" class="nav-link" data-scroll-target="#thermal-fluctuation-amplitude-before-the-scaling-coefficient">161.6. Thermal fluctuation amplitude before the scaling coefficient</a></li>
+  <li><a href="#empirical-status-and-discriminating-predictions" id="toc-empirical-status-and-discriminating-predictions" class="nav-link" data-scroll-target="#empirical-status-and-discriminating-predictions">161.7. Empirical status and discriminating predictions</a></li>
+  <li><a href="#reciprocal-fluctuations-directed-movement-and-irreversible-background-production" id="toc-reciprocal-fluctuations-directed-movement-and-irreversible-background-production" class="nav-link" data-scroll-target="#reciprocal-fluctuations-directed-movement-and-irreversible-background-production">161.8. Reciprocal fluctuations, directed movement, and irreversible background production</a>
+  <ul class="collapse">
+  <li><a href="#thermal-calibration-of-the-shortening-associated-increment" id="toc-thermal-calibration-of-the-shortening-associated-increment" class="nav-link" data-scroll-target="#thermal-calibration-of-the-shortening-associated-increment">Thermal calibration of the shortening-associated increment</a></li>
+  <li><a href="#background-production-per-enclosing-occurrence" id="toc-background-production-per-enclosing-occurrence" class="nav-link" data-scroll-target="#background-production-per-enclosing-occurrence">Background production per enclosing occurrence</a></li>
+  </ul></li>
+  <li><a href="#the-horizon-interpretation" id="toc-the-horizon-interpretation" class="nav-link" data-scroll-target="#the-horizon-interpretation">161.9. The horizon interpretation</a></li>
+  <li><a href="#results-and-conclusion" id="toc-results-and-conclusion" class="nav-link" data-scroll-target="#results-and-conclusion">161.10. Results and conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></h1>
+<p class="subtitle lead">Enclosing Compatibility, Effective Multiplicity, and a Quantitative Prediction for Hill’s Shortening-Heat Coefficient</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 8, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="r²d-addendum-161-thermal-fluctuations-before-physical-scaling" class="level1">
+<h1>R²D Addendum 161 — Thermal Fluctuations Before Physical Scaling</h1>
+<p><em>Enclosing Compatibility, Effective Multiplicity, and a Quantitative Prediction for Hill’s Shortening-Heat Coefficient</em></p>
+<p><strong>Status:</strong> Author-approved for canon publication — December 8, 2026 <strong>Canonical basis:</strong> R²D Part I, §§3.9–3.10 and 6.2; Part II, §§7.23–7.24 and 11.11–11.12; Addenda 112, 117, 120, 131, 139, 141; companion Addenda 158–160.<br>
+<strong>Scope:</strong> Native compatibility, reciprocal replacement, effective reference multiplicity, thermal fluctuation and binding reads, and a parameter-free candidate scaling relationship within a specified binary count realization.</p>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>The R²D law is independent of the particular multiplicity landscape through which it is realized. Multiplicity supplies the primitive mathematics; it is not an additional term in the physical equations. Addendum 160 identifies Hill’s normalized shortening-heat coefficient with the published muscle ergodicity factor and proposes that it is a thermodynamic analogue of a fine-structure constant.</p>
+<p>Here a complete enclosing replacement relation is shown to preserve the native possible-count measure when its reference realizations have equal extension support. Transitive interchangeability supplies a sufficient condition for that equality. A common normalized measure of distinguishability and realized recurrence, together with an additive enclosing comparison of their products, gives an inverse quadratic concentration as an effective reference multiplicity. For a factorized binary occupancy landscape, this construction yields the candidate muscle scaling coefficient <span class="math inline">\(\alpha_M=[N\sum_k p_k^2]^{-1}\)</span>. In the broad Gaussian limit, the native count cancels against the variance of fractional occupancy and the physical prediction is</p>
+<p><span class="math display">\[
+\boxed{\frac{a_H}{F_0}\simeq 2\sqrt{\pi}\,\sigma_x.}
+\]</span></p>
+<p>The coefficient is not fitted. Its value follows from the specified count construction, not from the primitive law alone. The prediction identifies a possible quantitative connection between shortening heat and the enclosing thermal background without importing a physical friction law. Stall binding and thermal fluctuations offer independent candidate reads of the same comparison multiplicity, subject to matched boundaries and mechanical constraints. Empirical evidence establishes condition-dependent Hill curvature but does not yet establish the predicted proportionality. A further conditional thermal calibration connects the fluctuation–scaling relation to the primitive occurrence-nonreciprocity law: the shortening-associated background increment per fixed enclosing mechanical occurrence scales with the Hill coefficient, whereas its rate at zero load is independent of that coefficient when binding, native recurrence and thermal calibration are fixed. This distinguishes directed movement, reciprocal fluctuations, and irreversible realization. The significance of the construction for fundamental constants is a proposed extension, not a numerical derivation of the electromagnetic coupling.</p>
+</section>
+<section id="thermal-background-before-friction" class="level2">
+<h2 class="anchored" data-anchor-id="thermal-background-before-friction">161.1. Thermal background before friction</h2>
+<p>Addenda 158 and 159 separate bound closure from its downstream force and coupling reads. Addendum 160 separates the maintenance of closure from the scaling of occurrences across boundaries. The recurrence-weighted constraint law remains</p>
+<p><span class="math display">\[
+\Delta A=C_{n+1}\lambda_{n+1}\rho_{n+1|n},
+\qquad
+C_{n+1}=C_{n+1}^{\rm out}+C_{n+1}^{\Phi}.
+\tag{161.1}
+\]</span></p>
+<p>The complete constraint enters the recurrence comparison; only the productive component enters local retention. Part II already identifies the physical muscle reads of the productive and background-associated constraints with external force and Hill’s shortening-heat coefficient, respectively. Under its mechanical calibration,</p>
+<p><span class="math display">\[
+(F_0-F)dr=(F+a_H)V.
+\tag{161.2}
+\]</span></p>
+<p>At unloaded shortening, for consistently normalized native recurrence <span class="math inline">\(r_0\)</span>,</p>
+<p><span class="math display">\[
+\boxed{\alpha_M=\frac{a_H}{F_0}=\frac{dr_0}{V_0}.}
+\tag{161.3}
+\]</span></p>
+<p>Baker (2022) identifies this ratio with the ergodicity factor <span class="math inline">\(a_e\)</span> through the effective displacement <span class="math inline">\(d_{\rm eff}=d/(a_eN)\)</span> [1]. Baker (2024) separately employs the ergodicity factor in the transient nonergodic force read [2]. Their correspondence under matched conditions is a candidate independent test developed in Addendum 160.</p>
+<p>The native ATP-supported switch recurrence in the Hill dictionary, the reciprocal thermal-background fluctuation reference, and the encompassing shortening occurrence are distinct. Their proposed correspondence is a physical compatibility mapping, not identification of their clocks. Friction is not a primitive of R²D. Its physical read concerns the background-associated constraint. The ATP-supported asymmetric chemical background sustains recurrence; the thermal background defines the compatibility of reciprocal fluctuations and receives shortening-associated heat. At active stall, the productive mechanical asymmetry vanishes while chemical turnover can persist. The active stall force is a binding–retention read, not a direct read of the full free energy of ATP hydrolysis.</p>
+<p>The shortening-associated heat rate in the Hill representation is <span class="math inline">\(a_HV\)</span>. It is not total heat production and is not identical by definition to the enclosing background increment <span class="math inline">\(\delta\Phi\)</span>. Part II §7.24 explicitly distinguishes <span class="math inline">\(C^\Phi\lambda\)</span> from <span class="math inline">\(\delta\Phi\)</span>. No molecular drag law or identification of a fixed subset of resistive motors is required by the present count construction.</p>
+</section>
+<section id="reciprocal-replacement-and-measure-preservation" class="level2">
+<h2 class="anchored" data-anchor-id="reciprocal-replacement-and-measure-preservation">161.2. Reciprocal replacement and measure preservation</h2>
+<p>Let <span class="math inline">\(J\)</span> own a finite native reference domain <span class="math inline">\(X\)</span> with <span class="math inline">\(K\)</span> possible records. Its enclosing mechanical classification partitions <span class="math inline">\(X\)</span> into classes <span class="math inline">\(X_j\)</span>, with</p>
+<p><span class="math display">\[
+K_j=|X_j|,\qquad K=\sum_jK_j,
+\qquad p_j=K_j/K.
+\tag{161.4}
+\]</span></p>
+<p>The records are formal compatible realizations, not persistent subordinate protagonists. The classification and the complete replacement relation belong to the enclosing boundary.</p>
+<p>Let <span class="math inline">\(G(x,y)\)</span> count compatible replacement extensions between reference presentations <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span>. A sufficient representation of reciprocal compatibility is <span class="math inline">\(G(x,y)=G(y,x)\)</span> after matching the reversal labels. Define</p>
+<p><span class="math display">\[
+s(x)=\sum_{y\in X}G(x,y),\qquad
+w_j^{\rm poss}=\frac{\sum_{x\in X_j}s(x)}{\sum_{x\in X}s(x)}.
+\tag{161.5}
+\]</span></p>
+<p><strong>Proposition 1 (measure preservation).</strong> If the enclosing replacement relation supplies equal positive extension support <span class="math inline">\(s(x)=s_0\)</span> for every native reference record, then the possible recurrence measure equals the native compatibility measure:</p>
+<p><span class="math display">\[
+w_j^{\rm poss}=\frac{K_js_0}{Ks_0}=p_j.
+\tag{161.6}
+\]</span></p>
+<p>Equal support can follow from a transitive symmetry of the complete relation. If a group of permutations of <span class="math inline">\(X\)</span> preserves <span class="math inline">\(G\)</span> and acts transitively on <span class="math inline">\(X\)</span>, then <span class="math inline">\(s(gx)=s(x)\)</span> by relabeling the summation. Transitivity makes the support constant.</p>
+<p>Reciprocity alone is insufficient. A symmetric diagonal relation can have different positive diagonal multiplicities and hence different extension support. Loss of subordinate identity is also insufficient: relational distinctions can survive replacement without individual identity. Permutation symmetry of binary switch labels is transitive within a fixed occupancy class, not necessarily across occupancy classes. These distinctions follow the complete compatibility and read-map architecture of Addenda 131 and 139.</p>
+<p>Finally, equality of possible measures is not itself a theorem of realized occurrence frequency. For the physical mapping below, the selected realization must preserve the same class measure, <span class="math inline">\(w_j=p_j\)</span>, where <span class="math inline">\(w_j\)</span> is the normalized realized recurrence read. Equal support plus measure-preserving realization is a sufficient replacement class, not a claim that ATP saturation or thermal reciprocity alone selects it.</p>
+</section>
+<section id="quadratic-distinguishabilityrecurrence-compatibility" class="level2">
+<h2 class="anchored" data-anchor-id="quadratic-distinguishabilityrecurrence-compatibility">161.3. Quadratic distinguishability–recurrence compatibility</h2>
+<p>The R²D distinction–recurrence product admits a class-resolved realization. Normalize the reference distinguishability and recurrence reads by their complete enclosing measures. In the candidate common-measure construction,</p>
+<p><span class="math display">\[
+\lambda_j=p_j,\qquad \nu_j=\nu w_j.
+\tag{161.7}
+\]</span></p>
+<p>If the encompassing comparison admits an additive read of the class products (rather than the product of their separately summed factors), then</p>
+<p><span class="math display">\[
+\frac{c_{\rm resolved}}{\nu}=\sum_j p_jw_j.
+\tag{161.8}
+\]</span></p>
+<p>Under measure-preserving replacement this becomes the quadratic concentration</p>
+<p><span class="math display">\[
+L_2=\sum_jp_j^2=\frac{\sum_jK_j^2}{K^2}.
+\tag{161.9}
+\]</span></p>
+<p>Define the effective multiplicity of equally weighted reference classes that would give the same concentration:</p>
+<p><span class="math display">\[
+\boxed{M_{\rm eff}=\frac{1}{L_2}.}
+\tag{161.10}
+\]</span></p>
+<p>For <span class="math inline">\(m\)</span> nonempty classes, <span class="math inline">\(1\le M_{\rm eff}\le m\)</span>, with the upper equality at uniform weights. Noninteger effective multiplicities are admissible. The same expression counts the same-class fraction of a Cartesian paired-reference domain, but independent successive physical observations are not required for the class-product construction.</p>
+<p>This is a specified realization of the primitive product. The normalized distinguishability assignment, measure-preserving realization, and additive class comparison are substantive conditions; they do not follow from bare multiplicity or reciprocity alone.</p>
+<p>In the muscle dictionary, let <span class="math inline">\(N\)</span> be the native switch recurrence multiplicity of the selected mechanical–chemical enclosure and <span class="math inline">\(d\)</span> its native displacement reference. If the class interval is <span class="math inline">\(d_j=dp_j\)</span> and the realized class recurrence weights are <span class="math inline">\(w_j\)</span>, the mean effective displacement is</p>
+<p><span class="math display">\[
+d_{\rm eff}=\sum_jw_jd_j=d\sum_jp_jw_j.
+\tag{161.11}
+\]</span></p>
+<p>Under the published unloaded recurrence mapping <span class="math inline">\(V_0=Nr_0d_{\rm eff}\)</span>, equations (161.3) and (161.11) give</p>
+<p><span class="math display">\[
+\alpha_M=\frac{1}{N\sum_jp_jw_j}.
+\tag{161.12}
+\]</span></p>
+<p>For measure-preserving realization, this reduces to</p>
+<p><span class="math display">\[
+\boxed{\alpha_M=\frac{M_{\rm eff}}{N}
+=\frac{1}{N\sum_jp_j^2}.}
+\tag{161.13}
+\]</span></p>
+<p>The physical identification of the class interval and its recurrence weighting is a hypothesis. It must be established independently of shortening velocity and heat. The construction does not introduce a friction force to select <span class="math inline">\(M_{\rm eff}\)</span>. In particular, adjacent steps in the ordinary binary fractional occupancy coordinate have uniform size <span class="math inline">\(1/N\)</span>. The assignment <span class="math inline">\(d_j=dp_j\)</span> is instead a proposed encompassing mechanical reference interval for a class, not the spacing between adjacent occupancy labels. The two classifications must not be conflated. A native count domain, independent mechanical calibration of class-resolved displacement, and the realized recurrence weights would be needed to select this assignment. The fixed Gaussian slope in (161.22) is conditional on that selection; it is not predicted by the occupancy histogram alone.</p>
+</section>
+<section id="binary-compatibility-as-a-particular-realization" class="level2">
+<h2 class="anchored" data-anchor-id="binary-compatibility-as-a-particular-realization">161.4. Binary compatibility as a particular realization</h2>
+<p>Let the independently selected native domain admit <span class="math inline">\(N\)</span> binary distinctions with factorizable weights <span class="math inline">\(q\)</span> and <span class="math inline">\(1-q\)</span>. If the enclosing read distinguishes occupancy <span class="math inline">\(k\)</span>, not individual identity, then</p>
+<p><span class="math display">\[
+p_k=\binom Nk q^k(1-q)^{N-k}.
+\tag{161.14}
+\]</span></p>
+<p>This is a possible-count landscape of the encompassing binary comparison. It is not a new term in (161.1), nor a claim that all thermodynamic ensembles have independently factorizable states.</p>
+<p>For the unbiased case <span class="math inline">\(q=1/2\)</span>, Vandermonde’s identity gives</p>
+<p><span class="math display">\[
+\sum_{k=0}^N p_k^2
+=4^{-N}\binom{2N}{N},
+\qquad
+\alpha_M=\frac{4^N}{N\binom{2N}{N}}.
+\tag{161.15}
+\]</span></p>
+<p>For large <span class="math inline">\(N\)</span>, the central binomial asymptotic gives <span class="math inline">\(M_{\rm eff}\sim\sqrt{\pi N}\)</span> and <span class="math inline">\(\alpha_M\sim\sqrt{\pi/N}\)</span>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Native comparison multiplicity</th>
+<th style="text-align: right;">Candidate unbiased coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0.325</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">0.198</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0.177</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">200</td>
+<td style="text-align: right;">0.125</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">315</td>
+<td style="text-align: right;">0.100</td>
+</tr>
+</tbody>
+</table>
+<p>Baker (2022) uses a 30-head simulation domain [1]; this table is not an experimental validation of its count architecture. Nor is the relevant <span class="math inline">\(N\)</span> inferred by selecting the row nearest a measured Hill coefficient.</p>
+<p>A mathematical qualification is necessary: occupancy has <span class="math inline">\(N+1\)</span> classes, not <span class="math inline">\(N\)</span>. Consequently the generic bound is <span class="math inline">\(1/N\le\alpha_M\le(N+1)/N\)</span> for this construction. The published muscle-model upper bound <span class="math inline">\(a_e\le1\)</span> is an extra physical admissibility condition, not a theorem for arbitrary occupancy measures. For example, the unbiased <span class="math inline">\(N=1\)</span> case yields <span class="math inline">\(\alpha_M=2\)</span> and does not satisfy that model’s admissibility condition. The broad binary domains used for the proposed Gaussian comparison do not have this problem.</p>
+</section>
+<section id="independently-identifying-the-native-comparison" class="level2">
+<h2 class="anchored" data-anchor-id="independently-identifying-the-native-comparison">161.5. Independently identifying the native comparison</h2>
+<p>The encompassing relation determines which native distinctions belong to one mechanical–chemical comparison. Total motor population is not automatically its native multiplicity. Replicating equivalent domains in parallel can increase force and ATPase amplitude while preserving their local scaling coefficient; redefining the common comparison domain can change the coefficient.</p>
+<p>For the ideal ergodic stall binding read, let <span class="math inline">\(B^\circ\)</span> denote a favorable binding energetic calibration per native count unit, including the relevant chemical activities. The exact adjacent binary count ratio is</p>
+<p><span class="math display">\[
+\frac{W_N(k+1)}{W_N(k)}=\frac{N-k}{k+1}.
+\tag{161.16}
+\]</span></p>
+<p>Away from occupancy endpoints, the large-count binding isotherm in the positive favorable-binding convention is</p>
+<p><span class="math display">\[
+F_{\rm iso}(x)d=N\left[B^\circ+k_BT\ln\frac{1-x}{x}\right],
+\qquad x=k/N.
+\tag{161.17}
+\]</span></p>
+<p>Here <span class="math inline">\(F_{\rm iso}(x)\)</span> denotes the force along the specified binding isotherm, not the time-dependent force during an isometric contraction. The selected stall read is a point on this comparison. At fixed chemical activities and temperature,</p>
+<p><span class="math display">\[
+N_{\rm bind}=-\frac{d}{k_BT}x(1-x)
+\frac{\partial F_{\rm iso}}{\partial x}.
+\tag{161.18}
+\]</span></p>
+<p>For the factorized ensemble at a fixed conjugate force, <span class="math inline">\(\langle x\rangle=q\)</span> and</p>
+<p><span class="math display">\[
+\sigma_x^2=\frac{q(1-q)}{N},
+\qquad
+N_{\rm fluct}=\frac{q(1-q)}{\sigma_x^2}.
+\tag{161.19}
+\]</span></p>
+<p>Matched binding and fluctuation domains therefore admit the conditional response–variance identity</p>
+<p><span class="math display">\[
+\boxed{-\frac{d}{k_BT}\left.\frac{\partial F_{\rm iso}}{\partial x}\right|_{x=q}
+\sigma_x^2=1.}
+\tag{161.20}
+\]</span></p>
+<p>This is a consistency relation of the ideal binary model, not a general equilibrium fluctuation theorem for ATP-driven active muscle. The response is evaluated along a matched conjugate-force isotherm; direct fixed-length fluctuations can be altered by mechanical feedback, correlations, and compliance. Measurement averaging across parallel domains also alters the variance. The two expressions cannot identify the native owner unless those differences are resolved.</p>
+<p>The binding read and fluctuation read contain no Hill parameter. Their independently matched agreement would support the identification of the native comparison multiplicity, rather than fitting <span class="math inline">\(N\)</span> to the desired shortening coefficient.</p>
+</section>
+<section id="thermal-fluctuation-amplitude-before-the-scaling-coefficient" class="level2">
+<h2 class="anchored" data-anchor-id="thermal-fluctuation-amplitude-before-the-scaling-coefficient">161.6. Thermal fluctuation amplitude before the scaling coefficient</h2>
+<p>For the broad binomial distribution, with <span class="math inline">\(s_k^2=Nq(1-q)\gg1\)</span> and negligible endpoint truncation, the Gaussian approximation to the occupancy probabilities yields</p>
+<p><span class="math display">\[
+\sum_kp_k^2\simeq\int_{-\infty}^{\infty}
+\frac{e^{-(k-Nq)^2/s_k^2}}{2\pi s_k^2}\,dk
+=\frac{1}{2\sqrt{\pi}\,s_k}.
+\tag{161.21}
+\]</span></p>
+<p>The native fractional occupancy standard deviation is <span class="math inline">\(\sigma_x=s_k/N\)</span>. Substitution into (161.13) eliminates the explicit native count:</p>
+<p><span class="math display">\[
+\boxed{
+\alpha_M=\frac{a_H}{F_0}
+\simeq2\sqrt{\pi}\,\sigma_x.
+}
+\tag{161.22}
+\]</span></p>
+<p>The candidate slope <span class="math inline">\(2\sqrt{\pi}\simeq3.54491\)</span> is not fitted. It is the normalization of the squared Gaussian occupancy measure in this specific enclosing comparison.</p>
+<p>Within the matched isotherm and fluctuation conditions of (161.20), this can also be written</p>
+<p><span class="math display">\[
+\frac{a_H}{F_0}\simeq
+2\sqrt{\frac{\pi k_BT}{d|\partial F_{\rm iso}/\partial x|}}.
+\tag{161.23}
+\]</span></p>
+<p>Thus shortening-associated heat, recurrence scaling, and thermal fluctuation width admit a common candidate physical comparison:</p>
+<p><span class="math display">\[
+\frac{a_H}{F_0}=\frac{dr_0}{V_0}\simeq2\sqrt{\pi}\,\sigma_x.
+\tag{161.24}
+\]</span></p>
+<p>The cancellation of <span class="math inline">\(N\)</span> is consistent with the independence of the primitive R²D law from any particular multiplicity landscape. It does not elevate the Gaussian numerical prefactor into the primitive law. In particular, non-Gaussian distributions with equal variance may have different quadratic concentration. The exact candidate prediction is (161.13), evaluated in the independently specified occupancy comparison; the variance relation is its broad Gaussian limit.</p>
+</section>
+<section id="empirical-status-and-discriminating-predictions" class="level2">
+<h2 class="anchored" data-anchor-id="empirical-status-and-discriminating-predictions">161.7. Empirical status and discriminating predictions</h2>
+<p>Existing muscle research establishes that normalized Hill curvature changes with experimental conditions. Ranatunga’s rat fast-muscle temperature data [3] provide an example. The following values use one reported EDL data series; the fluctuation column is calculated from (161.22), not measured.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Temperature (°C)</th>
+<th style="text-align: right;">Measured <span class="math inline">\(a_H/F_0\)</span></th>
+<th style="text-align: right;">Predicted <span class="math inline">\(\sigma_x\)</span> (percentage points of fractional occupancy)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0.143</td>
+<td style="text-align: right;">4.03</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0.190</td>
+<td style="text-align: right;">5.36</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0.267</td>
+<td style="text-align: right;">7.53</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0.369</td>
+<td style="text-align: right;">10.41</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0.344</td>
+<td style="text-align: right;">9.70</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">0.384</td>
+<td style="text-align: right;">10.83</td>
+</tr>
+</tbody>
+</table>
+<p>Published measurements also show that changing pH or ionic strength can affect force, stiffness, and force–velocity behavior differently [4]. Neither stiffness nor mean occupancy is a direct measurement of native fractional occupancy variance. No matched fluctuation–Hill dataset has been identified in the literature examined here.</p>
+<p>The phosphate–force–occupancy measurements of Baker et al.&nbsp;(1999) show a particularly useful separation between isometric force and resolved state fractions [5]. If a phosphate perturbation preserves the complete normalized comparison measure and native domain, the candidate model predicts preservation of <span class="math inline">\(a_H/F_0\)</span> despite changing <span class="math inline">\(F_0\)</span>. Preservation of mean occupancy alone is insufficient to establish that premise.</p>
+<p>The following comparisons distinguish the proposed architecture from merely fitting a curvature parameter:</p>
+<ul>
+<li>Changes in normalized Hill curvature across thermal and chemical conditions should correspond to changes in the independently resolved occupancy measure, not necessarily to temperature, pH, or ionic strength themselves.</li>
+<li>In the broad Gaussian class, the proportionality in (161.22) should hold without fitting the slope or intercept.</li>
+<li>Outside that class, the independently measured distribution should predict deviations through (161.13), rather than an adjustable variance coefficient.</li>
+<li>Pure parallel amplitude increase should preserve the native comparison and normalized coefficient. A different encompassing comparison can have a different coefficient.</li>
+<li>The normalized scale inferred from shortening heat, native recurrence, and transient ergodicity should agree when the selected comparisons are matched.</li>
+</ul>
+<p>Active stall and unloaded shortening are distinct thermodynamic conditions. A stall fluctuation read cannot automatically be substituted for the unloaded compatibility measure. The proposed comparison requires either preservation of that measure across the change of mechanical condition or independent determination of its transformation. This requirement must be met before a discrepancy can be attributed to the quadratic architecture rather than comparison mismatch.</p>
+<p>The predictions provide a falsifiable physical hypothesis. They are not reports of completed tests and are not unique evidence for the entire R²D ontology.</p>
+</section>
+<section id="reciprocal-fluctuations-directed-movement-and-irreversible-background-production" class="level2">
+<h2 class="anchored" data-anchor-id="reciprocal-fluctuations-directed-movement-and-irreversible-background-production">161.8. Reciprocal fluctuations, directed movement, and irreversible background production</h2>
+<p>The symmetric enclosing background admits reciprocal fluctuation activity without net directed output. An asymmetric background can direct closure without defining a new primitive closure law. The encompassing mechanical boundary defines the occurrence read. Direction, scaling, and irreversibility must nevertheless remain distinct. A reversible turbine can sustain directed work without irreversible production, and chemically sustained muscle at stall can produce background without net shortening.</p>
+<p>Part I §3.10 defines the occurrence-count efficiency of opposed legs of a completed representative closure and its logarithmic background increment:</p>
+<p><span class="math display">\[
+\eta=\frac{\nu_L}{\nu_H},\qquad
+\delta\Phi=-\ln\eta=\ln\frac{\nu_H}{\nu_L}.
+\tag{161.25}
+\]</span></p>
+<p>The orientation is chosen with the lower return count for the irreversible comparison. Reciprocal realization has <span class="math inline">\(\eta=1\)</span> and <span class="math inline">\(\delta\Phi=0\)</span>, while irreversible realization has <span class="math inline">\(0&lt;\eta&lt;1\)</span> and <span class="math inline">\(\delta\Phi&gt;0\)</span>. The native multiplicity may close exactly in both cases. This is a count relation, not a definition in terms of mechanical velocity or heat.</p>
+<p>From (161.3) and (161.22), the proposed fluctuation–movement correspondence at unloaded shortening is</p>
+<p><span class="math display">\[
+\boxed{V_0\sigma_x\simeq\frac{dr_0}{2\sqrt{\pi}}.}
+\tag{161.26}
+\]</span></p>
+<p>The reciprocal fluctuation width and directed shortening rate are reciprocal physical reads of the same selected scaling relationship when <span class="math inline">\(d\)</span> and <span class="math inline">\(r_0\)</span> are held fixed. The thermal background is not an independently acting frictional object. Neither a nonzero fluctuation width nor a directed shortening velocity, however, establishes irreversible occurrence realization. A comparison of the opposed occurrence counts is required.</p>
+<section id="thermal-calibration-of-the-shortening-associated-increment" class="level3">
+<h3 class="anchored" data-anchor-id="thermal-calibration-of-the-shortening-associated-increment">Thermal calibration of the shortening-associated increment</h3>
+<p>In the constant-coefficient Hill representation, the shortening-associated heat rate is</p>
+<p><span class="math display">\[
+\dot Q_{\rm sh}=a_HV.
+\tag{161.27}
+\]</span></p>
+<p>For a specified isothermal encompassing comparison in which this energetic read is completely thermalized irreversibly at temperature <span class="math inline">\(T\)</span>, with no compensating entropy transfer or storage in the selected accounting, the dimensionless shortening-associated production read is</p>
+<p><span class="math display">\[
+\dot\Phi_{\rm sh}=\frac{a_HV}{k_BT}.
+\tag{161.28}
+\]</span></p>
+<p>This is a conditional physical calibration of (161.25), not a primitive equality between background-associated constraint and background increment. Heat transfer alone is not entropy production. A reversible thermal exchange may transfer entropy without generating background, as established in Part II §§6.9–6.12 and 7.24. The selected production read must be distinguished from total chemical and mechanical irreversibility.</p>
+<p>In the Gaussian realization, the candidate relation becomes</p>
+<p><span class="math display">\[
+\boxed{\dot\Phi_{\rm sh}\simeq
+\frac{2\sqrt{\pi}F_0}{k_BT}\sigma_x V.}
+\tag{161.29}
+\]</span></p>
+<p>This connects reciprocal fluctuation width, directed movement, and irreversible realization under the stated calibration. It requires the reference fluctuation measure appropriate to the fitted Hill coefficient and mechanical comparison; a different load can change the native recurrence or the fluctuation landscape.</p>
+<p>At zero external load, the Hill relation yields an exact cancellation independently of the Gaussian approximation:</p>
+<p><span class="math display">\[
+a_HV_0=(\alpha_MF_0)\frac{dr_0}{\alpha_M}
+=F_0dr_0.
+\tag{161.30}
+\]</span></p>
+<p>Consequently,</p>
+<p><span class="math display">\[
+\boxed{\dot\Phi_{{\rm sh},0}=\frac{F_0dr_0}{k_BT}.}
+\tag{161.31}
+\]</span></p>
+<p>If the binding reference, native displacement, native recurrence rate, and temperature are unchanged, variations in the scaling coefficient redistribute shortening heat per unit distance and shortening velocity while preserving the shortening-associated production rate. This is a conditional invariant, not a claim that perturbations of real muscle preserve all these reference quantities.</p>
+</section>
+<section id="background-production-per-enclosing-occurrence" class="level3">
+<h3 class="anchored" data-anchor-id="background-production-per-enclosing-occurrence">Background production per enclosing occurrence</h3>
+<p>Suppose one independently identified enclosing mechanical occurrence corresponds to a positive shortening interval <span class="math inline">\(D\)</span>. In steady shortening, its occurrence rate is <span class="math inline">\(r_D=V/D\)</span>. Under the thermal calibration of (161.28), with constant <span class="math inline">\(a_H\)</span> and <span class="math inline">\(T\)</span>,</p>
+<p><span class="math display">\[
+\delta\Phi_{D,\rm sh}
+=\frac{\dot\Phi_{\rm sh}}{r_D}
+=\frac{a_HD}{k_BT}
+=\alpha_M\frac{F_0D}{k_BT}.
+\tag{161.32}
+\]</span></p>
+<p>If the selected complete occurrence comparison isolates precisely this shortening-associated irreversible contribution, Part I’s logarithmic nonreciprocity law admits the corresponding efficiency read</p>
+<p><span class="math display">\[
+\boxed{
+-\ln\eta_{D,\rm sh}=\alpha_M\frac{F_0D}{k_BT}
+\simeq 2\sqrt{\pi}\,\sigma_x\frac{F_0D}{k_BT},
+\qquad
+\eta_{D,\rm sh}=e^{-\alpha_M F_0D/(k_BT)}.
+}
+\tag{161.33}
+\]</span></p>
+<p>This is a candidate correspondence with the primitive count efficiency, not an independently measured opposed-leg count ratio. Independent identification of the representative closure, the occurrence interval, and the production attribution is necessary; an arbitrary distance or a reversible heat transfer cannot define the primitive efficiency. If chemical and mechanical contributions cannot be separately resolved in the complete count comparison, only the total background increment can be identified with its actual opposed-leg count ratio.</p>
+<p>For a fixed independently identified <span class="math inline">\(D\)</span>, the complementary reads are summarized below.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Read</th>
+<th>Increasing <span class="math inline">\(\alpha_M\)</span> with <span class="math inline">\(F_0,d,r_0,T,D\)</span> fixed at unloaded shortening</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reciprocal fractional occupancy width in the Gaussian candidate</td>
+<td>Increases</td>
+</tr>
+<tr class="even">
+<td>Directed occurrence rate <span class="math inline">\(r_D\)</span></td>
+<td>Decreases</td>
+</tr>
+<tr class="odd">
+<td>Shortening heat per fixed interval <span class="math inline">\(D\)</span></td>
+<td>Increases</td>
+</tr>
+<tr class="even">
+<td>Shortening-associated background increment per occurrence</td>
+<td>Increases</td>
+</tr>
+<tr class="odd">
+<td>Shortening-associated background-production rate</td>
+<td>Unchanged</td>
+</tr>
+</tbody>
+</table>
+<p>Occurrence scaling and occurrence nonreciprocity are distinct. At active stall the shortening-associated rate vanishes because <span class="math inline">\(V=0\)</span>, but ATP-supported chemical turnover can continue and produce background. The interval comparison above is defined for shortening, not by dividing by a vanishing stall occurrence rate. A fundamental scaling coefficient may therefore relate the reciprocal background reference to directed occurrence while leaving the irreversible count efficiency as an additional, independently calibrated read.</p>
+</section>
+</section>
+<section id="the-horizon-interpretation" class="level2">
+<h2 class="anchored" data-anchor-id="the-horizon-interpretation">161.9. The horizon interpretation</h2>
+<p>Addendum 159 identifies physical coupling calibrations of bound closure; Addendum 160 proposes that their dimensionless form expresses a cross-boundary scaling architecture. Thermodynamics may permit independent access to the background, native distinctions, and recurrence measures underlying such an architecture.</p>
+<p>The present construction illustrates how a coefficient can be selected by a complete enclosing compatibility relation and acquire a numerical value without a new primitive force. It also illustrates that an effective reference multiplicity need not be an integer.</p>
+<p>At a physical readability horizon, the hypothesis is that separate factors or the detailed native landscape can become unreadable while a combined scaling relationship survives. A quadratic measure is one possible such relationship. It is not selected merely by loss of subordinate identity or by horizon contrast.</p>
+<p>The electromagnetic fine-structure constant is not identified here with the muscle coefficient, fractional occupancy fluctuations, or the reciprocal of a fitted integer. A numerical electromagnetic derivation would require its own independently specified native comparison domain, reference measure, preserved combination, and physical coupling dictionary. The thermal construction is a candidate model of the architecture of coefficient selection, not a numerical solution for electromagnetism or gravitation.</p>
+</section>
+<section id="results-and-conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="results-and-conclusion">161.10. Results and conclusion</h2>
+<p><strong>Established mathematical results within the stated constructions:</strong></p>
+<ol type="1">
+<li>Equal extension support preserves native possible-count measure, and transitive invariance of complete replacement is sufficient for equal support.</li>
+<li>A common distinguishability and realized recurrence measure, with additive class-product comparison, yields quadratic concentration and an inverse-concentration effective multiplicity.</li>
+<li>A factorized binary occupancy landscape admits the exact central-binomial expression and the broad Gaussian approximation.</li>
+<li>Under the specified mechanical dictionary, the explicit native count disappears from the leading fluctuation–scaling relationship.</li>
+<li>Matched ideal binding and fluctuation reads admit a count-independent response–variance identity.</li>
+<li>The unloaded Hill product <span class="math inline">\(a_HV_0=F_0dr_0\)</span> is independent of the normalized coefficient at fixed reference quantities. Under the specified irreversible thermal calibration, the same cancellation holds for the shortening-associated background-production rate, while the increment per fixed enclosing occurrence scales with the coefficient.</li>
+</ol>
+<p><strong>Proposed physical identifications:</strong> the mechanical class-interval mapping; measure-preserving thermal realization; the native mechanical–chemical comparison domain; the correspondence of stall and shortening measures; the resulting numerical prediction of normalized Hill curvature; and the independent attribution of shortening-associated irreversible background production to an occurrence-nonreciprocity comparison. These remain subject to independent comparison and empirical test. No physical friction law is used to construct the coefficient.</p>
+<p>The multiplicity landscape supplies the primitive mathematics. The R²D law does not depend on a particular multiplicity. A physical scaling coefficient is proposed to be a downstream read of the enclosing relationship between distinguishability and recurrence, not a new primitive of nature.</p>
+<blockquote class="blockquote">
+<p>Shortening heat is a thermal-background read of occurrence scaling. A specified enclosing compatibility can give the normalized Hill coefficient a numerical value before a physical friction law is introduced. In the broad Gaussian binary realization, that value is predicted to track fractional occupancy fluctuations with the fixed proportionality <span class="math inline">\(2\sqrt{\pi}\)</span>. Under the specified thermal accounting, scaling redistributes the increment of irreversible background per occurrence and the rate of occurrence realization without necessarily changing their product.</p>
+</blockquote>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<ol type="1">
+<li>J. E. Baker, “Thermodynamics and Kinetics of a Binary Mechanical System: Mechanisms of Muscle Contraction,” <em>Langmuir</em> <strong>38</strong>, 15905–15916 (2022). https://doi.org/10.1021/acs.langmuir.2c01622</li>
+<li>J. E. Baker, “Four phases of a force transient emerge from a binary mechanical system,” <em>Journal of Muscle Research and Cell Motility</em> <strong>45</strong>, 211–220 (2024). https://doi.org/10.1007/s10974-024-09674-8</li>
+<li>K. W. Ranatunga, “Temperature dependence of mechanical power output in mammalian (rat) skeletal muscle,” <em>Experimental Physiology</em> (1998), Table 1. https://doi.org/10.1113/expphysiol.1998.sp004120</li>
+<li>“High ionic strength and low pH detain activated skinned rabbit skeletal muscle crossbridges in a low force state,” <em>Journal of General Physiology</em> (1993). https://pmc.ncbi.nlm.nih.gov/articles/PMC2216776/</li>
+<li>J. E. Baker, L. E. W. LaConte, I. Brust-Mascher, and D. D. Thomas, “Mechanochemical coupling in spin-labeled, active, isometric muscle,” <em>Biophysical Journal</em> <strong>77</strong>, 2657–2664 (1999). https://doi.org/10.1016/S0006-3495(99)77100-6</li>
+<li>R²D Canon, Part I and Part II; Addenda 112, 117, 120, 131, 139, 141. https://r2dscience.github.io/r2d-canon-publication/</li>
+<li>R²D Addenda 158–160, companion candidate manuscripts.</li>
+</ol>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" class="pagination-link" aria-label="Addendum 160 — Recursive Scaling Before Fundamental Constants">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Addendum 160 — Recursive Scaling Before Fundamental Constants</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" class="pagination-link" aria-label="Addendum 162 — The Relationship That Survives the Horizons">
+        <span class="nav-page-text"><span class="chapter-title">Addendum 162 — The Relationship That Survives the Horizons</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
