@@ -18,8 +18,12 @@ jobs:
           tinytex: true
       - name: Prepare TeX fonts and packages
         run: |
-          tlmgr install lm-math luacolor lua-ul
-          luaotfload-tool --update --force
+          texbin="$(find "$HOME" -name tlmgr -print -quit 2>/dev/null || true)"
+          if [ -n "$texbin" ]; then
+            export PATH="$(dirname "$texbin"):$PATH"
+            tlmgr install lm-math luacolor lua-ul || true
+            luaotfload-tool --update --force || true
+          fi
       - name: Normalize legacy math-font notation in render copies only
         run: |
           python - <<'PY'
