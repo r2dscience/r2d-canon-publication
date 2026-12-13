@@ -13,29 +13,29 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-08"
-revision_date: "2026-12-08"
+revision_date: "2026-12-12"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-08"
-promotion_basis: "explicit_author_authorization_2026-12-08"
+approval_date: "2026-12-12"
+promotion_basis: "explicit_author_authorization_2026-12-12"
 ---
 
 # R²D Addendum 163 — The Ruler and the Clock Across the Horizons
 
 *Observer-Relative Backgrounds, Faithful Reference Extension, and the Invariant Propagation Relationship*
 
-**Status:** Author-approved for canon publication — December 8, 2026
-**Canonical basis:** R²D Parts I–IV; Addenda 69, 120, 131–132, 139, 141–147, 149, 153–155; companion Addenda 158–162.  
+**Status:** Author-approved for canon publication — December 8, 2026; targeted revision approved December 12, 2026
+**Canonical basis:** R²D Parts I–IV; Addenda 56, 58, 65, 69, 120, 131–132, 139, 141–147, 149, 153–155; companion Addenda 158–162.  
 **Scope:** Boundary-relative spatial and temporal references; local thermodynamic propagation; complementary horizon calibration; faithful native reference comparison; conditional one-dimensional Lorentz reconstruction; distinction between recursive-scale changes and inertial-frame changes; dimensional calibration and cosmological expansion.
 
 ## Abstract
 
 Thermodynamics exposes both sides of closure: a locally defined reciprocal reference recurrence and a locally defined encompassing occurrence. The associated spatial and temporal references need not be supplied by the same distant backgrounds that define their ultimate limits of readability. At the complementary horizons, the quantum-side background is proposed to supply the reference clock and the gravitational or cosmic background the reference ruler. The common owner of their comparison is the particular observing boundary, not an absolute observer outside the entire recursive hierarchy.
 
-This addendum proposes that the physical read called the speed of light is a cross-horizon relationship. A faithful, additive, orientation-preserving comparison of two independently normalized integer reference domains necessarily pairs their units. Its physical calibration gives the ratio of the cosmic ruler to the quantum clock. A finite electromagnetic-compatible construction already admits this unit extension, although primitive closure and horizon complementarity alone do not require it. Local thermodynamic propagation can admit different native ratios and local ruler–clock calibrations.
+This addendum proposes that the physical read called the speed of light is a cross-horizon relationship. An additive enclosing compatibility with faithful projections onto two independently marked integer reference domains necessarily pairs their units, up to the selected orientation. Its physical calibration gives the ratio of the cosmic ruler to the quantum clock. A finite electromagnetic-compatible construction already admits this unit extension, although primitive closure and horizon complementarity alone do not require it. Local thermodynamic propagation can admit different native ratios and local ruler–clock calibrations.
 
-Two reciprocal unit-propagation classes, preserved by linear changes of observing reference, admit invariant slopes. Under additional inverse and orientation reciprocity, their comparison transforms preserve a quadratic form of Lorentz signature. This is a conditional count-compatible reconstruction before physical spacetime coordinates are assigned. It distinguishes ordinary relativistic frame transformations from changes in the recursive scale of an observer. Different observing scales may employ different native ruler and clock calibrations while preserving a universal normalized propagation relationship. A difference in the numerical dimensional value of a speed does not, by itself, establish a physical difference.
+Two reciprocal unit-propagation classes, preserved by linear changes of observing reference, admit invariant slopes. Under additional inverse and orientation reciprocity, their comparison transforms preserve a quadratic form of Lorentz signature. This is a conditional count-compatible reconstruction before physical spacetime coordinates are assigned. It distinguishes ordinary relativistic frame transformations from changes in the recursive scale of an observer. Different observing scales may employ different native ruler and clock calibrations while preserving a universal normalized propagation relationship. A difference in the numerical dimensional value of a speed does not, by itself, establish a physical difference. Simultaneous compatible refinement can preserve both normalized unit pairing and its calibrated propagation relationship without fixing the absolute native reference units.
 
-The observed near-equality of gravitational and electromagnetic signal speeds supports a common physical propagation reference but cannot independently identify the native backgrounds or their units. The proposed emergence of spatial distinguishability relative to quantum recurrence is also distinguished from the measured expansion rate of the universe. The hypothesis concerns what defines the propagation relationship, not a derivation of the Hubble law or a claim that light causes cosmological expansion.
+The observed near-equality of gravitational and electromagnetic signal speeds supports a common physical propagation reference but cannot independently identify the native backgrounds or their units. The proposed emergence of spatial distinguishability relative to quantum recurrence is also distinguished from the measured expansion rate of the universe. The latter, when calibrated through an areal boundary read, follows the square-root area–scale-factor relationship established in the earlier cosmological addenda. The hypothesis concerns what defines the propagation relationship, not a derivation of the Hubble law or a claim that light causes cosmological expansion.
 
 ## 163.1. Observer-relative horizons
 
@@ -55,7 +55,7 @@ The proposed limiting architecture is:
 
 These limiting statements are proposed R²D interpretations, not claims that actual microscopic or cosmological observers have been identified at absolute endpoints. Two viewpoints must be kept separate. For a fixed intermediate observing boundary, Part III defines the quantum-side horizon by surviving subordinate recurrence with lost joint subordinate distinguishability, and the gravitational-side horizon by surviving retained distinguishability with lost joint enclosing directed recurrence. The table above instead concerns hypothetical changes in the recursive scale occupied by the observing boundary itself: it asks which complementary reference that observer could use. Looking toward a horizon and occupying a different observing scale are not the same comparison. The stable-ruler and stable-clock limiting interpretation extends, rather than reverses, Part III's observer-relative horizon definitions. The terms quantum and cosmic background identify recursively relative organizing references, not necessarily radiation originating at physically distant positions. At an extreme where either reference cannot be operationally identified, a speed ratio cannot be independently constructed by that observer. A limit of the ratio may nevertheless exist. Loss of an individual read is not proof that the relationship itself disappears.
 
-The quantum background supplies the candidate stable clock reference when subordinate reciprocal recurrence is unresolved. The cosmic background supplies the candidate stable ruler reference when the relevant directed enclosing occurrence is unresolved. At an intermediate observing boundary they are complementary references of one comparison. This is consistent with Addendum 162's distinction between occupancy statistics, occurrence and retained entropic organization.
+The quantum background is proposed to supply the stable clock reference when individual subordinate reciprocal returns cannot be separately resolved. This does not mean that the quantum-facing horizon loses every recurrence read: a spectral or recurrence-side comparison can remain readable while the subordinate structural distinction and the identity of individual returns are not jointly recoverable. The organizing reference is not identical to those unresolved local returns. Likewise, the cosmic background is proposed to supply the stable ruler reference when the relevant directed enclosing occurrence and its organizing recurrence are not independently readable; this does not preclude other local recurrences or clocks. At an intermediate observing boundary these are complementary references of one comparison. This is consistent with Addenda 131–132 and 162's distinction between reciprocal background reference, occupancy statistics, occurrence and retained entropic organization.
 
 ## 163.2. Local rulers and clocks
 
@@ -128,29 +128,28 @@ Thus local propagation is a comparison of local references with the horizon refe
 
 ## 163.4. Faithful replacement and selection of the unit relationship
 
-Consider independently marked ordered additive reference domains, each abstractly isomorphic to $\mathbb Z$, and a complete comparison map $F$ between them.
-
-If the owner preserves composition,
+The comparison is owned by the enclosure. The two reference counts do not independently determine their relationship. For one selected orientation branch, let the owner specify a nonempty complete joint admissibility domain
 
 $$
-F(n+m)=F(n)+F(m),
+\mathcal C_J\subseteq\mathbb Z_Q\times\mathbb Z_G,
+\qquad
+\pi_Q(q,g)=q,\qquad \pi_G(q,g)=g,
 \tag{163.7}
 $$
 
-then $F(n)=kn$ for some integer $k$. Reciprocal reversal follows from additivity.
+where the reference lattices $\mathbb Z_Q,\mathbb Z_G$ have independently marked unit increments. Require that the domain preserve additive comparison and reciprocal reversal: sums and additive inverses of admissible pairs remain admissible. Thus $\mathcal C_J$ is an additive subgroup of the joint reference lattice. Negative reference counts here represent formal reciprocal comparisons, not negative elapsed physical time.
 
-**Proposition 163.1 — Faithful unit replacement.** If $F$ is also a bijection of the independently specified reference lattices, then $k=\pm1$. If the selected orientation is preserved, $k=1$.
-
-**Proof.** Additivity gives $F(n)=nF(1)$. Injectivity excludes zero and surjectivity requires an integer preimage of one. Thus $F(1)=\pm1$; positive orientation fixes the sign.
-
-Consequently, the faithful orientation-preserving comparison has
+**Proposition 163.1 — Enclosing-owned faithful unit replacement.** If both projections $\pi_Q$ and $\pi_G$ restricted to $\mathcal C_J$ are bijections onto their respective independently marked reference lattices, their joint compatibility is $g=q$ or $g=-q$. If the selected orientation is preserved, then
 
 $$
-\boxed{\Delta n_{G|J}=\Delta n_{Q|J}.}
+\boxed{\mathcal C_J=\{(q,q):q\in\mathbb Z\},
+\qquad \Delta n_{G|J}=\Delta n_{Q|J}.}
 \tag{163.8}
 $$
 
-This condition selects unit pairing without importing physical velocity. Its hypotheses are stronger than reciprocal closure, orientation preservation or complementarity of the horizons. For example, $F(n)=2n$ is additive and reversible on its image, but skips independently marked target units. Part I explicitly distinguishes local and enclosing recurrence counts; recursive replacement need not supply one-to-one event correspondence.
+**Proof.** Faithfulness of the quantum projection gives a unique admissible pair $(1,k)$ for some integer $k$. Additive comparison and reciprocal reversal give $(q,kq)$ for every integer $q$. Uniqueness of the partner for each $q$ makes these all the admissible pairs. Surjectivity of the gravitational projection requires an integer preimage of one, so $k=\pm1$. Positive orientation fixes $k=1$. Equivalently, the map $F=\pi_G\circ(\pi_Q|_{\mathcal C_J})^{-1}$ is derived from the enclosing compatibility rather than assumed as a relation generated by either subordinate count. $\square$
+
+This condition selects unit pairing without importing physical velocity. Its hypotheses are stronger than reciprocal closure, orientation preservation or complementarity of the horizons. A complete comparison must not be confused with separate coverage of each reference domain: the additive relation $\{(q,g):q\equiv g\pmod 2\}$ projects onto both integer lattices, but admits multiple partners for each reference count. Conversely, the relation $g=2q$ preserves additive comparison and orientation and is reversible on its image, but skips independently marked target units. Part I explicitly distinguishes local and enclosing recurrence counts; recursive replacement need not supply one-to-one event correspondence. Faithfulness here concerns the selected reference comparison, not preservation of persistent subordinate microstate identity.
 
 Addendum 149 already admits a finite traveling response with
 
@@ -159,9 +158,9 @@ R_j(n+1)=R_{j-1}(n).
 \tag{163.9}
 $$
 
-This is a concrete witness of adjacent native distinction extension per recurrence comparison. Its cyclic finite domain requires its own successor relation; invertibility of an arbitrary finite cyclic phase map would not alone establish preservation of the chosen generator. The selected traveling owner does preserve that successor. Identification of its two indices with the cosmic ruler and quantum clock remains a physical hypothesis.
+This is a concrete witness of adjacent native distinction extension per recurrence comparison. Its cyclic finite domain requires its own successor relation; invertibility of an arbitrary finite cyclic phase map would not alone establish preservation of the chosen generator. The selected traveling owner does preserve that successor. A finite cyclic phase comparison witnesses local unit extension, but does not by itself establish the full ordered integer comparison of (163.7)–(163.8): an unwrapped comparison would require independently preserved oriented step or winding information. Identification of its two indices with the cosmic ruler and quantum clock remains a physical hypothesis.
 
-A common complete reference occurrence is another way of formulating faithful comparison. The encompassing owner may classify each complete occurrence once in both surviving projections without preserving subordinate identity in either. Independently identifying the native reference units with that occurrence would establish (163.8). Merely redefining the units to make the equality hold is a normalization convention, not a selection theorem.
+A common complete reference occurrence is another way of formulating faithful comparison. The encompassing owner may classify each complete occurrence once in both surviving projections without preserving subordinate identity in either. Independently identifying the native reference units with that occurrence would establish (163.8). Merely redefining the units to make the equality hold is a normalization convention, not a selection theorem. Whether an actual enclosing physical reference comparison independently requires the two faithful projections remains open.
 
 ## 163.5. Reciprocal propagation and observing-frame comparison
 
@@ -260,7 +259,7 @@ For example, a ruler and clock period both decreasing by a factor of one hundred
 The universal candidate at every jointly readable owner is the normalized unit-propagation class. It follows from the selected calibration and is unity by normalization; the empirical content would be independently demonstrating faithful unit correspondence and its preservation under the relevant frame and scale comparisons:
 
 $$
-\boxed{\frac{v_{\rm reference|J}}{c_J}=1.}
+\boxed{\frac{v_{\mathrm{reference}|J}}{c_J}=1.}
 \tag{163.19}
 $$
 
@@ -285,7 +284,34 @@ Here $L^*$ and $\tau^*$ are independently specified physical references, not len
 
 One particularly strong physical consistency witness is the independent gravitational-wave and electromagnetic observation GW170817/GRB 170817A. The reported arrival delay was about $1.74$ seconds. Under the stated emission-timing and propagation assumptions, the published comparison constrains the relative speed difference to between $-3\times10^{-15}$ and $+7\times10^{-16}$ [5]. This supports a common physical propagation reference for gravitational and electromagnetic signals. It does not independently measure a cosmic-background elementary ruler or a quantum-background elementary clock.
 
-Indeed, an observer measuring only the propagation relationship (163.4) cannot distinguish a refinement $\Delta n_G\mapsto m\Delta n_G$ accompanied by $\ell_G\mapsto\ell_G/m$. The calibrated physical read is identical. This is a concrete obstruction to inferring faithful native units from measured speed alone. It is analogous to the relative compatibility versus absolute multiplicity distinction of Addendum 162.
+Indeed, an observer measuring only the propagation relationship (163.4) cannot distinguish compensated refinements of either native reference count. For a fixed complete physical comparison, consider positive integer refinement factors $m,k$ and the corresponding re-read
+
+$$
+\Delta n_G'=m\Delta n_G,\qquad
+\Delta n_Q'=k\Delta n_Q,\qquad
+\ell_G'=\frac{\ell_G}{m},\qquad
+\tau_Q'=\frac{\tau_Q}{k}.
+$$
+
+The dimensionless count ratio and the reference calibration ratio change reciprocally:
+
+$$
+r_{QG}'=\frac{m}{k}r_{QG},\qquad
+\frac{\ell_G'}{\tau_Q'}=\frac{k}{m}\frac{\ell_G}{\tau_Q}.
+$$
+
+Consequently the calibrated physical read is identical,
+
+$$
+\boxed{
+\frac{\ell_G'}{\tau_Q'}r_{QG}'
+=\frac{\ell_G}{\tau_Q}r_{QG}.
+}
+$$
+
+This is a re-description of the selected comparison, not a claim that arbitrary refinements are necessarily admitted by the native physical owner. In particular, for a common refinement $m=k$, the original normalized unit-pairing relationship and the ruler–clock quotient both survive. If the owner also independently admits faithful pairing on all of the newly marked units, the same faithful relationship can be preserved at the finer resolution. Preservation on the originally compared records alone does not establish that extended faithfulness.
+
+Thus even independently establishing faithful unit pairing would not fix the absolute measure of a common native unit merely from the measured propagation speed. The invariant relationship and its absolute realization scale are separate questions. This is a concrete obstruction to inferring native reference units from measured speed alone and is analogous to Addendum 162's distinction between relative compatibility and absolute multiplicity.
 
 The actual common owner must identify the selected reference occurrence independently of the desired speed. The CMB rest frame is not such an identification and cannot be treated as a preferred frame determining local vacuum light speed. Existing relativistic invariance must be preserved in any proposed physical projection.
 
@@ -302,21 +328,29 @@ The calibrated positive magnitude of this relationship is $c_J$. Thus light need
 
 This is not an assertion that the observed Hubble expansion rate equals the speed of light. In a homogeneous cosmological representation, recession velocity at fixed cosmic time is $H(t)D$, not a universal constant speed. It depends on distance and epoch; the local invariant light speed is a different read [6].
 
-For a positive encompassing count-derived scale coordinate $A_G$, a candidate relative expansion per quantum reference recurrence is
+Addenda 56, 58 and 65 establish the canonical order of the proposed cosmological mapping: an enclosing boundary area is read before its linearized scale factor. Let $A_G$ be a positive enclosing boundary-area read, and let the selected isotropic geometric comparison admit $a\propto\sqrt{A_G}$ with the same proportionality over the comparison interval. For two complete records separated by a positive quantum reference count $\Delta n_Q$, the corresponding dimensionless relative linear-scale change per quantum recurrence is
 
 $$
-\mathcal H_Q=\frac{d\ln A_G}{dn_Q}.
+\mathcal H_{Q,G}
+=\frac{1}{2\Delta n_Q}\ln\frac{A_{G,2}}{A_{G,1}}.
 \tag{163.22}
 $$
 
-If $A_G$ independently maps onto a cosmological scale factor, and the quantum reference has the fixed clock calibration $dt=\tau_Qdn_Q$ in that comparison, then
+If the quantum reference has the independently identified fixed clock calibration $\Delta t=\tau_Q\Delta n_Q$ over this comparison, then the interval-averaged physical Hubble rate has the conditional read
 
 $$
-H=\frac1{\tau_Q}\frac{d\ln A_G}{dn_Q}.
+\boxed{
+\overline H
+=\frac{\ln(a_2/a_1)}{\Delta t}
+=\frac{1}{2\tau_Q\Delta n_Q}\ln\frac{A_{G,2}}{A_{G,1}}
+=\frac{\mathcal H_{Q,G}}{\tau_Q}.
+}
 \tag{163.23}
 $$
 
-This separates the unit-extension relationship from the relative expansion of an encompassing geometric organization. It does not infer a cosmological scale factor, expansion history, or Hubble parameter from primitive counts. The proposed causal inversion is that such quantities are downstream reads of encompassing organization, not that light or its physical speed causes cosmic expansion.
+When a differentiable receiving representation and the same clock and area calibrations are independently justified, this becomes $H=(2\tau_Q)^{-1}d\ln A_G/dn_Q$, with the logarithmic derivative understood relative to a fixed area reference. The factor of one-half is the consequence of reading a linearized scale coordinate from the area, not an additional primitive recurrence law. The finite comparison precedes this continuous representation.
+
+This separates the unit-extension relationship from the relative expansion of an encompassing geometric organization. It does not infer a cosmological scale factor, expansion history, or Hubble parameter from primitive counts. The proposed causal inversion is that such quantities are downstream reads of encompassing organization, not that light or its physical speed causes cosmic expansion. In particular, (163.21) supplies no independent relationship between $n_G$ and the evolving area $A_G$ unless the common owner specifies one.
 
 ## 163.9. Universal architecture, boundary-relative calibration
 
@@ -328,11 +362,12 @@ The distinction between quantum, thermodynamic and gravitational reads is not a 
 
 **Mathematical results within the specified architecture:**
 
-1. Faithful additive replacement of independently marked ordered integer reference domains selects unit pairing.
+1. Additive enclosing compatibility with faithful projections onto independently marked ordered integer reference domains selects unit pairing up to orientation.
 2. Reciprocal unit propagation classes can coexist with variable local propagation ratios.
 3. Preservation of the two propagation lines preserves their normalized slopes; the additional inverse and orientation reciprocity condition gives a Lorentz-type quadratic invariant in a real one-dimensional comparison.
 4. Recursive-scale changes admit a distinct ruler–clock calibration comparison. The variation of the individual scales does not prescribe the variation of their ratio.
-5. Observed propagation alone does not distinguish compensated native refinements.
+5. Observed propagation alone does not distinguish compensated refinements of either reference; common compatible refinement can preserve unit pairing and the calibrated relationship without selecting an absolute native unit.
+6. When the independently calibrated cosmological area–scale relationship of Addenda 56, 58 and 65 applies, the finite relative linear-scale change per recurrence follows from the enclosing area read with the factor of one-half in (163.22).
 
 **Physical hypotheses:** the observer-relative quantum background supplies the relevant clock; the cosmic background supplies the relevant ruler; their faithful common occurrence comparison is read as vacuum light propagation; and cosmic expansion is a further geometric read of encompassing extension. The actual native references, their common owner, the physical selection of faithful pairing, and any empirical difference between recursive-scale propagation calibrations remain to be established. No numerical derivation of $c$ or other fundamental constants is claimed.
 
@@ -341,8 +376,8 @@ The distinction between quantum, thermodynamic and gravitational reads is not a 
 ## References and canonical relationships
 
 1. R²D Part I, especially the recurrence-weighted constraint and horizon comparisons; Parts II–IV. https://r2dscience.github.io/r2d-canon-publication/
-2. R²D Addenda 131–132, 139, 141–147, 149 and 153–155, available in the canon publication.
-3. R²D Addenda 158–162, companion candidate manuscripts.
+2. R²D Addenda 56, 58, 65, 69, 120, 131–132, 139, 141–147, 149 and 153–155, available in the canon publication.
+3. R²D Addenda 158–162, companion addenda in the canon publication.
 4. Bureau International des Poids et Mesures, SI defining constants. https://www.bipm.org/en/measurement-units/si-defining-constants
 5. B. P. Abbott et al., “Gravitational Waves and Gamma-rays from a Binary Neutron Star Merger: GW170817 and GRB 170817A,” *Astrophysical Journal Letters* **848**, L13 (2017). https://dcc-lho.ligo.org/LIGO-P1700308/public
 6. NASA, “Hubble Constant and Tension.” https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-constant-and-tension/
