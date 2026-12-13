@@ -173,3 +173,4 @@ format:
     include-in-header:
       text: |
         \usepackage{mathtools}
+        \DeclareOldFontCommand{\rm}{\normalfont\rmfamily}{\mathrm}
