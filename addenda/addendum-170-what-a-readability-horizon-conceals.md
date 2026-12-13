@@ -44,8 +44,8 @@ Here are two arrangements. In the first two columns we use 0 for light and 1 for
 
 | Upper marks | Lower marks | Upper read | Lower read |
 |:---:|:---:|:---:|:---:|
-| `01100` | `00100` | `1010` | `0110` |
-| `01100` | `11011` | `1010` | `0110` |
+| $\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}$ | $\begin{array}{c}\circ\,\circ\,\bullet\,\circ\,\circ\\ \mathtt{00100}\end{array}$ | `1010` | `0110` |
+| $\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}$ | $\begin{array}{c}\bullet\,\bullet\,\circ\,\bullet\,\bullet\\ \mathtt{11011}\end{array}$ | `1010` | `0110` |
 
 In the first arrangement the two rows agree at both ends. In the second they differ at both ends. The observer receives exactly the same answers.
 
