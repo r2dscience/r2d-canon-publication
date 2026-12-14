@@ -1,6 +1,6 @@
 ---
 r2d_id: "addendum-171"
-title: "Addendum 171 — What Counts as One Replacement?"
+title: "R²D Addendum 171 — What Counts as One Replacement?"
 subtitle: "Recurrence and the Compatibility That Defines It"
 source_type: "addendum"
 authority: "addendum"
@@ -18,10 +18,6 @@ canon_revision: "2026-09-25"
 approval_date: "2026-12-13"
 promotion_basis: "explicit_author_authorization_2026-12-13"
 ---
-
-# R²D Addendum 171 — What Counts as One Replacement?
-
-*Recurrence and the Compatibility That Defines It*
 
 **Josh E. Baker** · December 13, 2026  
 **Status** Author-approved for canon publication
@@ -112,7 +108,7 @@ The clock marks the return. What can it tell us about the fourteen intervening c
 Consider two enclosing families. We can generate each from one record by the same procedure. Number the cuts from 0, just before the first letter. Count across the end of each record as we did when repeating the passage.
 
 | Family | Generating record | Cuts beginning a triple of the form $X,Y,X$ |
-|:--|:--|:--|
+|:--------------|:----------------------------------------|:------------------------------------------|
 | I | ACABDBCECDADEBE | 0, 3, 6, 9, 12 |
 | II | ABACBDBCEDCAEDE | 0, 4, 12 |
 
@@ -123,7 +119,7 @@ Ask whether we can divide the circular record into five equal groups, each leavi
 Family I permits such a division. We saw it in (171.2). The net changes in order are C, D, E, A and B. Family II has only three possible starts for such triples. Five are required. Renaming, shifting or reversing a record preserves the existence of a division.
 
 | Enclosing comparison | Family I | Family II |
-|:--|--:|--:|
+|:-----------------------------------------------------------|-------------------:|-------------------:|
 | Complete passages | 720 | 720 |
 | Passages through the reference | 720 | 720 |
 | Passages through each other agreement pattern | 672 | 672 |
@@ -293,7 +289,7 @@ The obstruction in §171.6 is a direct proof for any fifteen distinct agreement 
 **Divisions.** For each record test all 3,003 ways to choose five of the fifteen cuts. Read the changes along each forward interval, continuing across the origin when necessary. Keep the division if exactly one name occurs an odd number of times in each interval. Every record admits sixteen divisions. Each cut belongs to at least one. The largest union of three divisions contains fourteen cuts.
 
 | Under all renamings, shifts and reversals | Family I generator | Family II generator |
-|:--|--:|--:|
+|:-------------------------------------------------|------------------------:|------------------------:|
 | Distinct records generated | 720 | 3,600 |
 | Records admitting equal groups at some cut | 720 | 0 |
 | Records beginning at such a group boundary | 240 | 0 |
