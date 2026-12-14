@@ -18,6 +18,7 @@ semantic_amendments:
   - "2026-09-25-universal-statistical-architecture"
   - "2026-09-25-causal-architecture-logical-status"
   - "2026-09-25-structural-universality-and-domain-mapping-status"
+  - "2026-12-13 — Joint peer realizations, local recurrence and readable continuations under recursive carry (§§3.7–3.8, Definition 27)"
 review_status: "authoritative"
 ---
 
@@ -1685,6 +1686,8 @@ The ratio asks:
 
 **How many enclosing recurrences are realized per completed recurrence of the representative local closure?**
 
+The denominator counts completions at peer $a$. Even when every peer is equivalent, counting completions across all peers answers a different question.
+
 No physical time interval is assumed. $\mathcal{D}_{R}$ is a count domain. If the comparison domain is enlarged while the same stationary recurrence relation is preserved, numerator and denominator scale together and $\rho_{n + 1 \mid n,a}$ is unchanged.
 
 The logarithmic recurrence scaling is
@@ -1737,6 +1740,8 @@ $$\chi_{n + 1}^{(r)} \Longrightarrow \left( \mathcal{C}_{n,a} \right)_{a \in I_{
 
 This is the causal realization relation. The enclosing occurrence defines which combinations of peer closures are compatible with its realization. The peer closures do not independently combine to generate that occurrence. Thus, the whole defines its compatible local realizations.
 
+One member of $\mathfrak{D}_{n + 1,\chi}$ specifies one compatible joint realization. If a peer completes several closures, its entry can record the entire succession. The joint realization retains whatever order or simultaneity the enclosing comparison distinguishes. Counting the members of $\mathfrak{D}_{n + 1,\chi}$ tells us how many joint realizations are possible. To count completed closures we must know which realization occurred and what it contained.
+
 The subordinate peer structures remain necessary. They determine how the enclosing occurrence is locally realized. They do not determine why that enclosing occurrence exists or why one enclosing direction is favored. The causal distinction is therefore
 
 $$\text{enclosing~occurrence} \Longrightarrow \text{compatible~local~realization}.$$
@@ -1787,7 +1792,7 @@ Recursive carry should not be interpreted as movement of one unchanged object fr
 
 $$\mathcal{C}_{n,a}$$
 
-is defined through the macrostate distinctions readable at $B_{n + 1}$. The enclosing occurrence
+is defined through the macrostate distinctions readable at $B_{n}$. The enclosing occurrence
 
 $$\chi_{n + 1}^{(r)}$$
 
@@ -1807,7 +1812,7 @@ One enclosing occurrence generally organizes more than one peer boundary. Thus,
 
 $$\chi_{n + 1}^{(r)} \Longrightarrow \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}} \in \mathfrak{D}_{n + 1,\chi}.$$
 
-For any selected peer ,
+For any selected peer $a$,
 
 $$\mathcal{C}_{n,a} \in {{pr}_{a}\mathfrak{D}}_{n + 1,\chi},$$
 
@@ -1815,7 +1820,7 @@ where
 
 $${pr}_{a}$$
 
-denotes projection of the compatible joint closure relation onto peer $a$. The local closure at $B_{n}$is therefore one peer-specific realization compatible with the same enclosing occurrence. If the peer boundaries are equivalent under the enclosing compatibility relation, multiple peers can provide equivalent local readings:
+denotes projection of the compatible joint closure relation onto peer $a$. The local closure at $B_{n}$ is therefore one peer-specific realization compatible with the same enclosing occurrence. If the peer boundaries are equivalent under the enclosing compatibility relation, multiple peers can provide equivalent local readings:
 
 $$\mathcal{C}_{n,a} \sim_{n + 1}\mathcal{C}_{n,b}.$$
 
@@ -1839,13 +1844,13 @@ and
 
 $$\mathcal{C}_{n,b}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}.$$
 
-Then the enclosing occurrence does not uniquely identify which local peer-source path was realized. Schematically,
+The enclosing label alone does not distinguish the two local readings. In this case,
 
 $$\left| \kappa_{n}^{-1}\left( \chi_{n + 1}^{(r)} \right) \right| > 1.$$
 
-where more than one locally distinguishable realization belongs to the same enclosing classification. Thus, recursive carry can preserve count meaning while removing recoverable local path identity.
+The two local readings may belong to one joint realization or to different permissible realizations. The enclosing compatibility decides which. The number of readings carried to one label alone cannot tell us how often either closure recurred.
 
-This is not destruction of the subordinate realization. The local path remains definable relative to the boundary at which it was readable. It simply cannot be uniquely reconstructed from the enclosing occurrence alone.
+A local path remains definable where it was readable. To decide whether we can dispense with its identity at the next boundary, ask what that boundary must still distinguish. If two paths carry the same label but permit different continuations, the label alone cannot decide which continuation is permissible. When the comparison also counts ways of continuing, the multiplicity of each continuation must agree across the paths identified by the label. Addenda 170 (§170.5) and 171 (§171.7) illustrate the distinction.
 
 #### 3.8.6 The Carry Symbol Denotes Reclassification, Not Dynamics
 
@@ -1857,7 +1862,7 @@ denotes recursive reclassification under a change from $B_{n}$ to $B_{n + 1}$. I
 
 $$\mathcal{C}_{n,a}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}$$
 
-means that the locally readable realization has enclosing occurrence meaning when read from $B_{n}$. For a relation among compatible local realizations,
+means that the locally readable realization has enclosing occurrence meaning when read from $B_{n + 1}$. For a relation among compatible local realizations,
 
 $$\mathcal{R}_{n}\overset{\kappa_{n}}{\mapsto}\mathcal{R}_{n + 1}$$
 
@@ -1865,7 +1870,7 @@ means that the relational organization has a corresponding enclosing classificat
 
 #### 3.8.7 Recursive Carry and Irreversibility Are Different Relations
 
-Recursive carry does not require occurrence realization around the local closure to be reciprocal. From Section 3.7, a completed local closure may satisfy
+Recursive carry does not require occurrence realization around the local closure to be reciprocal. As shown in §§3.6.3 and 3.6.7, a completed local closure may satisfy
 
 $$\Delta S_{n,a,\mathcal{C}} = 0$$
 
@@ -3910,7 +3915,7 @@ The path is readable locally from $B_{n}$.
 
 From $B_{n + 1}$, its peer-source identity and internal macrostate path need not remain readable as the same objects.
 
-Thus, return is local path completion whereas closure is local return compatible with an enclosing occurrence.
+Thus, return is local path completion whereas closure is local return compatible with an enclosing occurrence. This definition leaves open how many such paths are permissible, which are realized together and in what order. A local return can occur before the enclosing relationship returns.
 
 **Definition 28 --- Asymmetric Closure**
 

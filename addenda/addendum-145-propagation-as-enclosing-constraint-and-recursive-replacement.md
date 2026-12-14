@@ -889,7 +889,7 @@ An enclosing asymmetric input can distinguish the two orientations.
 
 The traveling relationship follows from complete spatial compatibility, rather than from an assumed translated pattern.
 
-The condition that every position participate within one minimal complete traversal is an additional enclosing requirement. It is not a universal consequence of local return alone.
+The enclosing comparison requires both complete coverage and return in exactly $m$ exchanges. A first return alone can leave positions unvisited or allow an intermediate position to recur. Section 138.4 distinguishes first return from complete matching. Section 171.2 shows how a subordinate mark can return before all the other marks have changed.
 
 This is the exact sense in which a common enclosing compatibility can select coherent one-sided propagation without specifying the resulting traveling pattern in advance.
 

@@ -613,6 +613,8 @@ $$
 
 The parameter $m$ is the oriented count classification of Theorem 148.2.
 
+Equation (148.22) gives a common period for all the characters. A single character returns after $d$ advances exactly when $M$ divides $md$. Its least positive period is therefore $M/\gcd(M,|m|)$. For $m=0$ the character is constant and its least period is one. The complete position record still distinguishes all $M$ positions.
+
 Because the permitted orientations satisfy
 
 $$

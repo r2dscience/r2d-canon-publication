@@ -174,17 +174,19 @@ Define
 
 $$\chi_J(h)=\frac{E(h)}{M(h)}.$$
 
-The enclosing relation **uniquely fixes a nonzero dimensionless symmetric recurrence ratio** if and only if there exists $\chi_J>0$ such that
+Let $H\subseteq\Gamma_J$ be the nonempty set of admitted realized records under comparison. The enclosing relation **uniquely fixes a positive dimensionless symmetric recurrence ratio** on $H$ if and only if there exists $\chi_J>0$ such that
 
-$$\boxed{E(h)=\chi_JM(h)\quad\text{for every admitted realized complete record }h.} \tag{131.7}$$
+$$\boxed{E(h)=\chi_JM(h)\quad\text{for every }h\in H.} \tag{131.7}$$
 
-Equivalently, for every two records $h,h'$ in that admitted realized support,
+Equivalently, at least one record $h_0\in H$ must have $E(h_0)>0$, and for every pair $h,h'\in H$,
 
 $$\boxed{E(h)M(h')=E(h')M(h).} \tag{131.8}$$
 
-**Proof.** Equations (131.7) and (131.8) are equivalent to constancy of $E(h)/M(h)$ on the specified positive-denominator domain. If constant, each admitted realized record has the same ratio; if the ratio is fixed, all cross-products agree. $\square$
+**Proof.** Equation (131.7) gives $E(h)>0$ for every record in $H$ and implies (131.8). Conversely, set $h'=h_0$ in (131.8). Since all reference counts are positive, division by $M(h)M(h_0)$ gives $E(h)/M(h)=E(h_0)/M(h_0)>0$ for every $h\in H$. The record $h_0$ fixes the unique value of $\chi_J$. $\square$
 
-**Scope.** The theorem is a necessary-and-sufficient **count specification criterion**, not a derivation of which complete records nature realizes. If $\Gamma_J$ is merely the set of possible records, constancy on that entire set is a sufficient condition for every realized subset, but realized counts do not generally equal possible counts. If different ratios remain possible, an additional enclosing realization constraint is needed to select the observed ratio. Addenda 124–125 already establish this distinction for competing completed-closure configurations.
+If $E(h)=0$ throughout $H$, (131.8) still holds. The common ratio is then zero.
+
+**Scope.** The theorem gives a necessary and sufficient **count specification criterion**. Which complete records nature realizes remains a separate question. A common positive ratio on the entire possible domain $\Gamma_J$ carries over to every nonempty realized subset. Realized counts can still differ from possible counts. If different ratios remain possible, an additional enclosing realization constraint is needed to select the observed ratio. Addenda 124–125 already establish this distinction for competing completed-closure configurations.
 
 ## 131.7. Complete recurrence compatibility is stronger than pair counts
 

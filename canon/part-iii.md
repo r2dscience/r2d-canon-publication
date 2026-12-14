@@ -10,7 +10,7 @@ prose_source: R2D Part III v2 background scale-frame targeted edit FINAL.docx
 equation_source: R2D Part III v2 background scale-frame targeted edit FINAL.docx (OMML)
 math_representation: LaTeX
 semantic_amendments:
-- none
+- '2026-12-13 — Representative and aggregate recurrence, matched cycle counts and the conditions for physical clock ordering (Preface, Chapters 1–2 and applications)'
 review_status: authoritative
 source_of_truth: true
 canon_revision: '2026-09-25'
@@ -57,9 +57,9 @@ Thermodynamics is privileged in R²D for this reason. It is the regime in which 
 
 The first is a **recursive clock**.
 
-An enclosing occurrence is realized through multiple subordinate occurrences. Recursive replacement therefore compresses realized recurrence toward larger boundaries. Viewed from the subordinate side, one enclosing occurrence branches into many local realizations. Viewed toward the enclosing side, those many realizations acquire one larger-scale count meaning.
+An enclosing occurrence can be realized through several completed subordinate closures. When ten peers each complete one closure in parallel, we count ten subordinate closures for one enclosing occurrence. At any one peer we count just one. Which count reads the clock?
 
-The consequence is structural: recursively enclosing closure recurs more slowly than the subordinate closure through which it is realized. Physical frequency does not create this hierarchy. Frequency is a physical read of a recurrence hierarchy that already exists in the count architecture.
+Chapter 2 develops the answer. The enclosing relationship defines the completions that belong together. We can compare their counts before assigning time. To read the resulting order as an order of physical frequencies, we must identify the cycles that supply the two counts.
 
 The second consequence concerns **occupancy statistics**.
 
@@ -83,7 +83,7 @@ The gravitational development proceeds in the opposite recursive direction. Here
 
 Planetary closure moves farther from it. A planet returns. Its orbit closes. Its geometry is readable and its period remains measurable, but the larger thermodynamic recurrence relation organizing that closure is no longer part of the ordinary description.
 
-For this reason, Part III begins gravity with Kepler rather than Newton. Kepler described the surviving read before gravitational mechanics supplied a projected cause. His first law gives the geometry of bound closure. His second law joins area to recurrence. His third law shows quantitatively that larger orbital closure recurs more slowly. R²D does not need Kepler's third law to invent the recursive clock. Recursive realization has already established the direction of recurrence compression. Kepler supplies the gravitational scaling law.
+For this reason, Part III begins gravity with Kepler rather than Newton. Kepler described the surviving read before gravitational mechanics supplied a projected cause. His first law gives the geometry of bound closure. His second law joins area to recurrence. His third law shows that, for a fixed gravitational parameter, an orbit with a larger semimajor axis takes longer to complete. The recursive clock gives a direction of ordering where the orbital cycles meet the count conditions of Chapter 2. Kepler supplies the gravitational scaling law.
 
 Moving still farther toward the enclosing side brings the black-hole event horizon. There, thermodynamics again appears before gravitational projection. Horizon entropy is read through area. Distinguishability remains available while the relevant enclosing directed recurrence is no longer accessible to the exterior observer.
 
@@ -93,11 +93,11 @@ Their shared word *black* is historically accidental, but it is unexpectedly app
 
 Background is different from either horizon coordinate. Background is realized count after the relevant subordinate directional classification is no longer readable at the boundary where it is background. It is neither possibility nor lost information, and it is not a third directed horizon coordinate. Its nondirectionality is not an absence of physical role: it supplies the boundary-relative reference against which directional realization can be read.
 
-Because background participates in the same recursive hierarchy, its recurrence also inherits recursive compression. Small-scale background recurrence is fast. Large-scale background recurrence is slow. Recurrence therefore gives background a scale reference. Its nondirectionality provides the complementary frame reference: where the physical background is isotropic with respect to a directional coordinate, motion is read relative to the frame in which the background has no net directional bias. Temperature does not itself define that frame; in a thermal system it calibrates the spread of subordinate realization about it. Background therefore supplies both scale and frame while remaining distinct from the directed turbine coordinates.
+Where the selected background cycles exhibit recurrence compression, the subordinate background recurs more frequently than the enclosing background. This ordering gives background a scale reference. Its nondirectionality provides the complementary frame reference: where the physical background is isotropic with respect to a directional coordinate, motion is read relative to the frame in which the background has no net directional bias. Temperature does not itself define that frame; in a thermal system it calibrates the spread of subordinate realization about it. Background therefore supplies both scale and frame while remaining distinct from the directed turbine coordinates.
 
 This becomes particularly important at cosmological scale. The cosmic radiation background is ordinarily interpreted as a remnant of an earlier hot universe. R²D begins from a more primitive observation: a pervasive thermal background is readable now.
 
-Because background is a primitive R2D relation rather than a historical residue, the cosmic background admits another interpretation. It may be the physical read of a very large recursively realized background scale and frame. If that identification is correct, its low characteristic recurrence is not an additional assumption. Low recurrence at large recursive scale is already required by recurrence compression, while its large-scale nondirectionality supplies a physical frame reference. What remains to be established empirically is whether the observed cosmic background is in fact the physical realization of that large-scale R2D background and whether the theory can reproduce its detailed observations.
+Because background is a primitive R2D relation rather than a historical residue, the cosmic background admits another interpretation. It may be the physical read of a very large recursively realized background scale and frame. If that identification holds and the proposed background cycles satisfy the ordering in Chapter 2, a lower characteristic frequency follows toward the enclosing side. Large-scale nondirectionality supplies a physical frame reference. What remains to be established empirically is whether the observed cosmic background is in fact the physical realization of that large-scale R2D background and whether the theory can reproduce its detailed observations.
 
 This also changes the problem of origin. R²D does not begin by asking what happened at the first moment of time, because physical time is itself a recurrence read. A derived clock coordinate cannot simply be assumed as the primitive container in which the hierarchy producing recurrence first came into existence. The R²D origin question is therefore structural rather than initially temporal: **Does recursive realization terminate?**
 
@@ -160,7 +160,7 @@ be a local boundary. Within that boundary, a completed closure is denoted
 
 $$\mathcal{C}_{n,a},$$
 
-where $a$ labels the particular closure class when more than one is available. Now consider the next enclosing boundary,
+where $a$ identifies the peer whose completions we count. If several closure classes are available at that peer, specify which class is being compared. Now consider the next enclosing boundary,
 
 $$B_{n + 1}.$$
 
@@ -208,17 +208,21 @@ denote the number of corresponding enclosing occurrences. Their adjacent-boundar
 
 $$\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)}$$
 
-This is a count ratio. It is defined before physical time. If a common physical observation interval is subsequently supplied,
+This ratio is defined for a positive count at peer $a$. It compares that peer with the enclosing occurrence class before physical time enters. If a common physical observation interval is subsequently supplied,
 
-$$r_{n} = \frac{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)}{\Delta t}$$and
+$$
+r_{n,a} = \frac{N_{\mathcal{D}_{R}}(\mathcal{C}_{n,a})}{\Delta t},
+\qquad
+r_{n + 1} = \frac{N_{\mathcal{D}_{R}}(\chi_{n + 1})}{\Delta t},
+$$
 
-$$r_{n + 1} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{\Delta t},$$so that
+so the ratio of mean rates is
 
-$$\rho_{n + 1 \mid n,a} = \frac{r_{n + 1}}{r_{n}}$$
+$$\rho_{n + 1 \mid n,a} = \frac{r_{n + 1}}{r_{n,a}}.$$
 
 Physical rate therefore reads recurrence. It does not define it.
 
-This distinction will become critical in Chapter 2, where recursive replacement will be shown to impose an ordering on these recurrence counts before any physical clock is introduced.
+Chapter 2 considers when the ratio is less than one and how it changes if we count completions across all peers.
 
 ### 1.5 The Two Sides Are Not Two Objects
 
@@ -417,7 +421,7 @@ Once the two-sided turbine has been defined, the rest of Part III follows from t
 
 The first acts **across boundaries**.
 
-Recursive replacement is many-to-one. Multiple subordinate closure occurrences acquire one enclosing occurrence meaning. This produces recurrence compression. The result is the recursive clock. Chapter 2 will show that larger recursively enclosing closure necessarily possesses lower recursively mapped recurrence within a common comparison domain. Physical frequency will then appear as a read of that already ordered count hierarchy.
+Where several realized subordinate closures acquire one enclosing count meaning, the aggregate count can be compressed. Chapter 2 specifies when this comparison also orders the frequencies of the cycles being observed.
 
 The second consequence acts primarily **within a boundary**. R²D asymmetry determines relative occupancy.
 
@@ -455,7 +459,7 @@ The thermodynamic regime is unusual because those reads can sometimes remain acc
 
 Nothing in this chapter yet requires quantum mechanics or gravitational mechanics. Before those physical regimes are examined, one structural consequence of recursive realization must now be developed.
 
-The enclosing occurrence branches into multiple subordinate realizations. Those many subordinate closures become fewer enclosing occurrences. Recursive realization therefore already contains an ordering of recurrence. That ordering is the subject of the next chapter:
+How many local closures realize one enclosing occurrence? The answer depends on which completions the enclosure assigns to it and which of them we count. This is the starting point for the recursive clock.
 
 ## Chapter 2 — The Recursive Clock: Recurrence Compression Across Boundaries
 
@@ -473,9 +477,9 @@ The causal direction is
 
 $$\chi_{n + 1} \Rightarrow \mathcal{C}_{n}.$$
 
-The enclosing occurrence defines which subordinate realizations are compatible with it. But the counting relation has another property. One enclosing occurrence is realized through **many occurrences below it**. Viewed from $B_{n + 1}$ toward $B_{n}$, the enclosing occurrence branches. Viewed from $B_{n}$ toward $B_{n + 1}$, multiple completed subordinate occurrences are recursively replaced by fewer enclosing occurrences. That many-to-one count structure already contains an ordering of recurrence.
+The enclosing occurrence defines which subordinate realizations are compatible with it. Suppose ten joint realizations are permissible. That tells us how many ways the occurrence can be realized. It leaves open whether the particular realization contains one local completion, ten in succession or ten in parallel.
 
-The recursive clock does not have to be added to R²D. It follows from recursive realization itself.
+The recursive clock begins with the complete relationship. Which closures have actually been completed, and to which enclosing occurrence do they belong?
 
 ### 2.2 One Enclosing Occurrence Branches Into Many Subordinate Realizations
 
@@ -493,7 +497,7 @@ $$\chi_{n + 1} \Rightarrow \left\{ \mathcal{C}_{n,1},\mathcal{C}_{n,2},\ldots,\m
 
 The notation does not imply that all subordinate closures are identical or occur in a simple temporal sequence. Some may occur repeatedly. Some may belong to different peer boundaries. Some may be realized in parallel. The essential property is only that the enclosing occurrence has a **degenerate subordinate realization**.
 
-More than one completed subordinate occurrence belongs to the realization of one enclosing occurrence. This is recursive branching. It is also recursive replacement. At $B_{n + 1}$, the individual subordinate closure identities no longer remain primitive state identities. Their realized consequence belongs to the enclosing occurrence count. Thus:
+In the case considered here, more than one completed subordinate closure belongs to one enclosing occurrence. This is recursive branching. It is also recursive replacement. At $B_{n + 1}$, the individual subordinate closure identities no longer remain primitive state identities. Their realized consequence belongs to the enclosing occurrence count. Thus:
 
 $$\text{one~occurrence~above} \longleftrightarrow \text{many~realized~occurrences~below}$$
 
@@ -501,55 +505,52 @@ The left-to-right relation expresses realization. The right-to-left relation exp
 
 ### 2.3 Realized Closure Degeneracy
 
-For the present derivation, let
+Fix the common recurrence-comparison domain $\mathcal D_R$ of §1.4 and the enclosing transition class $\chi_{n+1}$. Write
 
-$$d_{n + 1 \mid n}$$
+$$
+E=N_{\mathcal D_R}(\chi_{n+1}),\qquad
+L_a=N_{\mathcal D_R}(\mathcal C_{n,a}).
+$$
 
-denote the **realized closure degeneracy** between adjacent boundaries: the number of completed $B_{n}$ closure occurrences counted within the recursive realization of one $B_{n + 1}$ occurrence in the relevant comparison domain.
+Let $L$ count all distinct completed subordinate closures included in the comparison. If the peer counts are disjoint and exhaustive, $L=\sum_a L_a$. Count each enclosing occurrence once, however many peers participate.
 
-This is not a new primitive R²D quantity. It is shorthand for the many-to-one recurrence relation. For a nontrivial recursive replacement,
+Suppose $E>0$ and the enclosing relationship assigns each of the $L$ completions to exactly one of those occurrences. Write $d_j$ for the number assigned to occurrence $j$. The **realized closure degeneracy** may differ from one occurrence to another. Its mean is
 
-$$d_{n + 1 \mid n} > 1.$$If
+$$
+L=\sum_{j=1}^{E}d_j,\qquad \bar d=\frac{L}{E}.
+$$
 
-$$N_{\mathcal{C}_{n}}$$
-
-subordinate closure occurrences are realized while
-
-$$N_{\mathcal{C}_{n + 1}}$$
-
-enclosing closures are counted over the same recursive comparison domain, then
-
-$$N_{\mathcal{C}_{n}} = d_{n + 1 \mid n}N_{\mathcal{C}_{n + 1}}.$$Therefore,
-
-$$\frac{N_{\mathcal{C}_{n + 1}}}{N_{\mathcal{C}_{n}}} = \frac{1}{d_{n + 1 \mid n}}.$$
-
-The ratio on the left is already the adjacent-boundary recurrence ratio introduced in Chapter 1.
-
-Thus,
-
-$$\rho_{n + 1 \mid n} = \frac{1}{d_{n + 1 \mid n}}$$
-
-For nontrivial recursive replacement,
-
-$$0 < \rho_{n + 1 \mid n} < 1.$$This is recurrence compression.
+For a common value $d_{n+1\mid n}=d_j$ this reduces to $L=d_{n+1\mid n}E$. If closures are shared, unmatched or incomplete at the ends of the record, the comparison must specify how to count them before using this sum. An enclosing transition and a full enclosing cycle can also have different counts. Their correspondence must be established before substituting one for the other.
 
 ### 2.4 Theorem — Recursive Recurrence Compression
 
-**Theorem -- Recursive Recurrence Compression**
+**Theorem — Recursive Recurrence Compression**
 
-If one completed enclosing occurrence at $B_{n + 1}$ is recursively realized through more than one completed subordinate closure occurrence at $B_{n}$, then recursively mapped closure recurrence is compressed toward the enclosing boundary. That is,
+Under the assignment in §2.3, with positive denominators, the two comparisons give
 
-$$N_{\mathcal{C}_{n + 1}} < N_{\mathcal{C}_{n}}$$
+$$
+\rho^{\mathrm{agg}}_{n+1\mid n}=\frac{E}{L}=\frac{1}{\bar d},
+\qquad
+\rho_{n+1\mid n,a}=\frac{E}{L_a}.
+$$
 
-within a common recursive comparison domain. Equivalently,
+Aggregate recurrence is compressed exactly when $\bar d>1$. The recurrence of peer $a$ is compressed toward the enclosing boundary exactly when $L_a>E$.
 
-$$0 < \rho_{n + 1 \mid n} < 1.$$
+**Proof.** The enclosing assignment partitions the counted completions into groups of sizes $d_j$. Their sum is $L$. Dividing by $E$ gives $\bar d$, whose reciprocal is the aggregate ratio. Comparing $E$ with $L_a$ gives the second condition directly.
 
-The theorem requires only the many-to-one structure of recursive realization. No physical clock is required. No energy is required. No particle, trajectory, force, or field is required. Recurrence is ordered before it is assigned a physical rate.
+Suppose ten peers each complete one closure in parallel for each enclosing occurrence. Then $L=10E$ and $L_a=E$ for each peer. We obtain
+
+$$
+\rho^{\mathrm{agg}}_{n+1\mid n}=\frac{1}{10},
+\qquad
+\rho_{n+1\mid n,a}=1.
+$$
+
+The aggregate count is compressed. Each peer completes exactly as many closures as there are enclosing occurrences. Both statements hold in the same record before a physical clock is introduced.
 
 ### 2.5 Recurrence Compression Is the Counting Complement of Branching
 
-The theorem can be understood from either recursive direction. Viewed downward,
+For a realization with several completions per enclosing occurrence, we can read the theorem in either direction. Viewed downward,
 
 $$\text{one~enclosing~occurrence} \rightarrow \text{many~subordinate~realizations}$$
 
@@ -559,7 +560,7 @@ $$\text{many~subordinate~closures} \rightarrow \text{fewer~enclosing~counts}$$
 
 This is compression.
 
-They are the same recursive architecture viewed from opposite count boundaries. The word *compression* should not imply that subordinate events are physically squeezed together or destroyed. Their identity is replaced because the count domain changes. Recurrence compression occurs when many realized subordinate closures acquiring fewer enclosing occurrence identities.
+They are the same recursive architecture viewed from opposite count boundaries. The word *compression* should not imply that subordinate events are physically squeezed together or destroyed. Their identity is replaced because the count domain changes. Recurrence compression occurs when the realized subordinate closures acquire fewer enclosing count identities.
 
 This is a count relation, not a mechanism of energy transfer.
 
@@ -567,123 +568,84 @@ This is a count relation, not a mechanism of energy transfer.
 
 Now consider a hierarchy
 
-$$B_{n} \rightarrow B_{n + 1} \rightarrow B_{n + 2} \rightarrow \cdots \rightarrow B_{N}.$$
+$$B_n\rightarrow B_{n+1}\rightarrow\cdots\rightarrow B_N.$$
 
-At each nontrivial bridge,
+Write $N_{\mathcal C_j}$ for the specified count of completed cycles at boundary $B_j$ in one common domain. At each intermediate boundary the **same count** must appear as the numerator of one ratio and the denominator of the next. This requires the same class, units and selection of realizations. The count of all peers at one step cannot cancel the count of one representative peer at the next.
 
-$$0 < \rho_{j + 1 \mid j} < 1.$$Then
+For positive counts with this identification, suppressing the selected class labels, we have
 
-$${N_{\mathcal{C}_{n + 1}} = \rho_{n + 1 \mid n}N_{\mathcal{C}_{n}},
-}{N_{\mathcal{C}_{n + 2}} = \rho_{n + 2 \mid n + 1}N_{\mathcal{C}_{n + 1}},
-}$$and so on. Therefore,
+$$
+\rho_{j+1\mid j}=\frac{N_{\mathcal C_{j+1}}}{N_{\mathcal C_j}},
+\qquad
+\frac{N_{\mathcal C_N}}{N_{\mathcal C_n}}
+=\prod_{j=n}^{N-1}\rho_{j+1\mid j}.
+$$
 
-$$N_{\mathcal{C}_{N}} = N_{\mathcal{C}_{n}}\prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}$$Equivalently,
-
-$$\frac{N_{\mathcal{C}_{N}}}{N_{\mathcal{C}_{n}}} = \prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}$$Because each factor is less than one,
-
-$$N_{\mathcal{C}_{N}} < N_{\mathcal{C}_{n}}$$
-
-Recursive recurrence therefore forms an ordered hierarchy. At increasingly enclosing boundaries, completed closure becomes progressively sparse relative to the subordinate recurrence through which it is realized.
+This is the cancellation in Addendum 122, §122.11. When each comparison is compressive, each factor is below one and $N_{\mathcal C_N}<N_{\mathcal C_n}$. The product identity also holds when an intermediate ratio equals or exceeds one.
 
 ### 2.7 The Logarithmic Recurrence Ladder
 
-Because R²D is naturally logarithmic, the same relation can be expressed additively. Taking logarithms,
+For the same positive counts the product can be read additively,
 
-$$\ln\frac{N_{\mathcal{C}_{N}}}{N_{\mathcal{C}_{n}}} = {\sum_{j = n}^{N - 1}\ln}\rho_{j + 1 \mid j}.$$Since
+$$
+\ln\frac{N_{\mathcal C_N}}{N_{\mathcal C_n}}
+=\sum_{j=n}^{N-1}\ln\rho_{j+1\mid j}.
+$$
 
-$$0 < \rho_{j + 1 \mid j} < 1,$$
-
-each term satisfies
-
-$$\ln\rho_{j + 1 \mid j} < 0.$$Thus, recurrence compression accumulates monotonically across nontrivial recursive replacement. The multiplicative hierarchy
-
-$$\prod_{}\rho$$
-
-therefore becomes an additive logarithmic ladder
-
-$${\sum_{}\ln}\rho.$$
-
-This is important for the horizon architecture developed later. A small change at each adjacent boundary can accumulate into an enormous separation of recurrence across many boundaries. No single bridge must contain an extreme scale difference. The hierarchy creates it recursively.
+Each compressive step contributes a negative term. A ratio of one contributes zero. Small reductions at many successive boundaries can therefore produce a large separation of recurrence counts. A zero enclosing count remains meaningful in Part I, §3.7, but has no finite logarithm.
 
 ### 2.8 Physical Time Reads the Count Hierarchy
 
-So far, no physical time has been introduced. Now compare the closure counts over one common physical observation interval,
+Compare the selected counts over one physical observation interval $\Delta t>0$. The mean rates satisfy
 
-$$\Delta t.$$Define
+$$
+r_n=\frac{N_{\mathcal C_n}}{\Delta t},
+\qquad
+r_{n+1}=\frac{N_{\mathcal C_{n+1}}}{\Delta t},
+\qquad
+\frac{r_{n+1}}{r_n}=\rho_{n+1\mid n}.
+$$
 
-$$r_{n} = \frac{N_{\mathcal{C}_{n}}}{\Delta t}$$and
-
-$$r_{n + 1} = \frac{N_{\mathcal{C}_{n + 1}}}{\Delta t}.$$Then
-
-$$\frac{r_{n + 1}}{r_{n}} = \frac{N_{\mathcal{C}_{n + 1}}}{N_{\mathcal{C}_{n}}}.$$Therefore,
-
-$$\frac{r_{n + 1}}{r_{n}} = \rho_{n + 1 \mid n}$$For nontrivial recursive replacement,
-
-$$r_{n + 1} < r_{n}.$$
-
-Physical rate has not produced this ordering. The ordering existed in the recurrence counts. Physical time merely makes it readable as a rate. Thus:
-
-$$\text{recursive~count~ordering} \rightarrow \text{physical~rate~orderin}\text{g.}$$
+Dividing by the same interval preserves the ordering. If we counted completions across ten peers, we now have their aggregate rate. If we counted one peer, we have that peer's rate.
 
 ### 2.9 Frequency Is a Physical Read of Recurrence
 
-When the recurrent physical realization is naturally represented as a frequency, write
+To read $r_n$ as a mean cycle frequency $f_n$, establish that each counted completion represents one cycle of the specified recurrence. If a cycle contributes several counts, first convert the occurrence count to a cycle count at that boundary. For a periodic realization, the least period refers to the first repetition of the entire selected pattern.
 
-$$f_{n}.$$
+Using those cycle counts in §2.6 and a common clock calibration gives
 
-Then, under a common physical clock calibration,
+$$
+f_{n+1}=\rho_{n+1\mid n}f_n,\qquad
+f_N=f_n\prod_{j=n}^{N-1}\rho_{j+1\mid j}.
+$$
 
-$$\frac{f_{n + 1}}{f_{n}} = \rho_{n + 1 \mid n}.$$Therefore,
-
-$$f_{n + 1} = \rho_{n + 1 \mid n}f_{n}.$$For a nontrivial recursive bridge,
-
-$$f_{n + 1} < f_{n}.$$Across the hierarchy,
-
-$$f_{N} = f_{n}\prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}.$$
-
-Thus, physical frequency can expose the recursive recurrence ladder directly. This is the **physical recursive clock**.
+A smaller cycle count over the common interval gives a lower mean cycle frequency. A finite mean rate alone cannot establish periodicity. To infer a period, compare whole cycles or account for the unfinished fractions at the ends of the observation interval.
 
 ### 2.10 A Necessary Qualification: Aggregate Recurrence and Individual Oscillators
 
-The recurrence-compression theorem should not be overstated. Suppose one enclosing occurrence is realized through ten subordinate peer boundaries, each completing one closure in parallel. Then there are ten subordinate closure occurrences for one enclosing occurrence:
+Return to the ten peers of §2.4. A second realization might instead contain ten successive closures of a single peer for each enclosing occurrence. Both realizations give the same aggregate ratio. Only the second supplies ten successive closures at that peer. A period measurement requires us to distinguish the two.
 
-$$N_{\mathcal{C}_{n}} = 10N_{\mathcal{C}_{n + 1}}.$$
-
-But this alone does not prove that every one of those ten subordinate systems possesses a temporal period one tenth that of the enclosing system.
-
-Parallel branching increases the aggregate subordinate recurrence count without necessarily increasing the temporal cycling frequency of every subordinate constituent. Therefore the theorem establishes directly that aggregate recursively mapped closure recurrence is compressed upward.
-
-A characteristic physical frequency follows when the counted recurrence defines a coherent boundary-level closure class whose count per physical interval is the relevant physical frequency read. Thus, R²D does **not** claim that every microscopic process is faster than every macroscopic process. It claims that recursively mapped boundary-level closure recurrence is compressed toward enclosing boundaries. That is the relation required by the recursive clock.
+Addendum 171 makes the issue visible within one record. The agreement pattern and the count of compatible passages have a common period of fifteen changes. The individual light and dark assignments recur after thirty. Which relationship must return determines which period we measure.
 
 ### 2.11 Recurrence Is Not Multiplicity
 
-The recursive clock must also remain separate from native multiplicity. At state $i$,
+At state $i$, $W_{n,i}$ counts compatible realizations. The count $N_{\mathcal C_n}$ records completed closures. The two numbers can coincide. Neither definition alone fixes the other count. As in Part II, §9.6, a fixed multiplicity leaves the realized closure count open.
 
-$$W_{n,i}$$
+$$
+\Delta W_n=0\quad\nRightarrow\quad\Delta N_{\mathcal C_n}=0.
+$$
 
-counts the compatible realizations belonging to that state. It describes possible structure. By contrast,
+A further distinction matters here. Two enclosing relationships can give the same multiplicities while admitting different continuations. In §171.4 each family admits 720 passages and gives the same count through every agreement pattern. Every circular passage in the first family admits a division into five equal groups with one net reversal per group. No passage in the second family admits that division.
 
-$$N_{\mathcal{C}_{n}}$$
-
-counts completed realized closures. Therefore,
-
-$$W_{n} \neq N_{\mathcal{C}_{n}}$$
-
-A state architecture can remain unchanged while recurrence changes dramatically. Thus,
-
-$$\Delta W_{n} = 0 \Rightarrow \Delta N_{\mathcal{C}_{n}} = 0$$
-
-This distinction is essential because the recursive clock does not follow merely from having more possible states below than above. It follows from the **realized many-to-one recurrence relation**. Native multiplicity structures what can occur. Recursive recurrence counts how often closure is realized.
+As in §170.5, a reduced reading suffices to decide the next permission only if every realization giving that reading admits the same continuations. To count those continuations we must also preserve the number of ways each can occur.
 
 ### 2.12 Enclosing Organization Can Change Recurrence Without Changing Multiplicity
 
-This separation also explains why recurrence rates can change under altered conditions while the state architecture remains fixed. A molecular switch may have the same two states before and after a change in load. An atom may possess the same allowed state structure under conditions in which transition recurence changes. A thermal system may preserve its native multiplicity landscape while its recurrence frequency changes with temperature. Thus:
-
-$$\text{fixed~state~architecture} + \text{changed~enclosing~relation} \rightarrow \text{changed~recurrence}$$
+This separation also explains why recurrence rates can change under altered conditions while the state architecture remains fixed. A molecular switch may have the same two states before and after a change in load. An atom may possess the same allowed state structure under conditions in which transition recurrence changes. A thermal system may preserve its native multiplicity landscape while its recurrence frequency changes with temperature.
 
 The recursive clock is therefore not a rigid table assigning one universal frequency to every boundary. It is an ordering relation produced by recursive realization. Its actual physical frequency depends on the realization geometry, compatibility, constraint, and comparison domain.
 
-What recursion fixes is the direction of the many-to-one recurrence relation.
+The enclosing relation specifies which completions belong together. The realized counts determine the recurrence ratio.
 
 ### 2.13 Background Participates in the Same Recursive Architecture
 
@@ -699,13 +661,13 @@ Background is nondirectional relative to the local alternatives under considerat
 
 $$N_{n}^{\Phi}$$
 
-denote a count of recurrent background realization within an appropriate comparison domain. Recursive replacement applies to those realized occurrences just as it does to other boundary-level recurrence. Therefore, where background at $B_{n + 1}$ is recursively realized through multiple background-associated occurrences at $B_{n}$,
+count completed background recurrences at that boundary in a common domain. Identify the background comparison at both boundaries before forming the ratio. For $N_n^\Phi>0$,
 
-$$N_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}N_{n}^{\Phi}$$with
+$$
+\rho^\Phi_{n+1\mid n}=\frac{N_{n+1}^\Phi}{N_n^\Phi}.
+$$
 
-$$0 < \rho_{n + 1 \mid n}^{\Phi} < 1$$
-
-Background therefore inherits recurrence compression.
+Suppose each counted enclosing background occurrence is realized through several distinct subordinate completions assigned as in §2.3. Then the aggregate ratio is below one. To apply that inequality to a particular background reference, establish that the completions counted at each boundary are those of the reference being compared. Loss of directional identity alone gives no such inequality.
 
 ### 2.14 Background Count Is Not Background Frequency
 
@@ -721,43 +683,23 @@ That equation contains no physical frequency. If recurrent background realizatio
 
 $$r_{n}^{\Phi} = \frac{N_{n}^{\Phi}}{\Delta t}.$$
 
-Where that recurrence is naturally expressed as a frequency, denote the physical read by
+The logarithmic count $\Phi_n$, the mean rate $r_n^\Phi$ and the cycle frequency $f_n^\Phi$ answer different questions. When $N_n^\Phi$ and $N_{n+1}^\Phi$ count whole cycles of the chosen references over the same interval, §2.9 gives
 
-$$f_{n}^{\Phi}.$$
+$$f_{n+1}^\Phi=\rho^\Phi_{n+1\mid n}f_n^\Phi.$$
 
-Thus:
-
-$$\Phi_{n} = \text{logarithmic~background~count}\text{,}$$whereas
-
-$$f_{n}^{\Phi} = \text{physical~frequency~read~of~recurrent~background~realization}$$
-
-These are not synonymous. But the physical frequency inherits the count ordering:
-
-$$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi}.$$Therefore,
-
-$$f_{n + 1}^{\Phi} < f_{n}^{\Phi}$$
-
-for a nontrivial recursive background bridge.
+The ratio must be formed after any required conversion from occurrences to cycles.
 
 ### 2.15 Background Defines Scale and Frame
 
-This clarifies the status of the background hierarchy. Part III does not independently postulate that small-scale background is fast and large-scale background is slow. Recursive replacement already orders background recurrence. That ordering gives one part of background's reference function: recurrence supplies a scale against which faster and slower directed realization can be read. Formally,
+For background cycles satisfying $0<\rho^\Phi_{n+1\mid n}<1$ we obtain
 
-$$0 < \rho_{n + 1 \mid n}^{\Phi} < 1.$$
+$$f_{n+1}^\Phi<f_n^\Phi.$$
 
-Physical frequency then reads that recurrence compression as
+This ordering supplies a scale against which faster and slower realization can be read. Its physical use requires us to identify the recurring comparison and to calibrate it. For example, the quantity
 
-$$f_{n + 1}^{\Phi} < f_{n}^{\Phi}.$$
+$$\frac{k_B T}{h}$$
 
-Thus:
-
-$$\text{recursive~branching} \rightarrow \text{recurrence~compression} \rightarrow \text{physical~background-frequency~hierarchy}$$
-
-Only the final calibration to a particular physical quantity remains system dependent. For a thermal boundary, later chapters will ask whether a frequency scale such as
-
-$$\frac{k_{B}T}{h}$$
-
-provides such a calibration. The ordering itself does not originate there.
+has frequency units. Whether it measures the recurrence of a particular thermal background is a physical question.
 
 Background has a second reference function that does not follow from recurrence magnitude but from nondirectionality. A directional physical quantity is readable only relative to a boundary-defined zero. Where the physical background is isotropic in a velocity coordinate, let the physical velocity of the background frame be denoted by u with boundary index n and background superscript Φ.
 
@@ -799,7 +741,7 @@ This distinction will become especially important at cosmological scale, where a
 
 ### 2.18 The Smallest Readable Closures Form the Fast Side
 
-Repeated recursive compression has an immediate consequence for an observer. Toward successively subordinate closure, the recurrence count increases relative to the observer's boundary. Schematically,
+Consider a hierarchy with the matched background cycles and strict compression of §§2.13–2.15. The following comparisons of the fast and slow sides refer to that hierarchy. Toward successively subordinate closure, the recurrence count increases relative to the observer's boundary. Schematically,
 
 $$\cdots > f_{n - 2}^{\Phi} > f_{n - 1}^{\Phi} > f_{n}^{\Phi}.$$
 
@@ -809,7 +751,7 @@ At sufficiently deep subordinate scale, recurrence may remain physically detecta
 
 ### 2.19 The Largest Readable Closures Form the Slow Side
 
-The opposite direction follows immediately. Toward increasingly enclosing boundaries,
+Following the same sequence of matched comparisons toward increasingly enclosing boundaries gives
 
 $$f_{n + 1}^{\Phi} < f_{n}^{\Phi},$$
 
@@ -823,7 +765,7 @@ Again, this does not yet derive a gravitational law. It identifies the recurrenc
 
 ### 2.20 The Two Horizons Follow the Same Clock in Opposite Directions
 
-The recursive clock now supplies a common scale architecture for Part III. Toward the subordinate side recurrence increases. Toward the enclosing side recurrence decreases. The observer occupies some intermediate boundary where a finite range of adjacent recurrence and distinguishability relations remains jointly accessible. Schematically,
+The recursive clock now supplies a common scale architecture for Part III. Along this hierarchy of matched cycles, recurrence increases toward the subordinate side and decreases toward the enclosing side. The observer occupies some intermediate boundary where a finite range of adjacent recurrence and distinguishability relations remains jointly accessible. Schematically,
 
 $$\begin{matrix}
 \text{fast~recurrence} & & \text{joint~readability} & & \text{slow~recurrence} \\
@@ -840,75 +782,63 @@ The relevant quantity is not absolute laboratory frequency alone. The horizon co
 
 $$\text{recurrence~ordering} + \text{boundary-relative~readability} \rightarrow \text{horizon~structure}$$
 
-Chapter 2 establishes the first. Later chapters establish the physical reads of the second.
+Chapter 2 gives the count conditions for the first. Later chapters examine the physical comparisons required for both.
 
 ### 2.22 The Physical Calibration Is an Empirical Problem
 
 The recurrence hierarchy is dimensionless before a physical clock is assigned. Different physical systems can therefore expose it through different observables. For blackbody radiation, the relevant physical recurrence will be read through frequency. For atomic closure, spectral frequency will provide the key observable. For planetary closure, the period will provide a direct physical recurrence read. For a black-hole horizon, the directed enclosing recurrence will no longer remain accessible, while thermal background may still provide a characteristic frequency scale. For the cosmic background, Part III will ask whether the observed thermal spectrum supplies a physical read of a very large recursively enclosing background.
 
-Thus, Part III does not need to discover the ordering separately in each physical system. It needs to determine which physical observable reads the already-existing recurrence relation at each boundary?
-
-That is a much narrower and more testable problem.
+For each proposed application, identify the two recurring classes independently of their measured rates. Which observed events complete the selected cycles? What evidence places those events in one enclosing realization? Only then can their rates test the proposed ordering.
 
 ### 2.23 The Recursive Clock Gives Part III a Prediction Before the Examples
 
-This change in logical order is important. If Part III first observed that atoms are fast and planets are slow and then proposed a recursive clock, the clock would be an analogy. That is no longer the argument. The primitive architecture gives:
+The clock makes a conditional prediction. Suppose the enclosing relationship requires at least $k>1$ distinct subordinate cycle completions per enclosing cycle. If each completion is assigned to just one cycle as in §2.3, then
 
-$$0 < \rho_{n + 1 \mid n} < 1$$
+$$
+N_{\mathcal C_n}\ge kN_{\mathcal C_{n+1}},
+\qquad
+0<\rho_{n+1\mid n}\le\frac{1}{k}
+$$
 
-for nontrivial many-to-one recursive recurrence. Therefore, before blackbody radiation, atoms, planets, black holes, or the cosmic background are introduced, R2D already predicts an ordered recurrence hierarchy.
+for a positive enclosing count. The bound applies to the class of completions specified in the premise. Under the cycle identification of §2.9 it bounds the corresponding frequency ratio as well.
 
-The physical examples then test whether their observed recurrence relations can be mapped onto that hierarchy. This is the correct explanatory direction:
-
-$$R^{2}\text{D~recursion} \rightarrow \text{recurrence~ordering} \rightarrow \text{physical~test}$$
-
-Not:
-
-$$\text{physical~trend} \rightarrow \text{recursive~metaphor}$$
+The test has content when the enclosing compatibility supplies the lower bound $k$ independently of the observed ratio. A larger measured ratio in a matched complete record would contradict that proposed assignment. An observed ordering alone cannot establish which completions belonged together.
 
 ### 2.24 Principle — The Recursive Clock
 
-**Principle --- The Recursive Clock**
+**Principle — The Recursive Clock**
 
-Recursive realization is many-to-one across adjacent boundaries. One enclosing occurrence is locally realized through multiple subordinate closure occurrences, while those subordinate occurrences acquire fewer enclosing count identities under recursive replacement. Therefore, recursively mapped closure recurrence is compressed toward enclosing boundaries:
+The enclosing comparison defines which completions count together. Aggregate recurrence is compressed when more than one subordinate closure is realized per enclosing occurrence on average. To apply the result to a representative peer, make the comparison using that peer's completions.
 
-$$0 < \rho_{n + 1 \mid n} < 1$$
+For matched positive counts at successive boundaries,
 
-for a nontrivial recursive bridge. Across multiple boundaries,
+$$N_{\mathcal C_N}=N_{\mathcal C_n}\prod_{j=n}^{N-1}\rho_{j+1\mid j}.$$
 
-$$N_{\mathcal{C}_{N}} = N_{\mathcal{C}_{n}}\prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}.$$
+When those counts measure complete cycles over a common interval,
 
-When recurrence is assigned a common physical clock read,
+$$f_N=f_n\prod_{j=n}^{N-1}\rho_{j+1\mid j}.$$
 
-$$f_{N} = f_{n}\prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}$$
-
-Thus subordinate recursive closure occupies the faster side of the hierarchy and enclosing recursive closure the slower side. Background recurrence inherits the same ordering where background is recursively realized across those boundaries. The recursive clock is therefore not a physical mechanism added to R²D. Physical frequency is a read of an already ordered recurrence hierarchy.
+If the cycle counts are compressed at each step, the cycle frequency decreases toward the enclosing side. The ordering is defined on the specified comparisons before their physical calibration.
 
 ### 2.25 Corollary — Background Recurrence Ordering
 
-When realized subordinate occurrence loses the relevant directional classification and is read as background at an enclosing boundary, its recurrent realization remains subject to recursive replacement. Therefore,
+For the background references of §§2.13–2.15, suppose that each counted occurrence completes one reference cycle, that the counts share a common interval and that $0<\rho_{n+1\mid n}^{\Phi}<1$. Then
 
-$$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi}$$with
+$$
+f_{n+1}^{\Phi}=\rho_{n+1\mid n}^{\Phi} f_n^{\Phi}<f_n^{\Phi}.
+$$
 
-$$0 < \rho_{n + 1 \mid n}^{\Phi} < 1$$
-
-for nontrivial recursive background realization. Hence,
-
-$$f_{n + 1}^{\Phi} < f_{n}^{\Phi}.$$
-
-Small-scale background is recursively faster. Large-scale background is recursively slower. The physical calibration of those background frequencies remains boundary dependent. This recurrence ordering supplies the scale reference; the nondirectionality of the same background supplies the corresponding boundary-relative frame reference.
+The ordering supplies a scale reference. The nondirectionality of the same background supplies the corresponding boundary-relative frame reference. These are separate functions of the background.
 
 ### 2.26 What Has Been Established
 
-Chapter 1 defined the two sides of a thermal turbine. This chapter establishes the first general consequence of that architecture. One enclosing occurrence branches into multiple subordinate realizations. Recursive replacement maps those many subordinate closures into fewer enclosing occurrence counts. Therefore, recurrence is compressed upward through the hierarchy.
+Chapter 1 defined the two sides of a thermal turbine. Chapter 2 distinguishes three readings of that relation. Joint compatibility tells us which subordinate completions can belong to one enclosing occurrence. Their realized counts determine the recurrence ratio. The identification of completed cycles in a common physical interval allows that ratio to be read as a ratio of frequencies.
 
-That result is present before physical time. Once a common physical clock is introduced, the same count ordering becomes a hierarchy of physical rates or frequencies. The recursive clock therefore has three logically separate levels: branching of realization produces compression of recurrence count, which becomes ordering of physical recurrence when clock is calibrated.
-
-Background participates in the same hierarchy without becoming identical to frequency. Its recurrence supplies a scale reference, while its nondirectionality supplies a frame reference. The result establishes the direction of scale dependence but does not derive the physical scaling law or frame calibration of any particular system. It does not derive Planck's relation. It does not derive atomic spectra. It does not derive Kepler's exponent. It does not derive horizon temperature. Those are physical mappings to be tested later.
+Background participates in the same hierarchy without becoming identical to frequency. Its recurrence supplies a scale reference, while its nondirectionality supplies a frame reference. For a hierarchy satisfying §2.25 the selected enclosing cycles recur less frequently. Establishing that a particular system realizes this comparison requires a physical calibration. The examples that follow examine Planck’s relation, atomic spectra, Kepler’s exponent and horizon temperature.
 
 Before those examples are introduced, however, a second consequence of the primitive count architecture must be developed.
 
-Recursion orders recurrence **across boundaries**.
+Recursive comparison orders the specified recurrence counts **across boundaries**.
 
 Asymmetry orders occupancy **within them**.
 
@@ -920,7 +850,7 @@ That is the subject of the next chapter.
 
 ### 3.1 The Statistics Are Already in the Count Architecture
 
-Chapter 2 established the first general consequence of recursive realization. Across boundaries, many-to-one recursive replacement compresses recurrence. Physical frequency subsequently reads that count ordering as the recursive clock. A second general consequence appears within a boundary.
+Chapter 2 asked what an enclosing occurrence counts across boundaries. Several subordinate closures can be realized together in one enclosing occurrence. Their aggregate count can then exceed the enclosing count even when each peer closes only once. We now ask what the same architecture permits **within** a boundary.
 
 R²D does not begin with probability. It begins with realized occupancy. For a state $i$,
 
@@ -1397,7 +1327,7 @@ Thermodynamics lies between them.
 
 ### 3.24 A Thermal Turbine Combines the Two Structures
 
-A thermal turbine therefore contains both structures at once. Within its local boundary asymmetry determines occupancy. Across its recursive boundary recursive realization orders recurrence. This gives a compact representation of the Part III architecture:
+A thermal turbine therefore contains both structures at once. Within its local boundary asymmetry determines occupancy. Across boundaries the recurrence ratio compares the selected completed counts. We can represent the Part III architecture compactly.
 
 $$\begin{matrix}
 & \text{Thermal~turbine} & \\
@@ -1467,7 +1397,7 @@ These count-domain properties precede their conventional quantum interpretation.
 
 ### 3.28 What Has Been Established
 
-Chapter 2 established that recursive realization orders recurrence across boundaries. This chapter establishes that R²D asymmetry orders occupancy within them. For equal native multiplicity,
+Chapter 2 established when completed recurrence counts are ordered across boundaries. This chapter establishes that R²D asymmetry orders occupancy within them. For equal native multiplicity,
 
 $$\frac{c_{a}}{c_{b}} = e^{P - R}.$$
 
@@ -1483,7 +1413,7 @@ Part III can now approach its first horizon without asking blackbody radiation t
 
 ### 4.1 Blackbody Radiation Is Now a Physical Test, not a Statistical Starting Point
 
-The preceding chapters have already established two structures required for the quantum side of Part III. Chapter 2 showed that recursive realization orders recurrence across boundaries. Nontrivial many-to-one recursive replacement compresses recurrence toward enclosing boundaries. Physical frequency subsequently reads that count hierarchy as the recursive clock.
+The preceding chapters established two structures required for the quantum side of Part III. Chapter 2 compared completed recurrences across boundaries. To read an ordering of those counts as an ordering of frequencies, we must identify the cycles being counted and compare them over the same physical interval.
 
 Chapter 3 showed that R²D occupancy statistics also precede quantum mechanics. Repeatable occupancy,
 
@@ -1591,23 +1521,19 @@ $$f = \text{subordinate~recurrence~rea}\text{d.}$$while
 
 $$f_{T} = \text{enclosing~thermal~recurrence~scale}\text{.}$$
 
-This is exactly the type of adjacent-scale relation predicted by the recursive clock.
+This gives us a physical comparison of two scales. Which part of that comparison follows from the recursive clock?
 
 ### 4.8 The Structural Clock and Its Physical Calibration Must Be Distinguished
 
-Chapter 2 already established that recursively enclosing background recurrence is slower than the subordinate recurrence through which it is realized. That ordering did not require temperature or Planck's constant. What blackbody radiation now supplies is a candidate physical calibration:
-
-$$f_{n}^{\Phi} \longleftrightarrow \frac{k_{B}T}{h}.$$
-
-The distinction is essential. R²D already gives the recurrence hierarchy:
+Chapter 2 gives a count condition before temperature or Planck's constant enters. Suppose the background at the subordinate boundary completes more cycles of its selected reference than the enclosing background completes of its own. Counting one occurrence per cycle over the same physical interval gives
 
 $$f_{n + 1}^{\Phi} < f_{n}^{\Phi}.$$
 
-Blackbody physics suggests how the thermal boundary reads one member of that hierarchy physically:
+The identification of a background cycle is a separate physical question. Blackbody radiation supplies a candidate calibration
 
-$$f_{T} = \frac{k_{B}T}{h}.$$
+$$f_{n}^{\Phi} \longleftrightarrow f_{T} = \frac{k_{B}T}{h}.$$
 
-Thus, recurrence ordering is structural. The $k_{B}T/h$ calibration is physical.
+The spectrum gives $f_T$ as a frequency scale. Establishing an actual background period requires an independent identification of what returns. In particular, the comparison of a spectral frequency $f$ with $f_T$ can fall on either side of unity, as the next section shows.
 
 ### 4.9 The Quantum Scale Is Relative to Background
 
@@ -1877,7 +1803,7 @@ Its occupancy is
 
 $${\overline{m}}_{f} = \frac{1}{e^{\frac{f}{f_{T}}} - 1}.$$
 
-Thus, the blackbody physically joins recurrence ordering across boundaries to repeatable occupancy within a boundary. This is exactly what a thermal turbine should do.
+Thus the blackbody joins the comparison of recurrence scales across boundaries to repeatable occupancy within a boundary.
 
 ### 4.24 Background Remains Readable at the Quantum Horizon
 
@@ -2001,7 +1927,7 @@ The ratio
 
 $$\frac{f}{f_{T}}$$
 
-also provides the first physical calibration of the recursive clock against an enclosing thermal background. At low relative recurrence, thermodynamic joint readability is recovered. At high relative recurrence, recurrence survives while its associated subordinate distinguishability does not. The quantum horizon has therefore acquired a concrete physical read.
+compares a spectral recurrence with the enclosing thermal scale. Section 4.8 gives the proposed clock calibration. At low relative recurrence, thermodynamic joint readability is recovered. At high relative recurrence, recurrence survives while its associated subordinate distinguishability does not. The quantum horizon has therefore acquired a concrete physical read.
 
 The next question is whether this same architecture persists in a bound system. An atom supplies that test. Its states are discrete. Its spectral recurrence is sharply readable. Its bound organization persists. But a continuously traversed subordinate orbit is not required as a primitive object.
 
@@ -2011,7 +1937,7 @@ The next chapter therefore asks what an *orbit* means when recurrence survives a
 
 ### 5.1 The Atom Combines the Two Primitive Results
 
-Chapter 4 used blackbody radiation to provide the first physical read of the quantum horizon. Two structures were already present before the blackbody was introduced. Across boundaries, recursive realization orders recurrence. Within boundaries, admissible count architecture determines occupancy statistics. The blackbody joined these structures physically through the recurrence scale
+Chapter 4 used blackbody radiation to provide the first physical read of the quantum horizon. Two structures were already present before the blackbody was introduced. Across boundaries, the recurrence ratio compares completed counts. Within boundaries, admissible count architecture determines occupancy statistics. The blackbody joined these structures physically through the recurrence scale
 
 $$f$$and repeatable occupancy
 
@@ -2417,17 +2343,17 @@ Those are different symbols belonging to different theories unless a mapping is 
 
 The atom also occupies a specific location in the recursive-clock architecture.
 
-Toward subordinate recursive scale, recurrence becomes increasingly rapid.
+Where the same interval contains more completed cycles of the selected subordinate reference, that reference recurs more rapidly.
 
 At the atomic boundary, spectral recurrence remains accessible.
 
 The geometry beneath that recurrence has become one-sidedly unreadable.
 
-Thus the atom lies toward the fast side of the recursive hierarchy.
+The proposed placement of the atom on the fast side refers to its spectral recurrence. Even when a spectral frequency is high, an atom may undergo the corresponding transition only rarely.
 
 But Chapter 2 does not by itself derive any particular atomic frequency.
 
-It supplies only the ordering principle.
+It gives the conditions for comparing completed counts.
 
 The observed spectral frequencies supply the physical calibration.
 
@@ -3150,13 +3076,13 @@ The conventional quantum representation of incompatible observables must ultimat
 
 ### 6.37 What Has Been Established
 
-The quantum section began with two primitive R²D results. Recursive realization orders recurrence across boundaries. Admissible count domains determine occupancy statistics within boundaries. Blackbody radiation joined repeatable occupancy to high-frequency recurrence. Atomic closure joined binary or multistate occupancy to spectral recurrence after continuous subordinate geometry had become unreadable. Measurement now joins the recurrence hierarchy back to thermodynamic distinguishability. A measuring device is itself an ordinary thermal turbine. Its enclosing measurement boundary determines which quantum and detector realizations are compatible. That compatibility defines detector asymmetry. Detector asymmetry determines occupancy. Occupancy becomes a readable macroscopic state distinction. Thus:
+The quantum section began with two primitive R²D results. The enclosing comparison identifies which completed recurrences can be counted together across boundaries. Admissible count domains determine occupancy statistics within boundaries. Blackbody radiation joined repeatable occupancy to high-frequency recurrence. Atomic closure joined binary or multistate occupancy to spectral recurrence after continuous subordinate geometry had become unreadable. Measurement now joins the recurrence hierarchy back to thermodynamic distinguishability. A measuring device is itself an ordinary thermal turbine. Its enclosing measurement boundary determines which quantum and detector realizations are compatible. That compatibility defines detector asymmetry. Detector asymmetry determines occupancy. Occupancy becomes a readable macroscopic state distinction. Thus:
 
 $$\text{quantum~recurrence} \rightarrow \text{measurement~compatibility} \rightarrow \text{detector~asymmetry} \rightarrow \text{detector~occupancy} \rightarrow \text{thermodynamic~}\text{distinction.}$$
 
 The arrows summarize the physical readout sequence; the causal organization remains defined by the enclosing measurement relation. No hidden microscopic trajectory has been recovered. No special classical ontology has been introduced. No conscious observer has been required. No primitive wavefunction collapse has been assumed. And the binary detector statistics are ordinary R²D occupancy statistics, not yet a derivation of the projected Born rule.
 
-The quantum-side journey is therefore complete. Part III can now move in the opposite recursive direction. Instead of following recurrence toward increasingly fast subordinate closure until geometry becomes unreadable, it will follow recursively enclosing closure toward progressively slower recurrence while distinguishability remains accessible.
+Part III can now move in the opposite recursive direction. We have followed the cases in which rapid subordinate recurrence remains readable after geometry becomes inaccessible. We now ask what remains readable when the selected enclosing recurrence slows while distinguishability persists.
 
 The first system should remain close enough to the thermodynamic readability window that the relevant thermal and mechanical relations can still be read together. That system is the atmosphere.
 
@@ -3166,7 +3092,7 @@ The first system should remain close enough to the thermodynamic readability win
 
 The quantum chapters moved toward recursively subordinate closure. Recurrence remained readable while the associated subordinate geometry became progressively unavailable. Blackbody radiation supplied the high-frequency thermal bridge. Atomic closure preserved recurrence without requiring a primitive continuous trajectory. Measurement returned that one-sided recurrence to a thermodynamically readable distinction.
 
-The gravitational development proceeds in the opposite recursive direction. Here the relevant question is not what survives as subordinate recurrence becomes increasingly fast. It is what survives as recursively enclosing closure becomes increasingly slow.
+The gravitational development proceeds in the opposite recursive direction. What survives if the enclosing recurrence becomes too slow for the observer to resolve?
 
 The appropriate starting point is therefore not a planet and not a black hole. It is a physical system in which the gravitationally organized distinction and its thermodynamic reference remain simultaneously readable. The atmosphere provides exactly this system.
 
@@ -3324,19 +3250,11 @@ $$\text{stationary~enclosing~state} \neq \text{absence~of~subordinate~recurrence
 
 The atmosphere is persistent because the enclosing occupancy distribution remains unchanged. It is not persistent because its molecules have stopped moving. This makes the atmosphere an excellent gravitational bridge. At the large boundary, persistent structure is readable. Below it, rapid thermal recurrence remains directly accessible. Both sides can still be observed.
 
-### 7.11 The Atmosphere Physically Exposes the Recursive Clock
+### 7.11 Atmospheric Persistence and Molecular Recurrence {#the-atmosphere-physically-exposes-the-recursive-clock}
 
-Chapter 2 already derived recurrence compression from recursive realization. The atmosphere does not establish that theorem. It gives the theorem a familiar physical realization. Subordinate molecular occurrence can be extremely rapid.
+Subordinate molecular events can be extremely rapid. Over the same observation interval the enclosing atmospheric profile may change slowly or remain effectively stationary.
 
-The enclosing atmospheric profile changes much more slowly and may remain effectively stationary over the same observation interval. Thus, a single physical system permits observation of fast subordinate recurrence and persistent enclosing organization together. The logical order is:
-
-$$\text{recursive~realization} \rightarrow \text{recurrence~compression}$$
-
-first, and then
-
-$$\text{atmosphere} \rightarrow \text{physical~example~of~that~hierarchy}\text{.}$$
-
-The recursive clock is not inferred from atmospheric timescales. Atmospheric timescales reveal a hierarchy that the count theory already requires.
+Which atmospheric return would we count? An unchanged profile can be observed twice without any completed excursion between the observations. To apply Chapter 2, the enclosing comparison must specify what completes one atmospheric return and which molecular closures belong to its realization.
 
 ### 7.12 Parallel Molecular Events Do Not Define the Clock Individually
 
@@ -3577,7 +3495,7 @@ The atmosphere therefore presents:
 
 $$\text{thermal~background} + \text{rapid~subordinate~occurrence} + \text{persistent~spatial~distinguishability} + \text{readable~occupancy}\text{.}$$
 
-All remain accessible within one physical system. The atmosphere does not derive gravity from heat. It does not require gravity to be introduced primitively as force. It does not establish the recursive clock; it physically exposes a recurrence hierarchy already implied by recursive realization. Most importantly, it shows that gravitationally organized distinguishability is present **before thermodynamic joint readability is lost**.
+All remain accessible within one physical system. The atmosphere does not derive gravity from heat. It does not require gravity to be introduced primitively as force. It lets us observe rapid molecular events and a persistent atmospheric profile together. Measuring an atmospheric period requires an identifiable return. Most importantly, it shows that gravitationally organized distinguishability is present **before thermodynamic joint readability is lost**.
 
 The next system takes the crucial step beyond this bridge. The thermal reference recedes from the ordinary description. Bound closure remains. The geometry remains. The recurrence remains long enough to be observed. And the recurrence slows systematically as the closure grows.
 
@@ -3811,23 +3729,19 @@ $$a \uparrow \Rightarrow f_{orb} \downarrow .$$
 
 Larger bound orbital closure recurs more slowly.
 
-### 8.13 R²D Predicts the Direction; Kepler Supplies the Scaling Law
+### 8.13 The Direction of Recurrence and Kepler's Scaling Law {#r²d-predicts-the-direction-kepler-supplies-the-scaling-law}
 
-Chapter 2 has already established the qualitative recurrence ordering of recursive realization. Toward recursively enclosing closure, recurrence is compressed. Kepler III therefore does not create the recursive clock. Instead, it supplies a physical gravitational realization of its direction.
+Chapter 2 predicts slower enclosing recurrence when the realized assignment requires more than one completion of the selected subordinate cycle per enclosing cycle on average, with both counts read over the same physical interval.
 
-R²D predicts:
+For that comparison we have
 
-$$\text{larger~enclosing~recursive~closure} \rightarrow \text{slower~recursively~mapped~recurrence}\text{.}$$
+$$\text{fewer enclosing cycles in a common interval} \Rightarrow f_{enc} < f_{sub}.$$
 
-Kepler gives the quantitative physical law:
+Kepler III supplies the physical scaling within a common central system,
 
 $$f_{orb} \propto a^{- \frac{3}{2}}.$$
 
-This distinction is crucial. The exponent
-
-$$- \frac{3}{2}$$
-
-has **not** been derived from recursive recurrence compression alone. That exponent is empirical gravitational structure that R²D must explain. Thus, R2D supplies the ordering; Kepler supplies the gravitational exponent.
+The count condition gives the direction once the cycles and their correspondence have been established. The exponent $-3/2$ remains an empirical gravitational constraint that R²D must explain.
 
 ### 8.14 Keplerian Scale and Recursive Boundary Are Not Automatically Identical
 
@@ -3839,13 +3753,13 @@ Physical orbital size and recursive boundary index are different concepts. Keple
 
 $$T^{2} \propto a^{3}.$$
 
-R²D establishes a discrete recursive ordering across count boundaries. The mapping between these structures must be derived rather than assumed. Therefore Chapter 8 uses Kepler III as a physical realization of the **direction** of recurrence scaling, while leaving open the precise mapping
+R²D compares completed counts across discrete boundaries. Kepler III illustrates the **direction** expected under the conditions of §8.13. The precise mapping
 
 $$a \longleftrightarrow \lambda_{n}$$and
 
 $$f_{orb} \longleftrightarrow f_{n}$$
 
-across the full recursive hierarchy. This prevents a physical analogy from being mistaken for a theorem.
+across the full recursive hierarchy remains to be derived.
 
 ### 8.15 The Orbital Period Remains Readable
 
@@ -3871,19 +3785,19 @@ Let
 
 $$N_{\mathcal{C}_{orb}}$$
 
-count local orbital closures. Let
+count complete returns of the selected orbit in one recurrence-comparison domain. Let
 
 $$N_{\chi_{G}}$$
 
-count the relevant enclosing occurrences at the next gravitational boundary. Their recurrence ratio is
+count the relevant enclosing occurrences at the next gravitational boundary in that same domain. For $N_{\mathcal{C}_{orb}}>0$ the recurrence ratio is
 
 $$\rho_{G \mid orb} = \frac{N_{\chi_{G}}}{N_{\mathcal{C}_{orb}}}.$$
 
-The recursive clock requires
+The proposed ordering
 
 $$0 < \rho_{G \mid orb} < 1$$
 
-for nontrivial recursive replacement. Thus, the enclosing recurrence is slower than the local orbital closure. The orbital period can remain directly readable while the larger recurrence becomes inaccessible. This is the approach toward the gravitational horizon.
+holds exactly when $0<N_{\chi_G}<N_{\mathcal C_{orb}}$. Several orbits completing in parallel could give a large aggregate count while the selected orbit completes only once. To infer a lower enclosing frequency, each enclosing occurrence must also mark one complete cycle and both counts must refer to the same physical interval. The local orbital period can remain directly readable while this enclosing comparison becomes inaccessible.
 
 ### 8.17 The Missing Enclosing Relation Should Not Be Named Prematurely
 
@@ -3941,13 +3855,13 @@ The atmosphere gave an explicit thermal background and a directly readable local
 
 $$\Phi_{orb},$$
 
-and participates in a larger background hierarchy. The same background also supplies a boundary-relative directional reference. What conventional mechanics calls the velocity of a mass is therefore, in the R2D reading, a velocity relative to a physically realized background frame rather than relative to empty absolute space. At the gravitational scale that background may remain physically operative even when its thermal calibration cannot be read with a thermometer. The recursive clock gives the ordering
+and participates in a larger background hierarchy. The same background also supplies a boundary-relative directional reference. What conventional mechanics calls the velocity of a mass is therefore, in the R²D reading, a velocity relative to a physically realized background frame rather than relative to empty absolute space. At the gravitational scale that background may remain physically operative even when its thermal calibration cannot be read with a thermometer. For the two background references we propose the ordering
 
 $$f_{G}^{\Phi} < f_{orb}^{\Phi}$$
 
-for a nontrivial enclosing gravitational bridge.
+when their completed cycles satisfy the count condition of §8.13.
 
-Thus, the missing thermodynamic reference is expected to occupy a slower recurrence scale than the already slow orbital closure, while its nondirectionality supplies the frame relative to which orbital direction and velocity are read. Its scale and frame functions can therefore remain physically real after their jointly thermometric read has disappeared. This is the background relation that Part IV must eventually confront when mass, inertia, relative motion, and spacetime are introduced as projections.
+This compares $f_G^{\Phi}$ with the orbital **background** frequency $f_{orb}^{\Phi}$. Comparing it with the orbital frequency $f_{orb}$ itself requires a further calibration. The nondirectionality of the background supplies the frame relative to which orbital direction and velocity are read. Its scale and frame functions can therefore remain physically real after their jointly thermometric read has disappeared. This is the background relation that Part IV must eventually confront when mass, inertia, relative motion, and spacetime are introduced as projections.
 
 ### 8.21 Persistence Is the Read of Slow Enclosing Recurrence
 
@@ -4075,7 +3989,7 @@ The recurrence side supplies a more secure progression. Kepler III gives
 
 $$f_{orb} \propto a^{- \frac{3}{2}}.$$
 
-Chapter 2 independently gives recurrence compression toward enclosing boundaries. Thus, the gravitational direction consistently moves toward slower recurrence. Planetary closure still permits a complete local cycle to be observed. Move farther toward enclosing recursion and that privilege must eventually fail. The gravitational horizon is therefore the limiting condition in which distinguishability remains readable while the relevant enclosing directed recurrence no longer it.
+Under the cycle comparison of §8.13 the recurrence ordering has the same direction. How far would that ordering have to extend for an observer to lose the enclosing return? Section 8.21 supplies the additional comparison with the observing interval. When $f_{enc}\Delta t_{obs}\ll 1$, a directed enclosing cycle cannot be followed to completion within that interval. If the distinction remains readable, we have the proposed gravitational readability limit.
 
 The black-hole event horizon is the canonical system in which to test that limit.
 
@@ -4099,7 +4013,7 @@ or
 
 $$f_{orb} \propto a^{- \frac{3}{2}}.$$
 
-Recursive recurrence compression already requires slower recurrence toward enclosing closure. Kepler supplies the quantitative gravitational scaling of that physical realization. The exponent is empirical and remains to be derived from the deeper R²D architecture.
+Where the orbital cycles meet the conditions of §8.13, their recurrence ordering agrees with Kepler III. The exponent is empirical and remains to be derived from the deeper R²D architecture.
 
 ### 8.30 Corollary — Kepler Does Not Require Primitive Force
 
@@ -4137,9 +4051,9 @@ Kepler gives the empirical structure of that closure. His first law gives its ge
 
 $$T^{2} \propto a^{3}.$$
 
-R²D already predicts the direction of recurrence compression. Kepler supplies the physical gravitational scaling. Part III has not yet derived the ellipse, the equal-area law, or the $3/2$ exponent from R²D primitives. Those remain quantitative burdens. But the gravitational problem has now been formulated without presupposing its projected mechanical solution.
+The conditional ordering in §8.13 agrees in direction with this physical scaling. Part III has not yet derived the ellipse, the equal-area law, or the $3/2$ exponent from R²D primitives. Those remain quantitative burdens. But the gravitational problem has now been formulated without presupposing its projected mechanical solution.
 
-The local orbit is readable. The larger organizing recurrence is not. Move farther toward the enclosing side of the recursive clock and even more of the recurrence structure disappears from the observer's read. What remains is persistent distinguishability. At the limiting gravitational system, thermodynamic count itself is read through area.
+The local orbit is readable. The larger organizing recurrence is not. If the enclosing period grows beyond the observing interval, the observer loses access to that completed return. What remains is persistent distinguishability. At the limiting gravitational system, thermodynamic count itself is read through area.
 
 The next chapter therefore moves from Keplerian closure to the opposite horizon of Part III:
 
@@ -4147,9 +4061,9 @@ The next chapter therefore moves from Keplerian closure to the opposite horizon 
 
 ### 9.1 From Keplerian Closure to the Horizon
 
-Chapter 8 followed the gravitational branch beyond the atmospheric thermodynamic bridge. In the atmosphere, thermal background, occupancy, and mechanically retained distinguishability remain jointly readable. In a planetary orbit, the thermal reference is no longer explicit, but the local closure remains accessible. The orbit has readable geometry. Its recurrence can be measured. Kepler's laws relate that geometry to recurrence before gravitational force is introduced. The recursive clock predicts what happens as the hierarchy continues outward.
+Chapter 8 followed the gravitational branch beyond the atmospheric thermodynamic bridge. In the atmosphere, thermal background, occupancy, and mechanically retained distinguishability remain jointly readable. In a planetary orbit, the thermal reference is no longer explicit, but the local closure remains accessible. The orbit has readable geometry. Its recurrence can be measured. Kepler's laws relate that geometry to recurrence before gravitational force is introduced. What happens if the hierarchy of §8.13 continues outward?
 
-Recurrence is compressed toward enclosing boundaries. Thus, the gravitational direction moves toward progressively slower enclosing recurrence. Eventually a limit must be reached from which the observer can still read a persistent distinction but can no longer resolve the directed enclosing recurrence associated with that distinction. This is the gravitational readability horizon.
+Even a succession of longer periods need never exceed a given observation interval. The gravitational readability horizon requires that the observer lose access to the directed enclosing recurrence while retaining access to a persistent distinction. A sufficiently long enclosing period is one way this can occur.
 
 The canonical physical system is the black-hole event horizon.
 
@@ -4293,7 +4207,7 @@ Chapter 4 identified
 
 $$f_{T} = \frac{k_{B}T}{h}$$
 
-as a physical calibration of thermal background recurrence at a blackbody boundary. The same form suggests a horizon background-frequency read:
+as a candidate physical calibration of thermal background recurrence at a blackbody boundary. At the horizon the analogous proposal is
 
 $$f_{H}^{\Phi} \sim \frac{k_{B}T_{H}}{h}.$$
 
@@ -4311,9 +4225,9 @@ does not mean no frequency can be associated with the horizon. It means that the
 
 Background can remain. This is one of the central reasons background belongs in Part III.
 
-### 9.12 The Recursive Clock Places the Horizon on the Slow Side
+### 9.12 The Slow Side of the Recursive Clock {#the-recursive-clock-places-the-horizon-on-the-slow-side}
 
-Chapter 2 established that nontrivial recursive replacement compresses recurrence toward enclosing boundaries. For background,
+Apply the recurrence comparison separately to the background. Let each counted return be one complete cycle of the background reference at its boundary. If the enclosing count is positive and smaller than the subordinate count over a common physical interval, then
 
 $$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi},$$
 
@@ -4321,13 +4235,13 @@ with
 
 $$0 < \rho_{n + 1 \mid n}^{\Phi} < 1.$$
 
-Therefore, larger recursively enclosing background is slower. The gravitational horizon does not introduce this ordering. It occupies its limiting direction. Schematically,
+If these conditions hold at each step, the proposed background hierarchy takes the form
 
 $$f_{thermal}^{\Phi} > f_{planetary}^{\Phi} > f_{horizon}^{\Phi}$$
 
-for recursively related physical mappings.
+for the selected physical references.
 
-The exact quantitative mapping remains to be established. The direction already follows from recursion.
+The ordering follows from the specified comparisons. Establishing them for these backgrounds remains a physical task. The loss of directed recurrence in §9.11 alone leaves their ordering open.
 
 ### 9.13 The Horizon Appears Persistent Because Recurrence Is Extremely Slow
 
@@ -4389,7 +4303,7 @@ Kepler's third law provides the complementary progression. For planetary closure
 
 $$f_{orb} \propto a^{- 3/2}.$$
 
-Larger orbital structures recur more slowly. R²D independently requires recurrence compression toward enclosing boundaries. The black-hole horizon extends the gravitational branch toward the limit where the relevant enclosing recurrence no longer completes within the observer's readable domain. Thus, Kepler III and horizon readability are aligned in direction:
+Larger orbits recur more slowly within the same central system. If the periods of the relevant enclosing cycles also grow relative to a fixed observing interval, we can approach the limit at which a complete return becomes inaccessible. Under this physical mapping the proposed progression is
 
 $$\text{increasing~gravitational~scale} \rightarrow \text{decreasing~recurrence~accessibility}\text{.}$$
 
@@ -4652,7 +4566,7 @@ The next chapter places these limits beside one another and asks whether blackbo
 
 Part III began with two consequences of the R²D primitives.
 
-The first acts across recursive boundaries. Many-to-one recursive realization compresses completed recurrence toward enclosing boundaries. Physical frequency reads that ordered recurrence hierarchy as the recursive clock.
+The first acts across recursive boundaries. Chapter 2 established when aggregate recurrence is compressed toward enclosing boundaries. For an ordering of physical frequencies, the count condition must hold for the particular cycles being compared under a common clock calibration.
 
 The second acts within a boundary. R²D asymmetry determines relative occupancy. The admissible occupancy domain then determines the normalized statistical form. Binary occupancy gives the Fermi--Dirac form. Repeatable occupancy gives the Bose--Einstein form. Sparse occupancy gives the Boltzmann limit.
 
@@ -4672,7 +4586,7 @@ The arrows indicate recursive direction, not causal flow. Toward the subordinate
 
 ### 10.3 The Quantum Horizon Is the Fast-Side Limit
 
-Recursive recurrence compression means that subordinate closure lies toward the faster side of the hierarchy. At sufficiently subordinate scale, recurrence can remain physically readable even when the distinguishability associated with that recurrence no longer remains jointly resolvable. The quantum horizon therefore has the schematic form
+In a hierarchy satisfying this cycle comparison, the subordinate side is faster. At sufficiently subordinate scale, recurrence can remain physically readable even when the distinguishability associated with that recurrence no longer remains jointly resolvable. The quantum horizon therefore has the schematic form
 
 $$\mathcal{R}(\rho) = 1, \mathcal{R}\left( \lambda_{sub} \right) = 0.$$
 
@@ -4696,7 +4610,7 @@ Thus, the blackbody does not create quantum statistics. It provides a physical r
 
 ### 10.4 The Gravitational Horizon Is the Slow-Side Limit
 
-Toward enclosing boundaries, recursive replacement compresses recurrence. The relevant enclosing closure therefore becomes progressively slower. At the gravitational horizon, distinguishability can remain readable while the directed enclosing recurrence no longer remains accessible. Schematically:
+In the same hierarchy the enclosing side is slower. At the gravitational horizon, distinguishability can remain readable while the directed enclosing recurrence no longer remains accessible. Schematically:
 
 $$\mathcal{R}(\lambda) = 1, \mathcal{R}\left( \rho_{enc} \right) = 0.$$
 
@@ -4735,7 +4649,7 @@ This is not yet a mathematical duality. Part III has not derived one horizon equ
 
 ### 10.6 The Horizons Are Opposite Recursive Directions
 
-The symmetry becomes clearer when the observer's boundary is placed between them.
+The symmetry becomes clearer when the observer's boundary is placed between them. Follow a hierarchy in which the calibrated cycle comparison of §10.1 holds at each step.
 
 Toward subordinate closure,
 
@@ -4776,7 +4690,7 @@ The two directed horizon coordinates do not exhaust the hierarchy. At each bound
 
 $$\Phi_{n} = \ln b_{n}.$$
 
-Background is nondirectional relative to the state alternatives for which it is background. It is therefore neither the recurrence coordinate lost at the gravitational horizon nor the distinguishability coordinate lost at the quantum horizon. Background can remain readable across both. Its recurrence participates in the recursive clock and supplies a scale reference. Its nondirectionality supplies the complementary frame reference against which directional realization is read. For nontrivial background recursion,
+Background is nondirectional relative to the state alternatives for which it is background. It is therefore neither the recurrence coordinate lost at the gravitational horizon nor the distinguishability coordinate lost at the quantum horizon. Background can remain readable across both. Its recurrence participates in the recursive clock and supplies a scale reference. Its nondirectionality supplies the complementary frame reference against which directional realization is read. Where the background cycles themselves meet the count and calibration conditions of §9.12,
 
 $$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi} < f_{n}^{\Phi}.$$
 
@@ -4925,7 +4839,7 @@ The statistics precede the horizon. The horizon determines how the statistics ar
 
 ### 10.21 Likewise, Slow Recurrence Alone Does Not Define Gravity
 
-The recursive clock orders enclosing recurrence toward slower scales.
+A lower enclosing frequency follows when the selected cycles satisfy the conditions of §10.1.
 
 But a slowly cycling biochemical process is not therefore gravitational.
 
@@ -5050,9 +4964,9 @@ The left column belongs to R²D count architecture. The middle column is the sub
 
 A finite recursively realized observer occupies a boundary from which only a finite interval of the recursive hierarchy can remain jointly readable.
 
-Toward subordinate closure, recurrence becomes increasingly rapid through recursive recurrence ordering. A quantum readability horizon occurs when recurrence remains physically readable while the associated subordinate distinguishability no longer remains accessible.
+Along the calibrated hierarchy of §10.6 the subordinate direction is faster. A quantum readability horizon occurs when recurrence remains physically readable while the associated subordinate distinguishability no longer remains accessible.
 
-Toward enclosing closure, recurrence becomes progressively compressed. A gravitational readability horizon occurs when distinguishability remains physically readable while the corresponding enclosing directed recurrence no longer remains accessible.
+The enclosing direction in that hierarchy is slower. A gravitational readability horizon occurs when distinguishability remains physically readable while the corresponding enclosing directed recurrence no longer remains accessible.
 
 Background is a separate nondirectional realized count relation and may remain readable across both horizons. Its recurrence supplies a scale reference; its nondirectionality supplies a boundary-relative frame reference.
 
@@ -5086,7 +5000,7 @@ The blackbody has a black subordinate side. The black hole has a black enclosing
 
 ### 10.29 Corollary — Thermodynamics Is the Window Between Fast and Slow Recursive Limits
 
-Recursive recurrence ordering gives a fast subordinate direction and a slow enclosing direction. Thermodynamics occupies the region where enough of both remains accessible for joint physical comparison. Thus:
+The cycle comparison of §10.6 gives a fast subordinate direction and a slow enclosing direction. Thermodynamics occupies the region where enough of both remains accessible for joint physical comparison. Thus:
 
 $$thermodynamics = the readability window between the two recursive horizons.$$
 
@@ -5094,7 +5008,7 @@ This is a stronger statement than saying thermodynamics occupies an intermediate
 
 ### 10.30 What Has Been Established
 
-Part III can now be viewed as one coherent physical architecture rather than as separate discussions of quantum mechanics and gravity. Recursive realization gives an ordered clock before physical frequency is introduced. R²D asymmetry gives occupancy statistics before particles are introduced. Blackbody radiation places repeatable occupancy on the recurrence-dominant side of the clock. Atomic closure preserves bound spectral recurrence after continuous subordinate geometry is unavailable. Measurement converts that one-sided recurrence into a new thermodynamic distinction. The atmosphere embeds retained gravitational distinguishability in an explicitly thermodynamic occupancy relation. Planetary closure preserves geometry and local recurrence after the larger thermal recurrence relation has become hidden. The black-hole horizon preserves thermodynamic count through area after directed enclosing recurrence is no longer readable.
+Part III can now be viewed as one coherent physical architecture rather than as separate discussions of quantum mechanics and gravity. The ordering of the specified completed counts can be established before physical frequency is introduced. R²D asymmetry gives occupancy statistics before particles are introduced. Blackbody radiation places repeatable occupancy on the recurrence-dominant side of the clock. Atomic closure preserves bound spectral recurrence after continuous subordinate geometry is unavailable. Measurement converts that one-sided recurrence into a new thermodynamic distinction. The atmosphere embeds retained gravitational distinguishability in an explicitly thermodynamic occupancy relation. Planetary closure preserves geometry and local recurrence after the larger thermal recurrence relation has become hidden. The black-hole horizon preserves thermodynamic count through area after directed enclosing recurrence is no longer readable.
 
 Thus, the two limiting systems are:
 
@@ -5232,9 +5146,9 @@ The background frame therefore does not by itself imply any of these projected c
 
 This is enough for the R2D origin problem. The scale reference orders recurrence. The frame reference supplies the large-scale nondirectional zero relative to which directional motion is read. Neither requires primitive absolute space, absolute rest, or a global spacetime frame.
 
-### 11.10 The Recursive Clock Already Predicts the Ordering
+### 11.10 When the Recursive Clock Predicts the Ordering {#the-recursive-clock-already-predicts-the-ordering}
 
-The importance of Chapter 2 now becomes clear. R²D does not notice that the cosmic background has a relatively low thermal frequency and then invent a recursive clock to explain it. The ordering exists first. For recursively related background boundaries,
+We can specify the count condition before asking where the cosmic background belongs. Suppose each pair of adjacent background references satisfies §9.12. In a common interval the selected enclosing cycle completes at least once and less often than the selected subordinate cycle. Then
 
 $$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi},$$
 
@@ -5242,17 +5156,15 @@ with
 
 $$0 < \rho_{n + 1 \mid n}^{\Phi} < 1$$
 
-for nontrivial recursive replacement. Across multiple boundaries,
+at each step. Provided the numerator of one count ratio is the very same count used as the denominator of the next, the intermediate counts cancel. For $N>n$ we obtain
 
 $$f_{N}^{\Phi} = f_{n}^{\Phi}\prod_{j = n}^{N - 1}\rho_{j + 1 \mid j}^{\Phi}.$$
 
-Therefore:
+It follows that
 
 $$f_{N}^{\Phi} < f_{n}^{\Phi}.$$
 
-A recursively enclosing background must have lower recurrence than the recursively subordinate background to which it is being compared.
-
-The ordering is structural. The cosmological identification is not.
+The strict ordering depends on the selected background cycles. Using an aggregate count in one ratio and a single peer’s count for that same boundary in the next would break the cancellation.
 
 ### 11.11 The Ordering Applies to the Background Hierarchy, Not Every Physical Clock
 
@@ -5260,13 +5172,7 @@ The statement
 
 $$f_{n + 1}^{\Phi} < f_{n}^{\Phi}$$
 
-does not mean that every physically larger system must possess a lower numerical frequency than every physically smaller system. An orbital period, a molecular vibration, a detector cycle, and a blackbody thermal-frequency scale can read different recurrence relations. The theorem concerns recursively mapped boundary-level recurrence within a defined hierarchy. Thus, the claim is:
-
-$$larger recursively enclosing background \rightarrow lower corresponding background recurrence.$$
-
-It is not:
-
-$$every large object oscillates more slowly than every small object.$$
+applies within the hierarchy specified in §11.10. An orbital period, a molecular vibration, a detector cycle and a blackbody thermal-frequency scale can read different recurrence relations. Size alone cannot establish which of them belongs in that hierarchy.
 
 This distinction must remain explicit when the cosmic background is compared with local physical frequencies.
 
@@ -5280,7 +5186,7 @@ There it was interpreted as a candidate physical calibration of thermal backgrou
 
 $$f_{N}^{\Phi} \sim \frac{k_{B}T_{C}}{h},$$
 
-where $T_{C}$ denotes the cosmic background temperature. The logical status must remain clear. R²D derives the recurrence ordering. It does not yet derive universally that every background recurrence must satisfy
+where $T_{C}$ denotes the cosmic background temperature. The ordering in §11.10 supplies no universal thermal calibration of the form
 
 $$f^{\Phi} = \frac{k_{B}T}{h}.$$
 
@@ -5521,7 +5427,7 @@ Part III does not yet answer all of these questions. It defines the alternative 
 
 The strong R²D cosmological hypothesis is: the cosmic radiation background is a present recursively realized scale and frame reference rather than a relic of a primordial origin event.
 
-The established theoretical result within the present R²D architecture is narrower: background is a primitive present nondirectional count relation; recursively enclosing background recurrence must be compressed relative to subordinate background recurrence; and the nondirectionality of background supplies the boundary-relative zero against which directional realization can be read.
+The established theoretical result within R²D is narrower. Background is a primitive present nondirectional count relation. Its nondirectionality supplies the boundary-relative zero against which directional realization can be read. A lower enclosing background frequency follows under the cycle and calibration conditions of §11.10.
 
 Connecting those two statements requires physical evidence and quantitative derivation. That distinction should remain explicit. It converts the cosmological proposal from an assertion into a research program.
 
@@ -5565,7 +5471,7 @@ A relic interpretation is a historical inference. A scale-and-frame interpretati
 
 Part III began with recursive count relations that precede the familiar domains of modern physics. Recursive realization supplied a clock. Occupancy asymmetry supplied statistical laws. The quantum horizon exposed recurrence after subordinate distinguishability became unreadable. The gravitational horizon exposed distinguishability after enclosing directed recurrence became unreadable. Background persisted through both. This final chapter extends the analysis beyond directed horizon readability.
 
-A large-scale thermal background is presently observable. Because background is already a primitive R²D count relation, that observation need not be interpreted primitively as the residue of an earlier event. It can instead be considered as a candidate physical read of a large recursively realized background boundary that supplies both a recurrence scale and a frame reference. If that identification is correct, its recurrence ordering is not added to R²D after the fact: recursive compression already requires larger enclosing background recurrence to be slower than the subordinate background from which it is recursively realized, while background nondirectionality supplies the reference against which directional motion is read.
+A large-scale thermal background is presently observable. Because background is already a primitive R²D count relation, that observation need not be interpreted primitively as the residue of an earlier event. It can instead be considered as a candidate physical read of a large recursively realized background boundary that supplies both a recurrence scale and a frame reference. If those background references meet the conditions of §11.10, the enclosing frequency is lower. Background nondirectionality supplies the reference against which directional motion is read.
 
 But the identification itself remains a physical hypothesis. Part III has not derived a complete cosmology. It has not yet quantitatively replaced the conventional history inferred from cosmic observations. It has done something prior. It has separated the observation of present cosmic background from the projected history of past cosmic origin. And it has separated the question: Does recursive realization terminate? from the question: At what time did reality begin?
 

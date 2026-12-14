@@ -12,6 +12,7 @@ math_representation: LaTeX
 semantic_amendments:
 - 'Part IV closing synthesis: structural architecture distinguished from domain-specific mapping burden'
 - 'Part IV final program: universality claim reframed as mapping program rather than re-test of primitive count grammar'
+- '2026-12-13 — Joint compatibility in counting invariance and matched cycles in physical frequency comparisons'
 review_status: authoritative
 source_of_truth: true
 canon_revision: '2026-09-25'
@@ -26,9 +27,11 @@ indexable: false
 
 Part I began with a deliberately narrow question: **What must be true before anything can be counted?**
 
-The answer was not space, time, matter, energy, force, field, or particle. It was distinguishability within a boundary. A boundary defines a count domain. Within that domain, compatible realizations are classified into distinguishable macrostates. Their multiplicities define the native counting structure
+The answer was not space, time, matter, energy, force, field, or particle. It was distinguishability within a boundary. A boundary defines a count domain. Within that domain, compatible realizations are classified into distinguishable macrostates. The enclosing organization specifies which realizations may continue together. Each class has a native count
 
-$$W_{n,i},$$and its logarithmic coordinate
+$$W_{n,i},$$
+
+and a logarithmic coordinate
 
 $$S_{n,i} = \ln W_{n,i}.$$
 
@@ -80,23 +83,23 @@ This change in question reorganizes the usual divisions of physics. Particles, f
 
 **The Hidden Mathematics**
 
-One result from Part I becomes especially important in Part IV. Multiplicity is foundational, yet neither multiplicity nor entropy needs to appear explicitly in the R2D realization law. This is not an omission. It reflects their logical position. The set
+One result from Part I becomes especially important in Part IV. Recursive multiplicity is foundational, yet neither multiplicity nor entropy needs to appear explicitly in the R²D realization law. The enclosing relation defines which distinctions are possible and which can be realized together. The counts
 
 $$\left\{ W_{n,i} \right\}$$
 
-defines the admissible counting structure of a boundary. Entropy,
+give the number of compatible realizations in each class. Entropy,
 
 $$S_{n,i} = \ln W_{n,i},$$
 
-is its logarithmic representation. Together they determine the state architecture in which possibility, constraint, occupancy, occurrence, asymmetry, and closure can be defined.
+expresses those numbers logarithmically. The same numbers can belong to different organizations of the realizations. The organization also specifies which paths can continue and which returns count as closures.
 
 The R²D law does not create that mathematics. It presupposes it. Multiplicity is therefore not another physical substance moving through the system. Entropy is not another causal agent. They are the hidden mathematical structure within which realization occurs.
 
 In this sense, multiplicity structures what can occur while realization determines what does occur.
 
-Part IV will argue that several apparently fundamental physical symmetries make sense only after this distinction is recognized. Gauge invariance provides the clearest example. A physical coordinate can change while the underlying state remains the same because the coordinate is not the primitive counting structure. What must remain invariant is the boundary-defined classification of realizations beneath the coordinate description. Thus:
+Gauge invariance provides a physical example. A change of reference can preserve the same physical state, the same closure and all the joint comparisons by which they are identified. In a theory admitting such gauge freedom, R²D interprets the order of explanation as
 
-$$\text{counting~invariance} \rightarrow \text{closure~invariance} \rightarrow \text{gauge~invariance}\text{.}$$
+$$\text{same state, closure and joint permissions}\ \longrightarrow\ \text{invariant physical comparisons}.$$
 
 Gauge symmetry will therefore appear late in Part IV, not early. One must first identify what is invariant before asking why its representation is free.
 
@@ -322,13 +325,11 @@ The particle is therefore no longer the beginning of the quantum chapter. It is 
 
 **Gauge Theory Comes Last Because Invariance Comes First**
 
-Once charge, electromagnetic recurrence, phase, and field have all been introduced, gauge invariance becomes almost unavoidable. The physical phase reference can be changed:
+Consider a physical representation that permits a change of phase reference,
 
 $$\psi \rightarrow e^{\frac{iq\alpha}{\hslash}}\psi,$$
 
-without changing the underlying physical state. From the R²D perspective this is possible because the projected coordinate is not the invariant mathematics. The invariant mathematics is the boundary-defined counting structure. Therefore:
-
-$$\text{counting~invariance} \Rightarrow \text{closure~invariance} \Rightarrow \text{gauge~invariance}\text{.}$$
+with all related coordinates transformed consistently. The state, its closure and the permissible continuations under the same physical conditions remain unchanged. Chapter 8 examines how the physical gauge symmetry represents that invariance.
 
 If the phase reference varies locally,
 
@@ -394,19 +395,23 @@ is its multiplicity, and
 
 $$S_{n,i} = \ln W_{n,i}$$
 
-is the logarithmic coordinate of that possible-count structure. The state is therefore not assumed first and then assigned a multiplicity. Its multiplicity is part of what defines the state as a boundary-level distinction.
+is its logarithmic coordinate. The enclosing classification identifies the realizations that belong to $i$. Their number gives its multiplicity. Which of those realizations can participate in a given closure depends on their joint compatibility.
 
 Part I calls this the **hidden structure** of R²D: recursive multiplicity is not merely mathematics applied to an independently existing physical ontology; it is the primitive mathematical structure through which distinguishable states and relations are defined. Part IV begins from this result.
 
 ### 1.2 The Invisible Mathematics
 
-The distinction is unusual because science normally treats mathematics and physical structure as conceptually separate. An object exists. A coordinate is assigned to it. An equation describes how that coordinate changes. R²D reverses this order. The multiplicity structure
+A physical coordinate can be assigned only after the boundary has distinguished what it measures. Consider the list
 
-$$\left\{ W_{n,i} \right\}$$
+$$\left\{ W_{n,i} \right\}.$$
 
-is not another measured property placed beside mass, energy, force, or position. It defines the admissible state architecture within which such physical quantities can later become readable. Thus:
+How much of the enclosing relationship can we recover from it? In Addendum 170, §170.2, two enclosing rules each admit 128 complete records. Every record admitted by one is excluded by the other.
 
-$$multiplicity \rightarrow distinguishable state architecture \rightarrow realization.$$
+We can ask the same question about counts of passages through a state. In Addendum 171, §171.4, two families give identical counts of passages through every agreement pattern. Each of the 720 circular passages in the first family admits a division into five equal groups, each leaving exactly one mark reversed. None of the 720 in the second family admits that division.
+
+The order of definition matters.
+
+$$\text{enclosing compatibility} \rightarrow \text{admissible joint realizations} \rightarrow \text{counts by class}.$$
 
 Occurrence and occupancy are realized counts **within** that architecture. They do not construct it. This is why neither multiplicity nor entropy needs to appear as an additional physical term in the R²D law. The law is already defined inside a recursive multiplicity structure that determines the landscapes, distinctions, compatible possibilities, and recursive relations giving its terms meaning. Part I explicitly makes this point: multiplicity can remain absent from the law because it is the mathematical structure in which the law is formed.
 
@@ -432,11 +437,9 @@ is realized. That occurrence does not change
 
 $$W_{n,i}.$$
 
-Another compatible microstate can replace it without changing the multiplicity of macrostate $i$. Likewise, moving from macrostate $i$ to macrostate $k$ can change which part of the landscape is occupied without constructing the landscape itself. Part I emphasizes this separation repeatedly: native multiplicity is fixed by the boundary classification, while subordinate realization selects among the possibilities already defined by that classification. Thus:
+Another compatible microstate can replace it without changing the multiplicity of macrostate $i$. Likewise, moving from macrostate $i$ to macrostate $k$ can change which part of the landscape is occupied without constructing the landscape itself.
 
-$$possible count \neq realized count.$$
-
-Multiplicity tells us what can be realized. Occurrence tells us what is realized. Occupancy tells us how realized occurrences are distributed among readable macrostates. These are different count relations. Their distinction is essential to everything that follows.
+Multiplicity counts compatible possibilities. Occurrence counts realized instances. Occupancy tells us how realized occurrences are distributed among readable macrostates. These counts can coincide numerically while answering different questions.
 
 ### 1.5 Direction Is Not Contained in the Native Landscape
 
@@ -658,17 +661,21 @@ Projection should not be interpreted as a hierarchy in which increasingly unreal
 
 This suggests the central invariant of Part IV. Suppose two physical coordinate descriptions,
 
-$$X$$and
+$$X$$
+
+and
 
 $$X^{'},$$
 
 classify the same underlying boundary realizations in the same way. If the boundary has not changed and the classification map remains the same, then
 
-$$W_{n,i}^{'} = W_{n,i}.$$Therefore,
+$$W_{n,i}^{'} = W_{n,i}.$$
+
+Therefore,
 
 $$S_{n,i}^{'} = S_{n,i}.$$
 
-The coordinate representation can change without changing the possible-count architecture.
+The converse requires care. Equality of the $W_{n,i}$ alone leaves open whether the same joint realizations are possible. When a comparison distinguishes continuations, the change of representation must preserve which continuations are admitted and any multiplicities the comparison retains.
 
 Likewise, a particular physical realization can be represented through different coordinates without becoming a different R2D state merely because the representation changed. This gives a primitive principle: physical representation may vary while boundary-defined counting structure remains invariant.
 
@@ -676,7 +683,7 @@ This result will become especially important when Part IV reaches gauge theory. 
 
 ### 1.21 Counting Invariance Is Not Static Physics
 
-An invariant multiplicity structure does not mean that nothing changes. Occurrence can change. Occupancy can change. Asymmetry can change. The structural macrostate can change. Closure can recur. The enclosing relation can change. The boundary itself can eventually collapse or be replaced. Counting invariance means only that, **while the native classification remains fixed**, realized events occur within the same possible-count structure.
+Occurrence, occupancy and asymmetry can change while the native classification remains fixed. Closure can recur. A change of enclosing relation can even alter the available continuations while leaving the local multiplicities unchanged. Such a change is distinguishable at a boundary that compares those continuations.
 
 Part I proves precisely this distinction: occurrence and occupancy do not alter native multiplicity unless the boundary classification itself changes. Thus:
 
@@ -765,7 +772,7 @@ A changing enclosing relation then introduces **recursive radiation**. A complet
 
 Only after the radiative occurrence is identified do **wave, phase, and particle** become necessary physical coordinates.
 
-Finally, when multiple coordinate representations preserve the same underlying counting structure, **gauge invariance**appears.
+Finally, Chapter 8 examines **gauge invariance** as a physical instance of preserving the same state and closure under an allowed change of representation.
 
 The order is therefore:
 
@@ -777,15 +784,15 @@ The sequence does not claim that one physical object literally transforms into t
 
 **Principle -- Hidden Counting Structure**
 
-At boundary $B_{n}$, the multiplicities
+At boundary $B_{n}$, the enclosing count organization defines the readable classes and their compatible joint realizations. The multiplicities
 
 $$\left\{ W_{n,i} \right\}$$
 
-define the possible-count architecture of the readable macrostate domain, and
+count the realizations in each class, and
 
 $$S_{n,i} = \ln W_{n,i}$$
 
-is its logarithmic representation. Occurrence, occupancy, asymmetry, retention, and closure are realized relations defined within this architecture. Therefore, multiplicity and entropy need not appear as additional causal terms in every realization law. They are the mathematical structure within which those laws have meaning. Multiplicity structures what can occur whereas occurrence realizes it.
+is the logarithmic coordinate of each positive count. Occurrence, occupancy, asymmetry, retention, and closure are defined within the same organization. Multiplicity and entropy need not appear as additional causal terms in every realization law.
 
 ### 1.28 Principle — Boundary-Relative Projection
 
@@ -3734,7 +3741,9 @@ $$\text{common~background} \rightarrow \text{common~gravitational~calibration}\t
 
 But boundary-relative universality is not the same claim as primitive universality.
 
-Part III establishes that recursively enclosing background recurrence is compressed toward lower physical frequency: an enclosing background is recursively slower than the subordinate background through which it is realized. If physical gravitational calibration depends upon that background recurrence, then a change of recursive boundary can carry a change in calibration:
+Part III distinguishes the count of all subordinate closures from the count of cycles of a particular clock. Ten peers can each complete one closure in parallel during one enclosing occurrence. The ratio of the enclosing count to the total peer count is then one tenth. The ratio to any one peer count is one. To establish a slower enclosing background we must identify the cycles of the two background references and show that fewer enclosing cycles are completed over the same interval.
+
+If the physical gravitational calibration depends on this recurrence, a change in frequency can carry a change in calibration,
 
 $$f_{n}^{\Phi} \neq f_{n - 1}^{\Phi} \Rightarrow G_{n}\text{~need~not~equal~}G_{n - 1}.$$
 
@@ -3975,11 +3984,9 @@ and therefore
 
 $$f_{orb} \propto a^{- 3/2}.$$
 
-Larger bound orbital scales recur more slowly. Part III already established the generic recursive-clock direction: larger enclosing closure recurs more slowly than the subordinate closures through which it is realized. Kepler supplies a particular gravitational physical law for that scaling. R²D does not derive the exponent
+At fixed gravitational parameter, a larger semimajor axis gives a lower orbital frequency. Each count here follows one complete orbit. The exponent $-3/2$ comes from Kepler’s law. The recursive count comparison in Part III leaves that exponent undetermined and requires its own identification of the cycles being compared.
 
-$$- \frac{3}{2}.$$
-
-The important structural correspondence is:
+For orbits of the same eccentricity under that calibration, both the enclosed area and period increase with $a$. The correspondence is
 
 $$\text{larger~gravitational~closure} \rightarrow \text{larger~areal~read} + \text{slower~recurrence}\text{.}$$
 
@@ -3999,7 +4006,7 @@ A continuous family of possible orbital radii can exist within one physical theo
 
 $$a_{orbit} \neq n.$$
 
-Kepler supplies a physical realization of a general R²D trend. It does not provide a literal one-to-one mapping from orbital size to boundary number.
+The Keplerian comparison illustrates how area can increase while a specified clock slows. It leaves the assignment of recursive boundaries open.
 
 ### 5.28 Kepler Is the Gravitational Hinge
 
@@ -4009,11 +4016,11 @@ Both area and recurrence are directly measurable. Thus, Keplerian orbital closur
 
 ### 5.29 The Areal Boundary Grows While Its Clock Slows
 
-The physical trend can now be represented schematically:
+For the family of orbits specified in §5.26 the physical trend is
 
-$$\mathcal{A \uparrow }f \downarrow ,$$
+$$\mathcal{A} \uparrow,\qquad f_{\mathrm{orb}}\downarrow.$$
 
-This is not yet a universal quantitative gravitational law. It is the physical manifestation of the recursive-clock direction. At ordinary planetary scale:
+Extending that trend to a different enclosing comparison requires identifying its recurrence reference. At ordinary planetary scale the area
 
 $$\mathcal{A}$$
 
@@ -4529,13 +4536,11 @@ directly joins areal distinguishability to physical recurrence. Kepler is theref
 
 $$\mathcal{A}_{K} = \pi ab.$$
 
-Larger orbital closure also recurs more slowly according to Kepler's third law,
+At fixed gravitational parameter, Kepler's third law gives
 
 $$T^{2} \propto a^{3}.$$
 
-R²D does not derive this exponent. It identifies the structural direction:
-
-$$\text{larger~areal~closure} \rightarrow \text{slower~enclosing~recurrence}\text{.}$$
+For fixed eccentricity a larger orbit encloses more area and takes longer to complete. The ordering concerns complete orbital cycles. A count of all subordinate closures alone cannot establish it.
 
 At the black-hole horizon, this progression reaches the gravitational readability limit. The Bekenstein-Hawking relation,
 
@@ -4832,17 +4837,15 @@ $$\text{radiation} = \text{recurrent~enclosing~EM~occurrence}\text{.}$$
 
 ### 6.15 Frequency Is a Physical Read of Radiation Recurrence
 
-Let
+Let $N_{\chi}$ count completed occurrences of a specified electromagnetic class during a physical interval $\Delta t>0$. The mean occurrence rate is
 
-$$N_{\chi}$$
+$$r_{\chi}=\frac{N_{\chi}}{\Delta t}.$$
 
-be the number of recurrent EM occurrences counted during a common physical interval
+Which recurrence does the physical clock measure? Suppose the comparison begins and ends at the same phase and counts one occurrence per complete cycle of that phase. The mean cyclic frequency is then
 
-$$\Delta t.$$
+$$f = \frac{N_{\chi}}{\Delta t}.$$
 
-Then the physical frequency read is
-
-$$f = \frac{N_{\chi}}{\Delta t}$$
+If each cycle contributes $m$ counted occurrences, the corresponding frequency is $N_{\chi}/(m\Delta t)$. Counting occurrences from several sources together requires a separate identification of the cycles they represent.
 
 The angular frequency is
 
@@ -4860,15 +4863,11 @@ This distinction will become crucial when quantum phase is introduced.
 
 ### 6.16 Phase Is a Representation of Recurrent Radiative Occurrence
 
-Once an electromagnetic occurrence recurs, its cyclic physical read can be represented by phase. Write
+Once the physical comparison identifies a cycle, let $\phi$ denote its phase. For monochromatic radiation with a calibrated clock we can write
 
-$$\phi$$
+$$\phi(t) = \phi_{0} - \omega t.$$
 
-for that phase coordinate. Then, under a chosen physical clock calibration,
-
-$$\phi(t) = \phi_{0} - \omega t$$
-
-for a simple monochromatic representation. The phase is not the underlying count structure. It is a coordinate describing where the recurring physical radiation read lies within a cycle. Thus:
+The phase locates the radiation read within a cycle. The enclosing comparison has already specified what completes that cycle.
 
 $$\text{EM~recurrence} \rightarrow \text{phase~representation}\text{.}$$
 
@@ -4938,23 +4937,25 @@ Background supplies two complementary physical references. Its nondirectionality
 
 $$\mathbf{v}_{\Phi} = \mathbf{v} - \mathbf{u}_{\Phi},$$
 
-while its recurrence and spatial reads define a propagation calibration
+while its spatial and recurrence references together supply a propagation calibration. Let $\mathcal{l}_{\Phi}$ be the spatial advance corresponding to one complete cycle of the reference whose frequency is $f_{\Phi}$. Then
 
 $$c_{\Phi} = \mathcal{l}_{\Phi}f_{\Phi}.$$
+
+When a comparison covers several windings, its total spatial advance and elapsed time must cover the same windings. In Addendum 171, §171.9, three elementary advances make one net advance at the selected cuts. If each elementary advance has length $\ell$ and duration $\Delta t$, grouping both preserves the ratio $3\ell/(3\Delta t)=\ell/\Delta t$.
 
 Relativistic motion is therefore naturally expressed through the dimensionless background-relative ratio
 
 $$\beta_{\Phi} = \frac{\mid \mathbf{v} - \mathbf{u}_{\Phi} \mid}{c_{\Phi}}.$$
 
-If recursive changes in background scale alter $\mathcal{l}_{\Phi}$ and $f_{\Phi}$ reciprocally,
+If the matched references at each boundary obey the reciprocal scaling
 
 $$\mathcal{l}_{\Phi} \propto \left( f_{\Phi} \right)^{-1},$$
 
-then
+with the same proportionality constant throughout the comparison, then
 
 $$c_{\Phi} = \text{constant}\text{.}$$
 
-The invariant speed of light is then not an unexplained primitive velocity inserted into relativity. It is the invariant conversion between two boundary-dependent physical reads of the same recursively realized background.
+The proposed physical identification $c_{\Phi}=c$ interprets the invariant speed of light as the conversion between two boundary-dependent reads of the same background. A common return alone leaves the calibration open. Addendum 163 specifies the further conditions for faithful comparison of the reference units.
 
 ### 6.20 Radiation Propagates Over the Areal Boundary
 
@@ -5404,11 +5405,11 @@ The arrow denotes recursive read, not bottom-up causal production.
 
 **Principle -- Radiative Recurrence**
 
-One electromagnetic occurrence is not yet a radiative frequency. Repeated occurrences counted relative to a physical clock establish recurrence:
+Dividing a completed occurrence count by the observation interval gives a mean rate. When the interval spans complete cycles of the selected phase and one occurrence is counted per cycle, the mean frequency is
 
 $$f = \frac{N_{\chi^{EM}}}{\Delta t}.$$
 
-Phase and wave coordinates are physical representations of this recurrence. Thus:
+Other count units require the corresponding conversion to cycles (§6.15). For the specified cycle the sequence of physical readings is
 
 $$\text{occurrence} \rightarrow \text{recurrence} \rightarrow \text{frequency/phase}\text{.}$$
 
@@ -6449,7 +6450,7 @@ Measurement introduces another boundary. A detector creates a new readable macro
 
 Entanglement extends the same boundary logic. A joint quantum state can belong to an enclosing boundary before its peer reads are decomposed into supposedly independent primitive objects. Correlation therefore need not imply primitive local objects sending one another causal instructions.
 
-Finally, this entire structure leads directly to a new problem. The same quantum state can be represented with different phase references. An absolute phase zero is not independently observable. The physical coordinates can therefore change while the underlying count structure and physical relations remain invariant. This is not an incidental redundancy. It is precisely what the hidden counting structure of Part I predicts.
+Finally, this entire structure leads directly to a new problem. The same quantum state can be represented with different phase references. An absolute phase zero is not independently observable. The physical coordinates can therefore change while the underlying count structure and physical relations remain invariant. Chapter 8 asks what this freedom presupposes about the underlying counting structure.
 
 The next chapter therefore asks: **What does invariant recursive counting look like when the physical phase reference used to represent it is itself free?**
 
@@ -6481,9 +6482,9 @@ with logarithmic coordinate
 
 $$S_{n,i} = \ln W_{n,i}.$$
 
-These quantities do not describe an independently existing physical state after the fact. They define the possible-count structure through which that state exists as a distinction at the boundary.
+These coordinates tell us how many realizations a class admits. The enclosing comparison specifies which realizations belong together and under what conditions they can continue.
 
-Part I therefore calls recursive multiplicity the **hidden structure** of R²D. Multiplicity defines the landscapes, compatible possibilities, distinctions, and recursive relations within which occurrence, occupancy, asymmetry, and closure have meaning. This is why neither multiplicity nor entropy needs to appear as an additional physical term in the R²D law.
+Part I therefore calls recursive multiplicity the **hidden structure** of R²D. In this usage recursive multiplicity includes the enclosing classification from which the numbers are obtained. This is why neither multiplicity nor entropy needs to appear as an additional physical term in the R²D law.
 
 Thus, multiplicity is not another object inside the physical law.
 
@@ -6501,19 +6502,7 @@ and
 
 $$S$$
 
-from the R²D realization law is therefore significant. The law does not need to reconstruct the multiplicity landscape every time a transition occurs. The landscape has already defined:
-
-- the macrostates;
-
-- the compatible microstates;
-
-- the possible transitions;
-
-- the distinguishable intervals;
-
-- the closure classes;
-
-- the enclosing compatibility relations.
+from the R²D realization law is therefore significant. The enclosing organization has already specified the macrostate classes, the compatible microstates, the distinguishable intervals, and the joint conditions for transitions and closure.
 
 Occurrence then realizes that pre-existing count structure. Thus:
 
@@ -6523,7 +6512,7 @@ not
 
 $$\text{r}\text{ealization~law} \rightarrow \text{count~structure}\text{.}$$
 
-This suggests a deeper principle. If two physical descriptions realize the same boundary-defined counting structure, then the difference between those descriptions cannot itself define a different primitive state. That is precisely the logical form of gauge invariance.
+How much must two physical descriptions preserve if their difference is to be a change of gauge?
 
 ### 8.4 Counting Invariance Comes Before Gauge Invariance
 
@@ -6543,19 +6532,18 @@ for every macrostate $i$. Therefore
 
 $$S_{n,i}^{'} = S_{n,i}.$$
 
-The possible-count architecture has not changed. If the same physical closure is being represented, then its closure class has not changed either. Thus
+Can we infer from these equalities that the same closure is represented? Consider two realizations with identical counts at a given cut. If one permits a continuation that the other excludes under the same controls, the receiving comparison can distinguish them (Addendum 170, §170.5).
 
-$$\boxed{\text{counting~invariance} \Rightarrow \text{closure~invariance}.}$$
+To represent the same physical closure, a change of coordinates must preserve the joint record at the resolution of the comparison. This includes which returns belong to that closure and which continuations are permissible. For a fixed boundary and fixed physical controls, we can state the implication as
 
-When this invariance appears through a physical representation possessing redundant coordinates, it becomes:
+$$\boxed{\begin{gathered}
+\text{same realized closure and joint classification}\\
+\text{at fixed boundary and controls}\\
+\Downarrow\\
+\text{same readable counts and continuations}.
+\end{gathered}}$$
 
-$$\text{gauge~invariance}\text{.}$$
-
-The causal order is therefore:
-
-$$\text{counting~invariance} \rightarrow \text{closure~invariance} \rightarrow \text{gauge~invariance}\text{.}$$
-
-Gauge invariance is not an additional primitive symmetry placed on top of the counting architecture. It is what invariant counting looks like after physical coordinates have been introduced.
+Where the physical theory admits a gauge freedom, changing the reference while transforming all related coordinates consistently preserves those comparisons. R²D interprets gauge invariance as a physical expression of that preservation.
 
 ### 8.5 Gauge Transformation Is Not a Physical Occurrence
 
@@ -6657,7 +6645,7 @@ $$\begin{aligned}
 
 ### 8.9 The Reference Explains the Freedom; Counting Explains the Invariance
 
-Gauge symmetry therefore contains two logically distinct ingredients. First: an invariant count structure. Second: a physical representation containing an unreadable absolute reference coordinate. The unreadable reference explains why the coordinate can be changed. The invariant count structure explains why the physical state remains the same. Thus:
+Gauge symmetry therefore contains two logically distinct ingredients. One is the invariant count structure. The other is a freedom to change the reference in the physical representation. A reference can be unreadable on its own and still enter a readable relationship. Its change is free only insofar as the joint physical comparisons are preserved.
 
 $$\underset{\text{why~the~state~remains~equivalent}}{\underbrace{\text{counting~invariance}}} + \underset{\text{why~the~coordinates~may~change}}{\underbrace{\text{reference~freedom}}} \rightarrow \text{gauge~symmetry}\text{.}$$
 
@@ -6719,9 +6707,9 @@ The usual explanatory order can easily become inverted. One might say:
 
 $$A_{\mu} \rightarrow \text{gauge~invariance}.$$
 
-But the physical state had to be invariant under the allowed representation change before the compensating connection could be meaningfully introduced. R²D therefore reverses the causal interpretation: counting invariance requires equivalent physical representation and local representation freedom then requires connection. Thus:
+In the R²D order we identify the state and closure that must be preserved. If the physical theory allows the reference to vary locally, comparing neighboring representations of that same state requires a connection.
 
-$$\text{counting~invariance} \rightarrow \text{local~reference~freedom} \rightarrow \text{gauge~connection}\text{.}$$
+$$\text{same closure} + \text{local reference freedom} \longrightarrow \text{gauge connection}.$$
 
 The connection preserves readable comparison. It does not create the invisible mathematics.
 
@@ -6733,7 +6721,7 @@ $$A_{\mu} = \text{projected~connection}\text{,}$$
 
 while
 
-$$\left\{ W_{n,i} \right\} = \text{underlying~count~architecture}\text{.}$$
+$$\text{enclosing count architecture} \longrightarrow \left\{W_{n,i}\right\}.$$
 
 The field coordinates can vary. The mathematical state architecture cannot vary without changing the state itself.
 
@@ -7017,9 +7005,9 @@ Gauge transformations move within the bottom level. They do not alter the top. T
 
 One of the striking features of gauge theory is that insisting on local gauge invariance strongly constrains the form of admissible physical equations. This can make symmetry appear almost generative. R²D gives a different explanation.
 
-If multiple coordinate descriptions correspond to the same underlying count structure, then a valid physical law must give the same observable result for all of them. A law that depended upon arbitrary gauge reference would distinguish states that the underlying physical classification treats as equivalent. Such a law would be inadmissible. Thus:
+For a fixed preparation and fixed physical controls, suppose two gauge-related descriptions represent the same state and closure. A valid physical law must assign the same prediction to each corresponding observable. Otherwise a physical comparison would distinguish the choice of gauge reference.
 
-$$\text{same~count~structure} \Rightarrow \text{same~physical~prediction}\text{.}$$
+$$\text{gauge-equivalent descriptions} \Rightarrow \text{same observable predictions}.$$
 
 Gauge symmetry is powerful because it expresses a deeper equivalence constraint.
 
@@ -7053,11 +7041,11 @@ This is the deeper connection between gauge invariance and the hidden structure 
 
 ### 8.36 Gauge Invariance Is the Visible Shadow of Invisible Counting
 
-The relationship can now be summarized:
+The enclosing classification defines the admissible state architecture. Its numerical multiplicities
 
 $$\left\{ W_{n,i} \right\}$$
 
-defines the invisible admissible state architecture. Physical projection assigns coordinates
+can remain unchanged even when the permissible joint records differ. Physical projection assigns coordinates
 
 $$X.$$
 
@@ -7065,7 +7053,7 @@ Different coordinates
 
 $$X^{'}$$
 
-can represent the same state when they preserve the same underlying classification. Gauge theory formalizes one important class of such transformations. Thus, gauge invariance is the visible mathematical shadow of invariant invisible counting structure. The field transforms. The phase reference transforms. The potential transforms. The physical count relation does not.
+can represent this same realization when they preserve its closure and all its readable joint comparisons under the same controls. Gauge theory formalizes one important class of such transformations. Thus, gauge invariance is the visible mathematical shadow of invariant invisible counting structure. The field transforms. The phase reference transforms. The potential transforms. The physical count relation does not.
 
 ### 8.37 Gauge Invariance Is Not Unique to Electromagnetism
 
@@ -7165,7 +7153,7 @@ are **projection equivalent** relative to $B_{n}$ when they correspond to the sa
 
 $$X \sim_{B_{n}}X^{'}$$
 
-iff their difference changes no boundary-readable count distinction. Gauge-equivalent electromagnetic descriptions are one physical example. This definition may later prove useful beyond physics.
+if and only if, under the same physical controls, their difference changes no distinction readable in that comparison. This includes any joint continuations and associated multiplicities the boundary can distinguish. Gauge-equivalent electromagnetic descriptions are one physical example.
 
 ### 8.44 The Same Principle Appears Outside Fundamental Physics
 
@@ -7177,11 +7165,7 @@ Gauge theory is the unusually rigorous physical realization of a generic distinc
 
 **Principle -- Counting Invariance**
 
-At boundary $B_{n}$, the native multiplicities
-
-$$\left\{ W_{n,i} \right\}$$
-
-define the admissible state architecture. A physical representational transformation that does not alter the boundary classification leaves
+At boundary $B_{n}$, the enclosing classification determines the native multiplicities. A change of representation that preserves this classification, including the admissible joint realizations, leaves
 
 $$W_{n,i}^{'} = W_{n,i}$$
 
@@ -7189,27 +7173,19 @@ and therefore
 
 $$S_{n,i}^{'} = S_{n,i}.$$
 
-Counting invariance is logically prior to any physical symmetry of representation.
+The implication runs from preserved classification to equal counts. The counts alone leave the compatibility of complete records undetermined (§1.2).
 
 ### 8.46 Principle — Gauge Invariance Is Projected Counting Invariance
 
 **Principle -- Gauge Invariance Is Projected Counting Invariance**
 
-Gauge-related physical coordinate descriptions represent the same boundary-defined state and closure. Therefore:
-
-$$\text{counting~invariance} \Rightarrow \text{closure~invariance} \Rightarrow \text{gauge~invariance}\text{.}$$
-
-Gauge transformations alter the projected physical coordinates. They do not alter the invisible count structure those coordinates represent.
+Gauge-related coordinate descriptions represent the same physical state and closure under the same controls. They preserve the admissible continuations of that state and the predictions for corresponding observables. This is the sense in which gauge invariance projects counting invariance (§8.4).
 
 ### 8.47 Principle — Reference Freedom
 
 **Principle -- Reference Freedom**
 
-Gauge symmetry contains both an invariant structure and a free reference. The invariant counting architecture determines why the physical state remains unchanged. The unobservable absolute reference determines why multiple coordinate descriptions are permitted. Thus:
-
-$$\text{counting~invariance} + \text{unreadable~absolute~reference} \rightarrow \text{gauge~freedom}\text{.}$$
-
-The reference explains the freedom. Counting explains the invariance.
+An absolute phase may be unreadable while a relative phase remains measurable. Shifting the phase of one component alone can then change the physical comparison. Gauge freedom concerns the coordinated changes of reference that preserve the same state, closure and readable relations.
 
 ### 8.48 Principle — Gauge Connection
 
@@ -7297,9 +7273,7 @@ the Standard Model charge assignments, the observed coupling constants, or spont
 
 Gauge invariance appears late in Part IV because it requires something to already exist that can remain invariant. That invariant is not the gauge field. It is not the phase coordinate. It is not background. It is the boundary-defined counting structure.
 
-Part I establishes recursive multiplicity as the hidden mathematical structure within which all later realization relations are defined. Multiplicity determines what states are distinguishable and how many compatible realizations belong to them. Entropy is its logarithmic coordinate. Neither has to appear as another physical object inside the law because both are already part of the mathematics defining the state domain. This produces the fundamental relation:
-
-$$\text{counting~invariance} \Rightarrow \text{closure~invariance}\text{.}$$
+Part I establishes recursive multiplicity as the hidden mathematical structure within which later realization relations are defined. The enclosing classification determines which states are distinguishable, which realizations belong to them and which returns count as the same closure. For the same realized closure, an allowed change of gauge preserves all these relationships. Equal numerical multiplicities by themselves would leave that question open.
 
 Physical quantum theory then represents recurrent electromagnetic occurrence through phase,
 
@@ -8599,15 +8573,15 @@ Both can be important without being the same primitive quantity.
 
 ### 10.34 Background-Calibrated Gravity
 
-Part III established a recursive ordering of background recurrence before any gravitational calibration was introduced. Let
+Part III distinguishes the ordering of aggregate closure counts from the ordering of two specified clocks. Let
 
 $$f_{n}^{\Phi}$$
 
-denote the physical frequency read of background recurrence at gravitational boundary $B_{n}$. For adjacent recursively related backgrounds, define
+denote the positive physical frequency assigned to the selected background recurrence at gravitational boundary $B_{n}$. Compare complete cycles of the two background references over a common interval, converting counted occurrences to cycles as required by §6.15. For these matched references write
 
 $$\rho_{n \mid n - 1}^{\Phi} = \frac{f_{n}^{\Phi}}{f_{n - 1}^{\Phi}}.$$
 
-Recursive recurrence compression requires
+If the enclosing reference completes fewer cycles over that interval, then
 
 $$0 < \rho_{n \mid n - 1}^{\Phi} < 1,$$
 
@@ -8615,9 +8589,9 @@ so that
 
 $$f_{n}^{\Phi} < f_{n - 1}^{\Phi}.$$
 
-The enclosing background is recursively slower. This ordering is established before its physical calibration is specified. Part IV can now supply that calibration.
+The count ordering can be established before assigning seconds if these same cycles are identified in the count domain. Compression of an aggregate of parallel peer closures alone leaves the frequency ordering open.
 
-The electromagnetic propagation relation introduced in Chapter 6 provides a physical length scale associated with a recurrence:
+For the physical calibration considered here, use the same $c$ and $h$ at both boundaries. With the spatial and temporal references matched as in §6.19, the length associated with one recurrence is
 
 $$\mathcal{l}_{n}^{\Phi} = \frac{c}{f_{n}^{\Phi}}.$$
 
@@ -8629,7 +8603,7 @@ Using the conventional relativistic conversion only as a physical mass calibrati
 
 $$m_{n}^{\Phi} = \frac{E_{n}^{\Phi}}{c^{2}} = \frac{hf_{n}^{\Phi}}{c^{2}}.$$
 
-None of these relations identifies formal R²D background with length, energy, or mass. They define the physical standards associated with the background recurrence once the projected physical coordinates $c$and $h$ have been introduced. A dimensionless gravitational calibration can now be formed:
+These relations supply physical standards for a selected background recurrence. They leave formal R²D background distinct from length, energy and mass. The dimensionless gravitational calibration is
 
 $$\gamma_{G,n} \equiv \frac{G_{n}m_{n}^{\Phi}}{\mathcal{l}_{n}^{\Phi}c^{2}}.$$
 
@@ -8665,17 +8639,15 @@ gives
 
 $$\frac{G_{n}}{G_{n - 1}} = \left( \rho_{n \mid n - 1}^{\Phi} \right)^{- 2}.$$
 
-Since
+In the case of compression of the matched cycles,
 
 $$0 < \rho_{n \mid n - 1}^{\Phi} < 1,$$
 
-it follows that
+this gives
 
 $$G_{n} > G_{n - 1}.$$
 
-The recursive direction is therefore:
-
-$$\text{larger~background} \rightarrow \text{slower~recurrence} \rightarrow \text{larger~gravitational~calibration}\text{.}$$
+With the same calibration hypotheses, equal cycle frequencies give equal $G$ even when the aggregate subordinate count exceeds the enclosing count.
 
 For a thermal physical calibration,
 
@@ -8705,11 +8677,11 @@ and infers a dynamical mass $M_{dyn}$:
 
 $$g_{obs} = G_{n - 1}\frac{M_{dyn}}{r^{2}}.$$
 
-Equating the two representations give
+Equating the two representations gives
 
 $$M_{dyn} = \frac{G_{n}}{G_{n - 1}}M_{b}.$$
 
-Under invariant dimensionless gravitational calibration,
+Using the matched frequency ratio of §10.34 and the same invariant dimensionless gravitational calibration gives
 
 $$\frac{M_{dyn}}{M_{b}} = \left( \rho_{n \mid n - 1}^{\Phi} \right)^{- 2}.$$
 
@@ -8721,11 +8693,11 @@ or
 
 $$\frac{M_{DM}^{app}}{M_{b}} = \left( \rho_{n \mid n - 1}^{\Phi} \right)^{- 2} - 1.$$
 
-The relation can also be inverted:
+For $M_b>0$ the apparent excess is positive precisely when $0<\rho_{n\mid n-1}^{\Phi}<1$. Inverting the relation gives the frequency ratio that would account for the inferred discrepancy in this model,
 
 $$\rho_{n \mid n - 1}^{\Phi} = \sqrt{\frac{M_{b}}{M_{dyn}}}.$$
 
-Thus, within this R²D mapping, a gravitational mass discrepancy is not merely evidence that additional unseen mass *might* exist. It is also a direct candidate read of recurrence compression between the background scale on which $G$ was calibrated and the larger background scale on which the gravitational relation is being observed. Schematically,
+The proposed direction of the physical mapping under these conditions is
 
 $$\text{background~recurrence~compression} \rightarrow G_{n} > G_{n - 1}$$
 
@@ -8757,7 +8729,7 @@ Those tests are now more specific, however. R²D no longer asks vaguely whether 
 
 $$\frac{M_{dyn}}{M_{b}} = \left( \rho^{\Phi} \right)^{- 2}.$$
 
-If it does, the quantity conventionally called dark mass becomes a measurement of recursive background compression rather than evidence requiring an independently existing unseen material source.
+To test this prediction, the background comparison must constrain $\rho^{\Phi}$ independently of the same mass discrepancy. Substituting the inverted ratio recovers the input masses by construction. Agreement with an independent measurement would support interpreting the apparent excess as a measure of background recurrence compression.
 
 ### 10.36 The Same Recurrence Ratio Projects as Geometry
 
@@ -8779,9 +8751,9 @@ $$g = 4\pi G_{n - 1}\frac{M}{\mathcal{A}_{eff}}.$$
 
 Therefore,
 
-$$\mathcal{A}_{eff}\mathcal{= A}\frac{G_{n - 1}}{G_{n}}.$$
+$$\mathcal{A}_{eff}=\mathcal{A}\frac{G_{n - 1}}{G_{n}}.$$
 
-Using
+Under the same matched recurrence and calibration hypotheses as in §10.34, substituting
 
 $$\frac{G_{n}}{G_{n - 1}} = \left( \rho_{n \mid n - 1}^{\Phi} \right)^{- 2},$$
 
@@ -8805,10 +8777,10 @@ The same recursive recurrence ratio can consequently appear in two conventional 
 
 $$\begin{matrix}
 \text{source~projection} & & \text{geometric~projection} \\
-M_{apparent} = M\left( \rho^{\Phi} \right)^{- 2} & & \mathcal{A}_{eff}\mathcal{= A}\left( \rho^{\Phi} \right)^{2}.
+M_{apparent} = M\left( \rho^{\Phi} \right)^{- 2} & & \mathcal{A}_{eff}=\mathcal{A}\left( \rho^{\Phi} \right)^{2}.
 \end{matrix}$$
 
-The more primitive R²D quantity is neither the additional mass nor the changed area. It is the background recurrence relation
+Both expressions depend on the same ratio of physical background frequencies,
 
 $$\rho^{\Phi}.$$
 
@@ -8830,7 +8802,8 @@ One constant rescaling of the radial calibration is sufficient. No nontrivial cu
 
 $$\rho^{\Phi} = \rho^{\Phi}(r),$$
 
-the\
+then
+
 $$\mathcal{A}_{eff}(r) = 4\pi\left\lbrack \rho^{\Phi}(r) \right\rbrack^{2}r^{2}.$$
 
 The effective areal radius becomes
@@ -9114,9 +9087,7 @@ The quantum world is not less real. It is differently readable.
 
 ### 10.57 Gauge Structure Is Projection of Counting Invariance
 
-When physical representation becomes free while the underlying state remains the same, gauge invariance appears. The connection preserves relational comparison among locally varying representations. Thus:
-
-$$\text{counting~invariance} \rightarrow \text{gauge~invariance}\text{.}$$
+For gauge-related descriptions of the same physical closure, a change of reference preserves the complete comparisons specified in §8.4. A connection permits consistent comparison across locally varying choices of reference.
 
 This exposes perhaps the deepest conclusion of Part IV.
 
@@ -9311,7 +9282,7 @@ therefore depends upon the physical background recurrence used to calibrate the 
 
 $$\gamma_{G,n} = \frac{G_{n}h\left( f_{n}^{\Phi} \right)^{2}}{c^{5}}.$$
 
-This distinction is fundamental. If recursive counting structure is invariant across adjacent gravitational boundaries of the same class, then the natural invariant is not the dimensional calibration $G_{n}$. It is
+For the matched background cycles of §10.34, with $c$ and $h$ fixed, the proposed invariant across gravitational boundaries of the same class is
 
 $$\gamma_{G,n}.$$
 
@@ -9538,11 +9509,11 @@ Let
 
 $$f_{G,n}^{\Phi}$$
 
-denote the physical recurrence read of the background associated with gravitational boundary $B_{n}$. Recursive recurrence compression requires, for a nontrivial enclosing bridge,
+denote the positive physical frequency of the selected gravitational background recurrence at $B_{n}$. In the case considered in §10.34, where the enclosing reference completes fewer cycles than the subordinate reference over the same interval,
 
 $$f_{G,n}^{\Phi} < f_{G,n - 1}^{\Phi}.$$
 
-The enclosing gravitational background is recursively slower. If the physical background recurrence supplies the relevant time, length, and energy calibration through
+This is an ordering of the matched clocks. If the physical background recurrence supplies the relevant time, length and energy calibration through
 
 $${t_{G,n}^{\Phi} = \frac{1}{f_{G,n}^{\Phi}},
 }{\mathcal{l}_{G,n}^{\Phi} = \frac{c}{f_{G,n}^{\Phi}},}$$
@@ -9553,9 +9524,9 @@ $$E_{G,n}^{\Phi} = hf_{G,n}^{\Phi},$$
 
 then the dimensionless gravitational calibration is
 
-$$\gamma_{G} = \frac{G_{n}h\left( f_{G,n}^{\Phi} \right)^{2}}{c^{5}}.$$
+$$\gamma_{G,n} = \frac{G_{n}h\left( f_{G,n}^{\Phi} \right)^{2}}{c^{5}}.$$
 
-Under invariant gravitational count calibration,
+With $h$ and $c$ held fixed, the hypothesis of invariant gravitational count calibration gives
 
 $$\gamma_{G,n} = \gamma_{G,n - 1},$$
 
@@ -10116,7 +10087,7 @@ The atmosphere does not prove that scaling law. It provides a particularly clean
 
 Part IV began with hidden counting and visible physics. It showed that boundary-relative objects and fields can be physically real without being primitive. Mass and charge were placed as distinct coupling reads of boundary organization. Background supplied scale and frame before motion was defined. Fields emerged as physical reads of shared enclosing compatibility. Area preceded radius in the gravitational spatial projection. Radiation emerged as recurrent change in an enclosing relation. Quantum theory followed when recurrence remained after subordinate geometry became unreadable. Gauge invariance was interpreted as the physical projection of invariant counting structure. The argument was then extended beyond physics and finally to the largest cosmological projection.
 
-The gravitational development added one further possibility. If gravitational background recurrence changes across recursive boundaries, dimensional gravitational calibration need not remain invariant:
+The gravitational development added one further possibility. If the matched background frequencies change while $\gamma_G$, $c$ and $h$ remain fixed, the dimensional gravitational calibration changes according to
 
 $$G_{n} = \gamma_{G}\frac{c^{5}}{h\left( f_{G,n}^{\Phi} \right)^{2}}.$$
 
@@ -10224,7 +10195,7 @@ $$\text{dimensionless~count~geometry} \rightarrow \text{recurrence-dominant~read
 
 **Gravity Is the Opposite Projection**
 
-Move in the other recursive direction. Toward increasingly enclosing boundaries, recurrence is compressed. The physical distinction can remain readable after the recurrence of the larger organizing relation has become inaccessible. What survives is increasingly represented through
+Consider the other recursive direction in the case where successive enclosing references complete fewer cycles over the same interval (§10.34). The physical distinction can remain readable after the recurrence of the larger organizing relation has become inaccessible. What survives is increasingly represented through
 
 $$\text{mass}, \text{force}, \text{field}, \text{area}, \text{metric}, \text{curvature}.$$
 

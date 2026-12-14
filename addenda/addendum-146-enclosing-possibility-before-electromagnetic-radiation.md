@@ -508,7 +508,7 @@ $$
 
 This is one compatible directional propagation class from Addendum 145.
 
-After one complete comparison period,
+After $m$ background comparisons,
 
 $$
 \boxed{
@@ -517,7 +517,7 @@ q_j(n+m)=q_j(n).
 \tag{146.19}
 $$
 
-Each local classification returns.
+Equation (146.19) gives a common period for all the local readings. Their least period is the smallest positive shift $d$ for which $F(j-d)=F(j)$ at every position. Since $d$ divides $m$, the same local pattern can recur $m/d$ times during one traversal of the $m$ positions.
 
 Meanwhile, the complete enclosing relation distinguishes an unwrapped propagation count
 

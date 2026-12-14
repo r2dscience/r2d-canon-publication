@@ -233,7 +233,7 @@ A disjoint partition of the admitted possibilities is:
 | Neither stage-stationary nor in either $\mathcal W_\pm$ | 16,108 |
 | **Total** | **16,384** |
 
-The complete admitted domain has $16{,}360$ patterns **outside both translating classes**, including the $256$ stage-stationary possibilities. Four constant patterns belong to the stationary and to both translating classes simultaneously; this overlap is removed in the partition above. The enclosing owner has therefore **not** selected traveling incidence as compulsory.
+Of the $16{,}360$ patterns **outside both translating classes**, $252$ are stage-stationary and $16{,}108$ are nonstationary. The four remaining stage-stationary patterns are constant and belong to both translating classes. The enclosing owner therefore permits traveling incidence without requiring it.
 
 ## 136.8. Two zero/nonzero tests without reference to physical motion
 
