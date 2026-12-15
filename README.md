@@ -1,6 +1,6 @@
 # R²D Canon authority
 
-**[We Got Counting Backward](https://r2dscience.github.io/r2d-canon-publication/introduction/)** · An introduction to R²D by Josh E. Baker · [PDF](https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf)
+**[We've been counting backward](https://r2dscience.github.io/r2d-canon-publication/introduction/)** · An introduction to R²D by Josh E. Baker · [PDF](https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf)
 
 The [authoritative Markdown introduction](introduction/we-got-counting-backward.md) opens the reading sequence before Part I. It introduces the count architecture and its applications. Part I retains authority over the primitive definitions.
 
