@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -989,9 +1004,9 @@ window.Quarto = {
 <section id="abstract" class="level2">
 <h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
 <p>Addendum 4 showed that the two states of the myosin switch,</p>
-<p><span class="math inline">\(M_1\equiv M_1\!\cdot D\!\cdot P_i\)</span></p>
+<p><span class="math inline">\(M_1\equiv M_1 \cdot D \cdot P_i\)</span></p>
 <p>and</p>
-<p><span class="math inline">\(M_2\equiv A\!\cdot M_2\!\cdot D\)</span>,</p>
+<p><span class="math inline">\(M_2\equiv A \cdot M_2 \cdot D\)</span>,</p>
 <p>can be spectroscopically resolved and their ensemble distribution measured directly.</p>
 <p>The observed switch asymmetry</p>
 <p><span class="math display">\[A_M=\ln\frac{[M_2]}{[M_1]}\]</span></p>
@@ -1001,15 +1016,15 @@ window.Quarto = {
 <p>A second result follows from the same experiment.</p>
 <p>The myosin ensemble does not preserve the identities or trajectories of its individual switches.</p>
 <p>Let N myosin switches each occupy one of two states,</p>
-<p><span class="math display">\[x_\alpha\in\{M_1,M_2\},\qquad\alpha=1,\ldots,N.\]</span></p>
+<p><span class="math display">\[x_\alpha\in\lbrace M_1,M_2\rbrace,\qquad\alpha=1,\ldots,N.\]</span></p>
 <p>A labeled subordinate realization is</p>
 <p><span class="math display">\[\mathbf x=(x_1,x_2,\ldots,x_N).\]</span></p>
 <p>The enclosing ensemble does not distinguish every such assignment.</p>
 <!-- source_pdf_page: 1043 -->
 <p>Instead, it distinguishes the number of switches occupying M2 :</p>
-<p><span class="math display">\[i=\#\{\alpha:x_\alpha=M_2\}.\]</span></p>
+<p><span class="math display">\[i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace.\]</span></p>
 <p>The replacement map is therefore</p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\},\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace,\]</span></p>
 <p>with</p>
 <p><span class="math display">\[\pi_N(\mathbf x)=i.\]</span></p>
 <p>All labeled subordinate realizations producing the same i are one enclosing macrostate.</p>
@@ -1066,7 +1081,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="begin-with-the-individual-switch-boundary">2. Begin With the Individual Switch Boundary</h2>
 <p>Let the muscle contain N myosin switches.</p>
 <p>Each switch has its own state domain:</p>
-<p><span class="math display">\[\mathcal X_\alpha=\{M_1,M_2\}.\]</span></p>
+<p><span class="math display">\[\mathcal X_\alpha=\lbrace M_1,M_2\rbrace.\]</span></p>
 <p>For switch α,</p>
 <p><span class="math display">\[x_\alpha=M_1\]</span></p>
 <p>and</p>
@@ -1090,17 +1105,17 @@ window.Quarto = {
 <p>It is classified by the distribution between M1 and M2 .</p>
 <!-- source_pdf_page: 1046 -->
 <p>Let</p>
-<p><span class="math display">\[i=\#\{\alpha:x_\alpha=M_2\}.\]</span></p>
+<p><span class="math display">\[i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace.\]</span></p>
 <p>Then</p>
-<p><span class="math display">\[N-i=\#\{\alpha:x_\alpha=M_1\}.\]</span></p>
+<p><span class="math display">\[N-i=\mathrm{card}\lbrace\alpha:x_\alpha=M_1\rbrace.\]</span></p>
 <p>The ensemble macrostate is therefore indexed by</p>
-<p><span class="math display">\[i\in\{0,1,\ldots,N\}.\]</span></p>
+<p><span class="math display">\[i\in\lbrace0,1,\ldots,N\rbrace.\]</span></p>
 <p>The count domain has changed.</p>
 </section>
 <section id="recursive-replacement-is-an-explicit-map" class="level2">
 <h2 class="anchored" data-anchor-id="recursive-replacement-is-an-explicit-map">4. Recursive Replacement Is an Explicit Map</h2>
 <p>Define the enclosing classification</p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\}\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace\]</span></p>
 <p>by</p>
 <p><span class="math display">\[\pi_N(\mathbf x)=i.\]</span></p>
 <p>This map is many-to-one.</p>
@@ -1247,9 +1262,9 @@ window.Quarto = {
 <p>Recursive replacement applies not only to instantaneous assignments.</p>
 <p>It also applies to trajectories.</p>
 <p>Let</p>
-<p><span class="math display">\[\Gamma^{(1)}=\{\mathbf x^{(1)}(t)\}\]</span></p>
+<p><span class="math display">\[\Gamma^{(1)}=\lbrace\mathbf x^{(1)}(t)\rbrace\]</span></p>
 <p>and</p>
-<p><span class="math display">\[\Gamma^{(2)}=\{\mathbf x^{(2)}(t)\}\]</span></p>
+<p><span class="math display">\[\Gamma^{(2)}=\lbrace\mathbf x^{(2)}(t)\rbrace\]</span></p>
 <p>be two different subordinate histories.</p>
 <p>Suppose that both produce the same ensemble occupancy history:</p>
 <p><span class="math display">\[i^{(1)}(t)=i^{(2)}(t).\]</span></p>
@@ -1391,7 +1406,7 @@ window.Quarto = {
 <p>For a symmetric idealized ensemble,</p>
 <p><span class="math display">\[i=\frac{N}{2}.\]</span></p>
 <p>The corresponding binomial multiplicity is maximal:</p>
-<p><span class="math display">\[W_N\!\left(\frac{N}{2}\right)=W_{N,\max}.\]</span></p>
+<p><span class="math display">\[W_N \left(\frac{N}{2}\right)=W_{N,\max}.\]</span></p>
 <p>Thus:</p>
 <p><span class="math display">\[S_N=S_{N,\max}.\]</span></p>
 <p>At the same time, Addendum 4 established</p>
@@ -1475,7 +1490,7 @@ window.Quarto = {
 <section id="principle-ensemble-statehood-replaces-individual-switch-identity" class="level2">
 <h2 class="anchored" data-anchor-id="principle-ensemble-statehood-replaces-individual-switch-identity">27. Principle — Ensemble Statehood Replaces Individual Switch Identity</h2>
 <p>For an ensemble of <span class="math inline">\(N\)</span> two-state switches,</p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^N\longrightarrow\{0,\ldots,N\}.\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^N\longrightarrow\lbrace0,\ldots,N\rbrace.\]</span></p>
 <p>Distinct subordinate assignments with the same image are one enclosing macrostate.</p>
 <p>Thus:</p>
 <blockquote class="blockquote">
@@ -1534,10 +1549,10 @@ window.Quarto = {
 <p>Addendum 4 established that the ensemble distribution between M1 and M2 is spectroscopically readable and responds to chemical possibility and mechanical retention.</p>
 <p><strong>Ensemble Definition</strong></p>
 <p>For N binary switches,</p>
-<p><span class="math display">\[i=\#(M_2)\]</span></p>
+<p><span class="math display">\[i=\mathrm{card}(M_2)\]</span></p>
 <p>defines the enclosing occupancy macrostate.</p>
 <p><strong>Replacement Map</strong></p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^N\longrightarrow\{0,1,\ldots,N\}.\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^N\longrightarrow\lbrace0,1,\ldots,N\rbrace.\]</span></p>
 <p><strong>Multiplicity</strong></p>
 <p><span class="math display">\[W_N(i)=\left|\pi_N^{-1}(i)\right|=\binom{N}{i}.\]</span></p>
 <p><strong>Entropy</strong></p>
@@ -1568,7 +1583,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="the-replacement-architecture">34. The Replacement Architecture</h2>
 <p>The full switch-to-ensemble architecture can now be written:</p>
 <blockquote class="blockquote">
-<p>individual switch states → <span class="math inline">\(\mathbf x=(x_1,\ldots,x_N)\)</span> → <span class="math inline">\(i=\#(M_2)\)</span> (under <span class="math inline">\(\pi_N\)</span>)</p>
+<p>individual switch states → <span class="math inline">\(\mathbf x=(x_1,\ldots,x_N)\)</span> → <span class="math inline">\(i=\mathrm{card}(M_2)\)</span> (under <span class="math inline">\(\pi_N\)</span>)</p>
 </blockquote>
 <p><span class="math display">\[W_N(i)=|\pi_N^{-1}(i)|.\]</span> &gt; ↓</p>
 <p><span class="math display">\[S_N(i)=\ln W_N(i).\]</span></p>
@@ -1597,7 +1612,7 @@ window.Quarto = {
 <p>But the enclosing ensemble does not preserve that labeled state as its own state variable.</p>
 <!-- source_pdf_page: 1064 -->
 <p>It distinguishes instead the occupancy</p>
-<p><span class="math inline">\(i=\#\{\alpha:x_\alpha=M_2\}\)</span>.</p>
+<p><span class="math inline">\(i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace\)</span>.</p>
 <p>The mapping</p>
 <p><span class="math display">\[\pi_N(\mathbf x)=i\]</span></p>
 <p>is many-to-one.</p>

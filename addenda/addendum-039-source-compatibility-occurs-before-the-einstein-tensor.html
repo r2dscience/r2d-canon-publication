@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1015,7 +1030,7 @@ window.Quarto = {
 <p>is represented in a freely falling orthonormal frame by</p>
 <p><span class="math display">\[\mathcal E^{\hat i}{}_{\hat j}=-c^2R^{\hat i}{}_{\hat0\hat j\hat0}.\]</span></p>
 <p>Its weak-field trace in the presence of matter satisfies</p>
-<p><span class="math display">\[\operatorname{Tr}\mathcal E=-4\pi G\rho,\]</span></p>
+<p><span class="math display">\[\mathrm{Tr}\ \mathcal E=-4\pi G\rho,\]</span></p>
 <p>and therefore</p>
 <p><span class="math display">\[R_{\hat0\hat0}=\frac{4\pi G}{c^2}\rho.\]</span></p>
 <!-- source_pdf_page: 1357 -->
@@ -1032,11 +1047,9 @@ window.Quarto = {
 <li>four-dimensional and metric;</li>
 <li>torsion free;</li>
 <li>represented geometrically by the Levi-Civita connection;</li>
-<li>sourced locally by a symmetric total stress-energy tensor <span class="math inline">\(T_{\mu
-u}\)</span>;</li>
+<li>sourced locally by a symmetric total stress-energy tensor <span class="math inline">\(T_{\mu\nu}\)</span>;</li>
 <li>locally covariantly conserved;</li>
-<li>algebraic and linear in <span class="math inline">\(T_{\mu
-u}\)</span> within the selected projection class;</li>
+<li>algebraic and linear in <span class="math inline">\(T_{\mu\nu}\)</span> within the selected projection class;</li>
 <li>free of additional independent source tensors;</li>
 <li>governed by a constant source-curvature coupling within the selected gravitational boundary;</li>
 <li>allowed to contain a constant source-independent metric term.</li>
@@ -1083,13 +1096,13 @@ u}\)</span> within the selected projection class;</li>
 <section id="matter-appeared-first-through-the-tidal-trace" class="level2">
 <h2 class="anchored" data-anchor-id="matter-appeared-first-through-the-tidal-trace">2. Matter Appeared First Through the Tidal Trace</h2>
 <p>In the weak-field limit,</p>
-<p><span class="math display">\[\operatorname{Tr}\mathcal E=\nabla\cdot\mathbf g.\]</span></p>
+<p><span class="math display">\[\mathrm{Tr}\ \mathcal E=\nabla\cdot\mathbf g.\]</span></p>
 <p>For matter density ρ,</p>
 <p><span class="math display">\[\nabla\cdot\mathbf g=-4\pi G\rho.\]</span></p>
 <p>Therefore,</p>
-<p><span class="math display">\[\operatorname{Tr}\mathcal E=-4\pi G\rho.\]</span></p>
+<p><span class="math display">\[\mathrm{Tr}\ \mathcal E=-4\pi G\rho.\]</span></p>
 <p>Since</p>
-<p><span class="math display">\[\operatorname{Tr}\mathcal E=-c^2R_{\hat0\hat0},\]</span></p>
+<p><span class="math display">\[\mathrm{Tr}\ \mathcal E=-c^2R_{\hat0\hat0},\]</span></p>
 <p>we obtained</p>
 <p><span class="math display">\[R_{\hat0\hat0}=\frac{4\pi G}{c^2}\rho.\]</span></p>
 <p>This is the source calibration inherited from tidal distinguishability.</p>
@@ -1702,8 +1715,7 @@ u}\)</span> within the selected projection class;</li>
 <ol type="1">
 <li>four-dimensional metric geometry;</li>
 <li>Levi-Civita connection;</li>
-<li>a symmetric total stress-energy tensor <span class="math inline">\(T_{\mu
-u}\)</span>;</li>
+<li>a symmetric total stress-energy tensor <span class="math inline">\(T_{\mu\nu}\)</span>;</li>
 <li>local source conservation,</li>
 </ol>
 <!-- source_pdf_page: 1379 -->
@@ -1745,7 +1757,7 @@ u}\)</span>;</li>
 <p>Their minimal local covariant relation therefore takes Einstein form.</p>
 <p>Thus:</p>
 <blockquote class="blockquote">
-<p>gravitational organization <span class="math inline">\(\longrightarrow\)</span> {<span class="math inline">\(T_{\mu\nu}\)</span>, <span class="math inline">\(G_{\mu\nu}\)</span>} <span class="math inline">\(\longrightarrow\)</span> covariant compatibility.</p>
+<p>gravitational organization <span class="math inline">\(\longrightarrow\)</span> <span class="math inline">\(\lbrace T_{\mu\nu}, G_{\mu\nu}\rbrace\)</span> <span class="math inline">\(\longrightarrow\)</span> covariant compatibility.</p>
 </blockquote>
 <p>The Einstein tensor is not the primitive source of gravitational organization.</p>
 <p>It is the divergence-free geometric coordinate through which that organization is represented.</p>

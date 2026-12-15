@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -994,27 +1009,27 @@ window.Quarto = {
 <p>Part I gives a native state domain <span class="math inline">\(\mathfrak M_B\)</span> of compatible joint subordinate realizations and a readable map <span class="math inline">\(\pi_B:\mathfrak M_B\to\mathcal M_B\)</span>. Its native multiplicity is</p>
 <p><span class="math display">\[
 W_B(i)=|\pi_B^{-1}(i)|.
-\tag{152.1}
+\qquad\text{(152.1)}
 \]</span></p>
 <p>An enclosing owner <span class="math inline">\(J\)</span> supplies compatible extension counts <span class="math inline">\(\Theta_{J\mid B,i}\)</span> and possibility</p>
 <p><span class="math display">\[
-P_{B,i}=\ln\!\left(\frac{\Theta_{J\mid B,i}}{W_B(i)}\right).
-\tag{152.2}
+P_{B,i}=\ln \left(\frac{\Theta_{J\mid B,i}}{W_B(i)}\right).
+\qquad\text{(152.2)}
 \]</span></p>
 <p>Possible multiplicity <span class="math inline">\(W\)</span>, enclosing extension <span class="math inline">\(\Theta\)</span>, realized state occurrence <span class="math inline">\(\nu\)</span>, structural occupancy <span class="math inline">\(c\)</span>, opposed-leg occurrence, and completed whole-closure recurrence <span class="math inline">\(N_{\mathcal C}\)</span> are distinct count types. Addenda 122 and 139 establish that a complete enclosing comparison need not be reconstructible by joining separately admitted shorter comparisons. Addendum 125 separates realized configuration occurrences from completed closures. Here we construct <strong>possible</strong> event spaces and count measures first; no occurrence or physical timing is inferred from these counts.</p>
 <p>The mathematical constructions below are standard finite-set, graph, and measure theory. Their purpose is to specify the concrete count objects and the exact boundary-dependent conditions of an R²D representation, not to assert novelty for those abstract theorems.</p>
 </section>
 <section id="one-finite-native-state-owner" class="level2">
 <h2 class="anchored" data-anchor-id="one-finite-native-state-owner">152.2. One finite native state owner</h2>
-<p>Following Addendum 150, let one enclosing owner <span class="math inline">\(J\)</span> distinguish a binary molecular class <span class="math inline">\(q\in\{0,1\}\)</span> and six binary reservoir distinctions <span class="math inline">\(b_i\in\{0,1\}\)</span>. Specify the complete compatible state domain</p>
+<p>Following Addendum 150, let one enclosing owner <span class="math inline">\(J\)</span> distinguish a binary molecular class <span class="math inline">\(q\in\lbrace0,1\rbrace\)</span> and six binary reservoir distinctions <span class="math inline">\(b_i\in\lbrace0,1\rbrace\)</span>. Specify the complete compatible state domain</p>
 <p><span class="math display">\[
-\boxed{\Omega_J=\{(q,b_1,\ldots,b_6)\in\{0,1\}^7:q+\textstyle\sum_{i=1}^{6}b_i=3\}.}
-\tag{152.3}
+\boxed{\Omega_J=\lbrace(q,b_1,\ldots,b_6)\in\lbrace0,1\rbrace^7:q+\textstyle\sum_{i=1}^{6}b_i=3\rbrace.}
+\qquad\text{(152.3)}
 \]</span></p>
-<p>The molecular read <span class="math inline">\(m:\Omega_J\to\{0,1\}\)</span> is <span class="math inline">\(m(q,\mathbf b)=q\)</span>. Its fibers are <span class="math inline">\(H_0=m^{-1}(0)\)</span> and <span class="math inline">\(H_1=m^{-1}(1)\)</span>. Direct binomial enumeration gives</p>
+<p>The molecular read <span class="math inline">\(m:\Omega_J\to\lbrace0,1\rbrace\)</span> is <span class="math inline">\(m(q,\mathbf b)=q\)</span>. Its fibers are <span class="math inline">\(H_0=m^{-1}(0)\)</span> and <span class="math inline">\(H_1=m^{-1}(1)\)</span>. Direct binomial enumeration gives</p>
 <p><span class="math display">\[
 \boxed{|H_0|=\binom63=20,\qquad |H_1|=\binom62=15,\qquad |\Omega_J|=35.}
-\tag{152.4}
+\qquad\text{(152.4)}
 \]</span></p>
 <p>These states are complete native possible records <strong>at <span class="math inline">\(J\)</span></strong>. Their identities need not persist as unchanged native states after recursive replacement. The labels do not introduce a primitive molecular particle, physical energy unit, or clock.</p>
 </section>
@@ -1023,13 +1038,13 @@ P_{B,i}=\ln\!\left(\frac{\Theta_{J\mid B,i}}{W_B(i)}\right).
 <p>As a finite set, <span class="math inline">\(\Omega_J\)</span> admits the full event algebra and counting measure</p>
 <p><span class="math display">\[
 \boxed{\Sigma_J=\mathcal P(\Omega_J),\qquad\mu_J(E)=|E|\quad(E\subseteq\Omega_J).}
-\tag{152.5}
+\qquad\text{(152.5)}
 \]</span></p>
 <p>The measure is additive on disjoint unions and hence <span class="math inline">\(\sigma\)</span>-additive, because the underlying domain is finite. The molecule’s boundary reads only the classification <span class="math inline">\(m\)</span>. Its readable event algebra is the pullback</p>
 <p><span class="math display">\[
-\boxed{\Sigma_M=m^{-1}\!\left(\mathcal P(\{0,1\})\right)
-=\{\varnothing,H_0,H_1,\Omega_J\}.}
-\tag{152.6}
+\boxed{\Sigma_M=m^{-1} \left(\mathcal P(\lbrace0,1\rbrace)\right)
+=\lbrace\varnothing,H_0,H_1,\Omega_J\rbrace.}
+\qquad\text{(152.6)}
 \]</span></p>
 <p>The induced count values are <span class="math inline">\(\mu_J(H_0)=20\)</span> and <span class="math inline">\(\mu_J(H_1)=15\)</span>. The full algebra describes mathematical distinctions in the owner’s complete native domain; <span class="math inline">\(\Sigma_M\)</span> describes only those events decidable from the selected molecular read. The choice of a finite power-set algebra is mathematically canonical given the specified finite owner. It is not yet an operational derivation of a topology or of arbitrary continuum <span class="math inline">\(\sigma\)</span>-algebras.</p>
 </section>
@@ -1043,23 +1058,23 @@ P_{B,i}=\ln\!\left(\frac{\Theta_{J\mid B,i}}{W_B(i)}\right).
 <p>These ordered pairs are <em>possible process incidences</em>. They are not realized microscopic transitions. Each <span class="math inline">\(x\in H_0\)</span> admits three outgoing incidences; each <span class="math inline">\(x\in H_1\)</span> admits four. The oriented incidence domain</p>
 <p><span class="math display">\[
 \mathcal A_J:=\Gamma_J
-\tag{152.7}
+\qquad\text{(152.7)}
 \]</span></p>
 <p>therefore contains</p>
 <p><span class="math display">\[
 \boxed{|\mathcal A_J|=20(3)+15(4)=120.}
-\tag{152.8}
+\qquad\text{(152.8)}
 \]</span></p>
 <p>It has 60 incidences in each molecular direction. The one-step process owner <span class="math inline">\(J_{[0,1]}\)</span> admits <span class="math inline">\(\mathcal A_J\)</span> as its possible complete comparison records. Its event algebra and possible-process counting measure are</p>
 <p><span class="math display">\[
 \boxed{\Sigma_J^{(1)}=\mathcal P(\mathcal A_J),\qquad\mu_J^{(1)}(F)=|F|.}
-\tag{152.9}
+\qquad\text{(152.9)}
 \]</span></p>
 <p>Source and target maps <span class="math inline">\(s,t:\mathcal A_J\to\Omega_J\)</span> read the endpoints of a complete <em>comparison record</em>; they do not claim that one subordinate physical microstate remains identifiable along a measured trajectory. Their source-class fibers have counts</p>
 <p><span class="math display">\[
 \boxed{\mu_J^{(1)}(s^{-1}(H_0))=60
 =\mu_J^{(1)}(s^{-1}(H_1)).}
-\tag{152.10}
+\qquad\text{(152.10)}
 \]</span></p>
 <p><strong>Proposition 152.1 — Native state counts differ from possible process counts.</strong> The same enclosing compatibility admits unequal native class counts <span class="math inline">\(20:15\)</span> but equal outgoing one-step process counts <span class="math inline">\(60:60\)</span>.</p>
 <p><strong>Proof.</strong> Equations (152.4) and (152.10) count different domains. Each state’s compatible continuation degree weights its contribution to the process domain: <span class="math inline">\(20\cdot3=15\cdot4=60\)</span>. <span class="math inline">\(\square\)</span></p>
@@ -1069,24 +1084,25 @@ P_{B,i}=\ln\!\left(\frac{\Theta_{J\mid B,i}}{W_B(i)}\right).
 <h2 class="anchored" data-anchor-id="complete-process-domains-and-multi-step-counts">152.5. Complete process domains and multi-step counts</h2>
 <p>For each comparison length <span class="math inline">\(T\ge0\)</span>, explicitly define a <strong>separate complete process owner</strong> <span class="math inline">\(J_{[0,T]}\)</span> that admits every sequence composable through its consecutive exchange incidences:</p>
 <p><span class="math display">\[
-\boxed{\Omega_J^{(T)}=\{(x_0,\ldots,x_T)\in\Omega_J^{T+1}:(x_{r-1},x_r)\in\Gamma_J\text{ for }1\le r\le T\}.}
-\tag{152.11}
+\boxed{\Omega_J^{(T)}=\lbrace(x_0,\ldots,x_T)\in\Omega_J^{T+1}:(x_{r-1},x_r)\in\Gamma_J\text{ for }1\le r\le T\rbrace.}
+\qquad\text{(152.11)}
 \]</span></p>
 <p>For <span class="math inline">\(T=0\)</span>, this is the original state domain. For <span class="math inline">\(T=1\)</span>, it is canonically identified with <span class="math inline">\(\mathcal A_J\)</span>. This <strong>adjacency-complete</strong> choice is a declared property of these process owners: it is not a theorem that every R²D owner permits arbitrary joins of locally admitted exchanges.</p>
 <p>Let <span class="math inline">\(A_T\)</span> and <span class="math inline">\(B_T\)</span> be the number of admitted complete <span class="math inline">\(T\)</span>-step records beginning in <span class="math inline">\(H_0\)</span> and <span class="math inline">\(H_1\)</span>. Every step exchanges the molecular class; the respective outgoing degrees are three and four.</p>
 <p><strong>Theorem 152.2 — Exact finite evolution multiplicities.</strong> For every integer <span class="math inline">\(T\ge0\)</span>,</p>
 <p><span class="math display">\[
 \boxed{\begin{aligned}
-A_T&amp;=20\,3^{\lceil T/2\rceil}4^{\lfloor T/2\rfloor},\\
-B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
+A_T&amp;=20\ 3^{\lceil T/2\rceil}4^{\lfloor T/2\rfloor},\\
+B_T&amp;=15\ 4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 \end{aligned}}
-\tag{152.12}
+\qquad\text{(152.12)}
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
-\boxed{\frac{B_T}{A_T}=\begin{cases}3/4,&amp;T\text{ even},\\1,&amp;T\text{ odd}.
+\boxed{\frac{B_T}{A_T}=\begin{cases}3/4,&amp;T\text{ even},\\
+1,&amp;T\text{ odd}.
 \end{cases}}
-\tag{152.13}
+\qquad\text{(152.13)}
 \]</span></p>
 <p><strong>Proof.</strong> Starting in <span class="math inline">\(H_0\)</span>, the first, third, and subsequent odd-numbered steps each have three admitted continuations, while even-numbered steps each have four. The roles reverse for a start in <span class="math inline">\(H_1\)</span>. Multiplying these factors by the initial cardinalities gives (152.12). The ratio simplifies using <span class="math inline">\(15\cdot4=20\cdot3\)</span>; for every two additional steps, both classes receive the common factor <span class="math inline">\(12\)</span>. <span class="math inline">\(\square\)</span></p>
 <table class="caption-top table">
@@ -1144,13 +1160,13 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 <p>For each complete process owner, set</p>
 <p><span class="math display">\[
 \boxed{\Sigma_J^{(T)}=\mathcal P(\Omega_J^{(T)}),\qquad\mu_J^{(T)}(E)=|E|.}
-\tag{152.14}
+\qquad\text{(152.14)}
 \]</span></p>
 <p>The stage-evaluation maps are <span class="math inline">\(e_r:\Omega_J^{(T)}\to\Omega_J\)</span>, <span class="math inline">\(e_r(x_0,\ldots,x_T)=x_r\)</span>. Every event <span class="math inline">\(e_r^{-1}(E)\)</span> is a measurable subset of possible complete comparison records. The full algebra generated by the evaluations of all individual native state labels is the power set of <span class="math inline">\(\Omega_J^{(T)}\)</span>, because the evaluations separate distinct complete sequences.</p>
 <p>The selected molecule, however, reads only <span class="math inline">\(m\circ e_r\)</span>. Define its process-readable algebra</p>
 <p><span class="math display">\[
-\boxed{\Sigma_M^{(T)}=\sigma\!\left(\{(m\circ e_r)^{-1}(\{0\}),(m\circ e_r)^{-1}(\{1\}):0\le r\le T\}\right).}
-\tag{152.15}
+\boxed{\Sigma_M^{(T)}=\sigma \left(\lbrace(m\circ e_r)^{-1}(\lbrace0\rbrace),(m\circ e_r)^{-1}(\lbrace1\rbrace):0\le r\le T\rbrace\right).}
+\qquad\text{(152.15)}
 \]</span></p>
 <p>Because each admitted exchange flips <span class="math inline">\(q\)</span>, this algebra has exactly <strong>two nonempty atoms</strong>, namely the complete records beginning in <span class="math inline">\(H_0\)</span> and those beginning in <span class="math inline">\(H_1\)</span>. Their measures are <span class="math inline">\(A_T,B_T\)</span>. Thus the observer may read only two kinds of molecular process while each kind contains hundreds or thousands of distinct complete admitted process records. This is a precise boundary-relative statement, not a declaration that unobserved fine possibilities have been destroyed.</p>
 <p>The process-stage index is an ordinal position in a native complete comparison. It does not by itself establish seconds, a Markov clock, or a persistent subordinate trajectory.</p>
@@ -1165,13 +1181,13 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 <p>For the adjacency-complete process owner, <span class="math inline">\(\mathcal C_2\)</span> contains precisely the pairs <span class="math inline">\((a,b)\)</span> for which the original target of <span class="math inline">\(a\)</span> matches the original source of <span class="math inline">\(b\)</span>. Its count is <span class="math inline">\(|\mathcal C_2|=420\)</span>, but the reconstruction below uses <strong>the complete relation</strong>, not merely that total.</p>
 <p>Define the predecessor set of a process label <span class="math inline">\(a\)</span>:</p>
 <p><span class="math display">\[
-\boxed{\operatorname{Pred}(a)=\{b\in\mathcal A:(b,a)\in\mathcal C_2\}.}
-\tag{152.16}
+\boxed{\mathrm{Pred}(a)=\lbrace b\in\mathcal A:(b,a)\in\mathcal C_2\rbrace.}
+\qquad\text{(152.16)}
 \]</span></p>
 <p>Define equivalence of process labels by identical predecessor profiles:</p>
 <p><span class="math display">\[
-\boxed{a\sim b\iff\operatorname{Pred}(a)=\operatorname{Pred}(b).}
-\tag{152.17}
+\boxed{a\sim b\iff\mathrm{Pred}(a)=\mathrm{Pred}(b).}
+\qquad\text{(152.17)}
 \]</span></p>
 <p><strong>Theorem 152.3 — Conditional state reconstruction from processes.</strong> Suppose the complete two-process relation is exactly composition at one common finite native intermediate state, and every state has at least one incoming and one outgoing process incidence. Then the quotient of outgoing process labels by (152.17) recovers the native states up to isomorphism. For the present 35-record owner it contains exactly 20 classes of three labels and 15 classes of four labels.</p>
 <p><strong>Proof.</strong> Every process <span class="math inline">\(a\)</span> beginning at a given native state <span class="math inline">\(x\)</span> has as its predecessor set exactly the set of all process labels ending at <span class="math inline">\(x\)</span>. Hence all outgoing processes from <span class="math inline">\(x\)</span> have the same predecessor set. For distinct states <span class="math inline">\(x\ne y\)</span>, those incoming sets are disjoint, and by assumption nonempty; they cannot be equal. Therefore predecessor equality identifies precisely the outgoing processes having one common source. Quotient classes are in bijection with the states. Their sizes are the states’ outgoing degrees: three at each of 20 states of molecular class <span class="math inline">\(0\)</span>, and four at each of 15 states of molecular class <span class="math inline">\(1\)</span>. Given a process <span class="math inline">\(a\)</span>, every allowed successor begins at its destination, so the reconstructed target is likewise the source class of any successor. Thus both source and target incidence can be recovered. <span class="math inline">\(\square\)</span></p>
@@ -1181,18 +1197,18 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 <h2 class="anchored" data-anchor-id="a-counterowner-with-the-same-states-and-one-step-incidences">152.8. A counterowner with the same states and one-step incidences</h2>
 <p>Define another enclosing process owner <span class="math inline">\(J'_{[0,2]}\)</span> using the <strong>same</strong> 35 native states and the <strong>same</strong> 120 one-step process labels. Unlike the adjacency-complete owner, however, it excludes an immediate reversal:</p>
 <p><span class="math display">\[
-\boxed{\mathcal C_2^{\mathrm{NB}}=\{(a,b)\in\mathcal C_2:b\ne a^{-1}\}.}
-\tag{152.18}
+\boxed{\mathcal C_2^{\mathrm{NB}}=\lbrace(a,b)\in\mathcal C_2:b\ne a^{-1}\rbrace.}
+\qquad\text{(152.18)}
 \]</span></p>
 <p>Here <span class="math inline">\(a^{-1}\)</span> denotes the unique reversed incidence along the same undirected exchange edge. Every one of the 120 possible first incidences has exactly one immediately reversed continuation. Thus</p>
 <p><span class="math display">\[
 \boxed{|\mathcal C_2^{\mathrm{NB}}|=420-120=300.}
-\tag{152.19}
+\qquad\text{(152.19)}
 \]</span></p>
 <p>More specifically, the molecular source counts change from <span class="math inline">\((240,180)\)</span> to <span class="math inline">\((180,120)\)</span>.</p>
 <p><strong>Theorem 152.4 — State and one-step compatibility do not fix complete processes.</strong> The adjacency-complete owner and the no-backtracking owner have identical native state domain, identical one-step incidence domain, and identical one-step source-class possible counts, but distinct complete two-step process domains of sizes 420 and 300.</p>
 <p><strong>Proof.</strong> Both owners share <span class="math inline">\(\Omega_J\)</span> and <span class="math inline">\(\mathcal A_J\)</span> by construction. The first admits all 420 matching incidence pairs; the second omits the 120 immediate reversals. <span class="math inline">\(\square\)</span></p>
-<p>There is a sharper process-first consequence. Under the no-backtracking relation, outgoing processes <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> from the <strong>same</strong> state generally have different predecessor sets, because <span class="math inline">\(\operatorname{Pred}_{\mathrm{NB}}(a)\)</span> excludes the inverse of <span class="math inline">\(a\)</span>, whereas <span class="math inline">\(\operatorname{Pred}_{\mathrm{NB}}(b)\)</span> excludes the inverse of <span class="math inline">\(b\)</span>. All states here have degree at least three, so these predecessor sets are nonempty and distinct. For processes from different sources, the predecessor sets are disjoint. Therefore the predecessor-profile equivalence (152.17), applied directly to <span class="math inline">\(\mathcal C_2^{\mathrm{NB}}\)</span>, has <strong>120 singleton classes</strong>, rather than the original 35 source-state classes. This does not show that no alternative inference can reconstruct the original graph; it shows that this exact process-first reconstruction requires the specified full-composition condition or a richer contextual identification.</p>
+<p>There is a sharper process-first consequence. Under the no-backtracking relation, outgoing processes <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> from the <strong>same</strong> state generally have different predecessor sets, because <span class="math inline">\(\mathrm{Pred} _ {\mathrm{NB}}(a)\)</span> excludes the inverse of <span class="math inline">\(a\)</span>, whereas <span class="math inline">\(\mathrm{Pred} _ {\mathrm{NB}}(b)\)</span> excludes the inverse of <span class="math inline">\(b\)</span>. All states here have degree at least three, so these predecessor sets are nonempty and distinct. For processes from different sources, the predecessor sets are disjoint. Therefore the predecessor-profile equivalence (152.17), applied directly to <span class="math inline">\(\mathcal C_2^{\mathrm{NB}}\)</span>, has <strong>120 singleton classes</strong>, rather than the original 35 source-state classes. This does not show that no alternative inference can reconstruct the original graph; it shows that this exact process-first reconstruction requires the specified full-composition condition or a richer contextual identification.</p>
 <p>The two-step records of either owner return to the original <strong>molecular class</strong> <span class="math inline">\(q\)</span>, because the molecule flips at each exchange. Only the 120 immediate reversals in the adjacency-complete owner return to the identical full native state. Molecular return, complete-state return, and realized whole-closure recurrence remain distinct.</p>
 <p>This concrete counterexample complements Addenda 122 and 139: the compatibility of a complete comparison belongs to its enclosing owner, not to a freely formed join of pairwise or marginal information.</p>
 </section>
@@ -1201,7 +1217,7 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 <p>Every finite <span class="math inline">\(\Omega_J^{(T)}\)</span> has an additive counting measure. It is possible to normalize it at each fixed length:</p>
 <p><span class="math display">\[
 \boxed{\mathbb U_T(E)=\frac{|E|}{|\Omega_J^{(T)}|}.}
-\tag{152.20}
+\qquad\text{(152.20)}
 \]</span></p>
 <p>But independently normalizing these measures does <strong>not</strong> necessarily give a projectively consistent family of process probabilities. For the present owner, the marginal share of complete processes beginning in molecular class <span class="math inline">\(0\)</span> is</p>
 <p><span class="math display">\[
@@ -1210,10 +1226,10 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 \mathbb U_1(q_0=0)&amp;=60/120=1/2,\\
 \mathbb U_2(q_0=0)&amp;=240/420=4/7.
 \end{aligned}}
-\tag{152.21}
+\qquad\text{(152.21)}
 \]</span></p>
 <p>These disagree for the same starting-event question. Hence the separately uniform normalized counting measures cannot all be marginals of one probability law on indefinitely extendible process records.</p>
-<p><strong>Proposition 152.5 — Uniform path measures require uniform extension multiplicity.</strong> Let every admitted length-<span class="math inline">\(T\)</span> process record have at least one compatible extension to length <span class="math inline">\(T+1\)</span>. The normalized uniform measures on the two finite process domains agree under the prefix-forgetting map if and only if every length-<span class="math inline">\(T\)</span> record has the same number of admitted <span class="math inline">\((T+1)\)</span>-step extensions.</p>
+<p><strong>Proposition 152.5 — Uniform path measures require uniform extension multiplicity.</strong> Let every admitted <span class="math inline">\(\text{length-}T\)</span> process record have at least one compatible extension to length <span class="math inline">\(T+1\)</span>. The normalized uniform measures on the two finite process domains agree under the prefix-forgetting map if and only if every <span class="math inline">\(\text{length-}T\)</span> record has the same number of admitted <span class="math inline">\((T+1)\)</span>-step extensions.</p>
 <p><strong>Proof.</strong> The probability assigned by the longer uniform measure to a fixed prefix equals the number of its compatible extensions divided by the total longer-domain count. Equality with the uniform shorter-domain weight for every prefix is equivalent to constant extension count. <span class="math inline">\(\square\)</span></p>
 <p>This does not prohibit a physically appropriate probability process. A separate consistent weighting can be selected as a <strong>downstream stochastic representation</strong>. For example, the present undirected graph permits stationary initial weights proportional to vertex degree and a conditional uniform choice among each state’s admitted outgoing edges. Such a Markov representation is mathematically consistent, but its probabilities, realized occurrences, and rates are <em>not</em> fixed by the bare possible-state or possible-process counts alone.</p>
 <p>The main point is precise: <strong>a family of possible complete evolutions and its finite counting measures do not, merely by normalization, become one realized stochastic dynamics.</strong></p>
@@ -1222,8 +1238,8 @@ B_T&amp;=15\,4^{\lceil T/2\rceil}3^{\lfloor T/2\rfloor}.
 <h2 class="anchored" data-anchor-id="general-n-site-k-excitation-family">152.10. General <span class="math inline">\(N\)</span>-site, <span class="math inline">\(K\)</span>-excitation family</h2>
 <p>The preceding results extend exactly to Addendum 150’s finite family</p>
 <p><span class="math display">\[
-\Omega_{N,K}=\{(q,b_1,\ldots,b_N):q+\textstyle\sum_i b_i=K\},\qquad1\le K\le N.
-\tag{152.22}
+\Omega_{N,K}=\lbrace(q,b_1,\ldots,b_N):q+\textstyle\sum_i b_i=K\rbrace,\qquad1\le K\le N.
+\qquad\text{(152.22)}
 \]</span></p>
 <p>The state-class counts and outgoing process degrees are</p>
 <p><span class="math display">\[
@@ -1232,7 +1248,7 @@ n_0&amp;=\binom NK,&amp;d_0&amp;=K,\\
 n_1&amp;=\binom N{K-1},&amp;d_1&amp;=N-K+1,\\
 n_0d_0&amp;=n_1d_1.
 \end{aligned}}
-\tag{152.23}
+\qquad\text{(152.23)}
 \]</span></p>
 <p>For the declared adjacency-complete process owners, the complete-process counts are</p>
 <p><span class="math display">\[
@@ -1240,7 +1256,7 @@ n_0d_0&amp;=n_1d_1.
 A_T^{N,K}&amp;=\binom NK K^{\lceil T/2\rceil}(N-K+1)^{\lfloor T/2\rfloor},\\
 B_T^{N,K}&amp;=\binom N{K-1}(N-K+1)^{\lceil T/2\rceil}K^{\lfloor T/2\rfloor}.
 \end{aligned}}
-\tag{152.24}
+\qquad\text{(152.24)}
 \]</span></p>
 <p>Therefore <span class="math inline">\(B_T^{N,K}/A_T^{N,K}=1\)</span> for odd <span class="math inline">\(T\)</span> and <span class="math inline">\(K/(N-K+1)\)</span> for even <span class="math inline">\(T\)</span>. The same process-first predecessor-profile argument reconstructs the native state classes, provided the full-composition relation is admitted and each state has nonempty incoming and outgoing incidences. The formula gives a family of explicit finite witnesses, rather than only an isolated numerical example.</p>
 </section>
@@ -1258,11 +1274,12 @@ B_T^{N,K}&amp;=\binom N{K-1}(N-K+1)^{\lceil T/2\rceil}K^{\lfloor T/2\rfloor}.
 <p><span class="math display">\[
 \boxed{\begin{gathered}
 \text{Native states + complete composability}
-\longrightarrow\text{admitted complete processes},\\[3pt]
+\longrightarrow\text{admitted complete processes},\\
+[3pt]
 \text{Process incidences + complete composability}
 \longrightarrow\text{reconstructed native state classes}.
 \end{gathered}}
-\tag{152.25}
+\qquad\text{(152.25)}
 \]</span></p>
 <p>The reconstruction does not say that the original states must be primitive independent objects, nor does it establish a general equivalence between arbitrary states and arbitrary processes. A different process owner can preserve all one-step data while changing the longer-comparison relation and the reconstructed predecessor profiles.</p>
 </section>

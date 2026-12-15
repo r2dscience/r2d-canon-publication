@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -999,8 +1014,7 @@ window.Quarto = {
 \]</span></p>
 <p>The logarithmic count of an alternative therefore separates into a common total magnitude and a relative coordinate. Comparing two alternatives eliminates the common magnitude:</p>
 <p><span class="math display">\[
-\ln\frac{p_k}{p_i}
-=
+\ln\frac{p_k}{p_i} =
 \ln\frac{q_k}{q_i}.
 \]</span></p>
 <p>Normalization preserves relative count ratios but discards their absolute magnitude. Logarithmic differences preserve relative directional magnitude but likewise eliminate the common total. The complete logarithmic magnitude and the normalized distribution together reconstruct the count landscape.</p>
@@ -1089,23 +1103,20 @@ s_i=\ln Z+\ln p_i.
 <p>This is the fundamental normalization–magnitude identity.</p>
 <p>A logarithmic count separates into two components:</p>
 <p><span class="math display">\[
-\underbrace{\ln Z}_{\text{total log magnitude}}
-+
+\underbrace{\ln Z}_{\text{total log magnitude}} +
 \underbrace{\ln p_i}_{\text{relative log weight}}.
 \]</span></p>
 <p>The first is common to the complete count domain.</p>
 <p>The second distinguishes one alternative from another.</p>
 <p>For two alternatives,</p>
 <p><span class="math display">\[
-s_k-s_i
-=
+s_k-s_i =
 \ln p_k-\ln p_i.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{q_k}{q_i}
-=
+\ln\frac{q_k}{q_i} =
 \ln\frac{p_k}{p_i}.
 }
 \]</span></p>
@@ -1133,10 +1144,8 @@ p_k&gt;p_i.
 \]</span></p>
 <p>Their logarithmic odds are also identical:</p>
 <p><span class="math display">\[
-\ln\frac{q_2}{q_1}
-=
-\ln\frac{q'_2}{q'_1}
-=
+\ln\frac{q_2}{q_1} =
+\ln\frac{q'_2}{q'_1} =
 \ln3.
 \]</span></p>
 <p>But their total logarithmic magnitudes differ:</p>
@@ -1177,21 +1186,18 @@ S_{n,i}=\ln W_{n,i}.
 \]</span></p>
 <p>Under equal weighting of the formal microstates, the normalized macrostate possibility measure is</p>
 <p><span class="math display">\[
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n}.
 \]</span></p>
 <p>The Shannon entropy of this distribution is</p>
 <p><span class="math display">\[
-H(p)
-=
+H(p) =
 -\sum_i p_{n,i}^{(W)}
 \ln p_{n,i}^{(W)}.
 \]</span></p>
 <p>Substituting the normalized multiplicity,</p>
 <p><span class="math display">\[
-H(p)
-=
+H(p) =
 -\sum_i p_{n,i}^{(W)}
 \left(
 \ln W_{n,i}-\ln\Theta_n
@@ -1203,19 +1209,15 @@ H(p)
 \]</span></p>
 <p>we obtain</p>
 <p><span class="math display">\[
-H(p)
-=
-\ln\Theta_n
--
+H(p) =
+\ln\Theta_n -
 \sum_i p_{n,i}^{(W)}S_{n,i}.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\ln\Theta_n
-=
-H(p)
-+
+\ln\Theta_n =
+H(p) +
 \sum_i p_{n,i}^{(W)}S_{n,i}.
 }
 \]</span></p>
@@ -1287,21 +1289,18 @@ W_{n,i}
 <p>be the number of enclosing formal microstates compatible with local alternative <span class="math inline">\(i\)</span> and enclosing macrostate <span class="math inline">\(J\)</span>.</p>
 <p>Define the mean compatible enclosing extension factor</p>
 <p><span class="math display">\[
-K_{n+1|n,i}^{(J)}
-=
+K_{n+1|n,i}^{(J)} =
 \frac{\Theta_{n+1|n,i}^{(J)}}{W_{n,i}},
 \]</span></p>
 <p>and the possibility coordinate</p>
 <p><span class="math display">\[
-P_{n,i}^{(J)}
-=
+P_{n,i}^{(J)} =
 \ln K_{n+1|n,i}^{(J)}.
 \]</span></p>
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-\Theta_{n+1|n,i}^{(J)}
-=
+\Theta_{n+1|n,i}^{(J)} =
 W_{n,i}e^{P_{n,i}^{(J)}}.
 }
 \]</span></p>
@@ -1309,8 +1308,7 @@ W_{n,i}e^{P_{n,i}^{(J)}}.
 <p>Under that condition, Part I’s multiplicity reconstruction theorem gives</p>
 <p><span class="math display">\[
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_i W_{n,i}e^{P_{n,i}^{(J)}}.
 }
 \]</span></p>
@@ -1327,8 +1325,7 @@ S_{n+1,J}=\ln W_{n+1,J}.
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-S_{n+1,J}
-=
+S_{n+1,J} =
 \ln
 \left[
 \sum_i e^{S_{n,i}+P_{n,i}^{(J)}}
@@ -1352,8 +1349,7 @@ S_{n+1,J}
 <p>For the same exhaustive, disjoint compatibility partition, define</p>
 <p><span class="math display">\[
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{\Theta_{n+1|n,i}^{(J)}}{W_{n+1,J}}.
 }
 \]</span></p>
@@ -1361,20 +1357,16 @@ p_{n,i}^{(J)}
 <p>It is defined mathematically relative to the selected subordinate classification and fixed enclosing macrostate <span class="math inline">\(J\)</span>. Its use does not assert that this subordinate label remains independently readable or occupied at <span class="math inline">\(B_{n+1}\)</span>.</p>
 <p>Substituting the compatible-count relation gives</p>
 <p><span class="math display">\[
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}e^{P_{n,i}^{(J)}}}
 {W_{n+1,J}}.
 \]</span></p>
 <p>Taking the logarithm,</p>
 <p><span class="math display">\[
 \boxed{
-\ln p_{n,i}^{(J)}
-=
-S_{n,i}
-+
-P_{n,i}^{(J)}
--
+\ln p_{n,i}^{(J)} =
+S_{n,i} +
+P_{n,i}^{(J)} -
 S_{n+1,J}.
 }
 \]</span></p>
@@ -1397,10 +1389,8 @@ S_{n+1,J}
 <p><span class="math display">\[
 \boxed{
 \ln
-\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\Delta S_{n,i\rightarrow k}
-+
+\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\Delta S_{n,i\rightarrow k} +
 \Delta P_{n,i\rightarrow k}^{(J)}.
 }
 \]</span></p>
@@ -1413,26 +1403,21 @@ S_{n+1,J}
 <p>The normalization–magnitude relationship can be extended using the entropy decomposition of Section 104.3.</p>
 <p>Because</p>
 <p><span class="math display">\[
-\ln\Theta_{n+1|n,i}^{(J)}
-=
+\ln\Theta_{n+1|n,i}^{(J)} =
 S_{n,i}+P_{n,i}^{(J)},
 \]</span></p>
 <p>the Shannon entropy of the conditional possibility distribution satisfies</p>
 <p><span class="math display">\[
-H[p^{(J)}]
-=
-S_{n+1,J}
--
+H[p^{(J)}] =
+S_{n+1,J} -
 \sum_i p_{n,i}^{(J)}
 \left(S_{n,i}+P_{n,i}^{(J)}\right).
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-S_{n+1,J}
-=
-H[p^{(J)}]
-+
+S_{n+1,J} =
+H[p^{(J)}] +
 \sum_i p_{n,i}^{(J)}
 \left(S_{n,i}+P_{n,i}^{(J)}\right).
 }
@@ -1455,8 +1440,7 @@ H[p^{(J)}]
 <p>We can now ask whether the native local probability distribution survives enclosing compatibility unchanged.</p>
 <p>Define the native normalized possible-count weights</p>
 <p><span class="math display">\[
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n},
 \]</span></p>
 <p>where</p>
@@ -1465,16 +1449,14 @@ p_{n,i}^{(W)}
 \]</span></p>
 <p>The enclosing-compatible weights are</p>
 <p><span class="math display">\[
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K_i^{(J)}}
 {\sum_jW_{n,j}K_j^{(J)}}.
 \]</span></p>
 <p>Substituting the native normalized weights,</p>
 <p><span class="math display">\[
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{
 p_{n,i}^{(W)}K_i^{(J)}
 }{
@@ -1489,8 +1471,7 @@ p_{n,i}^{(W)}K_i^{(J)}
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 p_{n,i}^{(W)}
 \quad\text{for every }i
 }
@@ -1505,29 +1486,24 @@ K_i^{(J)}=K
 <p><strong>Proof</strong></p>
 <p>If every extension factor equals <span class="math inline">\(K\)</span>,</p>
 <p><span class="math display">\[
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K}{\sum_jW_{n,j}K}.
 \]</span></p>
 <p>The common factor cancels:</p>
 <p><span class="math display">\[
-p_{n,i}^{(J)}
-=
-\frac{W_{n,i}}{\Theta_n}
-=
+p_{n,i}^{(J)} =
+\frac{W_{n,i}}{\Theta_n} =
 p_{n,i}^{(W)}.
 \]</span></p>
 <p>Conversely, suppose the normalized weights agree for every positive-weight alternative.</p>
 <p>Then</p>
 <p><span class="math display">\[
-\frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}}
-=
+\frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}} =
 \frac{W_{n,i}}{\Theta_n}.
 \]</span></p>
 <p>Canceling <span class="math inline">\(W_{n,i}&gt;0\)</span> gives</p>
 <p><span class="math display">\[
-K_i^{(J)}
-=
+K_i^{(J)} =
 \frac{\sum_jW_{n,j}K_j^{(J)}}{\Theta_n},
 \]</span></p>
 <p>which is independent of <span class="math inline">\(i\)</span>.</p>
@@ -1539,20 +1515,16 @@ K_i^{(J)}
 <p>For two alternatives,</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\ln\frac{p_{n,k}^{(W)}}{p_{n,i}^{(W)}}
-+
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\ln\frac{p_{n,k}^{(W)}}{p_{n,i}^{(W)}} +
 \ln\frac{K_k^{(J)}}{K_i^{(J)}}.
 }
 \]</span></p>
 <p>Hence,</p>
 <p><span class="math display">\[
 \boxed{
-\text{enclosing log odds}
-=
-\text{native log odds}
-+
+\text{enclosing log odds} =
+\text{native log odds} +
 \text{enclosing possibility difference}.
 }
 \]</span></p>
@@ -1580,16 +1552,13 @@ W_{n,i}=\binom{10}{i}.
 \]</span></p>
 <p>the native multiplicity ratio is</p>
 <p><span class="math display">\[
-\frac{W_6}{W_5}
-=
-\frac{210}{252}
-=
+\frac{W_6}{W_5} =
+\frac{210}{252} =
 \frac56.
 \]</span></p>
 <p>Therefore, the native logarithmic odds are</p>
 <p><span class="math display">\[
-\Delta S_{5\rightarrow6}
-=
+\Delta S_{5\rightarrow6} =
 \ln\frac56
 \approx-0.1823.
 \]</span></p>
@@ -1600,32 +1569,26 @@ J=60
 <p>across ten equivalent ten-coin landscapes.</p>
 <p>The enclosing-compatible extension factor is</p>
 <p><span class="math display">\[
-K_i^{(60)}
-=
+K_i^{(60)} =
 \binom{90}{60-i}.
 \]</span></p>
 <p>Thus,</p>
 <p><span class="math display">\[
-\frac{K_6^{(60)}}{K_5^{(60)}}
-=
+\frac{K_6^{(60)}}{K_5^{(60)}} =
 \frac{55}{36}.
 \]</span></p>
 <p>The enclosing possibility difference is</p>
 <p><span class="math display">\[
-\Delta P_{5\rightarrow6}^{(60)}
-=
+\Delta P_{5\rightarrow6}^{(60)} =
 \ln\frac{55}{36}
 \approx0.4238.
 \]</span></p>
 <p>The enclosing-compatible logarithmic odds become</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{p_6^{(60)}}{p_5^{(60)}}
-=
-\ln\frac56
-+
-\ln\frac{55}{36}
-=
+\ln\frac{p_6^{(60)}}{p_5^{(60)}} =
+\ln\frac56 +
+\ln\frac{55}{36} =
 \ln\frac{275}{216}.
 }
 \]</span></p>
@@ -1643,15 +1606,13 @@ K_i^{(60)}
 <p>This is the exact directional reversal developed in Part I, now expressed as a transformation of logarithmic odds.</p>
 <p>The corresponding normalized weights over only the two alternatives 5 and 6 are</p>
 <p><span class="math display">\[
-p(6\mid\{5,6\},J=60)
-=
+p(6\mid\lbrace5,6\rbrace,J=60) =
 \frac{275}{275+216}
 \approx0.560.
 \]</span></p>
 <p>For comparison, the native normalized weight over those same two alternatives is</p>
 <p><span class="math display">\[
-p_n(6\mid\{5,6\})
-=
+p_n(6\mid\lbrace5,6\rbrace) =
 \frac{210}{252+210}
 \approx0.455.
 \]</span></p>
@@ -1681,21 +1642,18 @@ a_j=\gamma_jx_j,
 <p>The chemical potential is</p>
 <p><span class="math display">\[
 \boxed{
-\mu_j
-=
+\mu_j =
 \mu_j^\circ+RT\ln a_j.
 }
 \]</span></p>
 <p>For an ideal mixture,</p>
 <p><span class="math display">\[
-\mu_j-\mu_j^\circ
-=
+\mu_j-\mu_j^\circ =
 RT\ln x_j.
 \]</span></p>
 <p>For a nonideal mixture,</p>
 <p><span class="math display">\[
-\mu_j-\mu_j^\circ
-=
+\mu_j-\mu_j^\circ =
 RT\ln x_j+RT\ln\gamma_j.
 \]</span></p>
 <p>The logarithm converts multiplicative activity relationships into additive chemical-potential differences.</p>
@@ -1706,22 +1664,19 @@ Q_r=\prod_j a_j^{\nu_j}.
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-\ln Q_r
-=
+\ln Q_r =
 \sum_j\nu_j\ln a_j.
 }
 \]</span></p>
 <p>The familiar Gibbs relationship is</p>
 <p><span class="math display">\[
-\Delta_rG
-=
+\Delta_rG =
 \Delta_rG^\circ+RT\ln Q_r.
 \]</span></p>
 <p>Part II develops the R²D thermodynamic correspondence</p>
 <p><span class="math display">\[
 \boxed{
-\Delta P-\Delta P^\circ
-=
+\Delta P-\Delta P^\circ =
 -\ln Q_r.
 }
 \]</span></p>
@@ -1758,14 +1713,12 @@ S_{n+1,J}=\ln W_{n+1,J}
 <h3 class="anchored" data-anchor-id="normalized-probability">Normalized probability</h3>
 <p>The native normalized possible-count distribution is</p>
 <p><span class="math display">\[
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n}.
 \]</span></p>
 <p>The enclosing-compatible distribution is</p>
 <p><span class="math display">\[
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}}.
 \]</span></p>
 <p>These distributions are identical only under the stated uniform-extension condition, assuming the same positive support.</p>
@@ -1779,8 +1732,7 @@ p_{n,i}^{(J)}
 \]</span></p>
 <p>The enclosing-compatible logarithmic odds are</p>
 <p><span class="math display">\[
-\ln\frac{W_{n,k}}{W_{n,i}}
-+
+\ln\frac{W_{n,k}}{W_{n,i}} +
 \ln\frac{K_k^{(J)}}{K_i^{(J)}}.
 \]</span></p>
 <p>The difference is exactly the enclosing possibility term.</p>
@@ -1798,16 +1750,14 @@ p_{n,i}^{(J)}
 <p>What remains is the exact relationship</p>
 <p><span class="math display">\[
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_iW_{n,i}e^{P_{n,i}^{(J)}}.
 }
 \]</span></p>
 <p>Together with</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
 \Delta S+\Delta P.
 }
 \]</span></p>
@@ -1835,8 +1785,7 @@ c_{n,i}.
 <p>Likewise, the recurrence-weighted R²D law</p>
 <p><span class="math display">\[
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1})
 \]</span></p>
@@ -1956,18 +1905,15 @@ N_{\mathcal D_R}(\chi_{n+1})
 <p>It is reconstructed through enclosing compatibility:</p>
 <p><span class="math display">\[
 \boxed{
-S_{n+1,J}
-=
+S_{n+1,J} =
 \ln\sum_i e^{S_{n,i}+P_{n,i}^{(J)}}.
 }
 \]</span></p>
 <p>The corresponding normalized directional relation is</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\Delta S_{n,i\rightarrow k}
-+
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\Delta S_{n,i\rightarrow k} +
 \Delta P_{n,i\rightarrow k}^{(J)}.
 }
 \]</span></p>

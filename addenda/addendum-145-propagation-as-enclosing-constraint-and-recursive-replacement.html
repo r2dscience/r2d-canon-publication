@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1090,24 +1105,23 @@ W_N(k)=\binom Nk.
 \boxed{
 W_B(i)=|\pi_B^{-1}(i)|.
 }
-\tag{145.1}
+\qquad\text{(145.1)}
 \]</span></p>
 <p>For a specified enclosing boundary <span class="math inline">\(J\)</span>, let <span class="math inline">\(\Theta_{J\mid B,i}\)</span> count compatible enclosing extensions of that local classification.</p>
 <p>The canonical possibility coordinate is</p>
 <p><span class="math display">\[
 \boxed{
-P_{B,i}
-=
+P_{B,i} =
 \ln\frac{\Theta_{J\mid B,i}}{W_B(i)}.
 }
-\tag{145.2}
+\qquad\text{(145.2)}
 \]</span></p>
 <p>The directional asymmetry of a local transition is</p>
 <p><span class="math display">\[
 \boxed{
 \Delta A=\Delta P-\Delta R.
 }
-\tag{145.3}
+\qquad\text{(145.3)}
 \]</span></p>
 <p>The enclosing relation therefore determines the directional support of compatible realization, including the effect of retained constraint.</p>
 <p>Subordinate events realize possibilities. They do not create the enclosing multiplicity landscape or determine its causal direction.</p>
@@ -1120,7 +1134,7 @@ P_{B,i}
 \Longrightarrow
 \text{compatible subordinate realization}.
 }
-\tag{145.4}
+\qquad\text{(145.4)}
 \]</span></p>
 <p>The corresponding recursive readout proceeds from local completion to enclosing occurrence.</p>
 <p>These are complementary descriptions, not opposed causal directions.</p>
@@ -1140,9 +1154,9 @@ P_{B,i}
 <p>For two distinguishable participants belonging to one enclosing comparison, the selected observer can classify nonzero relative motion as</p>
 <p><span class="math display">\[
 \boxed{
-s_{i\mid O}\in\{-1,+1\}.
+s_{i\mid O}\in\lbrace-1,+1\rbrace.
 }
-\tag{145.5}
+\qquad\text{(145.5)}
 \]</span></p>
 <p>The positive and negative labels specify opposite orientations relative to the observer.</p>
 <p>An equality of the two relative motion readings is a separate unresolved or zero distinction, not a third direction.</p>
@@ -1167,26 +1181,25 @@ s_{i\mid O}\in\{-1,+1\}.
 \boxed{
 W_N(k)=\binom Nk.
 }
-\tag{145.6}
+\qquad\text{(145.6)}
 \]</span></p>
 <p>Its logarithmic entropic coordinate is</p>
 <p><span class="math display">\[
 \boxed{
 S_N(k)=\ln\binom Nk.
 }
-\tag{145.7}
+\qquad\text{(145.7)}
 \]</span></p>
 <p>At the two endpoints,</p>
 <p><span class="math display">\[
 \boxed{
 W_N(0)=W_N(N)=1.
 }
-\tag{145.8}
+\qquad\text{(145.8)}
 \]</span></p>
 <p>The maximum multiplicity is</p>
 <p><span class="math display">\[
-W_{\max}
-=
+W_{\max} =
 \binom N{\lfloor N/2\rfloor}.
 \]</span></p>
 <p>Define the dimensionless signed directional count</p>
@@ -1194,7 +1207,7 @@ W_{\max}
 \boxed{
 d_N(k)=\frac{2k-N}{N}.
 }
-\tag{145.9}
+\qquad\text{(145.9)}
 \]</span></p>
 <p>Then</p>
 <p><span class="math display">\[
@@ -1210,11 +1223,10 @@ d_N(0)=-1,\qquad d_N(N)=+1.
 <p>The exact native entropic increment is</p>
 <p><span class="math display">\[
 \boxed{
-S_N(k+1)-S_N(k)
-=
+S_N(k+1)-S_N(k) =
 \ln\frac{N-k}{k+1}.
 }
-\tag{145.10}
+\qquad\text{(145.10)}
 \]</span></p>
 <p>This is a dimensionless relationship between neighboring classifications.</p>
 <p>The entropic landscape does not possess an intrinsic spatial scale, recurrence duration, or physical velocity.</p>
@@ -1224,11 +1236,10 @@ S_N(k+1)-S_N(k)
 <p>For the selected binary landscape, define</p>
 <p><span class="math display">\[
 \boxed{
-D_N(k)=S_{\max}-S_N(k)
-=
+D_N(k)=S_{\max}-S_N(k) =
 \ln\frac{W_{\max}}{W_N(k)}.
 }
-\tag{145.11}
+\qquad\text{(145.11)}
 \]</span></p>
 <p>At a singleton endpoint,</p>
 <p><span class="math display">\[
@@ -1243,7 +1254,7 @@ D_N=0.
 \boxed{
 W=1\longrightarrow W_{\max}
 }
-\tag{145.12}
+\qquad\text{(145.12)}
 \]</span></p>
 <p>is also a progression from maximum multiplicity deficit to zero deficit.</p>
 <p>This provides a count-level representation of a constrained directional classification returning toward its symmetric reference.</p>
@@ -1265,21 +1276,19 @@ W=1\longrightarrow W_{\max}
 \boxed{
 \Delta S_{B,\mathcal C}=0.
 }
-\tag{145.13}
+\qquad\text{(145.13)}
 \]</span></p>
 <p>The native multiplicity returns exactly.</p>
 <p>But enclosing possibility and retention need not return to their initial values.</p>
 <p>Thus a completed local closure can satisfy</p>
 <p><span class="math display">\[
 \boxed{
-\Delta A_{\mathcal C}
-=
-\Delta P_{\mathcal C}
--
+\Delta A_{\mathcal C} =
+\Delta P_{\mathcal C} -
 \Delta R_{\mathcal C}
 \ne0.
 }
-\tag{145.14}
+\qquad\text{(145.14)}
 \]</span></p>
 <p>The two local directional states do not, by themselves, define the orientation of propagation. That orientation belongs to a larger comparison.</p>
 <section id="the-enclosing-occurrence" class="level3">
@@ -1292,7 +1301,7 @@ W=1\longrightarrow W_{\max}
 \Longrightarrow
 \mathcal C_{n,a}.
 }
-\tag{145.15}
+\qquad\text{(145.15)}
 \]</span></p>
 <p>The corresponding recursive carry is</p>
 <p><span class="math display">\[
@@ -1301,7 +1310,7 @@ W=1\longrightarrow W_{\max}
 \overset{\kappa_n}{\mapsto}
 \chi_{n+1}^{(r)}.
 }
-\tag{145.16}
+\qquad\text{(145.16)}
 \]</span></p>
 <p>These expressions distinguish causal ownership from count reclassification.</p>
 <p>The completed local return does not create the enclosing occurrence. Its completion acquires an enclosing count identity under the compatibility already defined by the larger boundary.</p>
@@ -1312,23 +1321,21 @@ W=1\longrightarrow W_{\max}
 <p><span class="math display">\[
 \boxed{
 \Delta A_{\mathcal C}
-N_{\mathcal D_R}(\mathcal C)
-=
+N_{\mathcal D_R}(\mathcal C) =
 C_J\lambda_J
 N_{\mathcal D_R}(\chi_J).
 }
-\tag{145.17}
+\qquad\text{(145.17)}
 \]</span></p>
 <p>The local completed recurrence and the enclosing occurrence recurrence are different count types.</p>
 <p>Their ratio is</p>
 <p><span class="math display">\[
 \boxed{
-\rho_{J\mid B}
-=
+\rho_{J\mid B} =
 \frac{N_{\mathcal D_R}(\chi_J)}
 {N_{\mathcal D_R}(\mathcal C_B)}.
 }
-\tag{145.18}
+\qquad\text{(145.18)}
 \]</span></p>
 <p>The local closure can recur even when a selected enclosing transition class has zero recurrence.</p>
 <p>That distinction is fundamental to the separation of traveling and standing recurrence.</p>
@@ -1366,7 +1373,7 @@ B_1,B_2,\ldots,B_m
 \times
 \mathcal C^{next}.
 }
-\tag{145.19}
+\qquad\text{(145.19)}
 \]</span></p>
 <p>A member of this relation specifies a compatible input, local completion, output, and subsequent receiving classification.</p>
 <p>The complete relation belongs to <span class="math inline">\(J\)</span>.</p>
@@ -1378,7 +1385,7 @@ B_1,B_2,\ldots,B_m
 \sim_J
 C_{j+1}^{in}.
 }
-\tag{145.20}
+\qquad\text{(145.20)}
 \]</span></p>
 <p>The symbol <span class="math inline">\(\sim_J\)</span> denotes enclosing compatibility. It does not assert numerical equality between an occurrence count and a constraint coordinate.</p>
 <p>Nor does it assert that <span class="math inline">\(B_j\)</span> and <span class="math inline">\(B_{j+1}\)</span> are successive recursive levels. They may be spatial peers inside one larger enclosure.</p>
@@ -1403,7 +1410,7 @@ F_+=a_+b_-,
 \qquad
 F_-=a_-b_+.
 }
-\tag{145.21}
+\qquad\text{(145.21)}
 \]</span></p>
 <p>For inventories</p>
 <p><span class="math display">\[
@@ -1420,11 +1427,10 @@ k_B=b_+-b_-,
 <p>the exact imbalance is</p>
 <p><span class="math display">\[
 \boxed{
-F_+-F_-
-=
+F_+-F_- =
 \frac{q_Bk_A-q_Ak_B}{2}.
 }
-\tag{145.22}
+\qquad\text{(145.22)}
 \]</span></p>
 <p>These are possible pairing counts, not completed interface-occurrence counts.</p>
 <p>The enclosing boundary determines which compatible possibilities are realized.</p>
@@ -1456,7 +1462,7 @@ F_+=2,\qquad F_-=0.
 \boxed{
 (2,1)\longrightarrow(1,2).
 }
-\tag{145.23}
+\qquad\text{(145.23)}
 \]</span></p>
 <p>At region <span class="math inline">\(A\)</span>,</p>
 <p><span class="math display">\[
@@ -1471,7 +1477,7 @@ W_B:2\longrightarrow1.
 \boxed{
 W_AW_B=2.
 }
-\tag{145.24}
+\qquad\text{(145.24)}
 \]</span></p>
 <p>The asymmetric classification has changed its spatial location without creating or destroying the complete product multiplicity.</p>
 <p>This is a dimensionless redistribution of a compatible directional distinction.</p>
@@ -1487,14 +1493,14 @@ W_AW_B=2.
 <p>Extend the preceding construction to <span class="math inline">\(m\ge3\)</span> regions arranged in a periodic spatial comparison network.</p>
 <p>Let each region possess the selected local classification</p>
 <p><span class="math display">\[
-x_j\in\{1,2\}.
+x_j\in\lbrace1,2\rbrace.
 \]</span></p>
 <p>Require the enclosing conservation relation</p>
 <p><span class="math display">\[
 \boxed{
 \sum_{j=1}^{m}x_j=m+1.
 }
-\tag{145.25}
+\qquad\text{(145.25)}
 \]</span></p>
 <p>Exactly one region therefore occupies the asymmetric singleton classification <span class="math inline">\(x_j=2\)</span>. All other regions occupy <span class="math inline">\(x_j=1\)</span>.</p>
 <p>The complete spatial possibilities are</p>
@@ -1510,7 +1516,7 @@ x_j\in\{1,2\}.
 \boxed{
 W_{\mathrm{complete}}=2^{m-1}.
 }
-\tag{145.26}
+\qquad\text{(145.26)}
 \]</span></p>
 <section id="compatible-continuation" class="level3">
 <h3 class="anchored" data-anchor-id="compatible-continuation">Compatible continuation</h3>
@@ -1525,7 +1531,7 @@ W_{\mathrm{complete}}=2^{m-1}.
 &amp;\longrightarrow(1,1,1,2)\\
 &amp;\longrightarrow(2,1,1,1).
 \end{aligned}
-\tag{145.27}
+\qquad\text{(145.27)}
 \]</span></p>
 <p>The regional classification returns exactly after four comparisons.</p>
 <p>Nevertheless, the complete enclosing relation distinguishes four positive interface completions.</p>
@@ -1547,17 +1553,16 @@ W_{\mathrm{complete}}=2^{m-1}.
 <p>Therefore binary compatibility alone does not require one-sided propagation.</p>
 <p>To determine the structure of the possible complete propagation records, select a comparison containing <span class="math inline">\(N\)</span> successive admitted binary advances,</p>
 <p><span class="math display">\[
-\delta_j\in\{-\lambda,+\lambda\},
+\delta_j\in\lbrace-\lambda,+\lambda\rbrace,
 \qquad \lambda&gt;0.
 \]</span></p>
 <p>For the explicitly unrestricted comparison domain,</p>
 <p><span class="math display">\[
 \boxed{
-\mathcal H_J^{prop}
-=
-\{-\lambda,+\lambda\}^N.
+\mathcal H_J^{prop} =
+\lbrace-\lambda,+\lambda\rbrace^N.
 }
-\tag{145.28}
+\qquad\text{(145.28)}
 \]</span></p>
 <p>Each member is a possible complete propagation record, not a realized history.</p>
 <p>Let <span class="math inline">\(k\)</span> count positive advances.</p>
@@ -1566,17 +1571,16 @@ W_{\mathrm{complete}}=2^{m-1}.
 \boxed{
 W_{\mathrm{prop}}(k)=\binom Nk.
 }
-\tag{145.29}
+\qquad\text{(145.29)}
 \]</span></p>
 <p>The two coherent one-sided classes have</p>
 <p><span class="math display">\[
 \boxed{
-W_{\mathrm{prop}}(0)
-=
+W_{\mathrm{prop}}(0) =
 W_{\mathrm{prop}}(N)
 =1.
 }
-\tag{145.30}
+\qquad\text{(145.30)}
 \]</span></p>
 <p>These singleton extrema are dimensionless and independent of the number of comparison intervals.</p>
 <section id="the-propagation-ratio" class="level3">
@@ -1592,18 +1596,17 @@ n_J=N.
 <p>Following Addendum 141, the dimensionless spatial–recurrence ratio is</p>
 <p><span class="math display">\[
 \boxed{
-r_J=\frac{\ell_J}{n_J}
-=
+r_J=\frac{\ell_J}{n_J} =
 \lambda\frac{2k-N}{N}.
 }
-\tag{145.31}
+\qquad\text{(145.31)}
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
 \boxed{
 -\lambda\le r_J\le\lambda.
 }
-\tag{145.32}
+\qquad\text{(145.32)}
 \]</span></p>
 </section>
 <section id="theorem-145.2-singleton-extrema-of-bounded-propagation" class="level3">
@@ -1615,7 +1618,7 @@ r_J=\frac{\ell_J}{n_J}
 r_{\max}=\lambda,\qquad
 r_{\min}=-\lambda.
 }
-\tag{145.33}
+\qquad\text{(145.33)}
 \]</span></p>
 <p>Each extremal propagation macrostate has native multiplicity one in the explicitly unrestricted binary history domain.</p>
 <p><strong>Proof.</strong></p>
@@ -1636,7 +1639,7 @@ W_{\mathrm{loc}}
 W_{\mathrm{prop}}
 \quad\text{as count classifications}.
 }
-\tag{145.34}
+\qquad\text{(145.34)}
 \]</span></p>
 <p>A singleton propagation class does not imply a singleton local thermal background.</p>
 <p>Likewise, locally symmetric recurrence does not prohibit a coherent one-sided enclosing propagation class.</p>
@@ -1674,7 +1677,7 @@ W_{\mathrm{prop}}
 \]</span></p>
 <p>An enclosing asymmetric input can distinguish the two orientations.</p>
 <p>The traveling relationship follows from complete spatial compatibility, rather than from an assumed translated pattern.</p>
-<p>The condition that every position participate within one minimal complete traversal is an additional enclosing requirement. It is not a universal consequence of local return alone.</p>
+<p>The enclosing comparison requires both complete coverage and return in exactly <span class="math inline">\(m\)</span> exchanges. A first return alone can leave positions unvisited or allow an intermediate position to recur. Section 138.4 distinguishes first return from complete matching. Section 171.2 shows how a subordinate mark can return before all the other marks have changed.</p>
 <p>This is the exact sense in which a common enclosing compatibility can select coherent one-sided propagation without specifying the resulting traveling pattern in advance.</p>
 <hr>
 </section>
@@ -1694,7 +1697,7 @@ F=(+,+,+,+,-,-,-,-).
 \boxed{
 q_j(n)=F(j-n)
 }
-\tag{145.35}
+\qquad\text{(145.35)}
 \]</span></p>
 <p>is one representation of the admitted coherent traveling class.</p>
 <p>After eight comparisons,</p>
@@ -1702,7 +1705,7 @@ q_j(n)=F(j-n)
 \boxed{
 q_j(n+8)=q_j(n).
 }
-\tag{145.36}
+\qquad\text{(145.36)}
 \]</span></p>
 <p>Every spatial position has returned to its original local readable state.</p>
 <p>The entire spatial pattern has also returned modulo its period.</p>
@@ -1711,7 +1714,7 @@ q_j(n+8)=q_j(n).
 \boxed{
 X_{n+8}-X_n=8.
 }
-\tag{145.37}
+\qquad\text{(145.37)}
 \]</span></p>
 <p>The result distinguishes two count identities.</p>
 <p>At the periodic wave boundary, the complete pattern returns.</p>
@@ -1744,7 +1747,7 @@ X_{n+8}-X_n=8.
 \boxed{
 \rho_{J\mid B}=0
 }
-\tag{145.38}
+\qquad\text{(145.38)}
 \]</span></p>
 <p>even when the local closure recurrence count remains positive.</p>
 <p>Thus a local response can continue recurring without realizing the selected outward enclosing transition.</p>
@@ -1772,20 +1775,18 @@ N_+^{out},\qquad N_-^{out}.
 <p>Define</p>
 <p><span class="math display">\[
 \boxed{
-N_{\mathrm{even}}^{out}
-=
+N_{\mathrm{even}}^{out} =
 N_+^{out}+N_-^{out},
 }
-\tag{145.39}
+\qquad\text{(145.39)}
 \]</span></p>
 <p>and</p>
 <p><span class="math display">\[
 \boxed{
-N_{\mathrm{odd}}^{out}
-=
+N_{\mathrm{odd}}^{out} =
 N_+^{out}-N_-^{out}.
 }
-\tag{145.40}
+\qquad\text{(145.40)}
 \]</span></p>
 <p>An enclosingly compatible reciprocal standing response can satisfy</p>
 <p><span class="math display">\[
@@ -1794,7 +1795,7 @@ N_{\mathrm{even}}^{out}&gt;0,
 \qquad
 N_{\mathrm{odd}}^{out}=0.
 }
-\tag{145.41}
+\qquad\text{(145.41)}
 \]</span></p>
 <p>There is positive completed interfacial activity but no net orientation over the complete comparison.</p>
 <p>The existence of equal positive and negative counts does not alone prove a standing wave. The enclosing compatibility must also preserve a recognizable spatially bounded recurring relationship.</p>
@@ -1803,7 +1804,7 @@ N_{\mathrm{odd}}^{out}=0.
 <h3 class="anchored" data-anchor-id="a-finite-standing-mode-construction">A finite standing-mode construction</h3>
 <p>Let the enclosing owner define a fixed spatial participation pattern</p>
 <p><span class="math display">\[
-a_j\in\{0,1\}.
+a_j\in\lbrace0,1\rbrace.
 \]</span></p>
 <p>At participating positions, let the local binary response alternate:</p>
 <p><span class="math display">\[
@@ -1814,7 +1815,7 @@ s(n)=(-1)^n.
 \boxed{
 u_j(n)=a_js(n).
 }
-\tag{145.42}
+\qquad\text{(145.42)}
 \]</span></p>
 <p>The value <span class="math inline">\(a_j=0\)</span> indicates a position at which the selected response is absent or unreadable; it is not a third primitive direction.</p>
 <p>For every participating position,</p>
@@ -1840,7 +1841,7 @@ u_j(n+2)=u_j(n).
 &amp;\text{and zero net outward propagation}.
 \end{aligned}
 }
-\tag{145.43}
+\qquad\text{(145.43)}
 \]</span></p>
 <p>When an outward continuation is prevented and the enclosing boundary retains a compatible recurring response, the resulting physical wave class may be standing.</p>
 <p>The blocking condition alone does not require a standing wave if the enclosing relation also excludes sustained recurrence.</p>
@@ -1856,11 +1857,10 @@ u_j(n+2)=u_j(n).
 <p>For each compatible enclosing comparison,</p>
 <p><span class="math display">\[
 \boxed{
-\mathbf k(n+1)-\mathbf k(n)
-=
+\mathbf k(n+1)-\mathbf k(n) =
 -D\mathbf z(n).
 }
-\tag{145.44}
+\qquad\text{(145.44)}
 \]</span></p>
 <p>Suppose the complete spatial classification returns after <span class="math inline">\(T\)</span> comparisons:</p>
 <p><span class="math display">\[
@@ -1879,7 +1879,7 @@ u_j(n+2)=u_j(n).
 \boxed{
 D\mathbf Z=0.
 }
-\tag{145.45}
+\qquad\text{(145.45)}
 \]</span></p>
 <section id="theorem-145.4-local-return-permits-nonzero-enclosing-circulation" class="level3">
 <h3 class="anchored" data-anchor-id="theorem-145.4-local-return-permits-nonzero-enclosing-circulation">Theorem 145.4 — Local return permits nonzero enclosing circulation</h3>
@@ -1904,14 +1904,14 @@ D\mathbf Z=0.
 \boxed{
 C_J=C_J^{out}+C_J^\Phi.
 }
-\tag{145.46}
+\qquad\text{(145.46)}
 \]</span></p>
 <p>The retained component enters local retention through</p>
 <p><span class="math display">\[
 \boxed{
 \Delta R=C_J^{out}\lambda.
 }
-\tag{145.47}
+\qquad\text{(145.47)}
 \]</span></p>
 <p>The complete recurrence-weighted R²D law relates local closure asymmetry to enclosing constrained distinguishability.</p>
 <p>These relations determine the count meaning of the selected constraint and its recurrence.</p>
@@ -2024,11 +2024,10 @@ r_J=\frac{\ell_J}{n_J}.
 <p>If a receiving background supplies spatial scale <span class="math inline">\(L_\Phi\)</span> and recurrence duration <span class="math inline">\(\tau_\Phi\)</span>, the corresponding physical propagation read can be written</p>
 <p><span class="math display">\[
 \boxed{
-v_{\mathrm{wave}\mid\Phi}
-=
+v_{\mathrm{wave}\mid\Phi} =
 \frac{L_\Phi}{\tau_\Phi}r_J.
 }
-\tag{145.48}
+\qquad\text{(145.48)}
 \]</span></p>
 <p>The physical interpretation depends on which wave class the receiving background identifies.</p>
 <p>This mapping does not alter the underlying dimensionless count relations.</p>

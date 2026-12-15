@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1041,7 +1056,7 @@ window.Quarto = {
 \text{Thermodynamic and mechanical energetic reads}.
 \end{gathered}
 }
-\tag{144.1}
+\qquad\text{(144.1)}
 \]</span></p>
 <p>Nothing in the primitive construction requires molecules, masses, temperatures, physical velocities, or energy units.</p>
 <p>These enter only when the count relationships acquire their respective physical readings.</p>
@@ -1065,11 +1080,11 @@ W_B(i)=|\pi_B^{-1}(i)|,
 \qquad
 S_B(i)=\ln W_B(i).
 }
-\tag{144.2}
+\qquad\text{(144.2)}
 \]</span></p>
 <p>The native multiplicity landscape is</p>
 <p><span class="math display">\[
-\mathcal W_B=\{W_B(i)\}_{i\in\mathcal M_B}.
+\mathcal W_B=\lbrace W_B(i)\rbrace_{i\in\mathcal M_B}.
 \]</span></p>
 <p>These counts specify the compatible realizations of the system before any particular realization occurs.</p>
 <p>Part I separately distinguishes native multiplicity <span class="math inline">\(W_B\)</span>, occurrence count <span class="math inline">\(\nu_{B,i}\)</span>, realized occupancy <span class="math inline">\(c_{B,i}\)</span>, and completed closure recurrence <span class="math inline">\(N_{C,B}\)</span>.</p>
@@ -1105,13 +1120,13 @@ q_{O,\pm}:\mathcal H_J\longrightarrow\mathcal D_O.
 <h2 class="anchored" data-anchor-id="reciprocal-distinctions-and-the-binary-multiplicity-landscape">144.3. Reciprocal distinctions and the binary multiplicity landscape</h2>
 <p>Consider a specified observer-inclusive comparison that admits <span class="math inline">\(N\)</span> distinguishable binary directional alternatives:</p>
 <p><span class="math display">\[
-s_a\in\{+1,-1\},
+s_a\in\lbrace+1,-1\rbrace,
 \qquad a=1,\ldots,N.
 \]</span></p>
 <p>Here <span class="math inline">\(+\)</span> and <span class="math inline">\(-\)</span> represent orientations of relative distinctions. They are not names for intrinsically moving molecular objects.</p>
 <p>For the unrestricted binary comparison, define</p>
 <p><span class="math display">\[
-\mathfrak M_O^{\mathrm{bin}}=\{+1,-1\}^{N}.
+\mathfrak M_O^{\mathrm{bin}}=\lbrace+1,-1\rbrace^{N}.
 \]</span></p>
 <p>Its readable macrostate is the number of positive distinctions:</p>
 <p><span class="math display">\[
@@ -1124,14 +1139,14 @@ N_-=N-k.
 \boxed{
 W_O^{\mathrm{bin}}(k)=\binom Nk.
 }
-\tag{144.3}
+\qquad\text{(144.3)}
 \]</span></p>
 <p>Its logarithmic entropic coordinate is</p>
 <p><span class="math display">\[
 \boxed{
 S_O^{\mathrm{bin}}(k)=\ln\binom Nk.
 }
-\tag{144.4}
+\qquad\text{(144.4)}
 \]</span></p>
 <p>Define the normalized directional distinction:</p>
 <p><span class="math display">\[
@@ -1140,7 +1155,7 @@ D_O(k)=
 \frac{N_+-N_-}{N}
 =\frac{2k-N}{N}.
 }
-\tag{144.5}
+\qquad\text{(144.5)}
 \]</span></p>
 <p>The balanced macrostate, when <span class="math inline">\(N\)</span> is even, has</p>
 <p><span class="math display">\[
@@ -1154,7 +1169,7 @@ k=0 &amp;: \quad W_O^{\mathrm{bin}}=1,\quad D_O=-1,\\
 k=N &amp;: \quad W_O^{\mathrm{bin}}=1,\quad D_O=+1.
 \end{aligned}
 }
-\tag{144.6}
+\qquad\text{(144.6)}
 \]</span></p>
 <p>The singleton endpoints are independent of <span class="math inline">\(N\)</span>.</p>
 <p>They are universal features of the unrestricted reciprocal binary landscape.</p>
@@ -1186,40 +1201,39 @@ s_t(a)=
 \begin{cases}
 +1,&amp;u_a&gt;t,\\
 0,&amp;u_a=t,\\
--1,&amp;u_a&lt;t.
+-1,&amp;u_a&lt; t.
 \end{cases}
-\tag{144.7}
+\qquad\text{(144.7)}
 \]</span></p>
 <p>The possible comparison-incidence counts are</p>
 <p><span class="math display">\[
 \Theta_+(t)=
-|\{a\in\mathcal I_J:u_a&gt;t\}|,
+|\lbrace a\in\mathcal I_J:u_a&gt;t\rbrace|,
 \]</span></p>
 <p><span class="math display">\[
 \Theta_-(t)=
-|\{a\in\mathcal I_J:u_a&lt;t\}|,
+|\lbrace a\in\mathcal I_J:u_a&lt; t\rbrace|,
 \]</span></p>
 <p>with a separate tie count <span class="math inline">\(\Theta_0(t)\)</span>.</p>
 <p>These incidence counts are not automatically the native multiplicities <span class="math inline">\(W_O^{\mathrm{bin}}(k)\)</span> of Equation (144.3). The former count tagged compatible comparisons; the latter counts complete binary assignments classified by their positive total.</p>
 <section id="theorem-144.1-monotone-observer-relative-reclassification" class="level3">
 <h3 class="anchored" data-anchor-id="theorem-144.1-monotone-observer-relative-reclassification">Theorem 144.1 — Monotone observer-relative reclassification</h3>
-<p>Let <span class="math inline">\(t'&lt;t\)</span> be two ordered observer references applied to the same complete admitted comparison-incidence domain.</p>
+<p>Let <span class="math inline">\(t'&lt; t\)</span> be two ordered observer references applied to the same complete admitted comparison-incidence domain.</p>
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-\Theta_+(t')-\Theta_+(t)
-=
-|\{a\in\mathcal I_J:t'&lt;u_a\le t\}|
+\Theta_+(t')-\Theta_+(t) =
+|\lbrace a\in\mathcal I_J:t'&lt; u_a\le t\rbrace|
 \ge0.
 }
-\tag{144.8}
+\qquad\text{(144.8)}
 \]</span></p>
 <p>Similarly,</p>
 <p><span class="math display">\[
 \boxed{
 \Theta_-(t')\le\Theta_-(t).
 }
-\tag{144.9}
+\qquad\text{(144.9)}
 \]</span></p>
 <p><strong>Proof.</strong> Every comparison satisfying <span class="math inline">\(u_a&gt;t\)</span> also satisfies <span class="math inline">\(u_a&gt;t'\)</span>. Therefore the positive comparison set at <span class="math inline">\(t\)</span> is contained in the positive comparison set at <span class="math inline">\(t'\)</span>. The newly positive incidences are exactly those whose labels lie in <span class="math inline">\((t',t]\)</span>. Their cardinality gives Equation (144.8). The negative-set inclusion is reversed, establishing Equation (144.9). <span class="math inline">\(\square\)</span></p>
 <p>The theorem is an exact count result.</p>
@@ -1317,13 +1331,13 @@ n_J(h)\in\mathbb N_{&gt;0},
 \boxed{
 r_J(h)=\frac{\ell_J(h)}{n_J(h)}.
 }
-\tag{144.10}
+\qquad\text{(144.10)}
 \]</span></p>
 <p>The signed spatial count <span class="math inline">\(\ell_J\)</span> and recurrence comparison count <span class="math inline">\(n_J\)</span> belong to the same admitted complete relation.</p>
 <p>They are not independent possibilities that can be combined at will.</p>
 <p>A sign classification may be obtained by projecting this finer relationship:</p>
 <p><span class="math display">\[
-s_J(h)=\operatorname{sgn}r_J(h).
+s_J(h)=\mathrm{sgn}\ r_J(h).
 \]</span></p>
 <p>But the reverse operation is generally impossible.</p>
 <p>Many distinct magnitude-bearing relationships can have the same sign.</p>
@@ -1354,7 +1368,7 @@ q_{\pm}(h)=q_{\pm}(h')
 \Longrightarrow
 r_B(h)=r_B(h')
 }
-\tag{144.11}
+\qquad\text{(144.11)}
 \]</span></p>
 <p>for all <span class="math inline">\(h,h'\in\mathcal H_J\)</span>.</p>
 <p><strong>Proof.</strong> If <span class="math inline">\(r_B\)</span> factors through <span class="math inline">\(q_{\pm}\)</span>, records with equal count reads necessarily have equal motion classifications. Conversely, if <span class="math inline">\(r_B\)</span> is constant on every <span class="math inline">\(q_{\pm}\)</span> fiber, define <span class="math inline">\(\widehat r_B(d)\)</span> as the common value on that fiber. The value is independent of the chosen representative, establishing existence and uniqueness on the image. <span class="math inline">\(\square\)</span></p>
@@ -1366,7 +1380,7 @@ r_B(h)=r_B(h')
 \quad\not\Rightarrow\quad
 \text{unique whole-boundary motion magnitude}
 }
-\tag{144.12}
+\qquad\text{(144.12)}
 \]</span></p>
 <p>without the necessary enclosing compatibility.</p>
 <p>The required magnitude may nevertheless be determined if the complete owner restricts each count fiber to one motion class.</p>
@@ -1381,9 +1395,9 @@ r_B(h)=r_B(h')
 <p><span class="math display">\[
 \boxed{
 v_{B|\Phi}=
-\frac{L_\Phi}{\tau_\Phi}\,r_B.
+\frac{L_\Phi}{\tau_\Phi}\ r_B.
 }
-\tag{144.13}
+\qquad\text{(144.13)}
 \]</span></p>
 <p>This is a physical projection.</p>
 <p>It is not a primitive definition of motion from an isolated molecule.</p>
@@ -1418,9 +1432,9 @@ U_B=U_B(\Sigma_B,V_B,N_{1,B},\ldots).
 <p>Where a thermodynamic mapping is valid, Part II introduces the dimensional read operator</p>
 <p><span class="math display">\[
 \boxed{
-d\mathcal E_B[X]=k_BT_B\,dX.
+d\mathcal E_B[X]=k_BT_B\ dX.
 }
-\tag{144.14}
+\qquad\text{(144.14)}
 \]</span></p>
 <p>For entropy,</p>
 <p><span class="math display">\[
@@ -1428,7 +1442,7 @@ d\mathcal E_B[X]=k_BT_B\,dX.
 \]</span></p>
 <p>The familiar energetic contribution is therefore</p>
 <p><span class="math display">\[
-T_B\,d\Sigma_B=k_BT_B\,dS_B.
+T_B\ d\Sigma_B=k_BT_B\ dS_B.
 \]</span></p>
 <p>But <span class="math inline">\(k_BT_B\)</span> is a physical energetic calibration, not a primitive count.</p>
 <p>Part II also distinguishes internal energy from the available-direction coordinate:</p>
@@ -1445,7 +1459,7 @@ A_B\neq U_B.
 <p>If the container’s complete internal thermodynamic state remains unchanged while its observer-relative motion changes, then its internal-energy state coordinate remains unchanged:</p>
 <p><span class="math display">\[
 \boxed{\Delta U_B=0.}
-\tag{144.15}
+\qquad\text{(144.15)}
 \]</span></p>
 <p>The observer’s changing directional count classification does not contradict this result.</p>
 <p>It belongs to a different comparison.</p>
@@ -1479,7 +1493,7 @@ P_O=\frac{\Pi_+-\Pi_-}{2}.
 \boxed{
 Q_O^2-P_O^2=I_B^2.
 }
-\tag{144.16}
+\qquad\text{(144.16)}
 \]</span></p>
 <p>The geometric mean is invariant:</p>
 <p><span class="math display">\[
@@ -1494,13 +1508,12 @@ Q_O=\frac{\Pi_++\Pi_-}{2}.
 <p>For positive reciprocal responses with fixed product <span class="math inline">\(I_B^2\)</span>,</p>
 <p><span class="math display">\[
 \boxed{
-Q_O-I_B
-=
+Q_O-I_B =
 \frac12
 \left(\sqrt{\Pi_+}-\sqrt{\Pi_-}\right)^2
 \ge0.
 }
-\tag{144.17}
+\qquad\text{(144.17)}
 \]</span></p>
 <p><strong>Proof.</strong> Expand the square:</p>
 <p><span class="math display">\[
@@ -1541,22 +1554,21 @@ E_{0,B}=cI_B=M_Bc^2.
 K_{B|O}=E_{B|O}-E_{0,B}
 =c(Q_O-I_B).
 }
-\tag{144.18}
+\qquad\text{(144.18)}
 \]</span></p>
 <p>Using Equation (144.17),</p>
 <p><span class="math display">\[
 \boxed{
-K_{B|O}
-=
+K_{B|O} =
 \frac c2
 \left(\sqrt{\Pi_+}-\sqrt{\Pi_-}\right)^2.
 }
-\tag{144.19}
+\qquad\text{(144.19)}
 \]</span></p>
 <p>This is a physical reading of the reciprocal representation, not an independent derivation of that representation from raw directional multiplicity.</p>
 <p>Under its established rapidity calibration,</p>
 <p><span class="math display">\[
-\Pi_\pm=M_Bc\,e^{\pm\xi_O},
+\Pi_\pm=M_Bc\ e^{\pm\xi_O},
 \]</span></p>
 <p>so</p>
 <p><span class="math display">\[
@@ -1568,7 +1580,7 @@ E_{B|O}=M_Bc^2\cosh\xi_O,
 K_{B|O}
 =M_Bc^2(\cosh\xi_O-1).
 }
-\tag{144.20}
+\qquad\text{(144.20)}
 \]</span></p>
 <p>The important distinction is now visible.</p>
 <p>The invariant response <span class="math inline">\(I_B\)</span> belongs to the preserved complete boundary coupling.</p>
@@ -1616,7 +1628,7 @@ K_{B|O}
 <td>Observer-relative motion at fixed invariant state</td>
 </tr>
 <tr class="odd">
-<td><span class="math inline">\(k_BT_B\,dS_B\)</span>, entropy-associated energetic read</td>
+<td><span class="math inline">\(k_BT_B\ dS_B\)</span>, entropy-associated energetic read</td>
 <td>Thermodynamic multiplicity difference</td>
 <td>Thermodynamic mapping and specified controls</td>
 </tr>
@@ -1636,7 +1648,7 @@ K_{B|O}
 \boxed{
 Z_B=E_{0,B}-U_B.
 }
-\tag{144.21}
+\qquad\text{(144.21)}
 \]</span></p>
 <p>Here <span class="math inline">\(Z_B\)</span> is an accounting difference between two specified physical energy conventions. It is not a primitive R²D variable or an additional physical energy substance.</p>
 <p>It can include contributions or reference baselines omitted from the particular thermodynamic definition of <span class="math inline">\(U_B\)</span>.</p>
@@ -1651,11 +1663,10 @@ E_{0,B}=M_Bc^2,
 <p>we obtain</p>
 <p><span class="math display">\[
 \boxed{
-c^2\Delta M_B
-=
+c^2\Delta M_B =
 \Delta U_B+\Delta Z_B.
 }
-\tag{144.22}
+\qquad\text{(144.22)}
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
@@ -1664,7 +1675,7 @@ c^2\Delta M_B
 \quad\Longleftrightarrow\quad
 \Delta Z_B=0.
 }
-\tag{144.23}
+\qquad\text{(144.23)}
 \]</span></p>
 <p>This identifies the exact accounting condition under which a thermodynamic internal-energy change determines an invariant mass change.</p>
 <p>It does not require the two energetic reads to be different primitive kinds of energy.</p>
@@ -1690,7 +1701,7 @@ q_T(h)=q_T(h')
 \Longrightarrow
 E_{0,B}(h)=E_{0,B}(h')
 }
-\tag{144.24}
+\qquad\text{(144.24)}
 \]</span></p>
 <p>for every pair of admitted complete records.</p>
 <p><strong>Proof.</strong> If invariant energy is a function of the thermodynamic read, it is constant on every thermodynamic read fiber. Conversely, fiber constancy defines a unique invariant-energy function on the admitted thermodynamic state image. <span class="math inline">\(\square\)</span></p>
@@ -1808,7 +1819,7 @@ W_O^{\mathrm{bin}}(0)=W_O^{\mathrm{bin}}(N)=1.
 \end{cases}
 \end{gathered}
 }
-\tag{144.25}
+\qquad\text{(144.25)}
 \]</span></p>
 <p>The three energetic quantities are not three primitive substances.</p>
 <p>They are distinct, conditionally compatible physical readings of one recursively organized complete boundary.</p>

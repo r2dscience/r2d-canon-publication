@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1008,12 +1023,12 @@ window.Quarto = {
 <p>Use the single enclosing owner <span class="math inline">\(J\)</span> of Addendum 137. Let <span class="math inline">\(X\)</span>, <span class="math inline">\(T\)</span>, and <span class="math inline">\(Q\)</span> be three distinguishable four-element label sets of addresses, recurrence-comparison stages, and native response classes. A possible complete response-incidence record is</p>
 <p><span class="math display">\[
 h:X\times T\longrightarrow Q.
-\tag{140.1}
+\qquad\text{(140.1)}
 \]</span></p>
 <p>For each <span class="math inline">\(t\in T\)</span>, define the stage classification</p>
 <p><span class="math display">\[
 p_t(x)=h(x,t).
-\tag{140.2}
+\qquad\text{(140.2)}
 \]</span></p>
 <p>The owner admits precisely the records satisfying two <em>prior native completeness requirements</em>:</p>
 <ul>
@@ -1023,24 +1038,24 @@ p_t(x)=h(x,t).
 <p>Write this complete admitted <strong>possible</strong> domain as <span class="math inline">\(H_J=\mathcal C_J^{\mathrm{match}}\)</span>. Addendum 137 proved</p>
 <p><span class="math display">\[
 \boxed{|H_J|=576.}
-\tag{140.3}
+\qquad\text{(140.3)}
 \]</span></p>
 <p>These premises do not specify traveling incidence, a physical stage duration, an identified object passing between addresses, or any realized occurrence. Part I permits the owner to declare such native compatibility; Part I does <strong>not</strong> require complete matching for every boundary.</p>
 <p>A presentation label repeated at different addresses or stages denotes the same <em>native response class</em>, not persistence of a particular subordinate constituent.</p>
 </section>
 <section id="enclosing-extension-counts-as-relational-data" class="level2">
 <h2 class="anchored" data-anchor-id="enclosing-extension-counts-as-relational-data">140.3. Enclosing extension counts as relational data</h2>
-<p>For distinct stages <span class="math inline">\(t,u\)</span>, the complete record determines a two-stage restriction <span class="math inline">\(b_{tu}(h)=h|_{X\times\{t,u\}}\)</span> and a response-class comparison permutation</p>
+<p>For distinct stages <span class="math inline">\(t,u\)</span>, the complete record determines a two-stage restriction <span class="math inline">\(b_{tu}(h)=h|_{X\times\lbrace t,u\rbrace}\)</span> and a response-class comparison permutation</p>
 <p><span class="math display">\[
 g_{ut}=p_u\circ p_t^{-1}:Q\to Q.
-\tag{140.4}
+\qquad\text{(140.4)}
 \]</span></p>
 <p>Because each address cannot repeat a response class at two distinct stages, <span class="math inline">\(g_{ut}\)</span> is fixed-point-free. On four response labels, every fixed-point-free permutation is either a four-cycle or a product of two disjoint transpositions.</p>
 <p>Let the <strong>complete enclosing extension count</strong> of the two-stage restriction be</p>
 <p><span class="math display">\[
 E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
-=\left|\left\{h'\in H_J:h'|_{X\times\{t,u\}}=b_{tu}(h)\right\}\right|.
-\tag{140.5}
+=\left|\left\lbrace h'\in H_J:h'|_{X\times\lbrace t,u\rbrace}=b_{tu}(h)\right\rbrace\right|.
+\qquad\text{(140.5)}
 \]</span></p>
 <p>By the extension trichotomy of Addendum 137,</p>
 <p><span class="math display">\[
@@ -1048,7 +1063,7 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 2,&amp;g_{ut}\text{ is a four-cycle},\\
 4,&amp;g_{ut}\text{ is two disjoint transpositions}.
 \end{cases}}
-\tag{140.6}
+\qquad\text{(140.6)}
 \]</span></p>
 <p>These are raw <strong>possible compatible-extension counts</strong>, not observed return counts or probabilities. For a receiving boundary that distinguishes the individual two-stage record with native local multiplicity <span class="math inline">\(W_{B,b}=1\)</span>, the corresponding across-boundary logarithmic possibility values are <span class="math inline">\(\ln2\)</span> and <span class="math inline">\(\ln4\)</span>. Without that specified local multiplicity, <span class="math inline">\(E_{tu}\)</span> must not be renamed the canonical possibility coordinate <span class="math inline">\(P\)</span>.</p>
 </section>
@@ -1056,13 +1071,13 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 <h2 class="anchored" data-anchor-id="definition-the-complete-compatibility-fingerprint">140.4. Definition — The complete compatibility fingerprint</h2>
 <p>There are six unordered pairs of distinct stages. Define the multiset of their extension counts</p>
 <p><span class="math display">\[
-\boxed{\mathcal F_J(h)=\left\{\!\left\{E_{tu}(h):\{t,u\}\subset T,\ t\ne u\right\}\!\right\}.}
-\tag{140.7}
+\boxed{\mathcal F_J(h)=\left\lbrace \left\lbrace E_{tu}(h):\lbrace t,u\rbrace\subset T,\ t\ne u\right\rbrace \right\rbrace.}
+\qquad\text{(140.7)}
 \]</span></p>
 <p>The fingerprint retains the <em>complete collection of pair-extension multiplicities</em>, but not the identity of the stage pair attached to each number. Define also the derived scalar</p>
 <p><span class="math display">\[
-\boxed{I_J(h)=\#\big\{\{t,u\}:E_{tu}(h)=2\big\}.}
-\tag{140.8}
+\boxed{I_J(h)=\mathrm{card}\big\lbrace\lbrace t,u\rbrace:E_{tu}(h)=2\big\rbrace.}
+\qquad\text{(140.8)}
 \]</span></p>
 <p>Neither <span class="math inline">\(\mathcal F_J\)</span> nor <span class="math inline">\(I_J\)</span> is declared to be a velocity, recurrence frequency, physical coherence, or mass class. Their values are computed only after <span class="math inline">\(H_J\)</span> and its compatible extension counts have been specified. They are properties of the <em>complete possible record in its enclosing domain</em>.</p>
 </section>
@@ -1071,15 +1086,15 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 <p><strong>Theorem 1 (complete matching selects two extension fingerprints).</strong> Every admitted complete record has exactly one of the two fingerprints</p>
 <p><span class="math display">\[
 \boxed{\begin{aligned}
-\mathcal F_A&amp;=\{\!\{4,4,4,4,4,4\}\!\},&amp; I_J&amp;=0,\\
-\mathcal F_B&amp;=\{\!\{2,2,2,2,4,4\}\!\},&amp; I_J&amp;=4.
+\mathcal F_A&amp;=\lbrace \lbrace4,4,4,4,4,4\rbrace \rbrace,&amp; I_J&amp;=0,\\
+\mathcal F_B&amp;=\lbrace \lbrace2,2,2,2,4,4\rbrace \rbrace,&amp; I_J&amp;=4.
 \end{aligned}}
-\tag{140.9}
+\qquad\text{(140.9)}
 \]</span></p>
 <p>Their exact possible complete-record counts are</p>
 <p><span class="math display">\[
 \boxed{|H_A|=144,\qquad |H_B|=432,\qquad H_J=H_A\sqcup H_B.}
-\tag{140.10}
+\qquad\text{(140.10)}
 \]</span></p>
 <p><strong>Proof.</strong> Fix an initial stage bijection <span class="math inline">\(p_0\)</span>, with <span class="math inline">\(4!=24\)</span> choices. Relabel response coordinates temporarily so that <span class="math inline">\(p_0\)</span> is the identity. Every other stage permutation must be a derangement relative to <span class="math inline">\(p_0\)</span>. There are six four-cycles and three double transpositions.</p>
 <p>If <span class="math inline">\(p_1\)</span> is a four-cycle, Addendum 137’s two-stage extension theorem gives exactly two ordered completions <span class="math inline">\((p_2,p_3)\)</span>. Directly imposing stage and address completeness shows that each has two stage pairs related by double transpositions and four related by four-cycles.</p>
@@ -1107,7 +1122,7 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 <p><span class="math display">\[
 \boxed{|q_{\mathrm{pair}}(H_J)|=4,\qquad
 |q_{\mathrm{pair}}^{-1}(s)|=144\text{ for every reached signature }s.}
-\tag{140.11}
+\qquad\text{(140.11)}
 \]</span></p>
 <p>Forgetting which of those three labeled pairings occurred merges the three mixed signatures into one class of 432. This is a loss of <em>presentation-specific relational distinction</em>, not a conversion of 432 possible earlier records into one original microstate.</p>
 </section>
@@ -1115,20 +1130,20 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 <h2 class="anchored" data-anchor-id="theorem-2-stage-anchored-complete-context-persistence">140.7. Theorem 2 — Stage-anchored complete-context persistence</h2>
 <p>For each stage <span class="math inline">\(t\in T\)</span>, define its <strong>stage-anchored enclosing compatibility profile</strong> to be the multiset of its three complete extension counts to the other stages:</p>
 <p><span class="math display">\[
-\boxed{A_t(h)=\left\{\!\left\{E_{tu}(h):u\in T,\ u\ne t\right\}\!\right\}.}
-\tag{140.12}
+\boxed{A_t(h)=\left\lbrace \left\lbrace E_{tu}(h):u\in T,\ u\ne t\right\rbrace \right\rbrace.}
+\qquad\text{(140.12)}
 \]</span></p>
 <p>This is <em>not</em> an instantaneous snapshot <span class="math inline">\(p_t\)</span>. It is a complete-context response profile anchored at <span class="math inline">\(t\)</span>; its definition interrogates the enclosing relation connecting <span class="math inline">\(t\)</span> to the other stages.</p>
 <p><strong>Theorem 2 (nontrivial relational classification at every anchor).</strong> For every <span class="math inline">\(h\in H_J\)</span> and every <span class="math inline">\(t\in T\)</span>,</p>
 <p><span class="math display">\[
 \boxed{A_t(h)=\begin{cases}
-\{\!\{4,4,4\}\!\},&amp;h\in H_A,\\
-\{\!\{2,2,4\}\!\},&amp;h\in H_B.
+\lbrace \lbrace4,4,4\rbrace \rbrace,&amp;h\in H_A,\\
+\lbrace \lbrace2,2,4\rbrace \rbrace,&amp;h\in H_B.
 \end{cases}}
-\tag{140.13}
+\qquad\text{(140.13)}
 \]</span></p>
 <p>Therefore the same nonconstant enclosing classification <span class="math inline">\(I_J\)</span> is determined by <strong>each</strong> of the four stage-anchored complete-context reads, although no one subordinate response identity is followed across stages.</p>
-<p><strong>Proof.</strong> In <span class="math inline">\(H_A\)</span>, all six pair extension counts are four, so every anchor reports three fours. In <span class="math inline">\(H_B\)</span>, the two four-valued pairs form a perfect matching of the four stages. Every stage touches exactly one of those pairs and two other pairs with extension count two. Each anchor therefore reports <span class="math inline">\(\{\!\{2,2,4\}\!\}\)</span>. The two profiles distinguish <span class="math inline">\(H_A\)</span> from <span class="math inline">\(H_B\)</span> and thus determine <span class="math inline">\(I_J\)</span>. <span class="math inline">\(\square\)</span></p>
+<p><strong>Proof.</strong> In <span class="math inline">\(H_A\)</span>, all six pair extension counts are four, so every anchor reports three fours. In <span class="math inline">\(H_B\)</span>, the two four-valued pairs form a perfect matching of the four stages. Every stage touches exactly one of those pairs and two other pairs with extension count two. Each anchor therefore reports <span class="math inline">\(\lbrace \lbrace2,2,4\rbrace \rbrace\)</span>. The two profiles distinguish <span class="math inline">\(H_A\)</span> from <span class="math inline">\(H_B\)</span> and thus determine <span class="math inline">\(I_J\)</span>. <span class="math inline">\(\square\)</span></p>
 <p>The result is a specific <strong>persistence of relational readability</strong> over multiple anchored comparisons. It does not assert a time-ordered continuing object, a persistent directional displacement, or the physical realization of any one complete record.</p>
 </section>
 <section id="theorem-3-survival-under-a-specified-native-read" class="level2">
@@ -1137,13 +1152,13 @@ E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
 <p><span class="math display">\[
 q_B(h)=q_{\mathrm{pair}}(h),\qquad
 q_{B'}(h)=A_{t_0}(h)
-\tag{140.14}
+\qquad\text{(140.14)}
 \]</span></p>
 <p>for an independently selected anchor <span class="math inline">\(t_0\)</span>. Their reached read sets have four and two labels, respectively. The original domain need not be the native microstate domain of either receiver; those native domains and their multiplicities are defined by the corresponding boundaries.</p>
 <p><strong>Theorem 3 (conditional survival).</strong> The fingerprint class <span class="math inline">\(I_J\)</span> factors through both reads:</p>
 <p><span class="math display">\[
 \boxed{I_J=I_B\circ q_B=I_{B'}\circ q_{B'}.}
-\tag{140.15}
+\qquad\text{(140.15)}
 \]</span></p>
 <p>The most informative classification readable independently from both <span class="math inline">\(q_B\)</span> and <span class="math inline">\(q_{B'}\)</span> is exactly the two-class partition <span class="math inline">\(H_A\sqcup H_B\)</span>.</p>
 <p><strong>Proof.</strong> The labeled six-count signature determines the fingerprint. By Theorem 2, so does <span class="math inline">\(A_{t_0}\)</span>. Hence <span class="math inline">\(I_J\)</span> is constant on both read-fiber families. Moreover <span class="math inline">\(A_{t_0}\)</span> merges precisely the three mixed pair signatures while retaining the all-four signature. Thus the equivalence relation generated by the two read kernels has exactly the fibers <span class="math inline">\(H_A,H_B\)</span>. Applying Addenda 132 and 139’s common-read factorization criterion gives (140.15) and the claimed most informative common classification. <span class="math inline">\(\square\)</span></p>
@@ -1158,13 +1173,13 @@ q_{B'}(h)=A_{t_0}(h)
 </section>
 <section id="theorem-5-recursive-carry-does-not-force-fingerprint-preservation" class="level2">
 <h2 class="anchored" data-anchor-id="theorem-5-recursive-carry-does-not-force-fingerprint-preservation">140.10. Theorem 5 — Recursive carry does not force fingerprint preservation</h2>
-<p>Now introduce a different permissible receiving read <span class="math inline">\(q_*:H_J\to\{R\}\)</span> that identifies all 576 possible complete records as one label. This is a deliberately less-discriminating abstract native classification, not a claim that every physical replacement behaves this way.</p>
+<p>Now introduce a different permissible receiving read <span class="math inline">\(q_{\ast}:H_J\to\lbrace R\rbrace\)</span> that identifies all 576 possible complete records as one label. This is a deliberately less-discriminating abstract native classification, not a claim that every physical replacement behaves this way.</p>
 <p><strong>Theorem 5 (no universal preservation).</strong> The primitive definitions of boundary-relative compatibility and recursive reclassification alone do not require the fingerprint <span class="math inline">\(I_J\)</span> to survive every receiving read.</p>
-<p><strong>Proof.</strong> For <span class="math inline">\(h\in H_A\)</span> and <span class="math inline">\(h'\in H_B\)</span>, one has <span class="math inline">\(q_*(h)=q_*(h')=R\)</span> but <span class="math inline">\(I_J(h)=0\ne4=I_J(h')\)</span>. Therefore <span class="math inline">\(I_J\)</span> is not constant on the <span class="math inline">\(q_*\)</span> fiber and cannot factor through <span class="math inline">\(q_*\)</span>. Nevertheless the original domain’s total possible count can still be retained as the fiber weight <span class="math inline">\(|q_*^{-1}(R)|=576\)</span>. Exact aggregation of that old count does not reconstruct the lost distinction or assign the new boundary’s own native multiplicity. <span class="math inline">\(\square\)</span></p>
+<p><strong>Proof.</strong> For <span class="math inline">\(h\in H_A\)</span> and <span class="math inline">\(h'\in H_B\)</span>, one has <span class="math inline">\(q_{\ast}(h)=q_{\ast}(h')=R\)</span> but <span class="math inline">\(I_J(h)=0\ne4=I_J(h')\)</span>. Therefore <span class="math inline">\(I_J\)</span> is not constant on the <span class="math inline">\(q_{\ast}\)</span> fiber and cannot factor through <span class="math inline">\(q_{\ast}\)</span>. Nevertheless the original domain’s total possible count can still be retained as the fiber weight <span class="math inline">\(|q_{\ast}^{-1}(R)|=576\)</span>. Exact aggregation of that old count does not reconstruct the lost distinction or assign the new boundary’s own native multiplicity. <span class="math inline">\(\square\)</span></p>
 <p>More generally, for a specified read <span class="math inline">\(q:H_J\to Y\)</span>, the necessary and sufficient condition for this fingerprint to remain readable is</p>
 <p><span class="math display">\[
 \boxed{q(h)=q(h')\ \Longrightarrow\ I_J(h)=I_J(h').}
-\tag{140.16}
+\qquad\text{(140.16)}
 \]</span></p>
 <p>This is a specialization of the established factorization theorem, not a new universal requirement imposed on <span class="math inline">\(q\)</span> by Part I.</p>
 <p>For several independently specified observing backgrounds, a common owner and compatible read maps must first exist. Their most informative common classification is the quotient by the equivalence relation generated by all read fibers, as proved in Addenda 132 and 139. The present finite owner demonstrates that quotient can be nontrivial; the erasure read demonstrates it need not be.</p>
@@ -1174,7 +1189,7 @@ q_{B'}(h)=A_{t_0}(h)
 <p>All numbers above count <strong>admitted possible complete records</strong> or their compatible possible extensions. They do not count how often the records physically occur. In particular,</p>
 <p><span class="math display">\[
 |H_A|=144,\qquad |H_B|=432
-\tag{140.17}
+\qquad\text{(140.17)}
 \]</span></p>
 <p>is not a probability assignment <span class="math inline">\(1/4\)</span> versus <span class="math inline">\(3/4\)</span>, a measured fraction of time, or a recurrence-rate prediction.</p>
 <p>A realized domain <span class="math inline">\(H_J^{\mathrm{real}}\)</span> must be specified separately, with its correct occurrence and occupancy counts. If the realized records all lie in one fingerprint class, that gives a realized relation consistent with the owner; the allowed possibility counts alone do not decide which class is occupied. If a physical process changes its enclosing owner, the relevant matching domain and read maps must also be reconsidered.</p>
@@ -1217,7 +1232,7 @@ q_{B'}(h)=A_{t_0}(h)
 \Downarrow\quad\text{(specified fiber-respecting native reads)}\\
 \text{persistent relational readability without subordinate identity}.
 \end{gathered}}
-\tag{140.18}
+\qquad\text{(140.18)}
 \]</span></p>
 <p>The condition on the final arrow is substantive. Recursive carry changes count meaning; it does <strong>not</strong> require every later boundary to preserve the fingerprint. The remaining foundational question is therefore exact:</p>
 <blockquote class="blockquote">

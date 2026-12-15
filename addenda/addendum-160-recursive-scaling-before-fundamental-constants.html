@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1002,19 +1017,19 @@ window.Quarto = {
 <p><span class="math display">\[
 \Delta A_{n,a,\mathcal C}N_{\mathcal D_R}(\mathcal C_{n,a})
 =C_{n+1}\lambda_{n+1}N_{\mathcal D_R}(\chi_{n+1}).
-\tag{160.1}
+\qquad\text{(160.1)}
 \]</span></p>
 <p>Here <span class="math inline">\(\Delta A=\Delta P-\Delta R\)</span> is the selected residual asymmetry, <span class="math inline">\(C_{n+1}\)</span> is the enclosing constraint, <span class="math inline">\(\lambda_{n+1}\)</span> is its native distinguishability read, and the two count factors compare the selected recurrence classes. Defining</p>
 <p><span class="math display">\[
 \rho_{n+1|n,a}=
 \frac{N_{\mathcal D_R}(\chi_{n+1})}
 {N_{\mathcal D_R}(\mathcal C_{n,a})},
-\tag{160.2}
+\qquad\text{(160.2)}
 \]</span></p>
 <p>gives the existing primitive relation</p>
 <p><span class="math display">\[
 \Delta A=C_{n+1}\lambda_{n+1}\rho_{n+1|n,a}.
-\tag{160.3}
+\qquad\text{(160.3)}
 \]</span></p>
 <p>This is an enclosing compatibility relation. The subordinate count does not determine the boundary that gives it meaning.</p>
 <p>On a positive, nondegenerate comparison branch with a consistently defined native reference <span class="math inline">\(\lambda_n\)</span>, introduce the dimensionless scaling read</p>
@@ -1022,7 +1037,7 @@ window.Quarto = {
 \boxed{\mathcal S_{n+1|n}
 =\frac{\lambda_{n+1}}{\lambda_n}\rho_{n+1|n,a}
 =\frac{\Delta A}{C_{n+1}\lambda_n}.}
-\tag{160.4}
+\qquad\text{(160.4)}
 \]</span></p>
 <p>The equality follows algebraically from (160.3), not from an additional physical law. It identifies the product of two comparisons: the distinguishability read across the boundary and the recurrence read across the boundary.</p>
 <p>The identity is not sufficient to assign a physical ruler, clock, or coupling. Those assignments require an independently specified count domain and background calibration. Nor does it imply that <span class="math inline">\(\mathcal S\)</span> has one numerical value for every boundary.</p>
@@ -1032,7 +1047,7 @@ window.Quarto = {
 <p>In the Hill representation used in Part II §11.12, write</p>
 <p><span class="math display">\[
 (F_0-F)dr=(F+a_H)V,
-\tag{160.5}
+\qquad\text{(160.5)}
 \]</span></p>
 <p>where <span class="math inline">\(F\)</span> is the enclosing mechanical load, <span class="math inline">\(V\)</span> the shortening velocity, <span class="math inline">\(d\)</span> the native mechanical length calibration, and <span class="math inline">\(r\)</span> the appropriately normalized native switch recurrence rate, so that <span class="math inline">\(dr=b_H\)</span> is the Hill velocity scale in this mapping.</p>
 <p>The normalization of <span class="math inline">\(r\)</span> is essential. A total ensemble ATPase flux cannot be substituted for a per-switch or otherwise appropriately normalized recurrence without accounting for the number of contributing switches. The claim pertains to this specified Hill calibration. Three recurrence reads must remain distinct: the orientation-even reciprocal thermal-background reference; the ATP-supported native switch recurrence <span class="math inline">\(r\)</span>; and the directed encompassing mechanical occurrence rate <span class="math inline">\(r_M\)</span> associated with shortening. ATP-supported native closure may continue at stall. Its rate is not automatically the clock of the reciprocal thermal background, and thermal fluctuation activity need not cease when shortening vanishes. The proposed thermal scaling interpretation of Addenda 161–162 requires an independently established compatibility between these reads, not equality of their frequencies.</p>
@@ -1041,29 +1056,29 @@ window.Quarto = {
 f=\frac{F}{F_0},\qquad
 u=\frac{V}{dr},\qquad
 \alpha_M=\frac{a_H}{F_0},
-\tag{160.6}
+\qquad\text{(160.6)}
 \]</span></p>
 <p><span class="math display">\[
 \boxed{u=\frac{1-f}{f+\alpha_M}.}
-\tag{160.7}
+\qquad\text{(160.7)}
 \]</span></p>
 <p>In the classical positive-load shortening branch with <span class="math inline">\(a_H&gt;0\)</span>, this relation distinguishes the diminishing productive asymmetry from the effective constraint read.</p>
 <p>The proposed R²D thermal dictionary at absolute temperature <span class="math inline">\(\mathcal T\)</span> is</p>
 <p><span class="math display">\[
 k_B\mathcal T\Delta A=(F_0-F)d,\qquad
 k_B\mathcal T C_{n+1}\lambda_n=(F+a_H)d.
-\tag{160.8}
+\qquad\text{(160.8)}
 \]</span></p>
 <p>Substitution into (160.4) yields</p>
 <p><span class="math display">\[
 \boxed{\mathcal S_M=\frac{V}{dr}.}
-\tag{160.9}
+\qquad\text{(160.9)}
 \]</span></p>
 <p>Equation (160.8) is a candidate physical identification, not a further primitive law. It makes the recurrence-weighted constraint form consistent with the Hill relationship; it does not independently derive Hill’s force–velocity curve.</p>
 <p>If the encompassing boundary identifies a meaningful occurrence with length calibration <span class="math inline">\(D\)</span> and occurrence rate <span class="math inline">\(r_M\)</span>, then <span class="math inline">\(V=Dr_M\)</span> and</p>
 <p><span class="math display">\[
 \mathcal S_M=\frac{D}{d}\frac{r_M}{r}.
-\tag{160.10}
+\qquad\text{(160.10)}
 \]</span></p>
 <p>The encompassing occurrence must be independently defined. Arbitrarily choosing <span class="math inline">\(D\)</span> and defining <span class="math inline">\(r_M=V/D\)</span> leaves the product unchanged but does not independently establish the two native count comparisons.</p>
 <p>At active stall, <span class="math inline">\(f=1\)</span> and <span class="math inline">\(V=0\)</span>, while native chemical recurrence persists. Equation (160.9) describes the productive mechanical read, not the disappearance of the sustaining recurrence. The positive scaling branch used for logarithmic horizon comparisons below excludes this zero-product endpoint.</p>
@@ -1076,7 +1091,7 @@ k_B\mathcal T C_{n+1}\lambda_n=(F+a_H)d.
 \qquad
 \boxed{\alpha_M=\frac{a_H}{F_0}=\frac{b_H}{V_0}
 =\frac{dr_0}{V_0}.}
-\tag{160.11}
+\qquad\text{(160.11)}
 \]</span></p>
 <p>Here <span class="math inline">\(r_0\)</span> is the native recurrence calibration for the unloaded comparison. The ratio is dimensionless. It compares the characteristic shortening scale assigned to native recurrence with the enclosing unloaded shortening rate.</p>
 <p>The hypothesis is that Hill’s normalized shortening-heat coefficient is a thermodynamic analogue of a fine-structure constant. It expresses a cross-boundary scaling relationship rather than the mere existence of closure. Its reciprocal is the selected unloaded scaling read <span class="math inline">\(\mathcal S_{M,0}\)</span>. The inverse convention is explicit: the architecture does not yet establish that the muscle coefficient and the electromagnetic coupling have identical native count definitions.</p>
@@ -1085,34 +1100,34 @@ k_B\mathcal T C_{n+1}\lambda_n=(F+a_H)d.
 <h3 class="anchored" data-anchor-id="the-published-ergodicity-factor">160.4.1. The published ergodicity factor</h3>
 <p>The binary mechanical model developed in Baker (2022) [6] establishes two representations of unloaded shortening. Use <span class="math inline">\(a_e\)</span> for the published ergodicity factor (denoted <span class="math inline">\(a\)</span> in that paper), to distinguish it from the Keplerian semimajor-axis notation and Hill’s dimensional coefficient. For <span class="math inline">\(N\)</span> native switches and normalized recurrence rate <span class="math inline">\(r_0\)</span>, the model gives</p>
 <p><span class="math display">\[
-d_{\rm eff}=\frac{d}{a_eN},
+d_{\mathrm{eff}}=\frac{d}{a_eN},
 \qquad
-V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
-\tag{160.12}
+V_0=Nr_0d_{\mathrm{eff}}=\frac{r_0d}{a_e}.
+\qquad\text{(160.12)}
 \]</span></p>
 <p>The energetic representation gives <span class="math inline">\(V_0=F_0r_0d/F_f\)</span>, with <span class="math inline">\(F_f=a_H\)</span> in the model’s physical frictional-load representation. Consequently,</p>
 <p><span class="math display">\[
 \boxed{a_e=\frac{F_f}{F_0}=\alpha_M.}
-\tag{160.13}
+\qquad\text{(160.13)}
 \]</span></p>
-<p>These are published model relationships, not a new derivation by R²D. The 2022 paper identifies <span class="math inline">\(1/N\)</span> as the minimum possible factor for its single-participant mechanical limit and discusses representative muscle ratios of approximately <span class="math inline">\(0.1\)</span>–<span class="math inline">\(0.2\)</span>. For its model class, define the effective multiplicity <span class="math inline">\(M=a_eN\)</span>:</p>
+<p>These are published model relationships, not a new derivation by R²D. The 2022 paper identifies <span class="math inline">\(1/N\)</span> as the minimum possible factor for its single-participant mechanical limit and discusses representative muscle ratios of approximately <span class="math inline">\(0.1\text{–}0.2\)</span>. For its model class, define the effective multiplicity <span class="math inline">\(M=a_eN\)</span>:</p>
 <p><span class="math display">\[
-\alpha_M=\frac{M}{N},\qquad d_{\rm eff}=\frac{d}{M}.
-\tag{160.14}
+\alpha_M=\frac{M}{N},\qquad d_{\mathrm{eff}}=\frac{d}{M}.
+\qquad\text{(160.14)}
 \]</span></p>
 <p><span class="math inline">\(M\)</span> need not designate a fixed subset of individually identifiable motors or be an integer in an ensemble-averaged read. Equation (160.14) is a re-expression of the published model; the independent selection of <span class="math inline">\(M\)</span> is the count-theoretic problem.</p>
-<p>Baker (2024) [7] employs the ergodicity factor in the transient force relationship <span class="math inline">\(F_{\rm nonergodic}=a_eF_0\)</span>. Under matched mechanical and chemical comparison conditions, the hypothesis that the transient and steady-state factors describe the same enclosing compatibility gives an independently testable correspondence:</p>
+<p>Baker (2024) [7] employs the ergodicity factor in the transient force relationship <span class="math inline">\(F_{\mathrm{nonergodic}}=a_eF_0\)</span>. Under matched mechanical and chemical comparison conditions, the hypothesis that the transient and steady-state factors describe the same enclosing compatibility gives an independently testable correspondence:</p>
 <p><span class="math display">\[
-\frac{F_{\rm nonergodic}}{F_0}
+\frac{F_{\mathrm{nonergodic}}}{F_0}
 \overset{?}{=}\frac{a_H}{F_0}
 =\frac{r_0d}{V_0}.
-\tag{160.15}
+\qquad\text{(160.15)}
 \]</span></p>
 <p>The transient reference force must be matched to the ergodic isotherm of that transient, rather than identified automatically with any experimentally measured plateau.</p>
 </section>
 <section id="shortening-heat-is-a-background-read" class="level3">
 <h3 class="anchored" data-anchor-id="shortening-heat-is-a-background-read">160.4.2. Shortening heat is a background read</h3>
-<p>R²D does not introduce friction as a primitive. What the physical dictionary describes as the frictional load is here proposed to be a read of the enclosing thermal background and its compatibility with mechanical occurrence. In Hill’s constant-coefficient representation the shortening-associated heat rate is <span class="math inline">\(\dot Q_{\rm sh}=a_HV\)</span>. It excludes heat produced by ongoing chemical turnover at stall. The coefficient is not a fraction of total chemical energy dissipated: unloaded muscle produces no external mechanical work, regardless of the value of <span class="math inline">\(a_e\)</span>.</p>
+<p>R²D does not introduce friction as a primitive. What the physical dictionary describes as the frictional load is here proposed to be a read of the enclosing thermal background and its compatibility with mechanical occurrence. In Hill’s constant-coefficient representation the shortening-associated heat rate is <span class="math inline">\(\dot Q_{\mathrm{sh}}=a_HV\)</span>. It excludes heat produced by ongoing chemical turnover at stall. The coefficient is not a fraction of total chemical energy dissipated: unloaded muscle produces no external mechanical work, regardless of the value of <span class="math inline">\(a_e\)</span>.</p>
 <p>The ATP-supported chemical background sustains native recurrence. The thermal background accommodates reciprocal fluctuations and the exported shortening-associated heat. These roles are distinguished without assuming statistically independent reservoirs. The hypothesis is that the encompassing boundary selects the effective reference multiplicity <span class="math inline">\(M\)</span>, and that its thermal read supplies the coefficient <span class="math inline">\(a_H\)</span>; a physical friction law need not be imported to define the native count relationship. The mapping of the count selection to exported heat, including the appropriate energy balance, remains to be derived.</p>
 </section>
 </section>
@@ -1159,7 +1174,7 @@ V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
 <p><span class="math display">\[
 \frac{\alpha_M'}{\alpha_M}
 =\frac{a_H'}{a_H}\frac{F_0}{F_0'}.
-\tag{160.16}
+\qquad\text{(160.16)}
 \]</span></p>
 <p>Consequently, variability in <span class="math inline">\(a_H\)</span> alone does not establish variability in <span class="math inline">\(\alpha_M\)</span>. Proportional changes in <span class="math inline">\(a_H\)</span> and <span class="math inline">\(F_0\)</span> leave the scaling ratio unchanged. Whether particular environmental changes or sequence variants change the dimensionless coefficient is a question for later empirical investigation.</p>
 <p>In the ideal amplitude-only comparison, replication of the same compatible closure in parallel can multiply both force coefficients by the same factor while leaving <span class="math inline">\(\alpha_M\)</span> invariant. This is a conditional distinction between amplitude and scaling, not a claim that actual ensembles always obey ideal replication.</p>
@@ -1174,20 +1189,20 @@ V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
 =\frac{\mathcal I}{\hbar}\frac{a\Omega}{c},
 \qquad
 \mathcal I=m_ra^2\Omega.
-\tag{160.17}
+\qquad\text{(160.17)}
 \]</span></p>
 <p>With the reduced Compton ruler <span class="math inline">\(\ell_C=\hbar/(m_rc)\)</span> and angular recurrence reference <span class="math inline">\(\Omega_C=m_rc^2/\hbar\)</span>,</p>
 <p><span class="math display">\[
 \alpha_B=\frac{\mathcal I}{\hbar}
 \frac{a}{\ell_C}\frac{\Omega}{\Omega_C}.
-\tag{160.18}
+\qquad\text{(160.18)}
 \]</span></p>
 <p>The physical comparison contains a ruler ratio and a recurrence-rate ratio, multiplied by the action-count calibration. The two-body gravitational and attractive electromagnetic dictionaries yield</p>
 <p><span class="math display">\[
 \alpha_G=\frac{Gm_1m_2}{\hbar c},
 \qquad
 \alpha_E=\frac{|q_1q_2|}{4\pi\epsilon_0\hbar c}.
-\tag{160.19}
+\qquad\text{(160.19)}
 \]</span></p>
 <p>For a hydrogenic unit-action reference, <span class="math inline">\(\mathcal I=\hbar\)</span>, equation (160.18) reduces to the product of the two physical scale ratios. More generally, in the semiclassical hydrogenic family with <span class="math inline">\(\mathcal I=n\hbar\)</span>,</p>
 <p><span class="math display">\[
@@ -1197,7 +1212,7 @@ V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
 \qquad
 \boxed{\frac{a_n}{\ell_C}\frac{\Omega_n}{\Omega_C}
 =\frac{\alpha_E}{n}.}
-\tag{160.20}
+\qquad\text{(160.20)}
 \]</span></p>
 <p>This is the ideal bound-state calibration of Addendum 159, not a claim of a literal electron orbit or of an independently observable ground-state orbital frequency.</p>
 <p>The resemblance to (160.10) is structural: both are products of distinguishability and recurrence-rate comparisons. The normalized Hill coefficient is the reciprocal of its selected unloaded product, while the Keplerian coupling includes the action calibration. Their common native origin is the proposed hypothesis, not an identity established by algebraic resemblance.</p>
@@ -1209,21 +1224,21 @@ V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
 x=\left|\frac{\lambda_{n+1}}{\lambda_n}\right|,
 \qquad y=\rho_{n+1|n,a},\qquad
 \Lambda=\ln x,\qquad\Gamma=\ln y.
-\tag{160.21}
+\qquad\text{(160.21)}
 \]</span></p>
 <p>Then the horizon contrast <span class="math inline">\(H\)</span> and the logarithmic scaling product satisfy</p>
 <p><span class="math display">\[
 H=\Lambda-\Gamma,
 \qquad \ln\mathcal S=\Lambda+\Gamma.
-\tag{160.22}
+\qquad\text{(160.22)}
 \]</span></p>
 <p>Equivalently,</p>
 <p><span class="math display">\[
-x=\sqrt{\mathcal S}\,e^{H/2},
-\qquad y=\sqrt{\mathcal S}\,e^{-H/2}.
-\tag{160.23}
+x=\sqrt{\mathcal S}\ e^{H/2},
+\qquad y=\sqrt{\mathcal S}\ e^{-H/2}.
+\qquad\text{(160.23)}
 \]</span></p>
-<p>For a family in which the normalized asymmetry–constraint ratio remains finite and tends to a nonzero value <span class="math inline">\(s_*\)</span>, the primitive comparison gives <span class="math inline">\(xy\to s_*\)</span>. As <span class="math inline">\(H\)</span> approaches the distinguishability-dominant limit, <span class="math inline">\(x\)</span> grows and <span class="math inline">\(y\)</span> declines; the reciprocal occurs on the recurrence-dominant side.</p>
+<p>For a family in which the normalized asymmetry–constraint ratio remains finite and tends to a nonzero value <span class="math inline">\(s_{\ast}\)</span>, the primitive comparison gives <span class="math inline">\(xy\to s_{\ast}\)</span>. As <span class="math inline">\(H\)</span> approaches the distinguishability-dominant limit, <span class="math inline">\(x\)</span> grows and <span class="math inline">\(y\)</span> declines; the reciprocal occurs on the recurrence-dominant side.</p>
 <p>The R²D horizon interpretation concerns the loss of independent readability, not merely large or small numerical ratios. Thermodynamics may expose both contributions, whereas the gravitational and quantum horizons may restrict access to complementary aspects of the relation.</p>
 <p>The proposed horizon mechanism has two logically separate requirements:</p>
 <ol type="1">

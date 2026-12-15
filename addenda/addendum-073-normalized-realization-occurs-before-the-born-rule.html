@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1058,7 +1073,7 @@ window.Quarto = {
 <p>R2D cannot begin with probability or squared amplitude.</p>
 <p>A measurement is first a boundary-realization event.</p>
 <p>A detector boundary BM defines a set of mutually exclusive readable macrostates</p>
-<p><span class="math display">\[\{i\}\]</span></p>
+<p><span class="math display">\[\lbrace i\rbrace\]</span></p>
 <p>Across repeated equivalent realizations, those detector states acquire realized occupancy counts</p>
 <p><span class="math display">\[ c_i\]</span></p>
 <p>The total realized detector count is</p>
@@ -1075,7 +1090,7 @@ window.Quarto = {
 <p>whose complex characters</p>
 <p><span class="math display">\[ \chi_m(j)=e^{i2\pi mj/K} \]</span></p>
 <p>are orthogonal:</p>
-<p><span class="math display">\[\frac1K\sum_{j=0}^{K-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1K\sum_{j=0}^{K-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Thus closure gives a natural complex inner-product representation before probability is assigned.</p>
 <p>The remaining problem is to connect that complex state representation to normalized detector realization.</p>
 <p>The crucial primitive property of detector realization is additivity.</p>
@@ -1084,7 +1099,7 @@ window.Quarto = {
 <p>Therefore their normalized realization measures satisfy</p>
 <p><span class="math display">\[ \mu_{i\vee j}=\mu_i+\mu_j. \]</span></p>
 <p>When a complete detector classification is represented quantum mechanically by mutually orthogonal projectors</p>
-<p><span class="math display">\[\{P_i\}\]</span></p>
+<p><span class="math display">\[\lbrace P_i\rbrace\]</span></p>
 <p>with</p>
 <p><span class="math display">\[ P_iP_j=0\quad(i\ne j)\]</span></p>
 <p>and</p>
@@ -1106,7 +1121,7 @@ window.Quarto = {
 <p>It asserts only that the same boundary-defined alternative receives the same normalized realization measure.</p>
 <p>Once the quantum projection is represented in a complex Hilbert space, these requirements are precisely those needed for the standard measure theorem underlying the Born rule.</p>
 <p>For complex Hilbert dimension at least three, a normalized nonnegative additive measure on orthogonal projectors must have the form</p>
-<p><span class="math display">\[ \mu_\rho(P)=\operatorname{Tr}(\rho P), \]</span></p>
+<p><span class="math display">\[ \mu_\rho(P)=\mathrm{Tr}(\rho P), \]</span></p>
 <p>where</p>
 <p><span class="math display">\[\rho\ge0\]</span></p>
 <p>and</p>
@@ -1118,7 +1133,7 @@ window.Quarto = {
 <p>For a rank-one detector outcome,</p>
 <p><span class="math display">\[ P_i=|i\rangle\langle i|. \]</span></p>
 <p>Then</p>
-<p><span class="math display">\[\mu_i=\operatorname{Tr}(|\psi\rangle\langle\psi|\,|i\rangle\langle i|)\]</span></p>
+<p><span class="math display">\[\mu_i=\mathrm{Tr}(|\psi\rangle\langle\psi|\ |i\rangle\langle i|)\]</span></p>
 <p>so</p>
 <p><span class="math display">\[\mu_i=|\langle i|\psi\rangle|^2\]</span></p>
 <p>But R2D began with</p>
@@ -1147,9 +1162,9 @@ window.Quarto = {
 <p>Writing the closure phase of alternative i as</p>
 <p><span class="math display">\[\phi_i\]</span></p>
 <p>the normalized quantum coordinate becomes</p>
-<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}\]</span></p>
 <p>An unnormalized count-coordinate can equivalently be written</p>
-<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>The square root of occupancy is therefore not inserted in order to manufacture the Born rule.</p>
 <p>It follows after the normalized boundary measure has been shown to possess the Born form.</p>
 <p>Thus:</p>
@@ -1168,7 +1183,7 @@ window.Quarto = {
 <p><span class="math display">\[ e^{i\alpha}|\psi\rangle\langle\psi|e^{-i\alpha}=|\psi\rangle\langle\psi|\]</span></p>
 <p>Thus the quadratic state relation removes arbitrary absolute phase while retaining all physically relevant relative-phase structure.</p>
 <p>The realized detector measure is then</p>
-<p><span class="math display">\[\mu_i=\operatorname{Tr}(\rho_\psi P_i)\]</span></p>
+<p><span class="math display">\[\mu_i=\mathrm{Tr}(\rho_\psi P_i)\]</span></p>
 <p>The square in the Born rule is therefore not merely an empirical numerical trick.</p>
 <p>It is the phase-invariant count read of a phase-carrying quantum state.</p>
 <p>The result also connects directly to the primitive R2D occupancy coordinate</p>
@@ -1201,7 +1216,7 @@ window.Quarto = {
 <p>realized occupancy magnitude + closure phase.</p>
 </blockquote>
 <p>The central statement is therefore:</p>
-<p>the Born rule does not primitively convert a mysterious complex amplitude into probability. A measurement boundary first produces mutually exclusive realized occupancy counts. Normalization gives an additive boundary measure. When boundary-native recurrence is represented in a complex inner- product state space and detector alternatives are represented by orthogonal classifications, a normalized classification-independent additive measure has the quantum form <span class="math inline">\(\mu_\rho(P)=\operatorname{Tr}(\rho P)\)</span>. For a pure state and rank-one detector outcome this becomes <span class="math inline">\(\mu_i=|\langle i|\psi\rangle|^2\)</span>. The square-root occupancy amplitude therefore follows from the &gt; Born measure rather than being assumed to produce it.</p>
+<p>the Born rule does not primitively convert a mysterious complex amplitude into probability. A measurement boundary first produces mutually exclusive realized occupancy counts. Normalization gives an additive boundary measure. When boundary-native recurrence is represented in a complex inner- product state space and detector alternatives are represented by orthogonal classifications, a normalized classification-independent additive measure has the quantum form <span class="math inline">\(\mu_\rho(P)=\mathrm{Tr}(\rho P)\)</span>. For a pure state and rank-one detector outcome this becomes <span class="math inline">\(\mu_i=|\langle i|\psi\rangle|^2\)</span>. The square-root occupancy amplitude therefore follows from the &gt; Born measure rather than being assumed to produce it.</p>
 <p>And hence:</p>
 <!-- source_pdf_page: 2423 -->
 <p>normalized realization occurs before the Born rule.</p>
@@ -1212,7 +1227,7 @@ window.Quarto = {
 <p><span class="math display">\[ B_M\]</span></p>
 <p>be a realized measurement boundary.</p>
 <p>The detector defines readable macrostates</p>
-<p><span class="math display">\[\mathcal M_M=\{i\}\]</span></p>
+<p><span class="math display">\[\mathcal M_M=\lbrace i\rbrace\]</span></p>
 </section>
 <section id="the-detector-does-not-recover-the-replaced-subordinate-path" class="level2">
 <h2 class="anchored" data-anchor-id="the-detector-does-not-recover-the-replaced-subordinate-path">2. The Detector Does Not Recover the Replaced Subordinate Path</h2>
@@ -1283,16 +1298,16 @@ window.Quarto = {
 </section>
 <section id="these-classes-are-orthogonal" class="level2">
 <h2 class="anchored" data-anchor-id="these-classes-are-orthogonal">14. These Classes Are Orthogonal</h2>
-<p><span class="math display">\[\frac1K\sum_{j=0}^{K-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1K\sum_{j=0}^{K-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Thus complex orthogonality arises naturally from closure.</p>
 </section>
 <section id="complex-functions-on-closure-form-an-inner-product-space" class="level2">
 <h2 class="anchored" data-anchor-id="complex-functions-on-closure-form-an-inner-product-space">15. Complex Functions on Closure Form an Inner-Product Space</h2>
 <p>Let</p>
-<p><span class="math display">\[\mathcal H_K=\{g:C_K\to\mathbb C\}\]</span></p>
+<p><span class="math display">\[\mathcal H_K=\lbrace g:C_K\to\mathbb C\rbrace\]</span></p>
 <p>Define</p>
 <!-- source_pdf_page: 2426 -->
-<p><span class="math display">\[\langle g,h\rangle=\frac1K\sum_jg^*(j)h(j)\]</span></p>
+<p><span class="math display">\[\langle g,h\rangle=\frac1K\sum_jg^{\ast}(j)h(j)\]</span></p>
 </section>
 <section id="this-is-mathematically-a-finite-complex-hilbert-space" class="level2">
 <h2 class="anchored" data-anchor-id="this-is-mathematically-a-finite-complex-hilbert-space">16. This Is Mathematically a Finite Complex Hilbert Space</h2>
@@ -1301,7 +1316,7 @@ window.Quarto = {
 </section>
 <section id="the-closure-characters-form-an-orthonormal-basis" class="level2">
 <h2 class="anchored" data-anchor-id="the-closure-characters-form-an-orthonormal-basis">17. The Closure Characters Form an Orthonormal Basis</h2>
-<p><span class="math display">\[\{\chi_m\}\]</span></p>
+<p><span class="math display">\[\lbrace\chi_m\rbrace\]</span></p>
 <p>Therefore any closure function admits</p>
 <p><span class="math display">\[ g=\sum_m\widetilde g_m\chi_m\]</span></p>
 </section>
@@ -1325,7 +1340,7 @@ window.Quarto = {
 <section id="represent-complete-detector-classifications-by-orthogonal-projectors" class="level2">
 <h2 class="anchored" data-anchor-id="represent-complete-detector-classifications-by-orthogonal-projectors">21. Represent Complete Detector Classifications by Orthogonal Projectors</h2>
 <p>Let outcome i correspond to</p>
-<p><span class="math display">\[\{P_i\}\]</span></p>
+<p><span class="math display">\[\lbrace P_i\rbrace\]</span></p>
 <p>For mutually exclusive outcomes,</p>
 <p><span class="math display">\[ P_iP_j=0\quad(i\ne j)\]</span></p>
 </section>
@@ -1395,14 +1410,14 @@ window.Quarto = {
 <section id="in-complex-hilbert-dimension-at-least-three-this-measure-is-fixed-in-form" class="level2">
 <h2 class="anchored" data-anchor-id="in-complex-hilbert-dimension-at-least-three-this-measure-is-fixed-in-form">33. In Complex Hilbert Dimension at Least Three, This Measure Is Fixed in Form</h2>
 <p>The standard measure theorem then requires</p>
-<p><span class="math display">\[\mu_\rho(P)=\operatorname{Tr}(\rho P)\]</span></p>
+<p><span class="math display">\[\mu_\rho(P)=\mathrm{Tr}(\rho P)\]</span></p>
 <p>for a positive trace-one operator ρ.</p>
 </section>
 <section id="thus" class="level2">
 <h2 class="anchored" data-anchor-id="thus">34. Thus</h2>
 <p><span class="math display">\[\rho\ge0\]</span></p>
 <p>and</p>
-<p><span class="math display">\[\operatorname{Tr}\rho=1\]</span></p>
+<p><span class="math display">\[\mathrm{Tr}\ \rho=1\]</span></p>
 </section>
 <section id="the-density-operator-is-not-introduced-as-primitive-matter" class="level2">
 <h2 class="anchored" data-anchor-id="the-density-operator-is-not-introduced-as-primitive-matter">35. The Density Operator Is Not Introduced as Primitive Matter</h2>
@@ -1426,7 +1441,7 @@ window.Quarto = {
 </section>
 <section id="substitute-these-into-the-measure" class="level2">
 <h2 class="anchored" data-anchor-id="substitute-these-into-the-measure">39. Substitute These Into the Measure</h2>
-<p><span class="math display">\[\mu_i=\operatorname{Tr}(|\psi\rangle\langle\psi|\,|i\rangle\langle i|)\]</span></p>
+<p><span class="math display">\[\mu_i=\mathrm{Tr}(|\psi\rangle\langle\psi|\ |i\rangle\langle i|)\]</span></p>
 </section>
 <section id="therefore" class="level2">
 <h2 class="anchored" data-anchor-id="therefore">40. Therefore</h2>
@@ -1450,7 +1465,7 @@ window.Quarto = {
 <section id="this-reverses-the-existing-candidate-construction" class="level2">
 <h2 class="anchored" data-anchor-id="this-reverses-the-existing-candidate-construction">43. This Reverses the Existing Candidate Construction</h2>
 <p>One might begin by assuming</p>
-<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>and then observe that</p>
 <p><span class="math display">\[|\psi_i|^2=c_i\]</span></p>
 <p>That algebra is correct but does not explain the square root.</p>
@@ -1478,11 +1493,11 @@ window.Quarto = {
 <p>From Addendum 72, alternative i carries cyclic recurrence phase</p>
 <p><span class="math display">\[\phi_i\]</span></p>
 <p>Therefore:</p>
-<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}\]</span></p>
 </section>
 <section id="the-unnormalized-count-coordinate-is" class="level2">
 <h2 class="anchored" data-anchor-id="the-unnormalized-count-coordinate-is">48. The Unnormalized Count Coordinate Is</h2>
-<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>Then:</p>
 <p><span class="math display">\[|\widetilde\psi_i|^2=c_i\]</span></p>
 </section>
@@ -1549,7 +1564,7 @@ window.Quarto = {
 <p>Let</p>
 <p><span class="math display">\[\psi=\psi_a+\psi_b\]</span></p>
 <p>Then:</p>
-<p><span class="math display">\[|\psi|^2=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}(\psi_a^*\psi_b)\]</span></p>
+<p><span class="math display">\[|\psi|^2=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re}(\psi_a^{\ast}\psi_b)\]</span></p>
 </section>
 <section id="writing" class="level2">
 <h2 class="anchored" data-anchor-id="writing">58. Writing</h2>
@@ -1717,7 +1732,7 @@ window.Quarto = {
 <section id="principle-the-quantum-measure-has-density-operator-form" class="level2">
 <h2 class="anchored" data-anchor-id="principle-the-quantum-measure-has-density-operator-form">88. Principle — The Quantum Measure Has Density-Operator Form</h2>
 <p>Under the stated complex-state-space assumptions,</p>
-<p><span class="math display">\[\mu_\rho(P)=\operatorname{Tr}(\rho P)\]</span></p>
+<p><span class="math display">\[\mu_\rho(P)=\mathrm{Tr}(\rho P)\]</span></p>
 </section>
 <section id="principle-the-born-rule-is-the-pure-state-rank-one-limit" class="level2">
 <h2 class="anchored" data-anchor-id="principle-the-born-rule-is-the-pure-state-rank-one-limit">89. Principle — The Born Rule Is the Pure-State Rank-One Limit</h2>
@@ -1733,7 +1748,7 @@ window.Quarto = {
 </section>
 <section id="principle-phase-and-magnitude-have-different-primitive-sources" class="level2">
 <h2 class="anchored" data-anchor-id="principle-phase-and-magnitude-have-different-primitive-sources">91. Principle — Phase and Magnitude Have Different Primitive Sources</h2>
-<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}\]</span></p>
 <p>Here:</p>
 <!-- source_pdf_page: 2441 -->
 <p>ci → realization magnitude,</p>
@@ -1820,7 +1835,7 @@ window.Quarto = {
 </blockquote>
 <p>The detector creates mutually exclusive readable macrostates:</p>
 <p><span class="math display">\[\downarrow\]</span></p>
-<p><span class="math display">\[\{i\}\]</span></p>
+<p><span class="math display">\[\lbrace i\rbrace\]</span></p>
 <p>Repeated realization produces occupancy counts:</p>
 <p><span class="math display">\[\downarrow\]</span></p>
 <p><span class="math display">\[ c_i\]</span></p>
@@ -1835,7 +1850,7 @@ window.Quarto = {
 <p><span class="math display">\[\mathcal H\]</span></p>
 <p>Classification consistency then gives the quantum measure:</p>
 <p><span class="math display">\[\downarrow\]</span></p>
-<p><span class="math display">\[\mu_\rho(P)=\operatorname{Tr}(\rho P)\]</span></p>
+<p><span class="math display">\[\mu_\rho(P)=\mathrm{Tr}(\rho P)\]</span></p>
 <p>For a pure state:</p>
 <p><span class="math display">\[\downarrow\]</span></p>
 <p><span class="math display">\[\rho_\psi=|\psi\rangle\langle\psi|\]</span></p>
@@ -1849,7 +1864,7 @@ window.Quarto = {
 <p><span class="math display">\[\downarrow\]</span></p>
 <!-- source_pdf_page: 2445 -->
 <p>ci iϕi</p>
-<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}\]</span></p>
 <p>Thus:</p>
 <blockquote class="blockquote">
 <p>realized count → normalized measure → Born measure → complex amplitude.</p>
@@ -1883,7 +1898,7 @@ window.Quarto = {
 <p>Once those recurrence states are represented through a complex inner-product space, a complete detector classification is represented by mutually orthogonal alternatives.</p>
 <p>The primitive count law then becomes an additive measure over orthogonal projectors.</p>
 <p>If the same physical detector alternative carries the same normalized realization measure regardless of which other alternatives complete the classification, the measure has the quantum form</p>
-<p><span class="math display">\[\mu_\rho(P)=\operatorname{Tr}(\rho P)\]</span></p>
+<p><span class="math display">\[\mu_\rho(P)=\mathrm{Tr}(\rho P)\]</span></p>
 <p>For a pure state and a rank-one detector outcome,</p>
 <p><span class="math display">\[\mu_i=|\langle i|\psi\rangle|^2\]</span></p>
 <p>The Born rule therefore appears not as a primitive probability axiom but as the quantum representation of normalized additive boundary realization.</p>
@@ -1892,7 +1907,7 @@ window.Quarto = {
 <p>Closure phase supplies</p>
 <p><span class="math display">\[ e^{i\phi_i}\]</span></p>
 <p>so the quantum coordinate becomes</p>
-<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}\]</span></p>
 <p>The square root is no longer guessed.</p>
 <p>It is required because the complex quantum coordinate carries a quadratic normalized realization measure.</p>
 <!-- source_pdf_page: 2447 -->
@@ -1926,7 +1941,7 @@ window.Quarto = {
 <!-- source_pdf_page: 2448 -->
 <p>Its magnitude is the square-root representation of normalized realized occupancy.</p>
 <p>The central statement is therefore:</p>
-<p>the Born rule does not primitively convert complex amplitude into probability. A detector boundary first produces realized occupancy. Normalization gives an additive count measure. Closure supplies the complex phase geometry in which quantum alternatives are represented. When that normalized count measure is required to remain additive and classification-consistent across orthogonal detector alternatives, it acquires the quantum form <span class="math inline">\(\mu_\rho(P)=\operatorname{Tr}(\rho P)\)</span>. The familiar rule <span class="math inline">\(\mu_i=|\langle i|\psi\rangle|^2\)</span> follows, and the &gt; square-root occupancy amplitude follows afterward.</p>
+<p>the Born rule does not primitively convert complex amplitude into probability. A detector boundary first produces realized occupancy. Normalization gives an additive count measure. Closure supplies the complex phase geometry in which quantum alternatives are represented. When that normalized count measure is required to remain additive and classification-consistent across orthogonal detector alternatives, it acquires the quantum form <span class="math inline">\(\mu_\rho(P)=\mathrm{Tr}(\rho P)\)</span>. The familiar rule <span class="math inline">\(\mu_i=|\langle i|\psi\rangle|^2\)</span> follows, and the &gt; square-root occupancy amplitude follows afterward.</p>
 <p>And hence:</p>
 <p>normalized realization occurs before the Born rule.</p>
 

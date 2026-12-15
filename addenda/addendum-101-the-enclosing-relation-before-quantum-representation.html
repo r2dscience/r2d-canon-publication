@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1079,8 +1094,7 @@ e^{i\phi}.
 <p>the measured realization weight is</p>
 <p><span class="math display">\[
 \boxed{
-|\psi_Q|^2
-=
+|\psi_Q|^2 =
 A_a^2+A_b^2+
 2A_aA_b\cos(\phi_b-\phi_a).
 }
@@ -1102,7 +1116,7 @@ A_a^2+A_b^2+
 <p>The enclosing measurement relation <span class="math inline">\(B_M\)</span> defines their joint compatibility:</p>
 <p><span class="math display">\[
 \boxed{
-B_M\Longrightarrow\{B_Q,B_D\}.
+B_M\Longrightarrow\lbrace B_Q,B_D\rbrace.
 }
 \]</span></p>
 <p>The detector has its own mathematically defined macrostate landscape before measurement.</p>
@@ -1133,7 +1147,7 @@ c_{D,i}.
 \]</span></p>
 <p>The conventional quantum prediction is represented by</p>
 <p><span class="math display">\[
-p_D(i)=\operatorname{Tr}(\rho_QE_i).
+p_D(i)=\mathrm{Tr}(\rho_QE_i).
 \]</span></p>
 <p>Consistency requires the two physical reads to agree when they describe the same calibrated measurement boundary:</p>
 <p><span class="math display">\[
@@ -1158,7 +1172,7 @@ B_{AB}.
 <p>That relation defines the possible joint realization of its peers:</p>
 <p><span class="math display">\[
 \boxed{
-B_{AB}\Longrightarrow\{B_A,B_B\}.
+B_{AB}\Longrightarrow\lbrace B_A,B_B\rbrace.
 }
 \]</span></p>
 <p>The local classifications are boundary-relative reads of the enclosing joint relation.</p>
@@ -1175,20 +1189,19 @@ B_{AB}\Longrightarrow\{B_A,B_B\}.
 \]</span></p>
 <p>The local reduced density operators,</p>
 <p><span class="math display">\[
-\rho_A=\operatorname{Tr}_B\rho_{AB},
+\rho_A=\mathrm{Tr}_B\rho_{AB},
 \qquad
-\rho_B=\operatorname{Tr}_A\rho_{AB},
+\rho_B=\mathrm{Tr}_A\rho_{AB},
 \]</span></p>
 <p>are incomplete local representations of the joint relation.</p>
 <p>Their mathematical availability does not require independent primitive occupancy of the local state identities alongside the occupied joint classification.</p>
 <p>This is the quantum counterpart of recursive replacement.</p>
 <p>Joint statehood is defined before independently complete local descriptions.</p>
 <p>The same quantum representation can satisfy no-signaling.</p>
-<p>For complete local measurement classifications <span class="math inline">\(\{E_i^{(a)}\}\)</span> and <span class="math inline">\(\{F_j^{(b)}\}\)</span>,</p>
+<p>For complete local measurement classifications <span class="math inline">\(\lbrace E_i^{(a)}\rbrace\)</span> and <span class="math inline">\(\lbrace F_j^{(b)}\rbrace\)</span>,</p>
 <p><span class="math display">\[
-p(i,j\mid a,b)
-=
-\operatorname{Tr}
+p(i,j\mid a,b) =
+\mathrm{Tr}
 \left[
 \rho_{AB}
 (E_i^{(a)}\otimes F_j^{(b)})
@@ -1197,9 +1210,8 @@ p(i,j\mid a,b)
 <p>Summing over Bob’s outcomes gives</p>
 <p><span class="math display">\[
 \boxed{
-p(i\mid a,b)
-=
-\operatorname{Tr}
+p(i\mid a,b) =
+\mathrm{Tr}
 \left[
 \rho_{AB}
 (E_i^{(a)}\otimes I_B)
@@ -1230,8 +1242,7 @@ Z_+Z_-=\ell_L^2.
 <p>Physical clock, ruler, and propagation calibrations come afterward.</p>
 <p>The corresponding spacetime interval is</p>
 <p><span class="math display">\[
-d\tau^2
-=
+d\tau^2 =
 dt^2-\frac{dx^2}{c_\Phi^2}
 \]</span></p>
 <p>in one spatial dimension.</p>

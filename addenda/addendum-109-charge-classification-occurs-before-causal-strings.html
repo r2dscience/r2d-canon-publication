@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -979,10 +994,10 @@ q=(Q_F,Q_H),
 <p>In the weak-coupling worldvolume representation, let <span class="math inline">\(\mathcal H\)</span> be the relevant Hilbert space. Its selected sector is</p>
 <p><span class="math display">\[
 \mathcal H^{\mathrm{BPS}}_q
-=\bigl\{\psi\in\mathcal H:
+=\bigl\lbrace\psi\in\mathcal H:
 \widehat Q_F\psi=Q_F^{(q)}\psi,\quad
 \widehat P\psi=Q_H\psi,\quad
-\psi\text{ satisfies the specified BPS condition}\bigr\}.
+\psi\text{ satisfies the specified BPS condition}\bigr\rbrace.
 \]</span></p>
 <p>The supersymmetric worldvolume description takes the appropriate right-moving sector to its ground state and counts allowed left-moving excitations at momentum <span class="math inline">\(P=Q_H\)</span>. The dimension</p>
 <p><span class="math display">\[
@@ -992,8 +1007,8 @@ d_q=\dim\mathcal H^{\mathrm{BPS}}_q
 <p>The paper uses the elliptic genus, a protected <em>weighted</em> count, to control the leading growth. Let <span class="math inline">\(I_q\)</span> denote its appropriate charge coefficient. A signed or weighted index need not equal the unsigned number <span class="math inline">\(d_q\)</span>, and <span class="math inline">\(d_q\)</span> itself need not remain unchanged with all moduli. In the regime analyzed, the two counts have the same leading logarithmic growth. Their difference matters when anyone asserts an <strong>exact</strong> horizon multiplicity. [1]</p>
 <p>The large-charge results are, in the conventions of the original calculation,</p>
 <p><span class="math display">\[
-\ln d_q\ \sim\
-2\pi\sqrt{Q_H\!\left(\frac{Q_F^2}{2}+1\right)},
+\ln d_q\ \sim\quad
+2\pi\sqrt{Q_H \left(\frac{Q_F^2}{2}+1\right)},
 \qquad
 S_{\mathrm{BH}}(q)
 =\frac{A_H(q)}{4G_5}
@@ -1088,8 +1103,8 @@ B_H &amp;: \text{classify complete realizations of }i_H(q).
 </ol>
 <p>In R²D, if the area law is the calibrated read of the horizon multiplicity, these relations give the proposed <em>leading count correspondence</em></p>
 <p><span class="math display">\[
-\ln |I_q| \sim\ \ln d_q\ \sim\
-S_H(q)=\ln W_H(q)\ \sim\
+\ln |I_q| \sim\ \ln d_q\ \sim\quad
+S_H(q)=\ln W_H(q)\ \sim\quad
 \frac{A_H(q)}{4G_5}.
 \]</span></p>
 <p>Here <span class="math inline">\(I_q\ne0\)</span> is understood where its logarithm appears, and every <span class="math inline">\(\sim\)</span> denotes leading entropy growth in the specified regime. The area law is a physical calibration in this chain. This equation says what numerical relation the protected sector reads. It is not an exact equality of sets, of individual state identities, or of a signed index with a positive integer fiber size.</p>

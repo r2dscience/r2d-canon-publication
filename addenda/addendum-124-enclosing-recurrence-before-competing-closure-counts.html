@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1024,14 +1039,14 @@ W_6(k)=\binom{6}{k}2^k=(1,12,60,160,240,192,64),
 <p>Let an enclosing occurrence class <span class="math inline">\(\chi\)</span> admit two subordinate peers. The selected peer can complete one of two closure modes, α or β; the second peer has closure readings <span class="math inline">\(p\)</span> or <span class="math inline">\(q\)</span>. Specify the complete admitted joint relation</p>
 <p><span class="math display">\[
 \boxed{\mathfrak D_\chi
-=\{(\alpha,p),(\alpha,q),(\beta,p)\}.}
+=\lbrace(\alpha,p),(\alpha,q),(\beta,p)\rbrace.}
 \]</span></p>
 <p>The candidate <span class="math inline">\((\beta,q)\)</span> is excluded by this enclosing specification. This domain is defined first; it is not obtained by assuming that independently completed subordinate events can be assembled in every combination.</p>
 <p>For the present finite construction, specify that the three admitted joint realizations correspond to <strong>three distinct native realizations</strong> of the boundary that owns <span class="math inline">\(\chi\)</span>. Denote them</p>
 <p><span class="math display">\[
-D=\{d_{\alpha p},d_{\alpha q},d_{\beta p}\},
+D=\lbrace d_{\alpha p},d_{\alpha q},d_{\beta p}\rbrace,
 \]</span></p>
-<p>and let the comparison classification <span class="math inline">\(m:D\to\{\alpha,\beta\}\)</span> read the selected peer’s closure mode. Then</p>
+<p>and let the comparison classification <span class="math inline">\(m:D\to\lbrace\alpha,\beta\rbrace\)</span> read the selected peer’s closure mode. Then</p>
 <p><span class="math display">\[
 D_\alpha=m^{-1}(\alpha),\quad |D_\alpha|=2,
 \qquad
@@ -1050,36 +1065,36 @@ D_\beta=m^{-1}(\beta),\quad |D_\beta|=1.
 </section>
 <section id="the-complete-enclosing-recurrence-specification" class="level2">
 <h2 class="anchored" data-anchor-id="the-complete-enclosing-recurrence-specification">124.3. The complete enclosing recurrence specification</h2>
-<p>Now specify a <strong>further enclosing comparison owner</strong> <span class="math inline">\(B_*\)</span> for a complete organization of <span class="math inline">\(M\)</span> distinguishable closure positions. A position is a component of the declared comparison domain, not a physical time interval, a persistent particle, or a microscopic agent choosing a mode. The label <span class="math inline">\(j\in\{1,\ldots,M\}\)</span> identifies where a completed closure is compared within the whole.</p>
+<p>Now specify a <strong>further enclosing comparison owner</strong> <span class="math inline">\(B_{\ast}\)</span> for a complete organization of <span class="math inline">\(M\)</span> distinguishable closure positions. A position is a component of the declared comparison domain, not a physical time interval, a persistent particle, or a microscopic agent choosing a mode. The label <span class="math inline">\(j\in\lbrace1,\ldots,M\rbrace\)</span> identifies where a completed closure is compared within the whole.</p>
 <p>The enclosing owner must supply:</p>
 <ol type="1">
-<li>A finite admitted complete joint domain <span class="math inline">\(\mathfrak M_*\)</span>, together with its native-identification rule.</li>
-<li>A complete read <span class="math inline">\(h_*:\mathfrak M_*\to\{0,\ldots,M\}\)</span>, where <span class="math inline">\(h_*(\mu)\)</span> is the number of α-mode closures in the complete configuration.</li>
+<li>A finite admitted complete joint domain <span class="math inline">\(\mathfrak M_{\ast}\)</span>, together with its native-identification rule.</li>
+<li>A complete read <span class="math inline">\(h_{\ast}:\mathfrak M_{\ast}\to\lbrace0,\ldots,M\rbrace\)</span>, where <span class="math inline">\(h_{\ast}(\mu)\)</span> is the number of α-mode closures in the complete configuration.</li>
 <li>The required compatibility among its closure positions, including any correlations or exclusions.</li>
 </ol>
-<p>If the count <span class="math inline">\(k=h_*(\mu)\)</span> is a <strong>readable macrostate distinction at <span class="math inline">\(B_*\)</span></strong>, write <span class="math inline">\(\pi_*=h_*\)</span> and define</p>
+<p>If the count <span class="math inline">\(k=h_{\ast}(\mu)\)</span> is a <strong>readable macrostate distinction at <span class="math inline">\(B_{\ast}\)</span></strong>, write <span class="math inline">\(\pi_{\ast}=h_{\ast}\)</span> and define</p>
 <p><span class="math display">\[
-\boxed{W_*(k)=|\pi_*^{-1}(k)|.}
-\tag{124.1}
+\boxed{W_{\ast}(k)=|\pi_{\ast}^{-1}(k)|.}
+\qquad\text{(124.1)}
 \]</span></p>
 <p>The total compatible native domain has count</p>
 <p><span class="math display">\[
-\Theta_*=\sum_{k=0}^{M}W_*(k).
+\Theta_{\ast}=\sum_{k=0}^{M}W_{\ast}(k).
 \]</span></p>
-<p>For a single admitted configuration <span class="math inline">\(\mu\)</span>, define its <strong>within-configuration</strong> completed closure counts by <span class="math inline">\(n_\alpha(\mu)=h_*(\mu)\)</span> and <span class="math inline">\(n_\beta(\mu)=M-h_*(\mu)\)</span>. These are not yet the canonical aggregate recurrence counts <span class="math inline">\(N_{\mathcal D_R}(\mathcal C_m)\)</span> of Part I.</p>
-<p>This is an enclosing-first specification: <span class="math inline">\(B_*\)</span> determines which whole configurations are admitted and which are native-distinct. A product or sequence notation used to enumerate them is <strong>not</strong> a claim that earlier completed lower-level objects causally construct the enclosing boundary. Conversely, neither existence nor readability of <span class="math inline">\(B_*\)</span> follows from <span class="math inline">\(D\)</span> alone. If no physical boundary actually supplies <span class="math inline">\(h_*\)</span> as a readable class and its native-identification rule, the enumeration remains a comparison count, not an established physical native multiplicity.</p>
+<p>For a single admitted configuration <span class="math inline">\(\mu\)</span>, define its <strong>within-configuration</strong> completed closure counts by <span class="math inline">\(n_\alpha(\mu)=h_{\ast}(\mu)\)</span> and <span class="math inline">\(n_\beta(\mu)=M-h_{\ast}(\mu)\)</span>. These are not yet the canonical aggregate recurrence counts <span class="math inline">\(N_{\mathcal D_R}(\mathcal C_m)\)</span> of Part I.</p>
+<p>This is an enclosing-first specification: <span class="math inline">\(B_{\ast}\)</span> determines which whole configurations are admitted and which are native-distinct. A product or sequence notation used to enumerate them is <strong>not</strong> a claim that earlier completed lower-level objects causally construct the enclosing boundary. Conversely, neither existence nor readability of <span class="math inline">\(B_{\ast}\)</span> follows from <span class="math inline">\(D\)</span> alone. If no physical boundary actually supplies <span class="math inline">\(h_{\ast}\)</span> as a readable class and its native-identification rule, the enumeration remains a comparison count, not an established physical native multiplicity.</p>
 <p>The following examples make those assumptions explicit.</p>
 </section>
 <section id="the-product-compatible-enclosing-relation" class="level2">
 <h2 class="anchored" data-anchor-id="the-product-compatible-enclosing-relation">124.4. The product-compatible enclosing relation</h2>
 <p><strong>Definition 1 — Full-product enclosing compatibility.</strong> Let <span class="math inline">\(D=D_\alpha\sqcup D_\beta\)</span> be a finite native realization domain with positive fiber sizes <span class="math inline">\(u_\alpha,u_\beta\)</span>. For a specified <span class="math inline">\(M\)</span>-position boundary, assume the enclosing owner admits the complete joint relation</p>
 <p><span class="math display">\[
-\mathfrak M_*^{\mathrm{prod}}=D^M,
+\mathfrak M_{\ast}^{\mathrm{prod}}=D^M,
 \]</span></p>
 <p>identifies distinct admitted tuples as distinct native realizations, and reads the α-mode count</p>
 <p><span class="math display">\[
-\pi_*(d_1,\ldots,d_M)
-=|\{j:m(d_j)=\alpha\}|.
+\pi_{\ast}(d_1,\ldots,d_M)
+=|\lbrace j:m(d_j)=\alpha\rbrace|.
 \]</span></p>
 <p>Full-product compatibility is a property of this <strong>chosen enclosing relation</strong>, not a universal independence law for physical recurrences.</p>
 <p><strong>Theorem 1 — Product-compatible recurrence multiplicity.</strong> Under Definition 1,</p>
@@ -1088,7 +1103,7 @@ D_\beta=m^{-1}(\beta),\quad |D_\beta|=1.
 W_M(k)=\binom{M}{k}u_\alpha^k u_\beta^{M-k},
 \qquad 0\le k\le M.
 }
-\tag{124.2}
+\qquad\text{(124.2)}
 \]</span></p>
 <p>Its generating polynomial is</p>
 <p><span class="math display">\[
@@ -1096,7 +1111,7 @@ W_M(k)=\binom{M}{k}u_\alpha^k u_\beta^{M-k},
 H_M(z)=\sum_{k=0}^{M}W_M(k)z^k
 =(u_\beta+u_\alpha z)^M.
 }
-\tag{124.3}
+\qquad\text{(124.3)}
 \]</span></p>
 <p><strong>Proof.</strong> A complete admitted tuple containing exactly <span class="math inline">\(k\)</span> α positions has <span class="math inline">\(\binom Mk\)</span> choices of the α-position subset. Each chosen α position has <span class="math inline">\(u_\alpha\)</span> admissible native labels and each remaining β position has <span class="math inline">\(u_\beta\)</span>. Because the enclosing relation admits precisely all such tuples and native identification distinguishes them, multiplication gives the stated native count. Summing the coefficients of the formal variable <span class="math inline">\(z\)</span> gives Equation (124.3). <span class="math inline">\(\square\)</span></p>
 <p>The theorem is combinatorial. It counts realizations admitted by an already specified enclosing relation; it does not assert that each position independently makes a choice, nor that realized recurrences obey a binomial probability law.</p>
@@ -1170,7 +1185,7 @@ W_6(k)=\binom6k2^k.
 \frac{W_M(k+1)}{W_M(k)}
 =\frac{M-k}{k+1}\frac{u_\alpha}{u_\beta}.
 }
-\tag{124.4}
+\qquad\text{(124.4)}
 \]</span></p>
 <p>For this six-position system,</p>
 <p><span class="math display">\[
@@ -1180,10 +1195,10 @@ W_6(k)=\binom6k2^k.
 \]</span></p>
 <p>Thus the native multiplicity landscape rises through four α completions and falls thereafter. Its logarithmic adjacent native-count difference is</p>
 <p><span class="math display">\[
-\Delta S_{*,k\to k+1}
+\Delta S_{\ast ,k\to k+1}
 =\ln\frac{W_M(k+1)}{W_M(k)}.
 \]</span></p>
-<p>This is a comparison of <em>native possible counts at <span class="math inline">\(B_*\)</span></em>. It is not automatically the across-boundary directional possibility <span class="math inline">\(\Delta P\)</span>, nor does its sign require every realized six-completion configuration to contain exactly four α closures. All seven count classes remain admitted under Definition 1.</p>
+<p>This is a comparison of <em>native possible counts at</em> <span class="math inline">\(B_{\ast}\)</span>. It is not automatically the across-boundary directional possibility <span class="math inline">\(\Delta P\)</span>, nor does its sign require every realized six-completion configuration to contain exactly four α closures. All seven count classes remain admitted under Definition 1.</p>
 </section>
 <section id="count-weighted-closure-incidences-are-not-realized-recurrence-counts" class="level2">
 <h2 class="anchored" data-anchor-id="count-weighted-closure-incidences-are-not-realized-recurrence-counts">124.6. Count-weighted closure incidences are not realized recurrence counts</h2>
@@ -1205,7 +1220,7 @@ I_\beta=M u_\beta(u_\alpha+u_\beta)^{M-1}.
 <p>Hence</p>
 <p><span class="math display">\[
 \boxed{\frac{I_\alpha}{I_\beta}=\frac{u_\alpha}{u_\beta}.}
-\tag{124.5}
+\qquad\text{(124.5)}
 \]</span></p>
 <p><strong>Proof.</strong> Differentiate <span class="math inline">\(H_M(z)=(u_\beta+u_\alpha z)^M\)</span> and evaluate at <span class="math inline">\(z=1\)</span>: <span class="math inline">\(H_M'(1)=\sum_k kW_M(k)=M u_\alpha(u_\alpha+u_\beta)^{M-1}\)</span>. Since <span class="math inline">\(\sum_k W_M(k)=(u_\alpha+u_\beta)^M\)</span>, the remaining-position incidence count is <span class="math inline">\(M\sum_kW_M(k)-I_\alpha\)</span>, giving the expression for <span class="math inline">\(I_\beta\)</span>. Division proves the ratio. <span class="math inline">\(\square\)</span></p>
 <p>For <span class="math inline">\(M=6\)</span>,</p>
@@ -1215,7 +1230,7 @@ I_\alpha=2916,\qquad I_\beta=1458,
 \]</span></p>
 <p>The native-count-weighted α count per complete native realization is</p>
 <p><span class="math display">\[
-\frac{I_\alpha}{\Theta_*}
+\frac{I_\alpha}{\Theta_{\ast}}
 =\frac{2916}{729}=4,
 \]</span></p>
 <p>and the corresponding β count is 2. These are <strong>arithmetic properties of the possible-count landscape</strong>, not claims that the observed six-closure recurrence count in every occurrence is 4:2, nor that the count owner samples possible states randomly.</p>
@@ -1227,7 +1242,7 @@ I_\alpha=2916,\qquad I_\beta=1458,
 <p>Retain exactly the same one-position domain <span class="math inline">\(D=D_\alpha\sqcup D_\beta\)</span>, with <span class="math inline">\(u_\alpha=2\)</span> and <span class="math inline">\(u_\beta=1\)</span>. Now specify a different enclosing owner that admits only homogeneous complete configurations:</p>
 <p><span class="math display">\[
 \boxed{
-\mathfrak M_*^{\mathrm{corr}}
+\mathfrak M_{\ast}^{\mathrm{corr}}
 =D_\alpha^M\ \sqcup\ D_\beta^M.
 }
 \]</span></p>
@@ -1247,20 +1262,20 @@ W_6^{\mathrm{corr}}(k)=0\ (1\le k\le5).
 </section>
 <section id="the-general-enclosing-recurrence-landscape-and-its-support" class="level2">
 <h2 class="anchored" data-anchor-id="the-general-enclosing-recurrence-landscape-and-its-support">124.8. The general enclosing recurrence landscape and its support</h2>
-<p>The product and homogeneous constructions are instances of the same general structure. For any finite enclosing-native domain <span class="math inline">\(\mathfrak M_*\)</span> with readable count classification <span class="math inline">\(\pi_*\)</span>, define the <strong>supported completed-count classes</strong></p>
+<p>The product and homogeneous constructions are instances of the same general structure. For any finite enclosing-native domain <span class="math inline">\(\mathfrak M_{\ast}\)</span> with readable count classification <span class="math inline">\(\pi_{\ast}\)</span>, define the <strong>supported completed-count classes</strong></p>
 <p><span class="math display">\[
-\mathcal K_* =\{k\in\{0,\ldots,M\}:W_*(k)&gt;0\}.
+\mathcal K_{\ast} =\lbrace k\in\lbrace0,\ldots,M\rbrace:W_{\ast}(k)&gt;0\rbrace.
 \]</span></p>
 <p>No probabilistic, product, or kinetic assumption is required.</p>
-<p><strong>Theorem 4 — Exact compatibility-determined recurrence support.</strong> In every admitted complete native realization <span class="math inline">\(\mu\)</span>, the number of α-mode completions belongs to <span class="math inline">\(\mathcal K_*\)</span>. Every <span class="math inline">\(k\in\mathcal K_*\)</span> is realized by at least one admitted complete native realization, by the definition of native multiplicity. Hence:</p>
+<p><strong>Theorem 4 — Exact compatibility-determined recurrence support.</strong> In every admitted complete native realization <span class="math inline">\(\mu\)</span>, the number of α-mode completions belongs to <span class="math inline">\(\mathcal K_{\ast}\)</span>. Every <span class="math inline">\(k\in\mathcal K_{\ast}\)</span> is realized by at least one admitted complete native realization, by the definition of native multiplicity. Hence:</p>
 <ul>
-<li>The <strong>exact admitted α-count domain</strong> is <span class="math inline">\(\mathcal K_*\)</span>.</li>
-<li>The <strong>exact admitted β-count domain</strong> is <span class="math inline">\(\{M-k:k\in\mathcal K_*\}\)</span>.</li>
-<li>Every admitted realization has an α majority if and only if <span class="math inline">\(\min\mathcal K_*&gt;M/2\)</span>.</li>
-<li>Every admitted realization has a β majority if and only if <span class="math inline">\(\max\mathcal K_*&lt;M/2\)</span>.</li>
-<li>The completed count pair is uniquely fixed if and only if <span class="math inline">\(|\mathcal K_*|=1\)</span>.</li>
+<li>The <strong>exact admitted α-count domain</strong> is <span class="math inline">\(\mathcal K_{\ast}\)</span>.</li>
+<li>The <strong>exact admitted β-count domain</strong> is <span class="math inline">\(\lbrace M-k:k\in\mathcal K_{\ast}\rbrace\)</span>.</li>
+<li>Every admitted realization has an α majority if and only if <span class="math inline">\(\min\mathcal K_{\ast}&gt;M/2\)</span>.</li>
+<li>Every admitted realization has a β majority if and only if <span class="math inline">\(\max\mathcal K_{\ast}&lt;M/2\)</span>.</li>
+<li>The completed count pair is uniquely fixed if and only if <span class="math inline">\(|\mathcal K_{\ast}|=1\)</span>.</li>
 </ul>
-<p><strong>Proof.</strong> Equation (124.1) states that <span class="math inline">\(W_*(k)&gt;0\)</span> precisely when at least one admitted native realization has count <span class="math inline">\(k\)</span>. The displayed statements follow by comparing each possible <span class="math inline">\(k\)</span> with <span class="math inline">\(M-k\)</span> and by requiring the support to contain one element for unique completed counts. <span class="math inline">\(\square\)</span></p>
+<p><strong>Proof.</strong> Equation (124.1) states that <span class="math inline">\(W_{\ast}(k)&gt;0\)</span> precisely when at least one admitted native realization has count <span class="math inline">\(k\)</span>. The displayed statements follow by comparing each possible <span class="math inline">\(k\)</span> with <span class="math inline">\(M-k\)</span> and by requiring the support to contain one element for unique completed counts. <span class="math inline">\(\square\)</span></p>
 <p>This theorem establishes the <strong>extent of determination by enclosing admissibility</strong>. The boundary may fix an exact count, a count range, an unconditional direction, or no directional majority at all. It need not select a particular subordinate history.</p>
 <section id="a-simple-sufficient-bound-from-position-compatibility" class="level3">
 <h3 class="anchored" data-anchor-id="a-simple-sufficient-bound-from-position-compatibility">A simple sufficient bound from position compatibility</h3>
@@ -1272,7 +1287,7 @@ A\le n_\alpha(\mu)\le A+F,\qquad
 B\le n_\beta(\mu)\le B+F,
 \qquad n_\alpha(\mu)+n_\beta(\mu)=M.
 }
-\tag{124.6}
+\qquad\text{(124.6)}
 \]</span></p>
 <p>These are bounds, not necessarily realized endpoints. Other enclosing constraints may narrow them.</p>
 <p>For <span class="math inline">\(M=6\)</span> with <span class="math inline">\(A=4\)</span>, <span class="math inline">\(B=1\)</span>, and <span class="math inline">\(F=1\)</span>, only <span class="math inline">\((n_\alpha,n_\beta)=(4,2)\)</span> or <span class="math inline">\((5,1)\)</span> can occur before any further exclusion. Therefore <span class="math inline">\(n_\alpha&gt;n_\beta\)</span> for every admitted realization, even though the exact count pair has not been fixed. More generally, <span class="math inline">\(A&gt;B+F\)</span> is sufficient to guarantee an α majority.</p>
@@ -1282,17 +1297,17 @@ B\le n_\beta(\mu)\le B+F,
 <h2 class="anchored" data-anchor-id="fixing-completed-counts-without-selecting-a-microscopic-history">124.9. Fixing completed counts without selecting a microscopic history</h2>
 <p>A more enclosing condition can restrict the complete domain to one count class. In the six-position full-product example, suppose the enclosing owner admits precisely</p>
 <p><span class="math display">\[
-\mathfrak M_*^{(4)}
-=\{\mu\in D^6:\pi_*(\mu)=4\}.
+\mathfrak M_{\ast}^{(4)}
+=\lbrace\mu\in D^6:\pi_{\ast}(\mu)=4\rbrace.
 \]</span></p>
 <p>There are</p>
 <p><span class="math display">\[
-\boxed{|\mathfrak M_*^{(4)}|=\binom64 2^4=240}
+\boxed{|\mathfrak M_{\ast}^{(4)}|=\binom64 2^4=240}
 \]</span></p>
 <p>distinct admitted native realizations, but every one has</p>
 <p><span class="math display">\[
 \boxed{n_\alpha(\mu)=4,\qquad n_\beta(\mu)=2.}
-\tag{124.7}
+\qquad\text{(124.7)}
 \]</span></p>
 <p>If a complete configuration of this class occurs and each declared position corresponds to one completed subordinate closure, its total α and β closure counts are fixed exactly. It does not matter which of the 240 compatible native realizations is occupied.</p>
 <p>Thus one enclosing compatibility constraint can determine the count of completed modes <strong>without</strong> uniquely determining their subordinate sources, arrangements, or histories. The result does not require a lottery among the 240 possibilities or a microscopic rule evaluating their number.</p>
@@ -1300,16 +1315,16 @@ B\le n_\beta(\mu)\le B+F,
 </section>
 <section id="possible-count-enclosing-direction-and-realized-occupancy-are-distinct" class="level2">
 <h2 class="anchored" data-anchor-id="possible-count-enclosing-direction-and-realized-occupancy-are-distinct">124.10. Possible count, enclosing direction, and realized occupancy are distinct</h2>
-<p>The foregoing results are exact statements about <span class="math inline">\(W_*(k)\)</span>, its support, and the admitted complete configurations at <span class="math inline">\(B_*\)</span>. They do not yet establish an observed recurrence distribution.</p>
+<p>The foregoing results are exact statements about <span class="math inline">\(W_{\ast}(k)\)</span>, its support, and the admitted complete configurations at <span class="math inline">\(B_{\ast}\)</span>. They do not yet establish an observed recurrence distribution.</p>
 <p>Part I supplies a separate <strong>proportional state occurrence</strong> postulate, for a specified sufficiently resolved realization domain,</p>
 <p><span class="math display">\[
-\frac{\nu_*(k)}{\nu_*(\ell)}
-\approx\frac{W_*(k)}{W_*(\ell)}.
+\frac{\nu_{\ast}(k)}{\nu_{\ast}(\ell)}
+\approx\frac{W_{\ast}(k)}{W_{\ast}(\ell)}.
 \]</span></p>
-<p>The approximate equality is not a combinatorial identity, and <span class="math inline">\(\nu_*\)</span> is not the count of completed subordinate closures merely because its macrostate label happens to be a completed-closure count.</p>
-<p>Similarly, a larger native count <span class="math inline">\(W_*(k)\)</span> does not by itself determine structural occupancy when <span class="math inline">\(B_*\)</span> has a further enclosing boundary <span class="math inline">\(B_+\)</span>. With native enclosing-compatible counts <span class="math inline">\(\Theta_{+\mid *,k}\)</span>, Part I defines</p>
+<p>The approximate equality is not a combinatorial identity, and <span class="math inline">\(\nu_{\ast}\)</span> is not the count of completed subordinate closures merely because its macrostate label happens to be a completed-closure count.</p>
+<p>Similarly, a larger native count <span class="math inline">\(W_{\ast}(k)\)</span> does not by itself determine structural occupancy when <span class="math inline">\(B_{\ast}\)</span> has a further enclosing boundary <span class="math inline">\(B_+\)</span>. With native enclosing-compatible counts <span class="math inline">\(\Theta_{+\mid \ast ,k}\)</span>, Part I defines</p>
 <p><span class="math display">\[
-P_{*,k}=\ln\frac{\Theta_{+\mid *,k}}{W_*(k)},
+P_{\ast ,k}=\ln\frac{\Theta_{+\mid \ast ,k}}{W_{\ast}(k)},
 \]</span></p>
 <p>and the realized structural occupancy relation</p>
 <p><span class="math display">\[
@@ -1320,13 +1335,13 @@ P_{*,k}=\ln\frac{\Theta_{+\mid *,k}}{W_*(k)},
 <p>Under proportional occurrence realization this becomes</p>
 <p><span class="math display">\[
 \boxed{
-\frac{c_*(\ell)}{c_*(k)}
-\approx\frac{\Theta_{+\mid *,\ell}}{\Theta_{+\mid *,k}}
+\frac{c_{\ast}(\ell)}{c_{\ast}(k)}
+\approx\frac{\Theta_{+\mid \ast ,\ell}}{\Theta_{+\mid \ast ,k}}
 e^{-\Delta R_{k\to\ell}}.
 }
-\tag{124.8}
+\qquad\text{(124.8)}
 \]</span></p>
-<p>Thus the preferred native-count class at <span class="math inline">\(B_*\)</span>, the enclosing-compatible possibility under <span class="math inline">\(B_+\)</span>, and the physically realized occupancy are different readings. The exact 4:2 native multiplicity maximum in Section 124.5 is not a universal statement that the physical system must have 4:2 occupancy under arbitrary additional enclosing conditions.</p>
+<p>Thus the preferred native-count class at <span class="math inline">\(B_{\ast}\)</span>, the enclosing-compatible possibility under <span class="math inline">\(B_+\)</span>, and the physically realized occupancy are different readings. The exact 4:2 native multiplicity maximum in Section 124.5 is not a universal statement that the physical system must have 4:2 occupancy under arbitrary additional enclosing conditions.</p>
 <p>This preserves R²D’s distinction between the organization of possibility and its realization, without importing an entropy-production requirement or a stochastic event selector.</p>
 </section>
 <section id="the-recurrence-law-is-not-replaced-by-the-multiplicity-landscape" class="level2">
@@ -1339,7 +1354,7 @@ N_{\mathcal D_R}(\mathcal C_{n,a})
 =C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
-\tag{124.9}
+\qquad\text{(124.9)}
 \]</span></p>
 <p>These are completed recurrence counts, not native possible multiplicities of complete configurations. The law does not authorize adding all competing closure recurrences as though their sum constructed the enclosing occurrence, nor does it imply that mode-specific closure recurrences are equivalent representative-peer counts.</p>
 <p>For the complete configuration construction, a further <strong>occurrence-to-recurrence correspondence</strong> would be necessary to turn counted occurrences of readable <span class="math inline">\(k\)</span>-classes into measured totals of completed α and β closures. It must be specified independently, and the canonical recurrence comparison must hold wherever invoked.</p>
@@ -1368,7 +1383,7 @@ N_{\mathcal D_R}(\chi_{n+1}).
 <section id="results-and-limits" class="level2">
 <h2 class="anchored" data-anchor-id="results-and-limits">124.13. Results and limits</h2>
 <p>The addendum establishes the following finite results:</p>
-<p><strong>Result 1 — Complete recurrence multiplicity belongs to the enclosing boundary.</strong> An admitted complete configuration domain and its native-identification and readable-class rules determine <span class="math inline">\(W_*(k)\)</span>. Local mode-fiber sizes alone do not.</p>
+<p><strong>Result 1 — Complete recurrence multiplicity belongs to the enclosing boundary.</strong> An admitted complete configuration domain and its native-identification and readable-class rules determine <span class="math inline">\(W_{\ast}(k)\)</span>. Local mode-fiber sizes alone do not.</p>
 <p><strong>Result 2 — Product-compatible recurrence multiplicity has an exact binomial form.</strong> Where the enclosing boundary explicitly admits every joint combination, <span class="math inline">\(W_M(k)=\binom Mk u_\alpha^k u_\beta^{M-k}\)</span>. For the specified six-position example, the maximal native class is 4:2.</p>
 <p><strong>Result 3 — The count-weighted incidence ratio is an exact possible-count identity.</strong> For the product-compatible relation, <span class="math inline">\(I_\alpha/I_\beta=u_\alpha/u_\beta\)</span>. This is not by itself a realized recurrence-frequency law.</p>
 <p><strong>Result 4 — Correlated enclosing compatibility changes the entire landscape.</strong> Complete joint restrictions can change support, multiplicity, and count-weighted incidence ratios even when every one-position projection is unchanged.</p>

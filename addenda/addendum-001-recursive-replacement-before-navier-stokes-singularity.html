@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1069,8 +1084,7 @@ c_{\mathrm{core}}\to 0
 <p>For an incompressible fluid of constant density, Navier–Stokes may be written</p>
 <p><span class="math display">\[
 \frac{\partial\mathbf u}{\partial t}
-+(\mathbf u\cdot\nabla)\mathbf u
-=
++(\mathbf u\cdot\nabla)\mathbf u =
 -\nabla p+\nu\nabla^2\mathbf u+\mathbf f,
 \]</span></p>
 <p>together with</p>
@@ -1079,7 +1093,7 @@ c_{\mathrm{core}}\to 0
 \]</span></p>
 <p>after the appropriate normalization of density. The variables</p>
 <p><span class="math display">\[
-\mathbf x,\;t,\;\mathbf u,\;p
+\mathbf x,\ t,\ \mathbf u,\ p
 \]</span></p>
 <p>form a continuous field representation.</p>
 <p>This representation makes an important assumption that is usually implicit:</p>
@@ -1128,8 +1142,7 @@ c_B\longrightarrow n_B\longrightarrow\rho_B.
 <p>It is occupancy represented per projected spatial volume.</p>
 <p>Likewise, a continuum velocity can arise as a local averaged read over many subordinate realizations. Schematically,</p>
 <p><span class="math display">\[
-\mathbf u_B
-=
+\mathbf u_B =
 \frac{1}{c_B}
 \sum_{\alpha=1}^{c_B}\mathbf v_\alpha,
 \]</span></p>
@@ -1275,7 +1288,7 @@ V_{\mathrm{core}}\asymp\ell_r^2\ell_z.
 <p><span class="math display">\[
 V_{\mathrm{core}}
 \asymp
-\tau\,\tau^{1/2-h},
+\tau\ \tau^{1/2-h},
 \]</span></p>
 <p>and hence</p>
 <p><span class="math display">\[
@@ -1439,8 +1452,7 @@ c_\ast.
 <p>The value of <span class="math inline">\(c_\ast\)</span> can depend on the physical system and on how accurately a continuum description is required to hold.</p>
 <p>Write</p>
 <p><span class="math display">\[
-c_{\mathrm{core}}
-=
+c_{\mathrm{core}} =
 c_0
 \left(
 \frac{\tau}{\tau_0}
@@ -1456,8 +1468,7 @@ c_{\mathrm{core}}=c_\ast.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
-c_\ast
-=
+c_\ast =
 c_0
 \left(
 \frac{\tau_\ast}{\tau_0}
@@ -1465,8 +1476,7 @@ c_0
 \]</span></p>
 <p>Solving,</p>
 <p><span class="math display">\[
-\frac{\tau_\ast}{\tau_0}
-=
+\frac{\tau_\ast}{\tau_0} =
 \left(
 \frac{c_\ast}{c_0}
 \right)^{1/(3/2-h)}.
@@ -1504,8 +1514,7 @@ Kn\to O(1),
 \]</span></p>
 <p>Thus, for fixed finite mean free path,</p>
 <p><span class="math display">\[
-Kn_r
-=
+Kn_r =
 \frac{\ell_{\mathrm{mfp}}}{\ell_r}
 \asymp
 \ell_{\mathrm{mfp}}\tau^{-1/2}.
@@ -1572,12 +1581,12 @@ c_B\in\mathbb N.
 <p>Eventually the projected field would require spatial differences finer than those supportable by a large realized count.</p>
 <p>The mathematical field can continue:</p>
 <p><span class="math display">\[
-0.1,\;0.01,\;0.001,\;0.0001,\ldots
+0.1,\ 0.01,\ 0.001,\ 0.0001,\ldots
 \]</span></p>
 <p>of an arbitrarily defined continuum element.</p>
 <p>The physical count cannot continue through</p>
 <p><span class="math display">\[
-1,\;0.1,\;0.01
+1,\ 0.1,\ 0.01
 \]</span></p>
 <p>realizations.</p>
 <p>There is no fractional subordinate occurrence corresponding to</p>
@@ -1649,8 +1658,7 @@ M_{\mathrm{core}}u^2,
 <p><span class="math display">\[
 E_{\mathrm{core}}
 \sim
-\tau^{3/2-h}\tau^{-1-2h}
-=
+\tau^{3/2-h}\tau^{-1-2h} =
 \tau^{1/2-3h}.
 \]</span></p>
 <p>Since</p>
@@ -1680,8 +1688,7 @@ u_{\mathrm{core}}\to\infty.
 <p>This suggests a broader R²D interpretation.</p>
 <p>A velocity is a ratio:</p>
 <p><span class="math display">\[
-u
-=
+u =
 \frac{\text{projected spatial change}}
 {\text{projected temporal change}}.
 \]</span></p>
@@ -1699,8 +1706,7 @@ V_{\mathrm{core}}\to0.
 <h2 class="anchored" data-anchor-id="the-reynolds-number-scaling-remains-a-clue-not-a-primitive-mapping">16. The Reynolds-number scaling remains a clue, not a primitive mapping</h2>
 <p>The singular solution contains another remarkable relation. The angular Reynolds number satisfies</p>
 <p><span class="math display">\[
-Re_\theta
-=
+Re_\theta =
 \frac{|u_\theta|\ell_r}{\nu}
 \asymp
 \tau^{-h}
@@ -1841,8 +1847,7 @@ c_{\mathrm{core}}\to\infty.
 \left[
 \lim_{v_\ast\to0}
 c_{\mathrm{core}}
-\right]
-=
+\right] =
 \infty
 \]</span></p>
 <p>in the idealized extended-real sense.</p>
@@ -1860,8 +1865,7 @@ v_\ast&gt;0,
 \left[
 \lim_{\tau\to0}
 c_{\mathrm{core}}
-\right]
-=
+\right] =
 0.
 \]</span></p>
 <p>Schematically,</p>
@@ -1960,8 +1964,7 @@ c_{\mathrm{core}}
 <p>This result provides an unusually useful analogue for the R²D interpretation of the Einstein field equations.</p>
 <p>The Einstein field equations are written</p>
 <p><span class="math display">\[
-G_{\mu\nu}
-=
+G_{\mu\nu} =
 \frac{8\pi G}{c^4}T_{\mu\nu}.
 \]</span></p>
 <p>They are constructed in smooth differential geometry.</p>
@@ -2065,7 +2068,7 @@ c_B=1.
 <p>It should be derivation of Navier–Stokes from R²D.</p>
 <p>Specifically, future development should seek a primitive boundary transport law constructed only from the established R²D architecture:</p>
 <p><span class="math display">\[
-P,\;R,\;C,\;W,\;c,\;\lambda,\;\nu,
+P,\ R,\ C,\ W,\ c,\ \lambda,\ \nu,
 \]</span></p>
 <p>and their across-boundary relations.</p>
 <p>That law should then be tested for whether its dense-occupancy EP projection reproduces:</p>

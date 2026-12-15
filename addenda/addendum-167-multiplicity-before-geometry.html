@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -999,12 +1014,12 @@ window.Quarto = {
 <p>At boundary <span class="math inline">\(B\)</span>, let <span class="math inline">\(\mathfrak M_B\)</span> denote the finite domain of compatible joint subordinate realizations, and let</p>
 <p><span class="math display">\[
 \pi_B:\mathfrak M_B\longrightarrow\mathcal M_B
-\tag{167.1}
+\qquad\text{(167.1)}
 \]</span></p>
 <p>be its native classification. For a readable state <span class="math inline">\(i\)</span>, the corresponding possible multiplicity is</p>
 <p><span class="math display">\[
 W_{B,i}=\left|\pi_B^{-1}(i)\right|.
-\tag{167.2}
+\qquad\text{(167.2)}
 \]</span></p>
 <p>The count of possible compatible realizations is not the count of realized occurrences. For a realized record <span class="math inline">\(x\in\mathfrak M_B\)</span>, its native read is <span class="math inline">\(\pi_B(x)\)</span>. A sequence of realized records may subsequently define an occurrence count at the appropriate boundary.</p>
 <p>This is the distinction that Boltzmann made mathematically accessible through complexions [1]. R²D extends it recursively: the enclosing distinction determines which subordinate differences count, which compatible realizations belong to a particular state, and which identities remain readable upon changing the boundary.</p>
@@ -1023,13 +1038,13 @@ W_{B,i}=\left|\pi_B^{-1}(i)\right|.
 <p><span class="math display">\[
 W_i=\binom{10}{i},
 \qquad 0\leq i\leq10.
-\tag{167.3}
+\qquad\text{(167.3)}
 \]</span></p>
 <p>The familiar geometry of the binomial multiplicity landscape is obtained by plotting these multiplicities, or an appropriate monotone read such as <span class="math inline">\(\ln W_i\)</span>, against the native classification <span class="math inline">\(i\)</span>.</p>
 <p>The actual realization may contain six heads. Its read is six. The native multiplicity of that read is</p>
 <p><span class="math display">\[
 W_6=\binom{10}{6}=210.
-\tag{167.4}
+\qquad\text{(167.4)}
 \]</span></p>
 <p>The ensemble does not contain 210 simultaneously realized copies of six heads. Nor is an independently existing geometric hill required to produce the six-head observation.</p>
 <p>The geometry represents the relationship among all of the admitted occupancy classes. An individual read classifies the realized arrangement relative to that relationship. The numbers six and 210 answer different questions.</p>
@@ -1041,18 +1056,18 @@ W_6=\binom{10}{6}=210.
 <p>A machine instructed to draw a Koch curve begins with a segment and a specified replacement rule. Every segment is replaced by four connected segments, each with one-third of the parent segment’s length.</p>
 <p>Let <span class="math inline">\(n\)</span> be the number of replacements and <span class="math inline">\(l_0\)</span> the initial segment length. The imposed rule specifies</p>
 <p><span class="math display">\[
-N_n=4^n,\qquad l_n=l_0\,3^{-n}.
-\tag{167.5}
+N_n=4^n,\qquad l_n=l_0\ 3^{-n}.
+\qquad\text{(167.5)}
 \]</span></p>
 <p>The polygonal length at that level is</p>
 <p><span class="math display">\[
 L_n=N_nl_n=l_0\left(\frac{4}{3}\right)^n.
-\tag{167.6}
+\qquad\text{(167.6)}
 \]</span></p>
 <p>Under the prescribed similarity construction, the dimension of the limiting Koch curve is</p>
 <p><span class="math display">\[
 D=\frac{\ln 4}{\ln 3}.
-\tag{167.7}
+\qquad\text{(167.7)}
 \]</span></p>
 <p>The derivation is exact for the ideal construction. It is not necessary for a physical machine to execute infinitely many replacements. The mathematical limit is a property of the specified recursive family.</p>
 <p>What preceded this geometry?</p>
@@ -1069,13 +1084,13 @@ D=\frac{\ln 4}{\ln 3}.
 <p>For a fixed observation protocol, let <span class="math inline">\(N(\ell)\)</span> denote the number of resolving elements of size <span class="math inline">\(\ell\)</span> used to describe a selected extent of the coast. If a scaling regime is observed,</p>
 <p><span class="math display">\[
 N(\ell)\simeq C\left(\frac{\ell_0}{\ell}\right)^D,
-\tag{167.8}
+\qquad\text{(167.8)}
 \]</span></p>
 <p>where <span class="math inline">\(C\)</span> is dimensionless and <span class="math inline">\(\ell_0\)</span> is a reference length, then a length proxy (for an appropriate divider or cover convention) scales as</p>
 <p><span class="math display">\[
 L_{\mathrm{read}}(\ell)=\ell N(\ell)
 \simeq C\ell_0^D\ell^{1-D}.
-\tag{167.9}
+\qquad\text{(167.9)}
 \]</span></p>
 <p>For <span class="math inline">\(D&gt;1\)</span> this proxy increases with decreasing resolving scale within the scaling regime. The exact measurement of a physical coastline requires specifying the observation method, boundary, conditions, and range of resolutions over which the relationship applies. A real coast need not be an exact self-similar fractal over all scales; neither equation establishes a physically infinite length.</p>
 <p>The usual coastline paradox is not a contradiction in arithmetic. Measurements at different resolutions count different distinguishable segments or covering elements. Under R²D, the question is whether those counts retain the identity of a common physical quantity across boundary replacement, rather than simply whether they can all be expressed in meters.</p>
@@ -1095,10 +1110,10 @@ L_{\mathrm{read}}(\ell)=\ell N(\ell)
 <p>A classification or complete incidence relation can specify which distinctions belong together before those distinctions are enumerated. When a geometric or topological description preserves this information, its calculations expose that ordering. One need not first assign lengths to the objects to organize their relations.</p>
 <p>An elementary finite example makes the distinction among counts, relations, and geometry explicit. Let four readable labels be <span class="math inline">\(a,b,c,d\)</span>. Two possible enclosing classifications into pairs are</p>
 <p><span class="math display">\[
-\mathcal P_0=\{\{a,b\},\{c,d\}\},
+\mathcal P_0=\lbrace \lbrace a,b\rbrace,\lbrace c,d\rbrace\rbrace,
 \qquad
-\mathcal P_1=\{\{a,c\},\{b,d\}\}.
-\tag{167.10}
+\mathcal P_1=\lbrace \lbrace a,c\rbrace,\lbrace b,d\rbrace\rbrace.
+\qquad\text{(167.10)}
 \]</span></p>
 <p>At the coarse level, both define two classes. Each class has two subordinate labels, and both refine to four singleton labels. The recursive count sequence is identical, but the actual relationships differ: <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> share a class in <span class="math inline">\(\mathcal P_0\)</span> and not in <span class="math inline">\(\mathcal P_1\)</span>.</p>
 <p>This is not a distinction between the abstract isomorphism types of two unlabeled trees. Those are identical. It is a distinction between the relationships of the specified, independently identified labels in their respective complete comparisons.</p>
@@ -1112,16 +1127,16 @@ L_{\mathrm{read}}(\ell)=\ell N(\ell)
 <p>The converse question is equally important: does the geometry of a set of readable outcomes uniquely identify the multiplicity underlying those outcomes?</p>
 <p>Consider two finite owners with the same observable domain</p>
 <p><span class="math display">\[
-\mathcal M=\{-1,0,1\}.
-\tag{167.11}
+\mathcal M=\lbrace -1,0,1\rbrace.
+\qquad\text{(167.11)}
 \]</span></p>
 <p>Assign both the same metric on the observable labels, <span class="math inline">\(d(i,j)=|i-j|\)</span>. Their visible geometric and topological structures are identical.</p>
 <p>Define their complete realization domains by</p>
 <p><span class="math display">\[
-\mathfrak M_A=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{A,i}\},
+\mathfrak M_A=\lbrace (i,r):i\in\mathcal M,\ 1\leq r\leq W_{A,i}\rbrace,
 \qquad
-\mathfrak M_B=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{B,i}\},
-\tag{167.12}
+\mathfrak M_B=\lbrace (i,r):i\in\mathcal M,\ 1\leq r\leq W_{B,i}\rbrace,
+\qquad\text{(167.12)}
 \]</span></p>
 <p>with the same native read <span class="math inline">\(\pi(i,r)=i\)</span> but the following admitted multiplicities:</p>
 <table class="caption-top table">
@@ -1159,14 +1174,14 @@ L_{\mathrm{read}}(\ell)=\ell N(\ell)
 <p>Nevertheless,</p>
 <p><span class="math display">\[
 W_{A,0}=4,\qquad W_{B,0}=2.
-\tag{167.13}
+\qquad\text{(167.13)}
 \]</span></p>
 <p>Even if a uniform possible-record reference is selected for each complete domain, the resulting central-class reference measures differ:</p>
 <p><span class="math display">\[
 p_A(0)=\frac{2}{3},
 \qquad
 p_B(0)=\frac{1}{3}.
-\tag{167.14}
+\qquad\text{(167.14)}
 \]</span></p>
 <p>This establishes the exact non-identifiability statement:</p>
 <blockquote class="blockquote">
@@ -1251,12 +1266,12 @@ p_B(0)=\frac{1}{3}.
 <h3 class="anchored" data-anchor-id="application-to-the-birch-and-swinnerton-dyer-conjecture">167.9.1. Application to the Birch and Swinnerton-Dyer conjecture</h3>
 <p>For an elliptic curve <span class="math inline">\(E\)</span> over <span class="math inline">\(\mathbb Q\)</span>, the Birch and Swinnerton-Dyer conjecture proposes an equality between the algebraic rank and the order of vanishing of its <span class="math inline">\(L\)</span>-function at <span class="math inline">\(s=1\)</span> [7]:</p>
 <p><span class="math display">\[
-r_{\mathrm{alg}}=\operatorname{rank}E(\mathbb Q),
+r_{\mathrm{alg}}=\mathrm{rank}\ E(\mathbb Q),
 \qquad
-r_{\mathrm{an}}=\operatorname{ord}_{s=1}L(E,s),
+r_{\mathrm{an}}=\mathrm{ord}_{s=1}\ L(E,s),
 \qquad
 r_{\mathrm{alg}}\overset{?}{=}r_{\mathrm{an}}.
-\tag{167.15}
+\qquad\text{(167.15)}
 \]</span></p>
 <p>Its refined form also relates the leading analytic coefficient to global and local arithmetic invariants, including the regulator, real period, local factors, rational torsion, and the order of the Tate–Shafarevich group. Those are native mathematical quantities, not physical observables.</p>
 <p>The R²D research question is whether a complete arithmetic compatibility can be identified such that independent rational directions and successive analytic cancellations are two faithful reads of that same relation. A companion question is whether the complete mutual comparison of those directions, together with the other independently defined arithmetic information, produces the first surviving analytic coefficient with its correct normalization.</p>

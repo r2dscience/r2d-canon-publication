@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1012,17 +1027,14 @@ i=0,1,\ldots,10.
 \]</span></p>
 <p>Its native multiplicity ratio is</p>
 <p><span class="math display">\[
-\frac{W_{n,6}}{W_{n,5}}
-=
-\frac{\binom{10}{6}}{\binom{10}{5}}
-=
+\frac{W_{n,6}}{W_{n,5}} =
+\frac{\binom{10}{6}}{\binom{10}{5}} =
 \frac56.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S_{n,5\rightarrow6}
-=
+\Delta S_{n,5\rightarrow6} =
 \ln\frac56&lt;0.
 }
 \]</span></p>
@@ -1047,8 +1059,7 @@ J=\sum_{a=1}^{10}i_a.
 <p>It is not a restoration of one hundred individually readable coin states at <span class="math inline">\(B_{n+1}\)</span>. The objects entering the enclosing classification are the ten already-defined <span class="math inline">\(B_n\)</span> peer landscapes.</p>
 <p>Their compatible multiplicities compose through</p>
 <p><span class="math display">\[
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_{\sum_a i_a=J}
 \prod_{a=1}^{10}W_{n,a,i_a}.
 \]</span></p>
@@ -1065,16 +1076,14 @@ W_{n+1,J}=\binom{100}{J}.
 <p>Their compatible extension multiplicity is</p>
 <p><span class="math display">\[
 \boxed{
-K_{n+1\mid n,g,i}^{(J)}
-=
+K_{n+1\mid n,g,i}^{(J)} =
 \binom{90}{J-i}.
 }
 \]</span></p>
 <p>Consequently, the complete enclosing-compatible multiplicity associated with local state <span class="math inline">\(i\)</span> is</p>
 <p><span class="math display">\[
 \boxed{
-\Theta_{n+1\mid n,g,i}^{(J)}
-=
+\Theta_{n+1\mid n,g,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 \]</span></p>
@@ -1088,16 +1097,14 @@ K_{n+1\mid n,g,i}^{(J)}
 <p>Compare local macrostates 5 and 6 under a fixed enclosing state <span class="math inline">\(J\)</span>.</p>
 <p>The exact ratio of compatible multiplicities is</p>
 <p><span class="math display">\[
-\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}}
-=
+\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}} =
 \frac{\binom{10}{6}}{\binom{10}{5}}
 \frac{\binom{90}{J-6}}{\binom{90}{J-5}}.
 \]</span></p>
 <p>Evaluating the two ratios gives</p>
 <p><span class="math display">\[
 \boxed{
-\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}}
-=
+\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}} =
 \frac56\frac{J-5}{96-J}.
 }
 \]</span></p>
@@ -1106,19 +1113,15 @@ K_{n+1\mid n,g,i}^{(J)}
 <p>Consider two enclosing states.</p>
 <p><strong>First enclosing state: <span class="math inline">\(J=50\)</span>.</strong></p>
 <p><span class="math display">\[
-\frac{\Theta_6^{(50)}}{\Theta_5^{(50)}}
-=
-\frac56\frac{45}{46}
-=
+\frac{\Theta_6^{(50)}}{\Theta_5^{(50)}} =
+\frac56\frac{45}{46} =
 \frac{225}{276}&lt;1.
 \]</span></p>
 <p>The enclosing-compatible multiplicity favors macrostate 5.</p>
 <p><strong>Second enclosing state: <span class="math inline">\(J=60\)</span>.</strong></p>
 <p><span class="math display">\[
-\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}}
-=
-\frac56\frac{55}{36}
-=
+\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}} =
+\frac56\frac{55}{36} =
 \frac{275}{216}&gt;1.
 \]</span></p>
 <p>The enclosing-compatible multiplicity favors macrostate 6.</p>
@@ -1188,8 +1191,7 @@ D(J=60)&gt;0.
 \]</span></p>
 <p>Supply MaxEnt with the reference distribution</p>
 <p><span class="math display">\[
-q(\mathbf i)
-=
+q(\mathbf i) =
 \frac{1}{2^{100}}
 \prod_{a=1}^{10}\binom{10}{i_a}.
 \]</span></p>
@@ -1200,16 +1202,14 @@ q(\mathbf i)
 \]</span></p>
 <p>Maximize relative entropy,</p>
 <p><span class="math display">\[
-H(p\mid q)
-=
+H(p\mid q) =
 -\sum_{\mathbf i}
 p(\mathbf i)\ln\frac{p(\mathbf i)}{q(\mathbf i)},
 \]</span></p>
-<p>over distributions supported on that fixed-<span class="math inline">\(J\)</span> domain.</p>
+<p>over distributions supported on that <span class="math inline">\(\text{fixed-}J\)</span> domain.</p>
 <p>The solution is the normalized conditional reference distribution:</p>
 <p><span class="math display">\[
-p^*(\mathbf i\mid J)
-=
+p^{\ast}(\mathbf i\mid J) =
 \frac{
 \displaystyle\prod_{a=1}^{10}\binom{10}{i_a}
 }{
@@ -1220,8 +1220,7 @@ p^*(\mathbf i\mid J)
 <p>Marginalizing over the other nine peer macrostates gives</p>
 <p><span class="math display">\[
 \boxed{
-p^*(i\mid J)
-=
+p^{\ast}(i\mid J) =
 \frac{\binom{10}{i}\binom{90}{J-i}}
 {\binom{100}{J}}.
 }
@@ -1229,8 +1228,7 @@ p^*(i\mid J)
 <p>Consequently,</p>
 <p><span class="math display">\[
 \boxed{
-\frac{p^*(6\mid J)}{p^*(5\mid J)}
-=
+\frac{p^{\ast}(6\mid J)}{p^{\ast}(5\mid J)} =
 \frac56\frac{J-5}{96-J}.
 }
 \]</span></p>
@@ -1317,7 +1315,7 @@ J=\sum_a i_a.
 <p>MaxX is a valid statistical projection.</p>
 <p>It maps a specified state domain, reference distribution, and constraints into a distribution of compatible statistical realization:</p>
 <p><span class="math display">\[
-(\Omega,q,\mathcal C)\longrightarrow p^*.
+(\Omega,q,\mathcal C)\longrightarrow p^{\ast}.
 \]</span></p>
 <p>The projected distribution may agree exactly with observation.</p>
 <p>The explanatory projection error occurs when the result is given a causal role that reverses this mathematical construction.</p>
@@ -1397,7 +1395,8 @@ J=\sum_a i_a.
 <p><span class="math display">\[
 \boxed{
 \begin{gathered}
-\text{Enclosing compatibility defines statistical support.}\\[4pt]
+\text{Enclosing compatibility defines statistical support.}\\
+[4pt]
 \text{Subordinate statistical realization does not define}\\
 \text{the enclosing compatibility on which it depends.}
 \end{gathered}

@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1043,16 +1058,13 @@ W_{n,i}=\binom{10}{i},
 \]</span></p>
 <p>Explicitly,</p>
 <p><span class="math display">\[
-\{W_{n,i}\}
-=
-\{1,10,45,120,210,252,210,120,45,10,1\}.
+\lbrace W_{n,i}\rbrace =
+\lbrace1,10,45,120,210,252,210,120,45,10,1\rbrace.
 \]</span></p>
 <p>The total multiplicity is</p>
 <p><span class="math display">\[
-\Theta_n
-=
-\sum_{i=0}^{10}\binom{10}{i}
-=
+\Theta_n =
+\sum_{i=0}^{10}\binom{10}{i} =
 2^{10}.
 \]</span></p>
 <p>The complete eleven-macrostate landscape is defined before a single coin is tossed.</p>
@@ -1111,17 +1123,14 @@ T_{i,i}=\frac12.
 \]</span></p>
 <p>For neighboring macrostates,</p>
 <p><span class="math display">\[
-\frac{T_{i,i+1}}{T_{i+1,i}}
-=
-\frac{10-i}{i+1}
-=
+\frac{T_{i,i+1}}{T_{i+1,i}} =
+\frac{10-i}{i+1} =
 \frac{W_{n,i+1}}{W_{n,i}}.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{T_{i,i+1}}{T_{i+1,i}}
-=
+\ln\frac{T_{i,i+1}}{T_{i+1,i}} =
 S_{n,i+1}-S_{n,i}.
 }
 \]</span></p>
@@ -1228,7 +1237,7 @@ W_{n,0}=1,
 \]</span></p>
 <p>the enclosing boundary’s complete multiplicity structure remains</p>
 <p><span class="math display">\[
-\{W_{n,i}\}_{i=0}^{10}.
+\lbrace W_{n,i}\rbrace_{i=0}^{10}.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
@@ -1291,15 +1300,13 @@ W_{n,0}=1,
 <p>The exact possible-count comparison is</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S_{E\to F}
-=
+\Delta S_{E\to F} =
 \ln\frac{\Theta_F}{\Theta_E}.
 }
 \]</span></p>
 <p>Part I already establishes the corresponding directional count identity:</p>
 <p><span class="math display">\[
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{\Theta_F}{\Theta_E}.
 \]</span></p>
 <p>Under proportional occurrence realization, and including the relevant productive retention difference, the occupancy relation is</p>
@@ -1307,16 +1314,14 @@ W_{n,0}=1,
 \boxed{
 \Delta G_{E\to F}
 \approx
-\ln\frac{\Theta_F}{\Theta_E}
--
+\ln\frac{\Theta_F}{\Theta_E} -
 \Delta R_{E\to F}.
 }
 \]</span></p>
 <p>This gives three regimes while both alternatives remain readable.</p>
 <p>When</p>
 <p><span class="math display">\[
-\ln\frac{\Theta_F}{\Theta_E}
-&gt;
+\ln\frac{\Theta_F}{\Theta_E} &gt;
 \Delta R_{E\to F},
 \]</span></p>
 <p>the filled enclosure has greater occupancy support.</p>
@@ -1330,8 +1335,7 @@ W_{n,0}=1,
 <p>At equality,</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{\Theta_F}{\Theta_E}
-=
+\ln\frac{\Theta_F}{\Theta_E} =
 \Delta R_{E\to F},
 }
 \]</span></p>
@@ -1354,8 +1358,7 @@ A\ne B,
 \]</span></p>
 <p>the species-label multiplicity of mixing is</p>
 <p><span class="math display">\[
-W_{\mathrm{mix}}
-=
+W_{\mathrm{mix}} =
 \frac{(N_A+N_B)!}{N_A!N_B!}.
 \]</span></p>
 <p>Its logarithmic multiplicity is</p>
@@ -1432,15 +1435,13 @@ M_{n+1}=\frac{M_n}{q},
 <p>where <span class="math inline">\(M_n\)</span> is the number of independently available peer units.</p>
 <p>The total multiplicity per new enclosing unit is</p>
 <p><span class="math display">\[
-\Theta_{n+1}^{unit}
-=
+\Theta_{n+1}^{unit} =
 (\Theta_n^{unit})^q.
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
 \boxed{
-M_{n+1}\ln\Theta_{n+1}^{unit}
-=
+M_{n+1}\ln\Theta_{n+1}^{unit} =
 M_n\ln\Theta_n^{unit}.
 }
 \]</span></p>
@@ -1540,8 +1541,7 @@ J_2\longrightarrow J_1
 <p>Nor does it assert that every locally reversible phase change produces nonreciprocal opposed-leg occurrence counts.</p>
 <p>The latter remains a separate R²D relation:</p>
 <p><span class="math display">\[
-L_{\tau,n,a,\mathcal C}
-=
+L_{\tau,n,a,\mathcal C} =
 -\ln\eta_{n,a,\mathcal C}.
 \]</span></p>
 <p>The present theorem concerns the causal ordering of recursive realization, not a universal numerical value of occurrence-count nonreciprocity.</p>

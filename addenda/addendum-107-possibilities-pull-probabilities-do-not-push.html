@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1096,13 +1111,13 @@ K_{i,i}=1-\frac{q_i^++q_i^-}{900}.
 \]</span></p>
 <p>Hence <span class="math inline">\(\Theta_i^{(60)}q_i^+=\Theta_{i+1}^{(60)}q_{i+1}^-\)</span>. The exchange chain’s stationary weights for this specified selection rule are</p>
 <p><span class="math display">\[
-p_i^*=\frac{\Theta_i^{(60)}}{\binom{100}{60}}.
+p_i^{\ast}=\frac{\Theta_i^{(60)}}{\binom{100}{60}}.
 \]</span></p>
 <p>At five and six tails,</p>
 <p><span class="math display">\[
 q_5^+=275,\qquad q_6^-=216,
 \qquad
-\boxed{\frac{p_6^*}{p_5^*}
+\boxed{\frac{p_6^{\ast}}{p_5^{\ast}}
 =\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}}
 =\frac{275}{216}.}
 \]</span></p>
@@ -1118,7 +1133,7 @@ K_{5,5}=\frac{450}{900}.
 <p><span class="math display">\[
 K^{(\varepsilon)}=(1-\varepsilon)I+\varepsilon K
 \]</span></p>
-<p>retains the same stationary distribution <span class="math inline">\(p^*\)</span> while changing how often the exchange part of the rule runs. Since <span class="math inline">\(p^*K=p^*\)</span>, one has <span class="math inline">\(p^*K^{(\varepsilon)}=p^*\)</span>. Thus even the complete stationary state ratio does not specify the next realization or a unique local transition timescale.</p>
+<p>retains the same stationary distribution <span class="math inline">\(p^{\ast}\)</span> while changing how often the exchange part of the rule runs. Since <span class="math inline">\(p^{\ast}K=p^{\ast}\)</span>, one has <span class="math inline">\(p^{\ast}K^{(\varepsilon)}=p^{\ast}\)</span>. Thus even the complete stationary state ratio does not specify the next realization or a unique local transition timescale.</p>
 </section>
 <section id="what-lumpability-actually-establishes" class="level2">
 <h2 class="anchored" data-anchor-id="what-lumpability-actually-establishes">107.5. What Lumpability Actually Establishes</h2>

@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1082,7 +1097,7 @@ window.Quarto = {
 <p>For a fixed comoving FLRW support domain,</p>
 <p><span class="math display">\[ A_\zeta=4\pi a^2S_k^2(\chi).\]</span></p>
 <p>while the physical volume enclosed by that same comoving boundary is</p>
-<p><span class="math display">\[ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\,d\chi'\]</span></p>
+<p><span class="math display">\[ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\ d\chi'\]</span></p>
 <p>Therefore the support volume scales as</p>
 <p><span class="math display">\[ V_\zeta\propto a^3.\]</span></p>
 <p>whereas</p>
@@ -1091,7 +1106,7 @@ window.Quarto = {
 <p>Eliminating a gives</p>
 <p><span class="math display">\[ V_\zeta=\eta_{k,\chi}A_\zeta^{3/2}\]</span></p>
 <p>where</p>
-<p><span class="math display">\[\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\,d\chi'}{S_k^3(\chi)}\]</span></p>
+<p><span class="math display">\[\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\ d\chi'}{S_k^3(\chi)}\]</span></p>
 <p>is fixed by the chosen FLRW curvature class and comoving support domain.</p>
 <p>In the spatially flat spherical limit,</p>
 <p><span class="math display">\[ S_0(\chi)=\chi\]</span></p>
@@ -1150,11 +1165,11 @@ window.Quarto = {
 <p>we obtain</p>
 <p><span class="math display">\[\epsilon_\zeta^{\mathrm{dust}}\propto a^{-3}\]</span></p>
 <p>Or, because</p>
-<p><span class="math display">\[ A_\zeta\propto a^2.\]</span>,</p>
+<p><span class="math display">\[ A_\zeta\propto a^2.\]</span></p>
 <p><span class="math display">\[\epsilon_\zeta^{\mathrm{dust}}\propto A_\zeta^{-3/2}\]</span></p>
 <p>The density decreases not because primitive peer count disappears but because a conserved physical source read occupies a larger projected support volume.</p>
 <p>For a general homogeneous adiabatic source, conventional physical work gives</p>
-<p><span class="math display">\[ dE_\zeta=-p_\zeta\,dV_\zeta.\]</span></p>
+<p><span class="math display">\[ dE_\zeta=-p_\zeta\ dV_\zeta.\]</span></p>
 <p>where lower-case</p>
 <p><span class="math display">\[ p_\zeta\]</span></p>
 <p>is physical pressure.</p>
@@ -1164,14 +1179,14 @@ window.Quarto = {
 <p>Using</p>
 <p><span class="math display">\[ E_\zeta=\epsilon_\zeta V_\zeta\]</span></p>
 <p>one obtains</p>
-<p><span class="math display">\[ V_\zeta\,d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,dV_\zeta=0\]</span></p>
+<p><span class="math display">\[ V_\zeta\ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ dV_\zeta=0\]</span></p>
 <p>or</p>
-<p><span class="math display">\[ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,d\ln V_\zeta=0\]</span></p>
+<p><span class="math display">\[ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ d\ln V_\zeta=0\]</span></p>
 <p>Because</p>
 <p><span class="math display">\[ V_\zeta\propto A_\zeta^{3/2}\]</span></p>
 <p><span class="math display">\[ d\ln V_\zeta=\frac32d\ln A_\zeta\]</span></p>
 <p>Therefore,</p>
-<p><span class="math display">\[ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\,d\ln A_\zeta=0\]</span></p>
+<p><span class="math display">\[ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\ d\ln A_\zeta=0\]</span></p>
 <p>Once physical clock calibration supplies</p>
 <p><span class="math display">\[ H=\frac12\frac{d\ln A_\zeta}{dt}\]</span></p>
 <p>the conventional continuity equation follows:</p>
@@ -1346,14 +1361,14 @@ window.Quarto = {
 <section id="its-physical-support-volume-is" class="level2">
 <h2 class="anchored" data-anchor-id="its-physical-support-volume-is">21. Its Physical Support Volume Is</h2>
 <p>χ</p>
-<p><span class="math display">\[ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\,d\chi'\]</span></p>
+<p><span class="math display">\[ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\ d\chi'\]</span></p>
 <p>Thus:</p>
 <p><span class="math display">\[ V_\zeta\propto a^3.\]</span></p>
 </section>
 <section id="area-and-volume-are-different-geometric-reads" class="level2">
 <h2 class="anchored" data-anchor-id="area-and-volume-are-different-geometric-reads">22. Area and Volume Are Different Geometric Reads</h2>
 <p>For the same cosmological state,</p>
-<p><span class="math display">\[ A_\zeta\propto a^2.\]</span>,</p>
+<p><span class="math display">\[ A_\zeta\propto a^2.\]</span></p>
 <!-- source_pdf_page: 2077 -->
 <p>while</p>
 <p><span class="math display">\[ V_\zeta\propto a^3.\]</span></p>
@@ -1372,7 +1387,7 @@ window.Quarto = {
 <p>The result is</p>
 <p><span class="math display">\[ V_\zeta=\eta_{k,\chi}A_\zeta^{3/2}\]</span></p>
 <p>where</p>
-<p><span class="math display">\[\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\,d\chi'}{S_k^3(\chi)}\]</span></p>
+<p><span class="math display">\[\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\ d\chi'}{S_k^3(\chi)}\]</span></p>
 </section>
 <section id="ηkχ-belongs-to-the-geometric-projection-class" class="level2">
 <h2 class="anchored" data-anchor-id="ηkχ-belongs-to-the-geometric-projection-class">25. ηk,χ Belongs to the Geometric Projection Class</h2>
@@ -1586,7 +1601,7 @@ window.Quarto = {
 <section id="introduce-the-adiabatic-physical-work-relation" class="level2">
 <h2 class="anchored" data-anchor-id="introduce-the-adiabatic-physical-work-relation">52. Introduce the Adiabatic Physical Work Relation</h2>
 <p>For a homogeneous comoving source domain,</p>
-<p><span class="math display">\[ dE_\zeta=-p_\zeta\,dV_\zeta.\]</span></p>
+<p><span class="math display">\[ dE_\zeta=-p_\zeta\ dV_\zeta.\]</span></p>
 <p>This is an imported thermodynamic physical relation.</p>
 <p>It is not a primitive R²D identity.</p>
 </section>
@@ -1604,16 +1619,16 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="differentiate-the-energy-density-relation">54. Differentiate the Energy-Density Relation</h2>
 <p>Since</p>
 <p><span class="math display">\[ E_\zeta=\epsilon_\zeta V_\zeta\]</span></p>
-<p><span class="math display">\[ dE_\zeta=V_\zeta\,d\epsilon_\zeta+\epsilon_\zeta\,dV_\zeta\]</span></p>
+<p><span class="math display">\[ dE_\zeta=V_\zeta\ d\epsilon_\zeta+\epsilon_\zeta\ dV_\zeta\]</span></p>
 <p>Using</p>
-<p><span class="math display">\[ dE_\zeta=-p_\zeta\,dV_\zeta.\]</span></p>
+<p><span class="math display">\[ dE_\zeta=-p_\zeta\ dV_\zeta.\]</span></p>
 <p>gives</p>
-<p><span class="math display">\[ V_\zeta\,d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,dV_\zeta=0\]</span></p>
+<p><span class="math display">\[ V_\zeta\ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ dV_\zeta=0\]</span></p>
 </section>
 <section id="divide-by-support-volume" class="level2">
 <h2 class="anchored" data-anchor-id="divide-by-support-volume">55. Divide by Support Volume</h2>
 <p>Therefore,</p>
-<p><span class="math display">\[ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,d\ln V_\zeta=0\]</span></p>
+<p><span class="math display">\[ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ d\ln V_\zeta=0\]</span></p>
 <p>This is the source-support compatibility relation before physical time is introduced.</p>
 </section>
 <section id="rewrite-the-source-relation-through-area" class="level2">
@@ -1622,7 +1637,7 @@ window.Quarto = {
 <p><span class="math display">\[ V_\zeta\propto A_\zeta^{3/2}\]</span></p>
 <p><span class="math display">\[ d\ln V_\zeta=\frac32d\ln A_\zeta\]</span></p>
 <p>Thus:</p>
-<p><span class="math display">\[ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\,d\ln A_\zeta=0\]</span></p>
+<p><span class="math display">\[ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\ d\ln A_\zeta=0\]</span></p>
 </section>
 <section id="physical-clock-calibration-produces-the-continuity-equation" class="level2">
 <h2 class="anchored" data-anchor-id="physical-clock-calibration-produces-the-continuity-equation">57. Physical Clock Calibration Produces the Continuity Equation</h2>
@@ -1747,7 +1762,7 @@ window.Quarto = {
 <p>New Density Relation</p>
 <p><span class="math display">\[\epsilon_\zeta=\frac{E_\zeta}{V_\zeta}.\]</span></p>
 <p>Imported Physical Work Relation</p>
-<p><span class="math display">\[ dE=-p\,dV\]</span></p>
+<p><span class="math display">\[ dE=-p\ dV\]</span></p>
 <p>Derived Physical Continuity Relation</p>
 <p><span class="math display">\[\dot\epsilon_\zeta+3H(\epsilon_\zeta+p_\zeta)=0\]</span></p>
 <p>Not Established Here</p>
@@ -1767,7 +1782,7 @@ window.Quarto = {
 <section id="the-complete-source-projection-sequence" class="level2">
 <h2 class="anchored" data-anchor-id="the-complete-source-projection-sequence">71. The Complete Source Projection Sequence</h2>
 <p>Primitive peer boundaries exist first:</p>
-<p><span class="math display">\[\{B_{\zeta-1,\alpha}\}\]</span></p>
+<p><span class="math display">\[\lbrace B_{\zeta-1,\alpha}\rbrace\]</span></p>
 <p>They possess compatible joint realization:</p>
 <p><span class="math display">\[\Omega_\zeta\]</span></p>
 <p>The cosmological boundary classifies that realization:</p>
@@ -1817,7 +1832,7 @@ window.Quarto = {
 <p>A physical source projection can then assign that peer organization an energy coordinate</p>
 <p><span class="math display">\[ E\zeta,i\]</span></p>
 <p>In the simplest pressureless limit, peer coupling acquires mass through</p>
-<p><span class="math display">\[ m_\alpha=M_{\mathrm{cal}}\mu_\alpha.\]</span>,</p>
+<p><span class="math display">\[ m_\alpha=M_{\mathrm{cal}}\mu_\alpha.\]</span></p>
 <p>and the comoving source energy becomes</p>
 <p><span class="math display">\[ E_\zeta^{\mathrm{dust}}=M_{\mathrm{cal}}c^2\sum_\alpha\mu_\alpha\]</span></p>
 <p>More generally, the mature source read includes energy, momentum, pressure, stress, and flux.</p>

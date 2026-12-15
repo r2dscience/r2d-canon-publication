@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1000,9 +1015,11 @@ window.Quarto = {
 <p>Relativity ordinarily begins with an object that already possesses mass and asks how its measured energy, momentum, length, and clock rate depend upon relative motion. Recursively Realized Distinguishability (R²D) requires an earlier question:</p>
 <pre><code>                            At what boundary is mass defined?</code></pre>
 <p>A physical mass is not a primitive object that retains identical ontological status as the count boundary changes. A mass belongs to a specified recursively realized boundary. That boundary possesses a native multiplicity landscape,</p>
-<p><span class="math display">\[\mathcal W_n=\{W_{n,i}\}.\]</span></p>
+<p><span class="math display">\[\mathcal W_n=\lbrace W_{n,i}\rbrace.\]</span></p>
 <p>whose possible-count architecture is defined before any particular realization occurs. The landscape determines the boundary class to which an orientation-even physical coupling can belong. The enclosing background does something different. Background is realized nondirectional count, not part of the native multiplicity landscape. It supplies the recursive scale of the units counted by that landscape.</p>
-<p>Thus two boundaries may possess isomorphic multiplicity landscapes while representing radically different physical mass scales. An ensemble of binary spins and an ensemble of binary protein switches may share <span class="math display">\[W_i=\binom{N}{i}.\]</span> without possessing the same physical mass, energy, or recurrence scale. The counting architecture is the same; the recursively realized units being counted are not.</p>
+<p>Thus two boundaries may possess isomorphic multiplicity landscapes while representing radically different physical mass scales. An ensemble of binary spins and an ensemble of binary protein switches may share</p>
+<p><span class="math display">\[W_i=\binom{N}{i}.\]</span></p>
+<p>without possessing the same physical mass, energy, or recurrence scale. The counting architecture is the same; the recursively realized units being counted are not.</p>
 <p>The central proposal is therefore:</p>
 <pre><code>         the landscape defines mass; the background calibrates its physical size.</code></pre>
 <!-- source_pdf_page: 950 -->
@@ -1031,7 +1048,7 @@ window.Quarto = {
 <p>proper time, <span class="math inline">\(\tau\)</span>,</p>
 <p>and an observer-dependent spatial coordinate.</p>
 <p>That ordering already assumes something R²D cannot assume:</p>
-<pre><code>             $m$ exists independently of the count boundary used to define it.</code></pre>
+<p><span class="math inline">\(m\)</span> exists independently of the count boundary used to define it.</p>
 <p>R²D begins earlier.</p>
 <p>Before asking how a mass moves, one must ask:</p>
 <pre><code>                              Which boundary is the mass?</code></pre>
@@ -1104,7 +1121,7 @@ B_{n+1}\Rightarrow B_n
 <p><span class="math display">\[W_{n,i}=|\pi_n^{-1}(i)|.\]</span></p>
 <p>The native multiplicity landscape is</p>
 <p><span class="math display">\[
-\mathcal W_n=\{W_{n,i}\}_{i\in\mathcal M_n}.
+\mathcal W_n=\lbrace W_{n,i}\rbrace_{i\in\mathcal M_n}.
 \]</span></p>
 <p>The total boundary multiplicity is</p>
 <p><span class="math display">\[
@@ -1156,14 +1173,12 @@ P_{n,i}=\ln K_{n+1\mid n,i},
 \]</span></p>
 <p>where</p>
 <p><span class="math display">\[
-K_{n+1\mid n,i}
-=
+K_{n+1\mid n,i} =
 \frac{\Theta_{n+1\mid n,i}}{W_{n,i}}.
 \]</span></p>
 <p>Direction appears through a difference,</p>
 <p><span class="math display">\[
-\Delta P_{n,i\to k}
-=
+\Delta P_{n,i\to k} =
 \ln\frac{K_{n+1\mid n,k}}{K_{n+1\mid n,i}}.
 \]</span></p>
 <p>An absolute <span class="math inline">\(P\)</span> can be large while</p>
@@ -1171,7 +1186,8 @@ K_{n+1\mid n,i}
 \Delta P=0.
 \]</span></p>
 <p>Equal enclosing compatibility gives no preferred direction regardless of the total amount of compatible possibility.</p>
-<p>Retention is separately defined by the productive constraint: <span class="math display">\[
+<p>Retention is separately defined by the productive constraint:</p>
+<p><span class="math display">\[
 \Delta R_n=C_{n+1}^{\mathrm{out}}\lambda_n.
 \]</span></p>
 <p>Residual directional asymmetry is</p>
@@ -1199,7 +1215,7 @@ m_n\ne P_n.
 <p>The existing R²D canon already establishes the appropriate physical projection class.</p>
 <p>Suppose subordinate closure structure possesses opposed orientations</p>
 <p><span class="math display">\[
-\mathcal C_+,\;\mathcal C_-.
+\mathcal C_+,\ \mathcal C_-.
 \]</span></p>
 <p>If the relevant enclosing classification identifies them,</p>
 <p><span class="math display">\[
@@ -1317,7 +1333,7 @@ b_n
 <p>At <span class="math inline">\(B_{n+1}\)</span> , one count may represent an already replaced <span class="math inline">\(B_n\)</span> landscape.</p>
 <p>Thus,</p>
 <p><span class="math display">\[
-1_{n-1},\;1_n,\;1_{n+1}
+1_{n-1},\ 1_n,\ 1_{n+1}
 \]</span></p>
 <p>are numerically identical but recursively inequivalent.</p>
 <p>The background defines the recursive scale carried by the unit being counted at the selected boundary.</p>
@@ -1363,7 +1379,7 @@ W_{A,i}=W_{B,i}=\binom{N}{i}.
 <p>Physical size</p>
 <p>This is a later dimensional mapping of recursive scale into quantities such as</p>
 <p><span class="math display">\[
-m,\;E,\;\ell,\;t.
+m,\ E,\ \ell,\ t.
 \]</span></p>
 <p>These three meanings are not interchangeable.</p>
 <pre><code>  combinatorial capacity ≠ recursive carrying scale ≠ dimensional physical magnitude.</code></pre>
@@ -1523,7 +1539,7 @@ m=m(v).
 <p><span class="math display">\[m_n=m_n^\Phi\mu_n.\]</span></p>
 <p>Enclosing directional relation</p>
 <p><span class="math display">\[
-\Delta P_n,\;\Delta R_n.
+\Delta P_n,\ \Delta R_n.
 \]</span></p>
 <p>Residual asymmetry</p>
 <!-- source_pdf_page: 969 -->
@@ -1553,7 +1569,7 @@ B_m.
 \]</span></p>
 <p>The local boundary owns</p>
 <p><span class="math display">\[
-\mathcal W_m,\;\mu_m,\;m_m.
+\mathcal W_m,\ \mu_m,\ m_m.
 \]</span></p>
 <p>The enclosing experimental relation supplies the directional constraint.</p>
 <p>The resulting local positional closure is read at the enclosing boundary as changing velocity.</p>
@@ -1598,7 +1614,7 @@ B_{\mathrm{SS}}.
 <p>The solar system becomes the selected boundary.</p>
 <p>The Sun, Earth, Jupiter, and other bodies possess valid mass reads at their own local boundaries:</p>
 <p><span class="math display">\[
-m_\odot,\;m_\oplus,\;m_J,\ldots
+m_\odot,\ m_\oplus,\ m_J,\ldots
 \]</span></p>
 <p>But at <span class="math inline">\(B_{\mathrm{SS}}\)</span> , those are subordinate physical realization coordinates.</p>
 <p>They are not the native mass coordinate of the solar-system boundary.</p>
@@ -1623,9 +1639,9 @@ B_{\mathrm{gal}}\Rightarrow B_{\mathrm{SS}}.
 <p>Molecules in an atmosphere and planets in a solar system are not the same physical objects.</p>
 <p>But they can occupy the same recursive role.</p>
 <p>Atmosphere:</p>
-<p><span class="math display">\[\{B_{\mathrm{mol},\alpha}\}\longrightarrow B_{\mathrm{atm}}.\]</span></p>
+<p><span class="math display">\[\lbrace B_{\mathrm{mol},\alpha}\rbrace\longrightarrow B_{\mathrm{atm}}.\]</span></p>
 <p>Solar system:</p>
-<p><span class="math display">\[\{B_{\mathrm{body},\alpha}\}\longrightarrow B_{\mathrm{SS}}.\]</span></p>
+<p><span class="math display">\[\lbrace B_{\mathrm{body},\alpha}\rbrace\longrightarrow B_{\mathrm{SS}}.\]</span></p>
 <p>In both cases:</p>
 <p>subordinate boundaries realize an enclosing landscape whose state ontology belongs to the enclosing boundary.</p>
 <p>This is the relevant equivalence.</p>
@@ -1655,7 +1671,8 @@ B_{\mathrm{gal}}\Rightarrow B_{\mathrm{SS}}.
 <p><span class="math display">\[
 \Theta_{AB}=\Theta_A\Theta_B.
 \]</span></p>
-<p>Hence, <span class="math display">\[
+<p>Hence,</p>
+<p><span class="math display">\[
 S_{AB}^B=S_A^B+S_B^B.
 \]</span></p>
 <p>This exact additivity of logarithmic landscape capacity is a structural clue.</p>
@@ -1873,8 +1890,7 @@ m_n=\text{local orientation-even coupling},
 \]</span></p>
 <p>while</p>
 <p><span class="math display">\[
-\mathfrak g_{n+1}
-=
+\mathfrak g_{n+1} =
 \text{physical read of enclosing gravitational organization}.
 \]</span></p>
 <p>The field does not create the mass.</p>
@@ -1946,7 +1962,7 @@ m_n.
 <p>Relative motion is then an enclosing read of that same boundary.</p>
 <p>The Lorentz transformation changes</p>
 <p><span class="math display">\[
-E_{n+1\mid n},\;p_{n+1\mid n},
+E_{n+1\mid n},\ p_{n+1\mid n},
 \]</span></p>
 <p>and the observer-relative clock and ruler reads.</p>
 <!-- source_pdf_page: 984 -->
@@ -1968,12 +1984,11 @@ m_n^\Phi.
 \]</span></p>
 <p>The next addendum will ask whether the same background also independently defines the physical acceleration and force scales:</p>
 <p><span class="math display">\[
-a_n^\Phi,\;F_n^\Phi.
+a_n^\Phi,\ F_n^\Phi.
 \]</span></p>
 <p>If so, Newton’s second law can be written dimensionlessly as</p>
 <p><span class="math display">\[
-\frac{F_n}{F_n^\Phi}
-=
+\frac{F_n}{F_n^\Phi} =
 \frac{m_n}{m_n^\Phi}
 \frac{a_n}{a_n^\Phi}.
 \]</span></p>
@@ -1984,7 +1999,8 @@ a_n^\Phi,\;F_n^\Phi.
 \mu_n=\frac{m_n}{m_n^\Phi},
 \]</span></p>
 <!-- source_pdf_page: 985 -->
-<p>and <span class="math display">\[
+<p>and</p>
+<p><span class="math display">\[
 \widehat a_n=\frac{a_n}{a_n^\Phi},
 \]</span></p>
 <p>would give</p>
@@ -2000,7 +2016,7 @@ a_n^\Phi,\;F_n^\Phi.
 <p>The present addendum distinguishes several claims with different logical status.</p>
 <p>Derived from the existing R²D count architecture A boundary <span class="math inline">\(B_n\)</span> owns its native multiplicity landscape:</p>
 <p><span class="math display">\[
-\mathcal W_n=\{W_{n,i}\}.
+\mathcal W_n=\lbrace W_{n,i}\rbrace.
 \]</span></p>
 <p>Its total multiplicity is</p>
 <p><span class="math display">\[\Theta_n=\sum_{i\in\mathcal M_n}W_{n,i}.\]</span></p>

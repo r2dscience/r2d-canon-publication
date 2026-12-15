@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -989,7 +1004,7 @@ B_n\subset B_{n+1}.
 \]</span></p>
 <p>Call <span class="math inline">\(B_{n+1}\)</span> the <em>top</em> and <span class="math inline">\(B_n\)</span> the <em>bottom</em> for this comparison.</p>
 <p>These terms refer to recursive enclosure, not necessarily to spatial height or size.</p>
-<p><strong>Index convention.</strong> When a theorem examines the macrostates and compatibility fibers of one operative boundary, it denotes that boundary generically by <span class="math inline">\(B_n\)</span>. For the top–bottom pair just specified, that statement applies to the top after the index shift <span class="math inline">\(n\mapsto n+1\)</span>. When the argument explicitly compares the two boundaries—as in Theorem 5 and the recurrence-weighted R²D law—<span class="math inline">\(B_n\)</span> denotes the local peer boundary and <span class="math inline">\(B_{n+1}\)</span> its enclosing boundary. These index shifts do not identify the state identities or count domains of adjacent boundaries.</p>
+<p><strong>Index convention.</strong> When a theorem examines the macrostates and compatibility fibers of one operative boundary, it denotes that boundary generically by <span class="math inline">\(B_n\)</span>. For the top–bottom pair just specified, that statement applies to the top after the index shift <span class="math inline">\(n\mapsto n+1\)</span>. When the argument explicitly compares the two boundaries—as in Theorem 5 and the recurrence-weighted R²D law— <span class="math inline">\(B_n\)</span> denotes the local peer boundary and <span class="math inline">\(B_{n+1}\)</span> its enclosing boundary. These index shifts do not identify the state identities or count domains of adjacent boundaries.</p>
 <p>The central argument consists of three mathematical results.</p>
 <p><strong>First — Replacement.</strong></p>
 <p>When the enclosing boundary becomes the operative read, subordinate state identities do not persist as the same measurable state identities.</p>
@@ -1227,8 +1242,7 @@ W_{n,i}
 <p>be the number of compatible enclosing realizations associated with local macrostate <span class="math inline">\(i\)</span>.</p>
 <p>Define compatible extension multiplicity:</p>
 <p><span class="math display">\[
-K_{n+1\mid n,i}
-=
+K_{n+1\mid n,i} =
 \frac{\Theta_{n+1\mid n,i}}{W_{n,i}}.
 \]</span></p>
 <p>Its logarithmic possibility is</p>
@@ -1237,21 +1251,18 @@ P_{n,i}=\ln K_{n+1\mid n,i}.
 \]</span></p>
 <p>For a local transition <span class="math inline">\(i\rightarrow k\)</span>,</p>
 <p><span class="math display">\[
-\Delta S
-=
+\Delta S =
 \ln\frac{W_{n,k}}{W_{n,i}},
 \]</span></p>
 <p>and</p>
 <p><span class="math display">\[
-\Delta P
-=
+\Delta P =
 \ln\frac{K_{n+1\mid n,k}}{K_{n+1\mid n,i}}.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln
 \frac{\Theta_{n+1\mid n,k}}
 {\Theta_{n+1\mid n,i}}.
@@ -1270,8 +1281,7 @@ W_{n,i}=\binom{10}{i}.
 <p>For one selected ten-switch peer,</p>
 <p><span class="math display">\[
 \boxed{
-\Theta_{n+1\mid n,i}^{(J)}
-=
+\Theta_{n+1\mid n,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 \]</span></p>
@@ -1295,8 +1305,7 @@ i=5\rightarrow6.
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{275}{216}&gt;0.
 }
 \]</span></p>
@@ -1308,8 +1317,7 @@ i=5\rightarrow6.
 <p><span class="math display">\[
 \boxed{
 \frac{\Theta_{n+1\mid n,6}^{(40)}}
-{\Theta_{n+1\mid n,5}^{(40)}}
-=
+{\Theta_{n+1\mid n,5}^{(40)}} =
 \frac{175}{336}&lt;1.
 }
 \]</span></p>
@@ -1373,8 +1381,7 @@ W_{n,i}=|\pi_n^{-1}(i)|.
 <p><span class="math display">\[
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
@@ -1560,8 +1567,7 @@ W_J=\binom{100}{60}.
 <p>In the R²D recursive construction, this multiplicity is equivalently</p>
 <p><span class="math display">\[
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_{\sum_{a=1}^{10}i_a=J}
 \prod_{a=1}^{10}\binom{10}{i_a}.
 }
@@ -1607,16 +1613,14 @@ q_6^-=216.
 <p>The resulting stationary count ratio is</p>
 <p><span class="math display">\[
 \boxed{
-\frac{p_6}{p_5}
-=
+\frac{p_6}{p_5} =
 \frac{275}{216}.
 }
 \]</span></p>
 <p>This is exactly the ratio obtained from enclosing-compatible multiplicity:</p>
 <p><span class="math display">\[
 \frac{\Theta_{n+1\mid n,6}^{(60)}}
-{\Theta_{n+1\mid n,5}^{(60)}}
-=
+{\Theta_{n+1\mid n,5}^{(60)}} =
 \frac{275}{216}.
 \]</span></p>
 <p>The agreement does not establish that microscopic exchanges created the enclosing multiplicity.</p>
@@ -1627,15 +1631,13 @@ q_6^-=216.
 <p>Thus,</p>
 <p><span class="math display">\[
 \boxed{
-\text{Subordinate exchange}
-=
+\text{Subordinate exchange} =
 \text{local realization within enclosing compatibility},
 }
 \]</span></p>
 <p>not</p>
 <p><span class="math display">\[
-\text{subordinate exchange}
-=
+\text{subordinate exchange} =
 \text{creation of enclosing multiplicity}.
 \]</span></p>
 <p>Bernoulli–Laplace therefore illustrates a central R²D distinction:</p>

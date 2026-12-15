@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1005,7 +1020,7 @@ window.Quarto = {
 <p>Addendum 4 showed that the spectroscopically resolved myosin-switch asymmetry is organized by chemical possibility and mechanical retention:</p>
 <p><span class="math display">\[A_M=P_M-R_M.\]</span></p>
 <p>Addendum 5 showed that individual myosin-switch identities and trajectories are replaced by ensemble occupancy and multiplicity:</p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\},\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace,\]</span></p>
 <p>with</p>
 <p><span class="math display">\[W_N(i)=\left|\pi_N^{-1}(i)\right|=\binom{N}{i}.\]</span></p>
 <p>Addendum 6 generalized this replacement recursively. A subordinate trajectory is physically defined at its native boundary, completes there, and is replaced before the enclosing boundary acquires its own native state:</p>
@@ -1091,7 +1106,7 @@ window.Quarto = {
 <p>At the switch boundary:</p>
 <p><span class="math display">\[M_1\leftrightarrow M_2.\]</span></p>
 <p>At the ensemble boundary:</p>
-<p><span class="math inline">\(i=\#\{\alpha:x_\alpha=M_2\}\)</span>.</p>
+<p><span class="math inline">\(i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace\)</span>.</p>
 <p>At the muscle boundary:</p>
 <p><span class="math display">\[F.\]</span></p>
 <p>These are independently readable physical distinctions.</p>
@@ -1174,7 +1189,7 @@ window.Quarto = {
 <section id="muscle-directly-satisfies-the-replacement-criterion" class="level2">
 <h2 class="anchored" data-anchor-id="muscle-directly-satisfies-the-replacement-criterion">8. Muscle Directly Satisfies the Replacement Criterion</h2>
 <p>Addendum 5 established:</p>
-<p><span class="math display">\[\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\}.\]</span></p>
+<p><span class="math display">\[\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace.\]</span></p>
 <p>Multiple labeled switch configurations map to one ensemble state i.</p>
 <p>Therefore:</p>
 <p><span class="math display">\[\left|\pi_N^{-1}(i)\right|&gt;1\]</span></p>
@@ -1486,7 +1501,7 @@ window.Quarto = {
 <p>The subordinate switch states are:</p>
 <p><span class="math display">\[M_1,\qquad M_2.\]</span></p>
 <p>Their ensemble state is:</p>
-<p><span class="math inline">\(i=\#\{\alpha:x_\alpha=M_2\}\)</span>.</p>
+<p><span class="math inline">\(i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace\)</span>.</p>
 <p>Their multiplicity is:</p>
 <!-- source_pdf_page: 1131 -->
 <p><span class="math display">\[W_N(i)=\binom{N}{i}.\]</span> Their measured asymmetry is:</p>

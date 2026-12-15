@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1024,9 +1039,9 @@ window.Quarto = {
 <p>Take <span class="math inline">\(g\)</span> to be a positive integer. The choice of one realization for each oriented class is a specification of this example. Reciprocity by itself requires neither this normalization nor any particular <span class="math inline">\(g\)</span>.</p>
 <p>Suppose the enclosure admits every joint combination of <span class="math inline">\(N\)</span> labeled comparisons and reads their signed sum <span class="math inline">\(q\)</span>. This admission rule, not the mere presence of <span class="math inline">\(N\)</span> comparisons, licenses the product</p>
 <p><span class="math display">\[
-W_N(q)=[z^q](z^{-1}+g+z)^N,
+W_N(q)=[z^q] (z^{-1}+g+z)^N,
 \qquad -N\le q\le N.
-\tag{169.1}
+\qquad\text{(169.1)}
 \]</span></p>
 <p>Here <span class="math inline">\([z^q]\)</span> selects the coefficient of <span class="math inline">\(z^q\)</span>. The complete multiplicity is <span class="math inline">\((g+2)^N\)</span>. The boundary has already specified which distinctions are to be added and which subordinate identities are to be omitted from their sum.</p>
 <p>For two comparisons,</p>
@@ -1047,7 +1062,7 @@ D_N(q)=\ln\frac{W_N(0)}{W_N(q)}.
 C_N(q)=\ln\frac{W_N(q)}{W_N(q+1)},
 \qquad
 \kappa_N(q)=\ln\frac{W_N(q)^2}{W_N(q-1)W_N(q+1)}.
-\tag{169.2}
+\qquad\text{(169.2)}
 \]</span></p>
 <p>These are exact finite comparisons wherever the indicated classes are present. No force, spring constant, or atomic trajectory enters their evaluation.</p>
 <p>At the extreme <span class="math inline">\(q=N\)</span> there is one compatible realization. Consequently <span class="math inline">\(D_N(N)=\ln W_N(0)\)</span>. A finite capacity does not tell us whether the well becomes steeper or flatter on the way to its endpoint. To establish that relationship we must examine the distribution of the intermediate counts.</p>
@@ -1059,9 +1074,9 @@ C_N(q)=\ln\frac{W_N(q)}{W_N(q+1)},
 <p><span class="math display">\[
 Z(t)=g+2\cosh t,\qquad
 x(t)=\frac{d\ln Z}{dt}=\frac{2\sinh t}{g+2\cosh t}.
-\tag{169.3}
+\qquad\text{(169.3)}
 \]</span></p>
-<p>To see why this gives the curvature of the count landscape, let <span class="math inline">\(p_-,p_0,p_+\)</span> denote the fractions of the three classes. At fixed <span class="math inline">\(x=p_+-p_-\)</span> their joint count is the multinomial coefficient multiplied by <span class="math inline">\(g^{Np_0}\)</span>. In the large-<span class="math inline">\(N\)</span> limit its logarithm per comparison is maximized at</p>
+<p>To see why this gives the curvature of the count landscape, let <span class="math inline">\(p_-,p_0,p_+\)</span> denote the fractions of the three classes. At fixed <span class="math inline">\(x=p_+-p_-\)</span> their joint count is the multinomial coefficient multiplied by <span class="math inline">\(g^{Np_0}\)</span>. In the <span class="math inline">\(\text{large-}N\)</span> limit its logarithm per comparison is maximized at</p>
 <p><span class="math display">\[
 (p_-,p_0,p_+)=\frac{(e^{-t},g,e^t)}{Z(t)}.
 \]</span></p>
@@ -1074,14 +1089,14 @@ I(x)=\lim_{q/N\to x,\ N\to\infty}\frac{D_N(q)}{N}
 <p><span class="math display">\[
 K(t)=I''(x(t))=\left(\frac{dx}{dt}\right)^{-1}
 =\frac{(g+2\cosh t)^2}{2g\cosh t+4}.
-\tag{169.4}
+\qquad\text{(169.4)}
 \]</span></p>
 <p><span class="math inline">\(K\)</span> is the curvature of the limiting deficit per comparison in the fractional coordinate <span class="math inline">\(x\)</span>. The finite curvature in (169.2) uses unit steps of <span class="math inline">\(q\)</span>. Their corresponding scales are <span class="math inline">\(K\)</span> and <span class="math inline">\(N\kappa_N\)</span>, not <span class="math inline">\(K\)</span> and <span class="math inline">\(\kappa_N\)</span>.</p>
 <p>Set <span class="math inline">\(u=2\cosh t\ge 2\)</span>. Then</p>
 <p><span class="math display">\[
 \frac{dK}{du}
 =\frac{(g+u)(gu+8-g^2)}{(gu+4)^2}.
-\tag{169.5}
+\qquad\text{(169.5)}
 \]</span></p>
 <p>At the symmetric reference, the factor deciding the initial sign is <span class="math inline">\(2g+8-g^2=(4-g)(g+2)\)</span>. This gives three cases.</p>
 <table class="caption-top table">
@@ -1110,7 +1125,7 @@ K(t)=I''(x(t))=\left(\frac{dx}{dt}\right)^{-1}
 </tr>
 </tbody>
 </table>
-<p>For <span class="math inline">\(g=4\)</span>, the exact difference is <span class="math inline">\(K-3=(u-2)^2/(4u+4)\)</span>. For <span class="math inline">\(g&gt;4\)</span>, the minimum lies at <span class="math inline">\(u_*=g-8/g\)</span>. The reversal occurs before the endpoint, not at a prescribed breaking extension.</p>
+<p>For <span class="math inline">\(g=4\)</span>, the exact difference is <span class="math inline">\(K-3=(u-2)^2/(4u+4)\)</span>. For <span class="math inline">\(g&gt;4\)</span>, the minimum lies at <span class="math inline">\(u_{\ast}=g-8/g\)</span>. The reversal occurs before the endpoint, not at a prescribed breaking extension.</p>
 <p><strong>The same count rule admits initial stiffening and initial softening. What changes is how many subordinate realizations resolve no direction.</strong></p>
 <p>The threshold four belongs to this three-class family in the large-ensemble limit. It is not a universal constant of elasticity.</p>
 </section>
@@ -1125,14 +1140,14 @@ K(t)=I''(x(t))=\left(\frac{dx}{dt}\right)^{-1}
 s^2=\frac{2}{g+2},\qquad
 K(0)=\frac{1}{s^2},\qquad
 g=\frac{2}{s^2}-2.
-\tag{169.6}
+\qquad\text{(169.6)}
 \]</span></p>
-<p>For the admitted product measure the same <span class="math inline">\(s^2\)</span> is obtained from <span class="math inline">\(\operatorname{Var}_0(q)/N\)</span>. In particular,</p>
+<p>For the admitted product measure the same <span class="math inline">\(s^2\)</span> is obtained from <span class="math inline">\(\mathrm{Var}_0(q)/N\)</span>. In particular,</p>
 <p><span class="math display">\[
 \boxed{\text{Initial softening}\quad\Longleftrightarrow\quad
 s^2&lt;\frac13\quad\Longleftrightarrow\quad
 \Pr_0(y=0)&gt;\frac23.}
-\tag{169.7}
+\qquad\text{(169.7)}
 \]</span></p>
 <p>Here the probability is the fraction of equally weighted native realizations in the specified class. Using a measured time fraction in its place requires the corresponding sampling condition. The fraction of observations with <span class="math inline">\(q=0\)</span> is <strong>not</strong> the fraction with <span class="math inline">\(y=0\)</span>.</p>
 <p>This is the connection to Addendum 161. The reciprocal fluctuations at the reference can be measured before applying the displacement whose nonlinear response is to be predicted. In the present construction we can go beyond identifying a fluctuation scale. We can predict the sign of the initial change in curvature.</p>
@@ -1151,14 +1166,14 @@ g=2^m-2.
 K_0=\frac{g+2}{2},\qquad
 K_{\min}=4\left(1-\frac{4}{g^2}\right),\qquad
 \frac{K_{\min}}{K_0}=\frac{8(g-2)}{g^2}.
-\tag{169.8}
+\qquad\text{(169.8)}
 \]</span></p>
 <p>The five-distinction example yields</p>
 <p><span class="math display">\[
 s^2=\frac1{16},\qquad
 \frac{K_{\min}}{K_0}=\frac{56}{225}=0.248889\ldots,
 \qquad
-|x_*|=\frac12\sqrt{\frac{g^2-16}{g^2-4}}\simeq0.497.
+|x_{\ast}|=\frac12\sqrt{\frac{g^2-16}{g^2-4}}\simeq0.497.
 \]</span></p>
 <p>These are three linked predictions: reference variance, relative minimum curvature, and the location of the minimum. A match to one does not establish the other two.</p>
 <p>The finite counts can be checked without a continuous approximation. Start with <span class="math inline">\(W_0(0)=1\)</span> and zero elsewhere, and repeat</p>
@@ -1191,7 +1206,7 @@ W_{j+1}(q)=W_j(q-1)+30W_j(q)+W_j(q+1).
 <td style="text-align: right;">4.048</td>
 </tr>
 <tr class="even">
-<td style="text-align: right;">Large-<span class="math inline">\(N\)</span> limit</td>
+<td style="text-align: right;"><span class="math inline">\(\text{Large-}N\)</span> limit</td>
 <td style="text-align: right;"><span class="math inline">\(q/N\simeq0.497\)</span></td>
 <td style="text-align: right;">4.018</td>
 </tr>
@@ -1206,7 +1221,7 @@ W_{j+1}(q)=W_j(q-1)+30W_j(q)+W_j(q+1).
 <p><span class="math display">\[
 F=\frac{\epsilon}{d}I'(x),\qquad
 k=\frac{dF}{dL}=\frac{\epsilon}{Nd^2}K(x).
-\tag{169.9}
+\qquad\text{(169.9)}
 \]</span></p>
 <p>Here <span class="math inline">\(K(x)\)</span> denotes (169.4) evaluated at the bias giving <span class="math inline">\(x\)</span>. The physical stiffness ratio equals the curvature ratio only for matched calibrations. In a purely entropic isothermal comparison <span class="math inline">\(\epsilon=k_{\mathrm B}T\)</span>. Buehler’s undamped mechanical chain does not itself establish that thermal identification.</p>
 <p>In a uniform nearest-neighbor chain the long-wave acoustic reference for spacing <span class="math inline">\(a\)</span>, mass <span class="math inline">\(M\)</span>, and tangent stiffness <span class="math inline">\(k\)</span> is <span class="math inline">\(c=a\sqrt{k/M}\)</span>. With matched spacing and inertia, the two endpoint stiffnesses of the example would therefore give</p>
@@ -1256,7 +1271,7 @@ u_i(t_{\mathrm{phys}})=U(i-wt_{\mathrm{phys}}),
 <p>with <span class="math inline">\(w&gt;0\)</span> in sites per unit time. Then</p>
 <p><span class="math display">\[
 \boxed{u_{i+1}(t_{\mathrm{phys}}+1/w)=u_i(t_{\mathrm{phys}}).}
-\tag{169.10}
+\qquad\text{(169.10)}
 \]</span></p>
 <p>After one site interval and the corresponding time interval, the same profile is readable relative to the new tip. The attachment left behind has not reformed.</p>
 <p><strong>What recurs is the relationship to the front. What occurs is the loss of an attachment at a new site.</strong></p>
@@ -1276,7 +1291,7 @@ u_i(t_{\mathrm{phys}})=U(i-wt_{\mathrm{phys}}),
 <p><span class="math display">\[
 \boxed{\mathcal S_F=\frac{v_f}{c_R}
 =\frac{\ell_F}{\ell_R}\frac{r_F}{r_R}.}
-\tag{169.11}
+\qquad\text{(169.11)}
 \]</span></p>
 <p>For the long-wave speed the acoustic product is taken in the long-wavelength limit. In a dispersive medium a phase reference must not be silently exchanged for a pulse or group velocity.</p>
 <p>The numerical frequency of the acoustic wave can change with wavelength even if the product remains fixed. A Mach number therefore does not identify a unique microscopic clock. It reads the product of a length comparison and a rate comparison, as in Addendum 163.</p>
@@ -1293,7 +1308,7 @@ u_i(t_{\mathrm{phys}})=U(i-wt_{\mathrm{phys}}),
 <p>The numerical comparison with Buehler is the least independent part of the construction. The stronger test starts with the material at rest.</p>
 <ol type="1">
 <li><strong>Establish the classification.</strong> Identify the positive, negative, and neutral reads without using mechanical stiffness to choose them. Check whether neighboring comparisons admit the joint combinations assumed in (169.1).</li>
-<li><strong>Measure reciprocal fluctuations.</strong> From the reference distribution estimate <span class="math inline">\(s^2\)</span>. Test the predicted direction of the first nonlinear change against (169.7). If only the total <span class="math inline">\(q\)</span> is accessible, establish <span class="math inline">\(N\)</span> and test for correlations before substituting <span class="math inline">\(\operatorname{Var}(q)/N\)</span>.</li>
+<li><strong>Measure reciprocal fluctuations.</strong> From the reference distribution estimate <span class="math inline">\(s^2\)</span>. Test the predicted direction of the first nonlinear change against (169.7). If only the total <span class="math inline">\(q\)</span> is accessible, establish <span class="math inline">\(N\)</span> and test for correlations before substituting <span class="math inline">\(\mathrm{Var}(q)/N\)</span>.</li>
 <li><strong>Locate the minimum.</strong> If <span class="math inline">\(s^2&lt;1/3\)</span>, use (169.6) to fix <span class="math inline">\(g\)</span>. Predict both the minimum stiffness ratio and its location. Measure them on the reversible branch with no advancing crack. For small ensembles use the exact counts.</li>
 <li><strong>Time the two relationships independently.</strong> Measure the relevant acoustic references at the actual strains, then time the front across known intervals. Test whether the translating profile returns while the attachments it has passed remain broken.</li>
 </ol>

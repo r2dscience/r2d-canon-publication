@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1017,7 +1032,7 @@ S_B(s)=\ln W_B(s)
 <p>For a local boundary <span class="math inline">\(B_n\)</span> and its specified immediately enclosing boundary <span class="math inline">\(B_{n+1}\)</span>, Part I defines the compatible enclosing class</p>
 <p><span class="math display">\[
 \mathcal E_{n+1\mid n,i}
-=\{\mu\in\mathcal U_{n+1}:\mu\sim i_n\},
+=\lbrace\mu\in\mathcal U_{n+1}:\mu\sim i_n\rbrace,
 \qquad
 \Theta_{n+1\mid n,i}=|\mathcal E_{n+1\mid n,i}|.
 \]</span></p>
@@ -1031,7 +1046,7 @@ P_{n,i}=\ln K_{n+1\mid n,i}.
 <p><span class="math display">\[
 \boxed{
 \Delta P_{n,i\to k}
-=\ln\!\left(
+=\ln \left(
 \frac{\Theta_{n+1\mid n,k}/W_{n,k}}
 {\Theta_{n+1\mid n,i}/W_{n,i}}
 \right)
@@ -1069,16 +1084,16 @@ Z=\mathfrak M_2.
 <p>A triple <span class="math inline">\((a,x,z)\)</span> asserts compatibility of three boundary-specific <em>reads within one enclosing comparison</em>. It is not a trajectory of one physical object through three state spaces. A more general comparison may contain additional enclosing context and several records with the same triple; the native-identification treatment of Section 122.7 covers that case.</p>
 <p>Project the admitted relation to its two adjacent descriptions:</p>
 <p><span class="math display">\[
-R_{01}=\{(a,x):\exists z\ (a,x,z)\in\Gamma_L\},
+R_{01}=\lbrace(a,x):\exists z\ (a,x,z)\in\Gamma_L\rbrace,
 \]</span></p>
 <p><span class="math display">\[
-R_{12}=\{(x,z):\exists a\ (a,x,z)\in\Gamma_L\}.
+R_{12}=\lbrace(x,z):\exists a\ (a,x,z)\in\Gamma_L\rbrace.
 \]</span></p>
 <p>Ordinary relational composition through <span class="math inline">\(X\)</span> constructs the join</p>
 <p><span class="math display">\[
 \boxed{
 J_X(\Gamma_L)=
-\{(a,x,z):(a,x)\in R_{01},\ (x,z)\in R_{12}\}
+\lbrace(a,x,z):(a,x)\in R_{01},\ (x,z)\in R_{12}\rbrace
 }.
 \]</span></p>
 <p>Every originally admitted triple belongs to this join. The converse does not follow. Matching an intermediate native label is a mathematical condition; it is not, by itself, the enclosing owner’s complete admissibility rule.</p>
@@ -1088,13 +1103,13 @@ J_X(\Gamma_L)=
 <p><strong>Theorem 1 — Exactness of adjacent relational composition.</strong><br>
 For each <span class="math inline">\(x\in X\)</span>, define</p>
 <p><span class="math display">\[
-A_x=\{a:\exists z\ (a,x,z)\in\Gamma_L\},
+A_x=\lbrace a:\exists z\ (a,x,z)\in\Gamma_L\rbrace,
 \qquad
-Z_x=\{z:\exists a\ (a,x,z)\in\Gamma_L\},
+Z_x=\lbrace z:\exists a\ (a,x,z)\in\Gamma_L\rbrace,
 \]</span></p>
 <p>and</p>
 <p><span class="math display">\[
-\Gamma_x=\{(a,z):(a,x,z)\in\Gamma_L\}.
+\Gamma_x=\lbrace(a,z):(a,x,z)\in\Gamma_L\rbrace.
 \]</span></p>
 <p>Then:</p>
 <ol type="1">
@@ -1106,13 +1121,13 @@ Z_x=\{z:\exists a\ (a,x,z)\in\Gamma_L\},
 \boxed{\Gamma_x=A_x\times Z_x\quad\text{for every }x\in X}.
 \]</span></p>
 <p><strong>Proof.</strong> Every complete admitted triple projects to an admitted pair in each adjacent relation, establishing (1). By construction, the join uses exactly the pairs already present in <span class="math inline">\(R_{01}\)</span> and <span class="math inline">\(R_{12}\)</span>, so projecting it back onto either adjacent domain reproduces those relations. Every source label in the join comes from <span class="math inline">\(R_{01}\)</span>; every target label comes from <span class="math inline">\(R_{12}\)</span>. Conversely, each such label occurs in some original triple. This gives (2).</p>
-<p>For a fixed <span class="math inline">\(x\)</span>, the join contains precisely <span class="math inline">\(A_x\times\{x\}\times Z_x\)</span>, while the complete enclosing relation contains precisely <span class="math inline">\(\Gamma_x\)</span> at that label. Equality holds for the entire relation if and only if the two agree at every <span class="math inline">\(x\)</span>, giving (3). <span class="math inline">\(\square\)</span></p>
+<p>For a fixed <span class="math inline">\(x\)</span>, the join contains precisely <span class="math inline">\(A_x\times\lbrace x\rbrace\times Z_x\)</span>, while the complete enclosing relation contains precisely <span class="math inline">\(\Gamma_x\)</span> at that label. Equality holds for the entire relation if and only if the two agree at every <span class="math inline">\(x\)</span>, giving (3). <span class="math inline">\(\square\)</span></p>
 <p>The theorem does not require the enclosing relation to be rectangular. Rather, it says that <em>unrestricted composition through the intermediate label is justified only when rectangularity has already been supplied by the enclosing relation</em>.</p>
 <p><strong>Corollary 1.1 — Target-count agreement does not establish compatibility agreement.</strong><br>
 Let <span class="math inline">\(\pi_2:Z\to\mathcal M_2\)</span> be the fixed target readable classification. Define the represented target-native count for any relation <span class="math inline">\(R\subseteq A\times X\times Z\)</span> by</p>
 <p><span class="math display">\[
 W_2^{R}(s)=
-|\{z\in\operatorname{pr}_Z(R):\pi_2(z)=s\}|.
+|\lbrace z\in\mathrm{pr}_Z(R):\pi_2(z)=s\rbrace|.
 \]</span></p>
 <p>Then</p>
 <p><span class="math display">\[
@@ -1125,24 +1140,24 @@ W_2^{R}(s)=
 <h2 class="anchored" data-anchor-id="the-three-boundary-counterexample">122.5. The three-boundary counterexample</h2>
 <p>Let</p>
 <p><span class="math display">\[
-A=\{a,b\},\qquad X=\{x\},\qquad Z=\{u,v\},
+A=\lbrace a,b\rbrace,\qquad X=\lbrace x\rbrace,\qquad Z=\lbrace u,v\rbrace,
 \]</span></p>
 <p>and let the enclosing owner admit only</p>
 <p><span class="math display">\[
-\Gamma_L=\{(a,x,u),(b,x,v)\}.
+\Gamma_L=\lbrace(a,x,u),(b,x,v)\rbrace.
 \]</span></p>
 <p>The two adjacent projections are</p>
 <p><span class="math display">\[
-R_{01}=\{(a,x),(b,x)\},\qquad
-R_{12}=\{(x,u),(x,v)\}.
+R_{01}=\lbrace(a,x),(b,x)\rbrace,\qquad
+R_{12}=\lbrace(x,u),(x,v)\rbrace.
 \]</span></p>
 <p>Joining on <span class="math inline">\(x\)</span> generates</p>
 <p><span class="math display">\[
 J_X(\Gamma_L)=
-\{(a,x,u),(a,x,v),(b,x,u),(b,x,v)\}.
+\lbrace(a,x,u),(a,x,v),(b,x,u),(b,x,v)\rbrace.
 \]</span></p>
 <p>The combinations <span class="math inline">\((a,x,v)\)</span> and <span class="math inline">\((b,x,u)\)</span> have no enclosing admission. They arise from recombining true partial comparisons as though agreement on <span class="math inline">\(x\)</span> supplied the entire enclosing relation.</p>
-<p>Yet both the correct and erroneous relations have target image <span class="math inline">\(\{u,v\}\)</span>. For any fixed <span class="math inline">\(\pi_2\)</span>, all represented target-native multiplicities agree. The intermediate boundary still has one native identity <span class="math inline">\(x\)</span>; the spurious comparisons are not additional native states of <span class="math inline">\(B_1\)</span> or <span class="math inline">\(B_2\)</span>.</p>
+<p>Yet both the correct and erroneous relations have target image <span class="math inline">\(\lbrace u,v\rbrace\)</span>. For any fixed <span class="math inline">\(\pi_2\)</span>, all represented target-native multiplicities agree. The intermediate boundary still has one native identity <span class="math inline">\(x\)</span>; the spurious comparisons are not additional native states of <span class="math inline">\(B_1\)</span> or <span class="math inline">\(B_2\)</span>.</p>
 <p>The error is therefore <strong>not necessarily a wrong count of target states</strong>. It is the attribution of admissible relationships that the enclosing boundary does not define.</p>
 <p>One may preserve the original enclosing relation explicitly as an admissibility predicate on the join. Alternatively, the owner may supply additional comparison context—for example, distinguish <span class="math inline">\((a,x,u)\)</span> from <span class="math inline">\((b,x,v)\)</span> with a shared context label. Such a label is a read of the complete comparison, not a newly discovered hidden microstate of <span class="math inline">\(B_1\)</span>. Nothing requires selecting a smallest possible label set. The requirement is preservation of the specified enclosing relation.</p>
 </section>
@@ -1152,8 +1167,8 @@ J_X(\Gamma_L)=
 <p>For a supplied comparison relation <span class="math inline">\(R\)</span> and a source readable classification <span class="math inline">\(\pi_A:A\to\mathcal M_A\)</span>, define the target-native extension image associated with local class <span class="math inline">\(i\)</span>:</p>
 <p><span class="math display">\[
 \mathcal E_R(i)=
-\{z\in Z:\exists a\in\pi_A^{-1}(i),\ \exists x\in X,
-\ (a,x,z)\in R\}.
+\lbrace z\in Z:\exists a\in\pi_A^{-1}(i),\ \exists x\in X,
+\ (a,x,z)\in R\rbrace.
 \]</span></p>
 <p>Count distinct enclosing native identities, not the number of triples:</p>
 <p><span class="math display">\[
@@ -1168,10 +1183,10 @@ For the direct enclosing relation and its unrestricted adjacent join,</p>
 <p><strong>Proof.</strong> Inclusion of relations implies inclusion of each conditioned target image. Theorem 1 supplies equality of the global target image, but does not imply equality after restricting the source to a particular readable class. The example below gives strict inclusion. <span class="math inline">\(\square\)</span></p>
 <p>For a numerical witness, take</p>
 <p><span class="math display">\[
-A=\{a,b\},\quad X=\{x\},\quad Z=\{u,v,w\},
+A=\lbrace a,b\rbrace,\quad X=\lbrace x\rbrace,\quad Z=\lbrace u,v,w\rbrace,
 \]</span></p>
 <p><span class="math display">\[
-\Gamma_L=\{(a,x,u),(b,x,v),(b,x,w)\}.
+\Gamma_L=\lbrace(a,x,u),(b,x,v),(b,x,w)\rbrace.
 \]</span></p>
 <p>Let <span class="math inline">\(\pi_A\)</span> distinguish <span class="math inline">\(a\)</span> from <span class="math inline">\(b\)</span>. The correct and unrestricted-join counts are:</p>
 <table class="caption-top table">
@@ -1194,21 +1209,21 @@ A=\{a,b\},\quad X=\{x\},\quad Z=\{u,v,w\},
 <tbody>
 <tr class="odd">
 <td><span class="math inline">\(a\)</span></td>
-<td><span class="math inline">\(\{u\}\)</span></td>
+<td><span class="math inline">\(\lbrace u\rbrace\)</span></td>
 <td style="text-align: right;"><span class="math inline">\(1\)</span></td>
-<td><span class="math inline">\(\{u,v,w\}\)</span></td>
+<td><span class="math inline">\(\lbrace u,v,w\rbrace\)</span></td>
 <td style="text-align: right;"><span class="math inline">\(3\)</span></td>
 </tr>
 <tr class="even">
 <td><span class="math inline">\(b\)</span></td>
-<td><span class="math inline">\(\{v,w\}\)</span></td>
+<td><span class="math inline">\(\lbrace v,w\rbrace\)</span></td>
 <td style="text-align: right;"><span class="math inline">\(2\)</span></td>
-<td><span class="math inline">\(\{u,v,w\}\)</span></td>
+<td><span class="math inline">\(\lbrace u,v,w\rbrace\)</span></td>
 <td style="text-align: right;"><span class="math inline">\(3\)</span></td>
 </tr>
 </tbody>
 </table>
-<p>Both relations still have the same <em>global</em> target image <span class="math inline">\(\{u,v,w\}\)</span>. If <span class="math inline">\(u,v,w\)</span> belong to one target readable class, that class has native multiplicity three in both descriptions.</p>
+<p>Both relations still have the same <em>global</em> target image <span class="math inline">\(\lbrace u,v,w\rbrace\)</span>. If <span class="math inline">\(u,v,w\)</span> belong to one target readable class, that class has native multiplicity three in both descriptions.</p>
 <p>To read these numbers as Part I’s <strong>adjacent-boundary</strong> possibility, an additional physical count specification is required: <span class="math inline">\(a,b\)</span> must be the locally readable alternatives at <span class="math inline">\(B_n\)</span>; <span class="math inline">\(u,v,w\)</span> must be distinct native realizations of its immediately enclosing <span class="math inline">\(B_{n+1}\)</span>; and <span class="math inline">\(x\)</span> must serve only as a comparison interface for that one enclosing relation, not as a further intervening native boundary. Under that explicit specification,</p>
 <p><span class="math display">\[
 W_{n,a}=W_{n,b}=1,
@@ -1284,8 +1299,8 @@ D_{01}\times_{U_1}D_{12}.
 <p>Let <span class="math inline">\(\widehat\Gamma\)</span> be a model’s represented compatibility relation. Its scenario count</p>
 <p><span class="math display">\[
 N_{\mathrm{model}}(s)
-=|\{\omega\in\Omega_{\mathrm{model}}:
-\widehat\pi(\omega)=s\}|
+=|\lbrace\omega\in\Omega_{\mathrm{model}}:
+\widehat\pi(\omega)=s\rbrace|
 \]</span></p>
 <p>belongs to that model until a physical boundary mapping justifies some further interpretation. In particular, neither the cardinality of sampled branches nor their normalized weights independently determines <span class="math inline">\(W_B\)</span>, <span class="math inline">\(\Theta_{n+1\mid n,i}\)</span>, or actual occupancy.</p>
 <p>Addendum 107 establishes that possible count, probability, and realized occurrence are different count types. Addendum 108 establishes that a branch of a representation is not an independently occupied world by virtue of branching alone. The same logical separation applies to counterfactual paths in planning, without claiming that automotive prediction and quantum branching are the same physical process.</p>
@@ -1366,7 +1381,7 @@ N_{\mathrm{model}}(s)
 </tr>
 <tr class="odd">
 <td>Two-target global native image</td>
-<td><span class="math inline">\(\{u,v\}\)</span> under both relations</td>
+<td><span class="math inline">\(\lbrace u,v\rbrace\)</span> under both relations</td>
 </tr>
 <tr class="even">
 <td>Three-target direct comparison</td>
@@ -1378,7 +1393,7 @@ N_{\mathrm{model}}(s)
 </tr>
 <tr class="even">
 <td>Three-target global native image</td>
-<td><span class="math inline">\(\{u,v,w\}\)</span> under both relations</td>
+<td><span class="math inline">\(\lbrace u,v,w\rbrace\)</span> under both relations</td>
 </tr>
 <tr class="odd">
 <td>Condition on local <span class="math inline">\(a\)</span></td>

@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1015,18 +1030,18 @@ window.Quarto = {
 \]</span></p>
 <p>These are <em>comparison labels for one enclosing relation</em>, not independent agents whose Cartesian product automatically supplies what is possible. The enclosing owner decides which tuples are admitted. Distinct comparison records are not necessarily distinct native R²D microstates; their native-identification map must also be supplied.</p>
 <p><strong>World-model representation.</strong> Let <span class="math inline">\(\widehat\Gamma_M\)</span> be the model’s represented joint alternatives. There may be no one-to-one correspondence between its records and <span class="math inline">\(\Gamma_B\)</span>. The model can omit a physical alternative, duplicate descriptions of one realization, or join locally plausible records into an enclosing-inadmissible combination. Addendum 122 shows that even agreement on target native images or counts does not prove agreement on enclosing compatibility.</p>
-<p><strong>Goal-compatible continuation.</strong> Let <span class="math inline">\(S_*\subseteq S\)</span> be the outcomes the controller is required to sustain. Define</p>
+<p><strong>Goal-compatible continuation.</strong> Let <span class="math inline">\(S_{\ast}\subseteq S\)</span> be the outcomes the controller is required to sustain. Define</p>
 <p><span class="math display">\[
-\Gamma_{B,*}=\{(a,e,r,s)\in\Gamma_B:s\in S_*\}.
+\Gamma_{B,\ast }=\lbrace(a,e,r,s)\in\Gamma_B:s\in S_{\ast}\rbrace.
 \]</span></p>
-<p>The complement <span class="math inline">\(\Gamma_B\setminus\Gamma_{B,*}\)</span> remains physically possible. A collision is not removed from the world by the controller’s intention to avoid it. The goal is an <strong>operative constraint on the controller’s actions</strong>: it identifies the continuations its realized policy must sustain. The goal’s physical implementation belongs to the controller’s organization. It is not, merely by being a goal, the productive-retention coordinate <span class="math inline">\(\Delta R\)</span> defined in Part I.</p>
-<p>For clarity below, suppress the explicit outcome label and write <span class="math inline">\(\Gamma_*\subseteq A\times E\times R\)</span> for those complete action–environment–response comparisons satisfying the stated goal.</p>
+<p>The complement <span class="math inline">\(\Gamma_B\setminus\Gamma_{B,\ast }\)</span> remains physically possible. A collision is not removed from the world by the controller’s intention to avoid it. The goal is an <strong>operative constraint on the controller’s actions</strong>: it identifies the continuations its realized policy must sustain. The goal’s physical implementation belongs to the controller’s organization. It is not, merely by being a goal, the productive-retention coordinate <span class="math inline">\(\Delta R\)</span> defined in Part I.</p>
+<p>For clarity below, suppress the explicit outcome label and write <span class="math inline">\(\Gamma_{\ast}\subseteq A\times E\times R\)</span> for those complete action–environment–response comparisons satisfying the stated goal.</p>
 </section>
 <section id="the-finite-decision-without-a-stochastic-transition-law" class="level2">
 <h2 class="anchored" data-anchor-id="the-finite-decision-without-a-stochastic-transition-law">123.3. The finite decision without a stochastic transition law</h2>
 <p>Let <span class="math inline">\(A\)</span> be a finite set of initial actions, <span class="math inline">\(E\)</span> a finite set of possible environmental distinctions, and <span class="math inline">\(R\)</span> a finite set of subsequent responses. For each <span class="math inline">\(a,e\)</span>, define the set of responses compatible with the goal:</p>
 <p><span class="math display">\[
-\mathcal R_*(a,e)=\{r\in R:(a,e,r)\in\Gamma_*\}.
+\mathcal R_{\ast}(a,e)=\lbrace r\in R:(a,e,r)\in\Gamma_{\ast}\rbrace.
 \]</span></p>
 <p>A controller need not observe the whole environmental state. Let</p>
 <p><span class="math display">\[
@@ -1036,32 +1051,32 @@ o:E\longrightarrow O
 <p><strong>Definition 1 — Goal-viable initial action.</strong> An initial action <span class="math inline">\(a\in A\)</span> is viable for the stated enclosing condition, goal, and observation relation when</p>
 <p><span class="math display">\[
 \boxed{
-\operatorname{Viable}_*(a;o)
+\mathrm{Viable}_{\ast}(a;o)
 \iff
-\exists f:O\to R\;\forall e\in E:
-(a,e,f(o(e)))\in\Gamma_*.
+\exists f:O\to R\ \forall e\in E:
+(a,e,f(o(e)))\in\Gamma_{\ast}.
 }
-\tag{123.1}
+\qquad\text{(123.1)}
 \]</span></p>
 <p>This is a condition on <em>complete compatible contingent realizations</em>. It contains no assigned probability of any environmental alternative and no Markov selection rule. It also does not claim that every physically operative controller requires a worst-case safety guarantee; that requirement is the particular goal adopted in this finite example.</p>
 <p><strong>Theorem 1 — Complete contingent compatibility criterion.</strong> For an initial action <span class="math inline">\(a\)</span>, a goal-compatible contingent response rule exists if and only if</p>
 <p><span class="math display">\[
 \boxed{
 \forall z\in o(E),\quad
-\bigcap_{e\,:\,o(e)=z}\mathcal R_*(a,e)
+\bigcap_{e\ :\ o(e)=z}\mathcal R_{\ast}(a,e)
 \ne\varnothing.
 }
-\tag{123.2}
+\qquad\text{(123.2)}
 \]</span></p>
-<p><strong>Proof.</strong> Suppose a goal-compatible response rule <span class="math inline">\(f\)</span> exists. For each observed label <span class="math inline">\(z\)</span>, the same response <span class="math inline">\(f(z)\)</span> must work for every <span class="math inline">\(e\)</span> yielding that label. Therefore <span class="math inline">\(f(z)\)</span> belongs to the displayed intersection. Conversely, if each intersection is nonempty, choose one member <span class="math inline">\(r_z\)</span> of each intersection and define <span class="math inline">\(f(z)=r_z\)</span> on the image of <span class="math inline">\(o\)</span>. Then <span class="math inline">\((a,e,f(o(e)))\in\Gamma_*\)</span> for every <span class="math inline">\(e\)</span>. Values of <span class="math inline">\(f\)</span> outside <span class="math inline">\(o(E)\)</span> are irrelevant. <span class="math inline">\(\square\)</span></p>
-<p><strong>Corollary 1.1 — Unique admissible initial decision.</strong> If exactly one <span class="math inline">\(a^*\in A\)</span> satisfies Equation (123.2), any controller whose operative requirement is to select a goal-viable action must select <span class="math inline">\(a^*\)</span>. This is deterministic <em>decision admissibility</em>. It is not a claim that R²D’s count relations uniquely select every individual physical occurrence.</p>
+<p><strong>Proof.</strong> Suppose a goal-compatible response rule <span class="math inline">\(f\)</span> exists. For each observed label <span class="math inline">\(z\)</span>, the same response <span class="math inline">\(f(z)\)</span> must work for every <span class="math inline">\(e\)</span> yielding that label. Therefore <span class="math inline">\(f(z)\)</span> belongs to the displayed intersection. Conversely, if each intersection is nonempty, choose one member <span class="math inline">\(r_z\)</span> of each intersection and define <span class="math inline">\(f(z)=r_z\)</span> on the image of <span class="math inline">\(o\)</span>. Then <span class="math inline">\((a,e,f(o(e)))\in\Gamma_{\ast}\)</span> for every <span class="math inline">\(e\)</span>. Values of <span class="math inline">\(f\)</span> outside <span class="math inline">\(o(E)\)</span> are irrelevant. <span class="math inline">\(\square\)</span></p>
+<p><strong>Corollary 1.1 — Unique admissible initial decision.</strong> If exactly one <span class="math inline">\(a^{\ast}\in A\)</span> satisfies Equation (123.2), any controller whose operative requirement is to select a goal-viable action must select <span class="math inline">\(a^{\ast}\)</span>. This is deterministic <em>decision admissibility</em>. It is not a claim that R²D’s count relations uniquely select every individual physical occurrence.</p>
 <p>The theorem is finite logic. Its R²D significance is that the possibility of realizing a complete response is defined by <strong>enclosing joint compatibility together with readable distinctions</strong>, not by independent forecasts of each participating actor.</p>
 </section>
 <section id="one-stage-directional-reversal-under-changing-surroundings" class="level2">
 <h2 class="anchored" data-anchor-id="one-stage-directional-reversal-under-changing-surroundings">123.4. One-stage directional reversal under changing surroundings</h2>
 <p>Consider a vehicle with two initial actions,</p>
 <p><span class="math display">\[
-A=\{Y,G\},
+A=\lbrace Y,G\rbrace,
 \]</span></p>
 <p>where <span class="math inline">\(Y\)</span> means Yield and <span class="math inline">\(G\)</span> means Go. Here no later contingent response is included, so <span class="math inline">\(R\)</span> is a singleton. A safe continuation is the declared goal; unsafe outcomes remain physically possible.</p>
 <p>Specify two enclosing situations:</p>
@@ -1109,22 +1124,22 @@ A=\{Y,G\},
 </table>
 <p>For each fixed situation, all four action–environment combinations are physically admitted in this toy model. Only the outcome classification differs. Let</p>
 <p><span class="math display">\[
-q_*^X(a)=|\{e\in E_X:(a,e)\text{ has the goal-sustaining outcome}\}|,
-\qquad X\in\{H,L\}.
+q_{\ast}^X(a)=|\lbrace e\in E_X:(a,e)\text{ has the goal-sustaining outcome}\rbrace|,
+\qquad X\in\lbrace H,L\rbrace.
 \]</span></p>
 <p>The exact goal-compatible environmental counts are</p>
 <p><span class="math display">\[
 \boxed{
-q_*^H(Y)=2,\quad q_*^H(G)=1;
+q_{\ast}^H(Y)=2,\quad q_{\ast}^H(G)=1;
 \qquad
-q_*^L(Y)=1,\quad q_*^L(G)=2.
+q_{\ast}^L(Y)=1,\quad q_{\ast}^L(G)=2.
 }
-\tag{123.3}
+\qquad\text{(123.3)}
 \]</span></p>
 <p>The same universal safety requirement yields a unique viable action in each situation:</p>
 <p><span class="math display">\[
-\boxed{a^*(H)=Y,\qquad a^*(L)=G.}
-\tag{123.4}
+\boxed{a^{\ast}(H)=Y,\qquad a^{\ast}(L)=G.}
+\qquad\text{(123.4)}
 \]</span></p>
 <p>Neither decision requires a stochastic transition law. A complete goal-compatible relation fixes the viable action under each enclosing situation, while the local action repertoire is unchanged.</p>
 <p><strong>Proposition 2 — Directional count agreement for the one-stage universal goal.</strong> Suppose <span class="math inline">\(E\)</span> contains <span class="math inline">\(N&gt;0\)</span> distinct alternatives available under each action, with exactly one outcome classification for each action–environment pair. If exactly one action is safe for <em>every</em> <span class="math inline">\(e\in E\)</span>, that action has goal-compatible environmental count <span class="math inline">\(N\)</span>, and each competing nonviable action has count at most <span class="math inline">\(N-1\)</span>. Thus a unique universally safe action is also uniquely favored by this goal-compatible count.</p>
@@ -1135,9 +1150,9 @@ q_*^L(Y)=1,\quad q_*^L(G)=2.
 <h2 class="anchored" data-anchor-id="same-physical-possibilities-same-counts-opposite-decisions">123.5. Same physical possibilities, same counts, opposite decisions</h2>
 <p>Let</p>
 <p><span class="math display">\[
-E=\{p,q,r,s\},\quad
-A=\{Y,G\},\quad
-R=\{r_0,r_1\}.
+E=\lbrace p,q,r,s\rbrace,\quad
+A=\lbrace Y,G\rbrace,\quad
+R=\lbrace r_0,r_1\rbrace.
 \]</span></p>
 <p>Specify the following goal-sustaining complete comparisons. For each action–environment pair, the table gives the sole response that sustains the goal:</p>
 <table class="caption-top table">
@@ -1175,17 +1190,17 @@ R=\{r_0,r_1\}.
 <p>Now implement one of two physical observation classifications:</p>
 <p><span class="math display">\[
 \begin{aligned}
-o_A &amp;: \{p,q\}\mapsto z_0,\quad \{r,s\}\mapsto z_1,\\
-o_B &amp;: \{p,r\}\mapsto z_0,\quad \{q,s\}\mapsto z_1.
+o_A &amp;: \lbrace p,q\rbrace\mapsto z_0,\quad \lbrace r,s\rbrace\mapsto z_1,\\
+o_B &amp;: \lbrace p,r\rbrace\mapsto z_0,\quad \lbrace q,s\rbrace\mapsto z_1.
 \end{aligned}
 \]</span></p>
-<p>For controller A, yielding is viable: response <span class="math inline">\(r_0\)</span> works throughout <span class="math inline">\(\{p,q\}\)</span>, and <span class="math inline">\(r_1\)</span> works throughout <span class="math inline">\(\{r,s\}\)</span>. Going is not viable, because its required responses conflict within each observation class. For controller B, going is viable and yielding is not.</p>
+<p>For controller A, yielding is viable: response <span class="math inline">\(r_0\)</span> works throughout <span class="math inline">\(\lbrace p,q\rbrace\)</span>, and <span class="math inline">\(r_1\)</span> works throughout <span class="math inline">\(\lbrace r,s\rbrace\)</span>. Going is not viable, because its required responses conflict within each observation class. For controller B, going is viable and yielding is not.</p>
 <p>Therefore</p>
 <p><span class="math display">\[
 \boxed{
-a^*(o_A)=Y,\qquad a^*(o_B)=G.
+a^{\ast}(o_A)=Y,\qquad a^{\ast}(o_B)=G.
 }
-\tag{123.5}
+\qquad\text{(123.5)}
 \]</span></p>
 <p><strong>Theorem 3 — Count equality does not determine contingent decision admissibility.</strong> There exist two complete controller specifications with the same physical action–environment–response compatibility relation and equal counts of individually goal-compatible comparisons for both initial actions, but with opposite uniquely viable initial decisions, solely because their readable observation classifications differ.</p>
 <p><strong>Proof.</strong> The table above supplies four goal-compatible triples per action in both specifications. Direct application of Equation (123.2) establishes that only <span class="math inline">\(Y\)</span> is viable under <span class="math inline">\(o_A\)</span> and only <span class="math inline">\(G\)</span> under <span class="math inline">\(o_B\)</span>. <span class="math inline">\(\square\)</span></p>
@@ -1224,7 +1239,7 @@ P_{n,i}=\ln\frac{\Theta_{n+1\mid n,i}}{W_{n,i}},
 {\Theta_{n+1\mid n,i}/W_{n,i}}
 \right).
 }
-\tag{123.6}
+\qquad\text{(123.6)}
 \]</span></p>
 <p>Structural occupancy additionally depends on occurrence realization and productive retention. Under the proportional state-occurrence postulate,</p>
 <p><span class="math display">\[
@@ -1233,9 +1248,9 @@ P_{n,i}=\ln\frac{\Theta_{n+1\mid n,i}}{W_{n,i}},
 \frac{\Theta_{n+1\mid n,k}}{\Theta_{n+1\mid n,i}}
 \exp(-\Delta R_{i\to k}).
 }
-\tag{123.7}
+\qquad\text{(123.7)}
 \]</span></p>
-<p>The goal-compatible counts <span class="math inline">\(q_*^X(Y),q_*^X(G)\)</span> in Section 123.4 are initially <strong>counts of environmental comparison alternatives</strong>, not the canonical <span class="math inline">\(\Theta_{n+1\mid n,i}\)</span>. If an independently established physical R²D mapping identifies the relevant goal-sustaining complete realizations with distinct native enclosing realizations of a specified boundary, and identifies the actions with readable local macrostate classes, then the goal-conditioned counts may be used in Equation (123.6). Additional native local multiplicities and productive-retention reads must be assigned at their proper boundaries.</p>
+<p>The goal-compatible counts <span class="math inline">\(q_{\ast}^X(Y),q_{\ast}^X(G)\)</span> in Section 123.4 are initially <strong>counts of environmental comparison alternatives</strong>, not the canonical <span class="math inline">\(\Theta_{n+1\mid n,i}\)</span>. If an independently established physical R²D mapping identifies the relevant goal-sustaining complete realizations with distinct native enclosing realizations of a specified boundary, and identifies the actions with readable local macrostate classes, then the goal-conditioned counts may be used in Equation (123.6). Additional native local multiplicities and productive-retention reads must be assigned at their proper boundaries.</p>
 <p>Under the <em>illustrative additional assumptions</em> of equal local native multiplicity and zero differential retention, an admissible 2:1 enclosing mapping would yield</p>
 <p><span class="math display">\[
 \Delta G_{Y\to G}^{H}\approx-\ln 2,
@@ -1266,7 +1281,7 @@ P_{n,i}=\ln\frac{\Theta_{n+1\mid n,i}}{W_{n,i}},
 \text{Admissible complete decision and local realization}.
 \end{gathered}
 }
-\tag{123.8}
+\qquad\text{(123.8)}
 \]</span></p>
 <p>The arrows express the ordering of <em>defined compatibility and realization</em>, not a universal claim that a planner must first calculate every future. After an action, the realized observation may condition the next model read. That feedback does not mean the action retroactively created its original possibility domain.</p>
 <p>At a physical boundary without an explicit world model, enclosing compatibility can still organize subordinate realizations. R²D does not require a molecule, coin, or motor protein to hold a model of its alternatives. The analogy does not grant microscopic objects deliberative agency; it makes visible how an explicit planner can exploit a mathematical organization that R²D treats as more primitive than the planner.</p>
@@ -1305,7 +1320,7 @@ P_{n,i}=\ln\frac{\Theta_{n+1\mid n,i}}{W_{n,i}},
 <p><span class="math display">\[
 \boxed{
 \text{Complete enclosing compatibility}
-\;\text{precedes}\;
+\ \text{precedes}\
 \text{the classification and realization of its subordinate alternatives.}
 }
 \]</span></p>
@@ -1358,18 +1373,18 @@ P_{n,i}=\ln\frac{\Theta_{n+1\mid n,i}}{W_{n,i}},
 </tr>
 <tr class="odd">
 <td>Same local action repertoire under <span class="math inline">\(H,L\)</span></td>
-<td>Exactly <span class="math inline">\(\{Y,G\}\)</span> in both</td>
+<td>Exactly <span class="math inline">\(\lbrace Y,G\rbrace\)</span> in both</td>
 </tr>
 <tr class="even">
 <td>Four-environment response table</td>
 <td>Four goal-compatible triples per initial action</td>
 </tr>
 <tr class="odd">
-<td>Sensor A read <span class="math inline">\(\{p,q\},\{r,s\}\)</span></td>
+<td>Sensor A read <span class="math inline">\(\lbrace p,q\rbrace,\lbrace r,s\rbrace\)</span></td>
 <td>Only Yield satisfies the observation-class intersection criterion</td>
 </tr>
 <tr class="even">
-<td>Sensor B read <span class="math inline">\(\{p,r\},\{q,s\}\)</span></td>
+<td>Sensor B read <span class="math inline">\(\lbrace p,r\rbrace,\lbrace q,s\rbrace\)</span></td>
 <td>Only Go satisfies the criterion</td>
 </tr>
 <tr class="odd">

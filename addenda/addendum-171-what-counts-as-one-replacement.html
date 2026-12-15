@@ -37,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../addenda/addendum-172-what-does-multiplication-preserve.html" rel="next">
 <link href="../addenda/addendum-170-what-a-readability-horizon-conceals.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -47,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1040,19 +1056,19 @@ window.Quarto = {
 <p>For <span class="math inline">\(N\)</span> marks, let <span class="math inline">\(n_i\)</span> count the changes of mark <span class="math inline">\(i\)</span> in a passage to complete reversal. Each mark changes an odd number of times. The length <span class="math inline">\(L\)</span> of the passage satisfies</p>
 <p><span class="math display">\[
 n_i=1+2e_i,\qquad L=N+2\sum_i e_i,\qquad e_i\geq 0.
-\tag{171.1}
+\qquad\text{(171.1)}
 \]</span></p>
 <p>Here the <span class="math inline">\(e_i\)</span> are integers. A passage of length <span class="math inline">\(N\)</span> changes each mark exactly once. If a passage of that length must reach complete reversal from <strong>every</strong> starting point, every consecutive group of <span class="math inline">\(N\)</span> changes contains each name once. Move the starting point forward by one change. The name that enters must be the name that left. The order repeats.</p>
 <p>Conversely, requiring all the other marks to change before any one changes again gives exactly this property. This identifies the additional condition. Every starting point must begin a complete reversal in exactly <span class="math inline">\(N\)</span> single changes.</p>
 <p>We can now test a different enclosing condition. Read the following fifteen changes from left to right. Spaces help us follow the record.</p>
 <p><span class="math display">\[
 \mathrm{ACA}\quad\mathrm{BDB}\quad\mathrm{CEC}\quad\mathrm{DAD}\quad\mathrm{EBE}
-\tag{171.2}
+\qquad\text{(171.2)}
 \]</span></p>
 <p>Each mark changes three times. To record the complete relationship, give A, B, C and D the weights 1, 2, 4 and 8. Add the weights of the marks that differ from E. This labels every possible agreement pattern exactly once. Beginning with the five marks alike, we read</p>
 <p><span class="math display">\[
 0,\ 1,\ 5,\ 4,\ 6,\ 14,\ 12,\ 8,\ 7,\ 3,\ 11,\ 10,\ 2,\ 13,\ 15,\ 0.
-\tag{171.3}
+\qquad\text{(171.3)}
 \]</span></p>
 <p>The first fifteen readings are distinct. Every mark is reversed at the end. A returned to its original value as early as the third change. The complete relationship first returns at the fifteenth.</p>
 <blockquote class="blockquote">
@@ -1069,7 +1085,7 @@ n_i=1+2e_i,\qquad L=N+2\sum_i e_i,\qquad e_i\geq 0.
 <p>Changing the starting cut permutes the family. For any family of <span class="math inline">\(M\)</span> passages with this property, each nonzero pattern is missed <span class="math inline">\(M\)</span> times across fifteen choices of origin, hence <span class="math inline">\(M/15\)</span> times at a fixed origin. We obtain</p>
 <p><span class="math display">\[
 W(0)=M,\qquad W(q)=14M/15\quad(q\ne 0).
-\tag{171.4}
+\qquad\text{(171.4)}
 \]</span></p>
 <p>For the full family we read 4,320 at the reference and 4,032 at every interior cut. Following those counts along a repeated passage gives one maximum in every fifteen changes.</p>
 <p>The succession of relationships supplies an order for a spatial comparison. The recurrent maximum supplies a clock comparison. Both have least period fifteen, before assigning a distance or a duration.</p>
@@ -1184,7 +1200,7 @@ W(0)=M,\qquad W(q)=14M/15\quad(q\ne 0).
 <p>Now require that the cut itself, within this same oriented record, determine where the next replacement ends. If two readings reach the same cut they must continue to the same next cut. Write <span class="math inline">\(S\)</span> for that assignment. From every starting cut <span class="math inline">\(i\)</span> we require</p>
 <p><span class="math display">\[
 S^5(i)=i
-\tag{171.5}
+\qquad\text{(171.5)}
 \]</span></p>
 <p>after one complete traversal in five nonempty groups. We return to the same agreement cut with all five colors reversed.</p>
 <p>Following <span class="math inline">\(S\)</span> from one cut gives five distinct cuts before returning. Any two such cycles that share a cut must coincide, since they have the same continuation from that cut. A single assignment on fifteen cuts would therefore divide them into three disjoint cycles of five.</p>
@@ -1206,7 +1222,7 @@ S^5(i)=i
 <p>Call the lone single mark in the third cycle E. Name its neighbors AE and BE. The intervening two pairs must be disjoint from each other and must both avoid E. The first must avoid A and the second must avoid B. Up to interchanging C and D the cycle is forced.</p>
 <p><span class="math display">\[
 \mathrm{E}\ \longrightarrow\ \mathrm{AE}\ \longrightarrow\ \mathrm{BC}\ \longrightarrow\ \mathrm{AD}\ \longrightarrow\ \mathrm{BE}\ \longrightarrow\ \mathrm{E}
-\tag{171.6}
+\qquad\text{(171.6)}
 \]</span></p>
 <p>Remove that cycle. The six pairs left are AB, AC, BD, CD, CE and DE.</p>
 <p>A can now have only AB and AC as its two neighbors. B can have only AB and BD. They must therefore share the cycle containing AB. Its five places are filled by AC, A, AB, B and BD.</p>
@@ -1254,7 +1270,7 @@ S^5(i)=i
 <p><strong>How much must be retained?</strong> Require every fine cut to be represented, with a unique next step on the enlarged record and a return of each enlarged state in five steps around one traversal. Each cycle then contributes five states. Section 171.6 rules out three cycles. The table supplies four. The least number of distinguishable states for this purpose is</p>
 <p><span class="math display">\[
 4\cdot 5=20.
-\tag{171.7}
+\qquad\text{(171.7)}
 \]</span></p>
 <p>The twenty states are positions in four alternative cycles. One realization follows five of them. If we require every one of the sixteen permissible divisions to remain separately realizable under the same deterministic return condition, we need sixteen cycles and eighty states. Each cycle realizes just one division.</p>
 <blockquote class="blockquote">
@@ -1268,7 +1284,7 @@ S^5(i)=i
 <p>The outside name cannot be the middle name of either neighboring group. Otherwise four successive changes across their common boundary would have the form <span class="math inline">\(X,Y,X,Y\)</span>. All agreements would return after those four changes. It follows that</p>
 <p><span class="math display">\[
 X_i=p_{i+2}\qquad\text{or}\qquad X_i=p_{i-2}.
-\tag{171.8}
+\qquad\text{(171.8)}
 \]</span></p>
 <p>If group <span class="math inline">\(i\)</span> chooses <span class="math inline">\(p_{i+2}\)</span>, group <span class="math inline">\(i+4\)</span> cannot make the minus choice. It would use the very same outside name. Repeating this argument visits every group. All five must make the plus choice, or all five must make the minus choice.</p>
 <table class="caption-top table">
@@ -1321,13 +1337,13 @@ X_i=p_{i+2}\qquad\text{or}\qquad X_i=p_{i-2}.
 <p>With independently marked integer units the conversion at those cuts is <span class="math inline">\(3k\mapsto k\)</span>. Extending it additively to every elementary increment would require</p>
 <p><span class="math display">\[
 3f(1)=f(3)=1.
-\tag{171.9}
+\qquad\text{(171.9)}
 \]</span></p>
 <p>There is no integer answer. We could introduce thirds, retain the position within a group or restrict the comparison to the selected cuts. Each choice specifies what the receiving comparison can distinguish. Section 171.6 shows why even variable group lengths cannot give the required five-step return on the fifteen cuts alone.</p>
 <p>Now let a physical background assign a common length <span class="math inline">\(\ell\)</span> and duration <span class="math inline">\(\tau\)</span> to each elementary advance. Grouping three of each preserves the ratio,</p>
 <p><span class="math display">\[
 \frac{3\ell}{3\tau}=\frac{\ell}{\tau}.
-\tag{171.10}
+\qquad\text{(171.10)}
 \]</span></p>
 <p>Addendum 163 asks when independently marked references preserve a common unit. We have constructed synchronized returns before introducing an electromagnetic field or a three-dimensional geometry. To identify the ratio of length to duration with the speed of light, we would still have to establish which physical ruler and clock the background supplies.</p>
 <p>Return to the first three changes. Suppose we saw only the net reversal of C. We missed every change inside that group. Can we still tell whether A returned?</p>
@@ -1797,6 +1813,9 @@ X_i=p_{i+2}\qquad\text{or}\qquad X_i=p_{i-2}.
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="pagination-link" aria-label="R²D Addendum 172 — What Does Multiplication Preserve?">
+        <span class="nav-page-text"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->

@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1071,7 +1086,7 @@ window.Quarto = {
 <p>Their joint compatibility is therefore defined before either local peer supplies an independently complete description of the whole relation.</p>
 <p>Schematically,</p>
 <!-- source_pdf_page: 2688 -->
-<p><span class="math display">\[ B_{AB}\Longrightarrow\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\Longrightarrow\lbrace B_A,B_B\rbrace\]</span></p>
 <p>This causal arrow does not mean that a physical signal is transmitted from an enclosing object to two distant locations.</p>
 <p>It means that the enclosing boundary defines which peer realizations are jointly compatible with one recursively realized state.</p>
 <p>At the level of the enclosing count relation, the later metric separation</p>
@@ -1085,7 +1100,7 @@ window.Quarto = {
 <p>The ordering is instead</p>
 <p>joint count relation → recursive peer realization → local physical statehood → local spatial coordinates.</p>
 <p>Thus,</p>
-<p><span class="math display">\[ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}. \]</span></p>
+<p><span class="math display">\[ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}. \]</span></p>
 <p>The statement is not that spatial distance is unreal.</p>
 <p>Once local boundaries become physically readable, their separation is an entirely real physical coordinate.</p>
 <p>The statement is that this subordinate coordinate should not automatically be projected backward as the primitive geometry of the enclosing joint state.</p>
@@ -1109,8 +1124,8 @@ window.Quarto = {
 <p>Thus quantum entanglement is not merely correlation.</p>
 <p>It is the physical quantum read of a joint relation that cannot be decomposed into a statistical mixture of independently complete local quantum states.</p>
 <p>The local reduced states appear only afterward:</p>
-<p><span class="math display">\[\rho_A=\operatorname{Tr}_B\rho_{AB}\]</span></p>
-<p><span class="math display">\[\rho_B=\operatorname{Tr}_A\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_A=\mathrm{Tr}_B\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_B=\mathrm{Tr}_A\rho_{AB}\]</span></p>
 <p>The mathematical ordering therefore mirrors the R2D ordering:</p>
 <blockquote class="blockquote">
 <p>joint state → local reads.</p>
@@ -1131,7 +1146,7 @@ window.Quarto = {
 <p><span class="math display">\[ b\]</span></p>
 <p>the detector boundaries define which local distinctions become readable.</p>
 <p>The standard quantum joint realization law is</p>
-<p><span class="math display">\[ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
+<p><span class="math display">\[ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
 <p>The local marginals follow from the joint measure:</p>
 <p><span class="math display">\[ p(i\mid a)=\sum_jp(i,j\mid a,b)\]</span></p>
 <p><span class="math display">\[ p(j\mid b)=\sum_ip(i,j\mid a,b)\]</span></p>
@@ -1198,7 +1213,7 @@ window.Quarto = {
 <section id="the-causal-ordering-is-top-down" class="level2">
 <h2 class="anchored" data-anchor-id="the-causal-ordering-is-top-down">4. The Causal Ordering Is Top-Down</h2>
 <p>Thus:</p>
-<p><span class="math display">\[ B_{AB}\longrightarrow\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace\]</span></p>
 <p>The local peer realizations instantiate the joint relation.</p>
 <p>They do not first exist as independently complete states and then generate the enclosing compatibility from below.</p>
 </section>
@@ -1329,9 +1344,9 @@ window.Quarto = {
 <section id="local-statehood-is-read-from-the-joint-state" class="level2">
 <h2 class="anchored" data-anchor-id="local-statehood-is-read-from-the-joint-state">23. Local Statehood Is Read From the Joint State</h2>
 <p>The local state of A is</p>
-<p><span class="math display">\[\rho_A=\operatorname{Tr}_B\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_A=\mathrm{Tr}_B\rho_{AB}\]</span></p>
 <p>The local state of B is</p>
-<p><span class="math display">\[\rho_B=\operatorname{Tr}_A\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_B=\mathrm{Tr}_A\rho_{AB}\]</span></p>
 </section>
 <section id="the-mathematical-ordering-is-therefore" class="level2">
 <h2 class="anchored" data-anchor-id="the-mathematical-ordering-is-therefore">24. The Mathematical Ordering Is Therefore</h2>
@@ -1394,7 +1409,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="but-rab-belongs-to-the-local-physical-projection">32. But rAB Belongs to the Local Physical Projection</h2>
 <p>The metric separation is defined only after spatially readable local boundaries exist.</p>
 <p>Thus:</p>
-<p><span class="math display">\[ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}\]</span></p>
+<p><span class="math display">\[ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}\]</span></p>
 </section>
 <section id="metric-separation-need-not-be-primitive-at-bab" class="level2">
 <h2 class="anchored" data-anchor-id="metric-separation-need-not-be-primitive-at-bab">33. Metric Separation Need Not Be Primitive at BAB</h2>
@@ -1489,7 +1504,7 @@ window.Quarto = {
 </section>
 <section id="quantum-mechanics-gives-the-joint-read" class="level2">
 <h2 class="anchored" data-anchor-id="quantum-mechanics-gives-the-joint-read">46. Quantum Mechanics Gives the Joint Read</h2>
-<p><span class="math display">\[ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
+<p><span class="math display">\[ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
 </section>
 <section id="this-is-a-joint-realization-measure" class="level2">
 <h2 class="anchored" data-anchor-id="this-is-a-joint-realization-measure">47. This Is a Joint Realization Measure</h2>
@@ -1530,7 +1545,7 @@ window.Quarto = {
 <section id="r2d-does-not-require-peer-to-peer-causal-transmission" class="level2">
 <h2 class="anchored" data-anchor-id="r2d-does-not-require-peer-to-peer-causal-transmission">52. R2D Does Not Require Peer-to-Peer Causal Transmission</h2>
 <p>The architecture is</p>
-<p><span class="math display">\[ B_{AB}\longrightarrow\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace\]</span></p>
 <p>not</p>
 <p><span class="math display">\[ B_A\to B_B\]</span></p>
 <p>Nor is it</p>
@@ -1545,7 +1560,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="conditional-state-update-must-also-be-distinguished-from-signal-transmission">54. Conditional State Update Must Also Be Distinguished From Signal Transmission</h2>
 <p>If Alice obtains outcome i, the conventional conditional state assigned to Bob is</p>
 <!-- source_pdf_page: 2705 -->
-<p><span class="math display">\[\rho_{B\mid i,a}=\frac{\operatorname{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i\mid a)}\]</span></p>
+<p><span class="math display">\[\rho_{B\mid i,a}=\frac{\mathrm{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i\mid a)}\]</span></p>
 </section>
 <section id="this-is-a-conditional-read-of-the-joint-relation" class="level2">
 <h2 class="anchored" data-anchor-id="this-is-a-conditional-read-of-the-joint-relation">55. This Is a Conditional Read of the Joint Relation</h2>
@@ -1753,7 +1768,7 @@ window.Quarto = {
 </section>
 <section id="principle-joint-compatibility-precedes-peer-correlation" class="level2">
 <h2 class="anchored" data-anchor-id="principle-joint-compatibility-precedes-peer-correlation">87. Principle — Joint Compatibility Precedes Peer Correlation</h2>
-<p><span class="math display">\[ B_{AB}\longrightarrow\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace\]</span></p>
 <p>Peer correlation need not arise from direct peer causation.</p>
 </section>
 <section id="principle-generic-correlation-is-not-quantum-entanglement" class="level2">
@@ -1771,12 +1786,12 @@ window.Quarto = {
 </section>
 <section id="principle-local-states-are-derived-reads" class="level2">
 <h2 class="anchored" data-anchor-id="principle-local-states-are-derived-reads">90. Principle — Local States Are Derived Reads</h2>
-<p><span class="math display">\[\rho_A=\operatorname{Tr}_B\rho_{AB}\]</span></p>
-<p><span class="math display">\[\rho_B=\operatorname{Tr}_A\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_A=\mathrm{Tr}_B\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_B=\mathrm{Tr}_A\rho_{AB}\]</span></p>
 </section>
 <section id="principle-metric-separation-comes-after-local-state-projection" class="level2">
 <h2 class="anchored" data-anchor-id="principle-metric-separation-comes-after-local-state-projection">91. Principle — Metric Separation Comes After Local State Projection</h2>
-<p><span class="math display">\[ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}\]</span></p>
+<p><span class="math display">\[ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}\]</span></p>
 </section>
 <section id="principle-spatial-separation-does-not-imply-state-separation" class="level2">
 <h2 class="anchored" data-anchor-id="principle-spatial-separation-does-not-imply-state-separation">92. Principle — Spatial Separation Does Not Imply State Separation</h2>
@@ -1785,7 +1800,7 @@ window.Quarto = {
 </section>
 <section id="principle-joint-correlation-is-not-peer-to-peer-signaling" class="level2">
 <h2 class="anchored" data-anchor-id="principle-joint-correlation-is-not-peer-to-peer-signaling">93. Principle — Joint Correlation Is Not Peer-to-Peer Signaling</h2>
-<p><span class="math display">\[ B_{AB}\longrightarrow\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace\]</span></p>
 <p>does not imply</p>
 <p><span class="math display">\[ B_A\to B_B\]</span></p>
 </section>
@@ -1821,7 +1836,7 @@ window.Quarto = {
 <p>A general state is entangled when it admits no separable decomposition</p>
 <p><span class="math display">\[\sum_kp_k\rho_A^{(k)}\otimes\rho_B^{(k)}\]</span></p>
 <p>Conventional Measurement Projection</p>
-<p><span class="math display">\[ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
+<p><span class="math display">\[ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]\]</span></p>
 <p>Conventional No-Signaling Result</p>
 <p>Local marginals do not depend on the remote setting.</p>
 <p>Conventional Bell Constraint</p>
@@ -1863,7 +1878,7 @@ window.Quarto = {
 <blockquote class="blockquote">
 <p>↓</p>
 </blockquote>
-<p><span class="math display">\[\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[\lbrace B_A,B_B\rbrace\]</span></p>
 <p>At the quantum readability horizon, subordinate local geometric completeness is not primitive:</p>
 <blockquote class="blockquote">
 <p>↓</p>
@@ -1936,9 +1951,9 @@ window.Quarto = {
 <p>joint compatibility → joint recurrence → quantum nonseparability.</p>
 </blockquote>
 <p>The local states appear afterward:</p>
-<p><span class="math display">\[\rho_A=\operatorname{Tr}_B\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_A=\mathrm{Tr}_B\rho_{AB}\]</span></p>
 <!-- source_pdf_page: 2718 -->
-<p><span class="math display">\[\rho_B=\operatorname{Tr}_A\rho_{AB}\]</span></p>
+<p><span class="math display">\[\rho_B=\mathrm{Tr}_A\rho_{AB}\]</span></p>
 <p>Their detector boundaries can then acquire physical spatial coordinates</p>
 <p><span class="math display">\[ x_A\]</span></p>
 <p>and</p>
@@ -1963,7 +1978,7 @@ window.Quarto = {
 <p><span class="math display">\[ r_{AB}\]</span></p>
 <p>The more primitive relation is</p>
 <!-- source_pdf_page: 2719 -->
-<p><span class="math display">\[ B_{AB}\to\{B_A,B_B\}\]</span></p>
+<p><span class="math display">\[ B_{AB}\to\lbrace B_A,B_B\rbrace\]</span></p>
 <p>The peer outcomes are local reads of one joint state relation.</p>
 <p>Bell experiments show that the observed correlations cannot be reduced to the tested class of independently predetermined Bell-local outcome structures.</p>
 <p>That is exactly where R2D refuses to place primitive statehood.</p>

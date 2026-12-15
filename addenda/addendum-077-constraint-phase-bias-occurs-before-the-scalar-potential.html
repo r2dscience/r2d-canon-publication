@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1058,9 +1073,9 @@ window.Quarto = {
 <p>enclosing constraint → local recurrence bias → scalar-potential read → momentum/force projection.</p>
 <p>Let an enclosing relation bias the local recurrence phase of a quantum state without replacing its count boundary.</p>
 <p>Over an infinitesimal physical clock interval dt, the corresponding local phase transformation can be written</p>
-<p><span class="math display">\[ \psi(x,t+dt)=e^{-i\,d\phi_V(x,t)}\psi(x,t). \]</span></p>
+<p><span class="math display">\[ \psi(x,t+dt)=e^{-i\ d\phi_V(x,t)}\psi(x,t). \]</span></p>
 <p>For the constraint term acting alone,</p>
-<p><span class="math display">\[ \left|e^{-i\,d\phi_V}\right|=1, \]</span></p>
+<p><span class="math display">\[ \left|e^{-i\ d\phi_V}\right|=1, \]</span></p>
 <p>so the transformation changes phase without directly changing normalized realization magnitude.</p>
 <p>Define the constraint-induced local phase rate</p>
 <p><span class="math display">\[ \omega_V(x,t)\equiv\frac{\partial\phi_V}{\partial t}. \]</span></p>
@@ -1093,7 +1108,7 @@ window.Quarto = {
 <p><span class="math display">\[\psi(x,t)=e^{-iV_0t/\hbar}\psi_{\mathrm{free}}(x,t)\]</span></p>
 <p>The potential changes only global phase.</p>
 <p>More generally, for a spatially uniform time-dependent offset V0 (t),</p>
-<p><span class="math display">\[\psi\to\exp\!\left[-\frac{i}{\hbar}\int^t V_0(t')\,dt'\right]\psi\]</span></p>
+<p><span class="math display">\[\psi\to\exp \left[-\frac{i}{\hbar}\int^t V_0(t')\ dt'\right]\psi\]</span></p>
 <p>Normalized realization is unchanged.</p>
 <p>Thus absolute potential is not primitive.</p>
 <p>What becomes physically consequential is relative constraint-induced recurrence:</p>
@@ -1204,12 +1219,12 @@ window.Quarto = {
 </section>
 <section id="a-local-phase-only-transformation-has-the-form" class="level2">
 <h2 class="anchored" data-anchor-id="a-local-phase-only-transformation-has-the-form">11. A Local Phase-Only Transformation Has the Form</h2>
-<p><span class="math display">\[\psi(x,t+dt)=e^{-i\,d\phi_V(x,t)}\psi(x,t)\]</span></p>
+<p><span class="math display">\[\psi(x,t+dt)=e^{-i\ d\phi_V(x,t)}\psi(x,t)\]</span></p>
 <!-- source_pdf_page: 2543 -->
 </section>
 <section id="its-modulus-is-unity" class="level2">
 <h2 class="anchored" data-anchor-id="its-modulus-is-unity">12. Its Modulus Is Unity</h2>
-<p><span class="math display">\[\left|e^{-i\,d\phi_V}\right|=1\]</span></p>
+<p><span class="math display">\[\left|e^{-i\ d\phi_V}\right|=1\]</span></p>
 <p>Therefore, for the constraint contribution acting alone,</p>
 <p><span class="math display">\[|\psi(x,t+dt)|^2=|\psi(x,t)|^2\]</span></p>
 </section>
@@ -1311,7 +1326,7 @@ window.Quarto = {
 <p>Let</p>
 <p><span class="math display">\[ V_0=V_0(t)\]</span></p>
 <p>Then:</p>
-<p><span class="math display">\[\psi\to\exp\!\left[-\frac{i}{\hbar}\int^t V_0(t')\,dt'\right]\psi\]</span></p>
+<p><span class="math display">\[\psi\to\exp \left[-\frac{i}{\hbar}\int^t V_0(t')\ dt'\right]\psi\]</span></p>
 <p>Again only global phase changes.</p>
 </section>
 <section id="relative-potential-is-physically-consequential" class="level2">
@@ -1596,7 +1611,7 @@ window.Quarto = {
 <section id="principle-constraint-acts-first-as-phase-bias" class="level2">
 <h2 class="anchored" data-anchor-id="principle-constraint-acts-first-as-phase-bias">73. Principle — Constraint Acts First as Phase Bias</h2>
 <p>For the local constraint contribution,</p>
-<p><span class="math display">\[\psi\to e^{-i\,d\phi_V}\psi\]</span></p>
+<p><span class="math display">\[\psi\to e^{-i\ d\phi_V}\psi\]</span></p>
 </section>
 <section id="principle-constraint-phase-rate-precedes-potential-energy" class="level2">
 <h2 class="anchored" data-anchor-id="principle-constraint-phase-rate-precedes-potential-energy">74. Principle — Constraint Phase Rate Precedes Potential Energy</h2>
@@ -1709,7 +1724,7 @@ window.Quarto = {
 <blockquote class="blockquote">
 <p>↓</p>
 </blockquote>
-<p><span class="math display">\[\psi\to e^{-iV\,dt/\hbar}\psi\]</span></p>
+<p><span class="math display">\[\psi\to e^{-iV\ dt/\hbar}\psi\]</span></p>
 <p>Together with native translation recurrence:</p>
 <blockquote class="blockquote">
 <p>↓</p>
@@ -1749,7 +1764,7 @@ window.Quarto = {
 <p>The enclosing constraint need not immediately change the boundary’s normalized realization magnitude.</p>
 <p>It can first bias its local recurrence phase.</p>
 <p>That phase-only contribution has the infinitesimal form</p>
-<p><span class="math display">\[\psi\to e^{-i\,d\phi_V}\psi\]</span></p>
+<p><span class="math display">\[\psi\to e^{-i\ d\phi_V}\psi\]</span></p>
 <p>The corresponding local phase rate is</p>
 <p><span class="math display">\[\omega_V=\partial_t\phi_V\]</span></p>
 <!-- source_pdf_page: 2561 -->

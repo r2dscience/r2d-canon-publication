@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1000,14 +1015,14 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: center;"><span class="math inline">\(\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(\begin{array}{c}\circ\,\circ\,\bullet\,\circ\,\circ\\ \mathtt{00100}\end{array}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}\)</span></td>
 <td style="text-align: center;"><code>1010</code></td>
 <td style="text-align: center;"><code>0110</code></td>
 </tr>
 <tr class="even">
-<td style="text-align: center;"><span class="math inline">\(\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}\)</span></td>
-<td style="text-align: center;"><span class="math inline">\(\begin{array}{c}\bullet\,\bullet\,\circ\,\bullet\,\bullet\\ \mathtt{11011}\end{array}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\)</span></td>
 <td style="text-align: center;"><code>1010</code></td>
 <td style="text-align: center;"><code>0110</code></td>
 </tr>
@@ -1023,7 +1038,7 @@ window.Quarto = {
 <p>Write <span class="math inline">\(d_{ij}\)</span> for answer <span class="math inline">\(j\)</span> in row <span class="math inline">\(i\)</span>, and let <span class="math inline">\(\oplus\)</span> denote addition modulo two. The net change along a row is</p>
 <p><span class="math display">\[
 b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
-\tag{170.1}
+\qquad\text{(170.1)}
 \]</span></p>
 <p>Compare the two ends of each row. If both rows change color between their ends, or if neither does, their relationship is preserved. If just one changes color, their relationship reverses. Our enclosing rule is therefore equivalent to <span class="math inline">\(b_1=b_2\)</span>.</p>
 <p>Any seven of the eight answers can be specified freely. Once those seven are specified, the eighth is determined. This holds whichever answer we choose to leave until last.</p>
@@ -1074,7 +1089,7 @@ b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
 <p>We can count directly. Choose the upper left mark as the color reference. The lower left mark can agree or differ. The six interior marks are free. Either color can occupy the upper right position. The lower right mark is then fixed. The native multiplicity is</p>
 <p><span class="math display">\[
 2\cdot 2^6\cdot 2=256.
-\tag{170.2}
+\qquad\text{(170.2)}
 \]</span></p>
 <p>An observer who takes the eight separate yes-or-no comparisons to be independent also obtains <span class="math inline">\(2^8=256\)</span>.</p>
 <p>The agreement is exact. What has that observer counted?</p>
@@ -1082,11 +1097,10 @@ b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
 <p><strong>The two errors cancel in the total. They assign the choice to the wrong distinction.</strong></p>
 <p>The two effects can be counted separately on any nonempty finite domain. In the notation of Addendum 167, let <span class="math inline">\(\mathfrak M_B\)</span> be the native realizations admitted at boundary <span class="math inline">\(B\)</span>. Let <span class="math inline">\(Y\)</span> be the set of distinct joint records actually obtained by the specified read <span class="math inline">\(\pi\)</span>. Let <span class="math inline">\(C\)</span> be the candidate records made by recombining the separately readable parts, with <span class="math inline">\(Y\subseteq C\)</span>. Then</p>
 <p><span class="math display">\[
-\frac{|\mathfrak M_B|}{|C|}
-=
+\frac{|\mathfrak M_B|}{|C|} =
 \left(\frac{1}{|Y|}\sum_{y\in Y}|\pi^{-1}(y)|\right)
 \cdot \frac{|Y|}{|C|}.
-\tag{170.3}
+\qquad\text{(170.3)}
 \]</span></p>
 <p>The first factor is the average number of realizations behind an admitted record. The second is the fraction of proposed combinations the enclosure permits. In logarithmic units the two contributions enter with opposite signs whenever both effects are present. In this example they are <span class="math inline">\(\ln 2\)</span> and <span class="math inline">\(-\ln 2\)</span>.</p>
 <p>Projection alone creates no new possibility. The inadmissible records enter when we reconstruct the whole by freely combining its separate readings. That reconstruction silently removes a condition of the original count.</p>
@@ -1141,13 +1155,13 @@ b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
 <p><span class="math display">\[
 |C_r|=16^r,\qquad |Y_r|=16\cdot8^{r-1},\qquad
 |\pi_r^{-1}(y)|=2^{r-1}\quad(y\in Y_r).
-\tag{170.4}
+\qquad\text{(170.4)}
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
-\boxed{\frac{|Y_r|}{|C_r|}\,|\pi_r^{-1}(y)|
-       =2^{1-r}\,2^{r-1}=1.}
-\tag{170.5}
+\boxed{\frac{|Y_r|}{|C_r|}\ |\pi_r^{-1}(y)|
+       =2^{1-r}\ 2^{r-1}=1.}
+\qquad\text{(170.5)}
 \]</span></p>
 <p>At eleven rows, only one in 1,024 proposed combinations is admissible. Each admissible combination has 1,024 native realizations. The observer who ignores both facts still predicts the exact native total. Even the factor by which the total grows at the next enlargement is correct.</p>
 <p>We can follow that factor of sixteen through the replacement. The observer assigns all sixteen choices to the new row’s four horizontal answers. The enclosure admits eight such records, each with two possible relationships to the previous rows. The extra binary choice belongs to the relationship between rows.</p>
@@ -1160,7 +1174,7 @@ b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
 <p>Let <span class="math inline">\(g_i\)</span> record the relationship between the left ends of rows <span class="math inline">\(i\)</span> and 1. Let <span class="math inline">\(h_i\)</span> record the corresponding relationship at the right. For every arrangement of the marks,</p>
 <p><span class="math display">\[
 h_i=g_i\oplus b_i\oplus b_1.
-\tag{170.6}
+\qquad\text{(170.6)}
 \]</span></p>
 <p>Within the preserving enclosure, <span class="math inline">\(h_i=g_i\)</span>. A comparison supplied at the right recovers the missing distinction at the left. Once the <span class="math inline">\(r-1\)</span> relationships to the first row are known, the horizontal readings recover every mark relative to one common reference.</p>
 <p>Exactly <span class="math inline">\(r-1\)</span> additional binary answers are necessary in the worst case. Each admitted horizontal record has <span class="math inline">\(2^{r-1}\)</span> possible originals. Fewer binary answers cannot distinguish them all. The next enclosing comparison supplies precisely enough.</p>
@@ -1169,7 +1183,7 @@ h_i=g_i\oplus b_i\oplus b_1.
 <p><span class="math display">\[
 \pi(x)=\pi(x')\quad\Longrightarrow\quad
 \mathcal E(x)=\mathcal E(x').
-\tag{170.7}
+\qquad\text{(170.7)}
 \]</span></p>
 <p>Necessity follows because a decision made from one reading must give the same answer for every realization producing it. For sufficiency, assign the common continuation set to the reading. If the comparison asks how many ways each continuation can occur, the corresponding multiplicities must agree as well.</p>
 <p>In particular, two originals may each admit just one answer at the right, yet require opposite answers. The number of continuations is then the same. Their identities decide whether the two originals can be treated as one. The next enclosure determines which question has to be answered.</p>
@@ -1181,7 +1195,7 @@ h_i=g_i\oplus b_i\oplus b_1.
 <p>There is a direct test. In a collection of intact pairs let <span class="math inline">\(p\)</span> be the fraction with <span class="math inline">\(b=1\)</span>. Under the preserving rule the fraction of pairs with unequal net changes is zero. Draw an upper row and a lower row independently from their respective lists, with replacement. The expected fraction of unequal net changes is now</p>
 <p><span class="math display">\[
 p(1-p)+(1-p)p=2p(1-p).
-\tag{170.8}
+\qquad\text{(170.8)}
 \]</span></p>
 <p>At <span class="math inline">\(p=1/2\)</span> half the newly paired records violate the original rule. The sampling law preserves each individual row distribution. When <span class="math inline">\(p=0\)</span> or <span class="math inline">\(1\)</span> the test has no power. The enclosing relationship can be present even when the sample supplies no opportunity to distinguish it.</p>
 <p>Now consider a different operation. Allow the right ends to agree or differ freely, independently of the left ends. All 256 horizontal records are then genuinely permissible. With the same native identification under global reversal, the complete multiplicity rises from 256 to 512.</p>

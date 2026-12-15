@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1031,31 +1046,28 @@ window.Quarto = {
 F_{B,i}=\pi_B^{-1}(i),
 \qquad
 W_{B,i}=|F_{B,i}|.
-\tag{166.1}
+\qquad\text{(166.1)}
 \]</span></p>
 <p>The multiplicity <span class="math inline">\(W_{B,i}\)</span> counts possible compatible realizations. It is not an occurrence count, a probability, or a collection of simultaneously occupied subordinate states.</p>
 <p>Given a formal admissible transition domain <span class="math inline">\(T_B\)</span>, the corresponding native transition class is</p>
 <p><span class="math display">\[
-T_{B,i\to j}
-=
+T_{B,i\to j} =
 T_B\cap(F_{B,i}\times F_{B,j}).
-\tag{166.2}
+\qquad\text{(166.2)}
 \]</span></p>
 <p>A change in subordinate realization need not constitute a native transition. Whether it does is determined by <span class="math inline">\(\pi_B\)</span>.</p>
 <p>These elementary relations are the foundation of Addenda 103–105. They establish that an enclosing transition is not identified merely by observing that something at a subordinate boundary has changed. The same subordinate difference can be readable as an occurrence under one classification and be an internal recurrence under another.</p>
 <p>For recursively related boundaries <span class="math inline">\(B_n\)</span> and <span class="math inline">\(B_{n+1}\)</span>, use the compatible extension multiplicity of Part I and Addendum 105:</p>
 <p><span class="math display">\[
 \Theta_{n+1\mid n,i}=W_{n,i}K_{n+1\mid n,i}.
-\tag{166.3}
+\qquad\text{(166.3)}
 \]</span></p>
 <p>For two admissible local alternatives <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span> with positive counts,</p>
 <p><span class="math display">\[
-\ln\frac{\Theta_{n+1\mid n,j}}{\Theta_{n+1\mid n,i}}
-=
-\ln\frac{W_{n,j}}{W_{n,i}}
-+
+\ln\frac{\Theta_{n+1\mid n,j}}{\Theta_{n+1\mid n,i}} =
+\ln\frac{W_{n,j}}{W_{n,i}} +
 \ln\frac{K_{n+1\mid n,j}}{K_{n+1\mid n,i}}.
-\tag{166.4}
+\qquad\text{(166.4)}
 \]</span></p>
 <p>The first term reads the native multiplicity relationship. The second reads compatible extension at the enclosing boundary. The complete directional possibility relationship is not in general determined by the first term.</p>
 <p>Neither side is, by definition, a probability of an individual transition or a physical rate. Physical occupancy, recurrence and retained constraint require the corresponding R²D realization postulates and boundary-specific calibrations.</p>
@@ -1076,7 +1088,7 @@ W(i)=\binom{10}{i}.
 <p><span class="math display">\[
 \frac{\Theta_J(6)}{\Theta_J(5)}
 =\frac56\frac{J-5}{96-J}.
-\tag{166.5}
+\qquad\text{(166.5)}
 \]</span></p>
 <p>Thus</p>
 <table class="caption-top table">
@@ -1127,7 +1139,7 @@ W(i)=\binom{10}{i}.
 <p>Let <span class="math inline">\(D_B\)</span> be a readable result at <span class="math inline">\(B\)</span>, and let <span class="math inline">\(x\)</span> be a quantity in a representation. Suppose a model successfully calculates</p>
 <p><span class="math display">\[
 \mathcal F_B(x;\eta)=D_B,
-\tag{166.6}
+\qquad\text{(166.6)}
 \]</span></p>
 <p>where <span class="math inline">\(\eta\)</span> denotes whatever classifications, constraints, calibration information and other premises are required by the representation.</p>
 <p>The calculation establishes a relationship between its inputs and its output. It does not, without further premises, establish that:</p>
@@ -1177,7 +1189,7 @@ Z_{\mathrm{repeatable}}=\sum_{m=0}^{\infty}z^m=\frac{1}{1-z}
 \bar m_{\mathrm{binary}}=\frac{z}{1+z},
 \qquad
 \bar m_{\mathrm{repeatable}}=\frac{z}{1-z}.
-\tag{166.7}
+\qquad\text{(166.7)}
 \]</span></p>
 <p>These are the Fermi–Dirac and Bose–Einstein occupancy forms after the relevant physical calibration of <span class="math inline">\(z\)</span>. The convergent generating sum is mathematical notation for allowed occupancy classes, not a physical realization of an infinite background.</p>
 <p>The count architecture precedes the normalized occupancy relationship. A successful occupancy law does not itself establish that independently persistent, individually identified objects originated the exclusion or repeatability relation.</p>
@@ -1203,7 +1215,7 @@ K_{ij}=\Pr(X_{t+1}=j\mid X_t=i).
 <p><span class="math display">\[
 \Sigma[\gamma]=\ln\frac{\mathbb P_F[\gamma]}
 {\mathbb P_R[\widetilde\gamma]}.
-\tag{166.8}
+\qquad\text{(166.8)}
 \]</span></p>
 <p>The forward and reverse path measures require a specified state read, appropriate reverse experiment and physical reservoir accounting. This is a meaningful representation of process irreversibility [3].</p>
 <p>The question is not whether the path functional can be calculated. It is whether calculating that functional identifies an additional primitive physical entity or establishes that individually resolved trajectories independently organize the enclosing process.</p>
@@ -1228,7 +1240,7 @@ K_{ij}=\Pr(X_{t+1}=j\mid X_t=i).
 &amp;\quad\longrightarrow\text{search for the protagonist and its mechanism}\\
 &amp;\quad\longrightarrow\text{refinement of its representation}.
 \end{aligned}
-\tag{166.9}
+\qquad\text{(166.9)}
 \]</span></p>
 <p>If the last refinement continues to reproduce observations, confidence in the calculation is justified. Confidence in the original causal assignment may increase as well, even if the new observation remains equally compatible with the enclosing interpretation.</p>
 <p>The program can acquire the appearance of converging on the correct cause when it is converging on an increasingly accurate representation.</p>
@@ -1331,7 +1343,7 @@ M_{\mathrm{dyn}}(r)=\frac{G_n}{G_{n-1}}M_b(r),
 \qquad
 M_{\mathrm{DM}}^{\mathrm{app}}(r)=
 \left(\frac{G_n}{G_{n-1}}-1\right)M_b(r).
-\tag{166.10}
+\qquad\text{(166.10)}
 \]</span></p>
 <p>This equivalence is exact within the stated simple physical mapping. The measured gravitational discrepancy is not denied. Neither is the possibility of independently discoverable matter.</p>
 <p>The calculation demonstrates the distinction between a source coordinate required by a representation and an independently identified occupied source. The scalar discrepancy by itself does not establish which description is physical.</p>

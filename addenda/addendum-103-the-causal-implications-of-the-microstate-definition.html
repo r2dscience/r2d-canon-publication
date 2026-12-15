@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1070,8 +1085,7 @@ T_n\subseteq\Omega_n\times\Omega_n
 <p>For macrostates <span class="math inline">\(i\)</span> and <span class="math inline">\(j\)</span>, define</p>
 <p><span class="math display">\[
 \boxed{
-T_{n,i\rightarrow j}
-=
+T_{n,i\rightarrow j} =
 T_n\cap(F_{n,i}\times F_{n,j}).
 }
 \]</span></p>
@@ -1147,11 +1161,11 @@ T_{n,i\rightarrow j}.
 <p>For example, consider two binary coins.</p>
 <p>The one-head macrostate contains</p>
 <p><span class="math display">\[
-F_1=\{HT,TH\}.
+F_1=\lbrace HT,TH\rbrace.
 \]</span></p>
 <p>The two-head macrostate contains</p>
 <p><span class="math display">\[
-F_2=\{HH\}.
+F_2=\lbrace HH\rbrace.
 \]</span></p>
 <p>A transition</p>
 <p><span class="math display">\[
@@ -1283,8 +1297,7 @@ W_{n,i}.
 <p>R²D defines the mean compatible enclosing extension per local possibility as</p>
 <p><span class="math display">\[
 \boxed{
-K_{n+1|n,i}
-=
+K_{n+1|n,i} =
 \frac{\Theta_{n+1|n,i}}{W_{n,i}}.
 }
 \]</span></p>
@@ -1300,8 +1313,7 @@ i\rightarrow k,
 <p>the directional possibility difference is</p>
 <p><span class="math display">\[
 \boxed{
-\Delta P_{n,i\rightarrow k}
-=
+\Delta P_{n,i\rightarrow k} =
 \ln\frac{K_{n+1|n,k}}{K_{n+1|n,i}}.
 }
 \]</span></p>
@@ -1309,17 +1321,14 @@ i\rightarrow k,
 <h3 class="anchored" data-anchor-id="theorem-3-directional-enclosing-multiplicity-identity">Theorem 3 — Directional Enclosing-Multiplicity Identity</h3>
 <p>Let</p>
 <p><span class="math display">\[
-\Delta S_{n,i\rightarrow k}
-=
+\Delta S_{n,i\rightarrow k} =
 \ln\frac{W_{n,k}}{W_{n,i}}.
 \]</span></p>
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S_{n,i\rightarrow k}
-+
-\Delta P_{n,i\rightarrow k}
-=
+\Delta S_{n,i\rightarrow k} +
+\Delta P_{n,i\rightarrow k} =
 \ln
 \frac{\Theta_{n+1|n,k}}
 {\Theta_{n+1|n,i}}.
@@ -1328,18 +1337,15 @@ i\rightarrow k,
 <p><strong>Proof</strong></p>
 <p>Substituting the definitions,</p>
 <p><span class="math display">\[
-\Delta S+\Delta P
-=
-\ln\frac{W_k}{W_i}
-+
+\Delta S+\Delta P =
+\ln\frac{W_k}{W_i} +
 \ln\left(
 \frac{\Theta_k/W_k}{\Theta_i/W_i}
 \right).
 \]</span></p>
 <p>Combining the logarithms,</p>
 <p><span class="math display">\[
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{\Theta_k}{\Theta_i}.
 \]</span></p>
 <p>The local multiplicity factors cancel.</p>
@@ -1413,8 +1419,7 @@ J=\sum_{a=1}^{10}i_a.
 <p>For a selected peer <span class="math inline">\(g\)</span>, the enclosing multiplicity compatible with local state <span class="math inline">\(i\)</span>, under enclosing state <span class="math inline">\(J\)</span>, is</p>
 <p><span class="math display">\[
 \boxed{
-\Theta_{n+1|n,g,i}^{(J)}
-=
+\Theta_{n+1|n,g,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 \]</span></p>
@@ -1423,8 +1428,7 @@ J=\sum_{a=1}^{10}i_a.
 <p>The corresponding extension factor is</p>
 <p><span class="math display">\[
 \boxed{
-K_{n+1|n,g,i}^{(J)}
-=
+K_{n+1|n,g,i}^{(J)} =
 \binom{90}{J-i}.
 }
 \]</span></p>
@@ -1435,8 +1439,7 @@ i\rightarrow i+1,
 <p>the directional possibility difference is exactly</p>
 <p><span class="math display">\[
 \boxed{
-\Delta P^{(J)}_{i\rightarrow i+1}
-=
+\Delta P^{(J)}_{i\rightarrow i+1} =
 \ln\left(
 \frac{J-i}{91-J+i}
 \right).
@@ -1454,26 +1457,22 @@ J=60
 \]</span></p>
 <p>The native multiplicity difference is</p>
 <p><span class="math display">\[
-\Delta S_{5\rightarrow6}
-=
-\ln\frac{\binom{10}{6}}{\binom{10}{5}}
-=
+\Delta S_{5\rightarrow6} =
+\ln\frac{\binom{10}{6}}{\binom{10}{5}} =
 \ln\frac56
 \approx-0.1823.
 \]</span></p>
 <p>Thus the native local multiplicity favors state 5.</p>
 <p>But the enclosing possibility difference is</p>
 <p><span class="math display">\[
-\Delta P_{5\rightarrow6}^{(60)}
-=
+\Delta P_{5\rightarrow6}^{(60)} =
 \ln\frac{55}{36}
 \approx0.4238.
 \]</span></p>
 <p>The complete compatible-count difference becomes</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{275}{216}
 \approx0.2415&gt;0.
 }
@@ -1522,10 +1521,8 @@ W_{n,i}=\binom{10}{i}
 \]</span></p>
 <p>The native local multiplicity difference around this closed path is</p>
 <p><span class="math display">\[
-\Delta S_{\mathcal C}
-=
-\ln\frac56+\ln\frac65
-=
+\Delta S_{\mathcal C} =
+\ln\frac56+\ln\frac65 =
 0.
 \]</span></p>
 <p>The native multiplicity closes exactly.</p>
@@ -1548,12 +1545,10 @@ J_L=40.
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\Delta P_{\mathcal C}
-=
+\Delta P_{\mathcal C} =
 \ln\left(
 \frac{55}{36}\frac{56}{35}
-\right)
-=
+\right) =
 \ln\frac{154}{63}&gt;0.
 }
 \]</span></p>
@@ -1574,10 +1569,8 @@ J_L=40.
 <p>The resulting possibility asymmetry is not supplied by an independently primitive subordinate mechanism.</p>
 <p>However, net closure asymmetry also involves retention:</p>
 <p><span class="math display">\[
-\Delta A_{\mathcal C}
-=
-\Delta P_{\mathcal C}
--
+\Delta A_{\mathcal C} =
+\Delta P_{\mathcal C} -
 \Delta R_{\mathcal C}.
 \]</span></p>
 <p>The combinatorial result alone does not determine <span class="math inline">\(\Delta R_{\mathcal C}\)</span>, completed closure occurrence frequencies, or irreversible background production.</p>
@@ -1633,10 +1626,8 @@ G_{n,i}=\ln c_{n,i},
 <p>R²D postulates</p>
 <p><span class="math display">\[
 \boxed{
-\Delta G_{n,i\rightarrow k}
-=
-\Delta\tau_{n,i\rightarrow k}
-+
+\Delta G_{n,i\rightarrow k} =
+\Delta\tau_{n,i\rightarrow k} +
 \Delta A_{n,i\rightarrow k}.
 }
 \]</span></p>
@@ -1646,8 +1637,7 @@ G_{n,i}=\ln c_{n,i},
 \]</span></p>
 <p>where productive retention is</p>
 <p><span class="math display">\[
-\Delta R
-=
+\Delta R =
 C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 \]</span></p>
 <p>Combining the realization postulates gives</p>
@@ -1664,8 +1654,7 @@ C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 \Delta G_{n,i\rightarrow k}
 \approx
 \ln\frac{\Theta_{n+1|n,k}}
-{\Theta_{n+1|n,i}}
--
+{\Theta_{n+1|n,i}} -
 \Delta R_{n,i\rightarrow k}.
 }
 \]</span></p>
@@ -1728,24 +1717,21 @@ C_{n+1}^{out}
 <p><span class="math display">\[
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
 \]</span></p>
 <p>For positive local recurrence count, define</p>
 <p><span class="math display">\[
-\rho_{n+1|n,a}
-=
+\rho_{n+1|n,a} =
 \frac{N_{\mathcal D_R}(\chi_{n+1})}
 {N_{\mathcal D_R}(\mathcal C_{n,a})}.
 \]</span></p>
 <p>Then</p>
 <p><span class="math display">\[
 \boxed{
-\Delta A_{n,a,\mathcal C}
-=
+\Delta A_{n,a,\mathcal C} =
 C_{n+1}\lambda_{n+1}\rho_{n+1|n,a}.
 }
 \]</span></p>

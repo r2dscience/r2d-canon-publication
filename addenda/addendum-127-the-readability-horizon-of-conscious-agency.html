@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -147,6 +147,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -913,6 +918,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1006,24 +1021,24 @@ W_B(s)=|\pi_B^{-1}(s)|.
 <p>For a finite test, let <span class="math inline">\(E\)</span> be a declared set of environmental comparison alternatives, <span class="math inline">\(A\)</span> a finite set of locally realizable actions, and <span class="math inline">\(O\)</span> a finite set of outcomes readable for the declared goal. The enclosing owner specifies</p>
 <p><span class="math display">\[
 \boxed{\Gamma_B\subseteq E\times A\times O.}
-\tag{127.1}
+\qquad\text{(127.1)}
 \]</span></p>
 <p>A tuple <span class="math inline">\((e,a,o)\)</span> asserts that outcome <span class="math inline">\(o\)</span> is admitted with environmental alternative <span class="math inline">\(e\)</span> and local action <span class="math inline">\(a\)</span> in this <strong>one complete enclosing comparison</strong>. It does not claim that each label is an independent primitive physical object or that each tuple is automatically one native R²D microstate. Native identification must be supplied separately for any <span class="math inline">\(W_B\)</span> or <span class="math inline">\(\Theta\)</span> claim.</p>
 <p>Let <span class="math inline">\(G\subseteq O\)</span> be the outcomes that the controller is required to sustain. This is an <strong>operative goal</strong>, not automatically Part I’s productive-retention coordinate <span class="math inline">\(R\)</span>. An undesired outcome remains physically possible merely because it lies outside <span class="math inline">\(G\)</span>.</p>
 <p>For <span class="math inline">\(e\in E\)</span> and <span class="math inline">\(a\in A\)</span>, define the complete possible outcome set</p>
 <p><span class="math display">\[
-\Gamma_B(e,a)=\{o\in O:(e,a,o)\in\Gamma_B\}.
+\Gamma_B(e,a)=\lbrace o\in O:(e,a,o)\in\Gamma_B\rbrace.
 \]</span></p>
 <p>The actions that <strong>guarantee</strong> the declared goal under alternative <span class="math inline">\(e\)</span> are</p>
 <p><span class="math display">\[
-\boxed{F_B(e)=\{a\in A:\Gamma_B(e,a)\ne\varnothing\ \text{and}\ \Gamma_B(e,a)\subseteq G\}.}
-\tag{127.2}
+\boxed{F_B(e)=\lbrace a\in A:\Gamma_B(e,a)\ne\varnothing\ \text{and}\ \Gamma_B(e,a)\subseteq G\rbrace.}
+\qquad\text{(127.2)}
 \]</span></p>
 <p>The nonemptiness requirement excludes a vacuously safe action that has no physically admitted realization. Requiring all admitted outcomes to lie in <span class="math inline">\(G\)</span> distinguishes <em>guaranteed goal compatibility</em> from the weaker statement that at least one safe outcome is possible. The robust requirement is the declared goal of this example, not a universal definition of what controllers should want.</p>
 <p>A conscious controller’s effective read includes such things as current sensing, retained records, and their operative organization. Represent it schematically by</p>
 <p><span class="math display">\[
 \boxed{r_A:E\longrightarrow Z_A.}
-\tag{127.3}
+\qquad\text{(127.3)}
 \]</span></p>
 <p>This is a comparison map recording what the controller can distinguish <strong>for this decision</strong>. It is not an omniscient measurement of <span class="math inline">\(E\)</span>, a new primitive R²D map, or a claim that every environment label is physically readable at the controller boundary. A world model may also make mistakes about which outcomes belong to <span class="math inline">\(\Gamma_B(e,a)\)</span>; that modeling error is a further issue beyond the readability question treated first.</p>
 </section>
@@ -1037,7 +1052,7 @@ f:Z_A\longrightarrow A.
 <p><strong>Theorem 1 — Boundary-relative decision-coherence criterion.</strong> There exists a universally goal-compatible response rule based only on <span class="math inline">\(r_A\)</span> if and only if</p>
 <p><span class="math display">\[
 \boxed{\forall z\in r_A(E),\qquad \bigcap_{e\in r_A^{-1}(z)}F_B(e)\ne\varnothing.}
-\tag{127.4}
+\qquad\text{(127.4)}
 \]</span></p>
 <p><strong>Proof.</strong> If a goal-compatible rule <span class="math inline">\(f\)</span> exists, then for each observation <span class="math inline">\(z\)</span>, the one action <span class="math inline">\(f(z)\)</span> belongs to <span class="math inline">\(F_B(e)\)</span> for every <span class="math inline">\(e\)</span> read as <span class="math inline">\(z\)</span>. It therefore belongs to their intersection. Conversely, if every displayed intersection is nonempty, choose one action from each intersection and assign it to that observation label. The resulting rule belongs to <span class="math inline">\(F_B(e)\)</span> for every admitted <span class="math inline">\(e\)</span>. Its values outside <span class="math inline">\(r_A(E)\)</span> do not affect the comparison. <span class="math inline">\(\square\)</span></p>
 <p><strong>Definition 1 — Decision-read coherence.</strong> The specified boundary, controller read, and goal are <em>decision-coherent</em> when (127.4) holds. They reach a <em>decision-read limit</em> when it fails.</p>
@@ -1045,9 +1060,9 @@ f:Z_A\longrightarrow A.
 </section>
 <section id="the-smallest-failure-two-possibilities-and-one-unreadable-difference" class="level2">
 <h2 class="anchored" data-anchor-id="the-smallest-failure-two-possibilities-and-one-unreadable-difference">127.4. The smallest failure: two possibilities and one unreadable difference</h2>
-<p>Take two environmental alternatives <span class="math inline">\(E=\{e_1,e_2\}\)</span> and two actions <span class="math inline">\(A=\{\text{Brake},\text{Proceed}\}\)</span>. Specify the enclosing goal-compatible actions as</p>
+<p>Take two environmental alternatives <span class="math inline">\(E=\lbrace e_1,e_2\rbrace\)</span> and two actions <span class="math inline">\(A=\lbrace\text{Brake},\text{Proceed}\rbrace\)</span>. Specify the enclosing goal-compatible actions as</p>
 <p><span class="math display">\[
-F_B(e_1)=\{\text{Brake}\},\qquad F_B(e_2)=\{\text{Proceed}\}.
+F_B(e_1)=\lbrace\text{Brake}\rbrace,\qquad F_B(e_2)=\lbrace\text{Proceed}\rbrace.
 \]</span></p>
 <p>Suppose the controller reads both alternatives as the same observation:</p>
 <p><span class="math display">\[
@@ -1077,16 +1092,16 @@ F_B(e_1)\cap F_B(e_2)=\varnothing.
 <section id="pairwise-coherence-can-conceal-a-joint-failure" class="level2">
 <h2 class="anchored" data-anchor-id="pairwise-coherence-can-conceal-a-joint-failure">127.6. Pairwise coherence can conceal a joint failure</h2>
 <p>There is a second finite lesson closely related to Addendum 122: checking compatible alternatives only in pairs may miss a conflict belonging to the complete enclosing relation.</p>
-<p>Let the action set be <span class="math inline">\(A=\{a,b,c\}\)</span>, with three environmental alternatives having</p>
+<p>Let the action set be <span class="math inline">\(A=\lbrace a,b,c\rbrace\)</span>, with three environmental alternatives having</p>
 <p><span class="math display">\[
-F_B(e_1)=\{a,b\},\quad
-F_B(e_2)=\{b,c\},\quad
-F_B(e_3)=\{a,c\}.
+F_B(e_1)=\lbrace a,b\rbrace,\quad
+F_B(e_2)=\lbrace b,c\rbrace,\quad
+F_B(e_3)=\lbrace a,c\rbrace.
 \]</span></p>
 <p>Every pair of viable-action sets has a nonempty intersection, yet</p>
 <p><span class="math display">\[
 \boxed{F_B(e_1)\cap F_B(e_2)\cap F_B(e_3)=\varnothing.}
-\tag{127.5}
+\qquad\text{(127.5)}
 \]</span></p>
 <p>If all three alternatives share one observation, no universal goal-compatible action exists. The problem cannot be detected by checking only whether each pair is locally reconcilable. The complete joint compatibility must be preserved.</p>
 <p>This is the same logical warning as Addendum 122’s spurious-composition example: <strong>valid partial comparisons need not compose into a valid enclosing realization</strong>. A world model that treats its branches as independently pairwise plausible may still fail to identify the constraints on their complete joint interpretation.</p>
@@ -1097,7 +1112,7 @@ F_B(e_3)=\{a,c\}.
 <p>Suppose <span class="math inline">\(r_0:E\to Z_0\)</span> is a current-sensor-only read and <span class="math inline">\(r_1:E\to Z_1\)</span> is a physically realized read that incorporates an additional retained distinction. Say <span class="math inline">\(r_1\)</span> <strong>resolves every distinction of</strong> <span class="math inline">\(r_0\)</span> when there is a map <span class="math inline">\(q:Z_1\to Z_0\)</span> with</p>
 <p><span class="math display">\[
 \boxed{r_0=q\circ r_1.}
-\tag{127.6}
+\qquad\text{(127.6)}
 \]</span></p>
 <p>This describes two <em>fixed comparison maps</em>, not a rule that a consciousness system must optimize its representation.</p>
 <p><strong>Theorem 2 — Viability is preserved under added readable distinctions.</strong> For fixed <span class="math inline">\(\Gamma_B\)</span>, fixed goal <span class="math inline">\(G\)</span>, and fixed action repertoire <span class="math inline">\(A\)</span>, if a universally goal-compatible policy exists using <span class="math inline">\(r_0\)</span> and (127.6) holds, one also exists using <span class="math inline">\(r_1\)</span>.</p>
@@ -1237,7 +1252,7 @@ F_B(e_3)=\{a,c\}.
 <td>Guaranteed coherence failure</td>
 </tr>
 <tr class="odd">
-<td>Three sets <span class="math inline">\(\{a,b\},\{b,c\},\{a,c\}\)</span> under one read</td>
+<td>Three sets <span class="math inline">\(\lbrace a,b\rbrace,\lbrace b,c\rbrace,\lbrace a,c\rbrace\)</span> under one read</td>
 <td>Every pair intersects; full intersection empty</td>
 </tr>
 <tr class="even">

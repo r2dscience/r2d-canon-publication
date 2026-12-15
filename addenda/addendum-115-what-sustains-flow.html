@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1030,7 +1045,7 @@ window.Quarto = {
 <p>Let <span class="math inline">\(B_J\)</span> be an enclosing boundary containing the water system, its mechanical reference, and a directional-output read.</p>
 <p>For a minimal directional classification, let</p>
 <p><span class="math display">\[
-\mathcal M_W=\{M_-,M_0,M_+\}.
+\mathcal M_W=\lbrace M_-,M_0,M_+\rbrace.
 \]</span></p>
 <p>Here:</p>
 <ul>
@@ -1055,7 +1070,7 @@ M_+
 <p><span class="math display">\[
 W_r=|\pi_W^{-1}(M_r)|
 \]</span></p>
-<p>be the native multiplicity of water macrostate <span class="math inline">\(M_r\)</span>, for <span class="math inline">\(r\in\{-,0,+\}\)</span>.</p>
+<p>be the native multiplicity of water macrostate <span class="math inline">\(M_r\)</span>, for <span class="math inline">\(r\in\lbrace-,0,+\rbrace\)</span>.</p>
 <p>Its logarithmic entropy is</p>
 <p><span class="math display">\[
 S_r=\ln W_r.
@@ -1088,8 +1103,7 @@ M_0\rightarrow M_+,
 \]</span></p>
 <p>the directional possibility difference is</p>
 <p><span class="math display">\[
-\Delta P_{0\rightarrow+}
-=
+\Delta P_{0\rightarrow+} =
 \ln\left(
 \frac{\Theta_{J|+}/W_+}
 {\Theta_{J|0}/W_0}
@@ -1097,17 +1111,14 @@ M_0\rightarrow M_+,
 \]</span></p>
 <p>The corresponding native multiplicity difference is</p>
 <p><span class="math display">\[
-\Delta S_{0\rightarrow+}
-=
+\Delta S_{0\rightarrow+} =
 \ln\frac{W_+}{W_0}.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
 \boxed{
-\Delta S_{0\rightarrow+}
-+
-\Delta P_{0\rightarrow+}
-=
+\Delta S_{0\rightarrow+} +
+\Delta P_{0\rightarrow+} =
 \ln\frac{\Theta_{J|+}}{\Theta_{J|0}}.
 }
 \]</span></p>
@@ -1116,18 +1127,14 @@ M_0\rightarrow M_+,
 <p>Let <span class="math inline">\(c_r\)</span> be the realized occupancy count of macrostate <span class="math inline">\(M_r\)</span> in the specified realization domain.</p>
 <p>The canonical occupancy-realization relation is</p>
 <p><span class="math display">\[
-\Delta G_{0\rightarrow+}
-=
-\Delta\tau_{0\rightarrow+}
-+
+\Delta G_{0\rightarrow+} =
+\Delta\tau_{0\rightarrow+} +
 \Delta A_{0\rightarrow+},
 \]</span></p>
 <p>with</p>
 <p><span class="math display">\[
-\Delta A_{0\rightarrow+}
-=
-\Delta P_{0\rightarrow+}
--
+\Delta A_{0\rightarrow+} =
+\Delta P_{0\rightarrow+} -
 \Delta R_{0\rightarrow+}.
 \]</span></p>
 <p>Where state occurrence proportionally realizes native multiplicity,</p>
@@ -1144,16 +1151,15 @@ M_0\rightarrow M_+,
 \frac{\Theta_{J|+}}{\Theta_{J|0}}
 e^{-\Delta R_{0\rightarrow+}}.
 }
-\tag{115.1}
+\qquad\text{(115.1)}
 \]</span></p>
 <p>The positively directed macrostate has greater occupancy support than the nondirectional macrostate when</p>
 <p><span class="math display">\[
 \boxed{
-\ln\frac{\Theta_{J|+}}{\Theta_{J|0}}
-&gt;
+\ln\frac{\Theta_{J|+}}{\Theta_{J|0}} &gt;
 \Delta R_{0\rightarrow+}.
 }
-\tag{115.2}
+\qquad\text{(115.2)}
 \]</span></p>
 <p>A uniquely favored positive directional mode must also be favored over the negative alternative.</p>
 <p>The result is that <strong>enclosing compatibility and retention organize directional occupancy</strong>.</p>
@@ -1166,13 +1172,13 @@ e^{-\Delta R_{0\rightarrow+}}.
 \]</span></p>
 <p>Classify the possible joint realizations as</p>
 <p><span class="math display">\[
-M_+=\{(+,+)\},
+M_+=\lbrace(+,+)\rbrace,
 \]</span></p>
 <p><span class="math display">\[
-M_0=\{(+,-),(-,+)\},
+M_0=\lbrace(+,-),(-,+)\rbrace,
 \]</span></p>
 <p><span class="math display">\[
-M_-=\{(-,-)\}.
+M_-=\lbrace(-,-)\rbrace.
 \]</span></p>
 <p>Their native multiplicities are</p>
 <p><span class="math display">\[
@@ -1183,15 +1189,13 @@ W_+=1,\qquad W_0=2,\qquad W_-=1.
 <p>Now hold that entire native classification fixed.</p>
 <p>Under one neutral enclosing compatibility relation, let</p>
 <p><span class="math display">\[
-(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-})
-=
+(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-}) =
 (2,4,2).
 \]</span></p>
 <p>The nondirectional state has the largest compatible multiplicity.</p>
 <p>Under a second enclosing condition, let</p>
 <p><span class="math display">\[
-(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-})
-=
+(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-}) =
 (5,4,2).
 \]</span></p>
 <p>The native multiplicities have not changed.</p>
@@ -1246,7 +1250,7 @@ J_{+,z}
 \longrightarrow
 J_{+,z+1}.
 }
-\tag{115.3}
+\qquad\text{(115.3)}
 \]</span></p>
 <p>The water classification remains positively directed:</p>
 <p><span class="math display">\[
@@ -1275,7 +1279,7 @@ M_f=M_i=M_+,
 \boxed{
 z_f-z_i=N_{\chi_+}.
 }
-\tag{115.4}
+\qquad\text{(115.4)}
 \]</span></p>
 <p><strong>Proof.</strong></p>
 <p>Every admitted occurrence preserves the <span class="math inline">\(M_+\)</span> classification and increments <span class="math inline">\(z\)</span> by one.</p>
@@ -1294,11 +1298,10 @@ z_f-z_i=N_{\chi_+}.
 <p>then</p>
 <p><span class="math display">\[
 \boxed{
-z_f-z_i
-=
+z_f-z_i =
 N_{\chi_+}-N_{\chi_-}.
 }
-\tag{115.5}
+\qquad\text{(115.5)}
 \]</span></p>
 <p>Hence positive net throughput requires</p>
 <p><span class="math display">\[
@@ -1321,19 +1324,17 @@ N_{\chi_+}&gt;N_{\chi_-}.
 \mathcal C_a:
 i\xrightarrow{H}k\xrightarrow{L}i.
 }
-\tag{115.6}
+\qquad\text{(115.6)}
 \]</span></p>
 <p>The local structural state returns.</p>
 <p>Its native multiplicity difference is</p>
 <p><span class="math display">\[
-\Delta S_{i\rightarrow k}
-=
+\Delta S_{i\rightarrow k} =
 \ln\frac{W_k}{W_i},
 \]</span></p>
 <p>and the return difference is</p>
 <p><span class="math display">\[
-\Delta S_{k\rightarrow i}
-=
+\Delta S_{k\rightarrow i} =
 \ln\frac{W_i}{W_k}.
 \]</span></p>
 <p>Therefore,</p>
@@ -1341,7 +1342,7 @@ i\xrightarrow{H}k\xrightarrow{L}i.
 \boxed{
 \Delta S_{\mathcal C_a}=0.
 }
-\tag{115.7}
+\qquad\text{(115.7)}
 \]</span></p>
 <p>This result is exact.</p>
 <p>But the enclosing compatibility relation organizing the <span class="math inline">\(H\)</span> leg need not be the same as the one organizing the <span class="math inline">\(L\)</span> leg.</p>
@@ -1354,14 +1355,13 @@ K_i^L,\quad K_k^L.
 <p>The possibility accumulated around the complete local return is</p>
 <p><span class="math display">\[
 \boxed{
-\Delta P_{\mathcal C_a}
-=
+\Delta P_{\mathcal C_a} =
 \ln\left(
 \frac{K_k^HK_i^L}
 {K_i^HK_k^L}
 \right).
 }
-\tag{115.8}
+\qquad\text{(115.8)}
 \]</span></p>
 <p>It vanishes only when</p>
 <p><span class="math display">\[
@@ -1370,8 +1370,7 @@ K_k^HK_i^L=K_i^HK_k^L.
 <p>Thus a completed local return does not generally imply an enclosing possibility return.</p>
 <p>The productive retention accumulated around the same closure is</p>
 <p><span class="math display">\[
-\Delta R_{\mathcal C_a}
-=
+\Delta R_{\mathcal C_a} =
 \lambda_{i\rightarrow k}
 \left(
 C_J^{out,H}-C_J^{out,L}
@@ -1381,13 +1380,11 @@ C_J^{out,H}-C_J^{out,L}
 <p>The remaining closure asymmetry is</p>
 <p><span class="math display">\[
 \boxed{
-\Delta A_{\mathcal C_a}
-=
-\Delta P_{\mathcal C_a}
--
+\Delta A_{\mathcal C_a} =
+\Delta P_{\mathcal C_a} -
 \Delta R_{\mathcal C_a}.
 }
-\tag{115.9}
+\qquad\text{(115.9)}
 \]</span></p>
 <p>The complete local realization can therefore satisfy</p>
 <p><span class="math display">\[
@@ -1396,7 +1393,7 @@ C_J^{out,H}-C_J^{out,L}
 \qquad
 \Delta A_{\mathcal C_a}\neq0.
 }
-\tag{115.10}
+\qquad\text{(115.10)}
 \]</span></p>
 <section id="proposition-115.2-local-multiplicity-closure-does-not-imply-enclosing-recurrence-symmetry" class="level3">
 <h3 class="anchored" data-anchor-id="proposition-115.2-local-multiplicity-closure-does-not-imply-enclosing-recurrence-symmetry">Proposition 115.2 — Local Multiplicity Closure Does Not Imply Enclosing Recurrence Symmetry</h3>
@@ -1417,16 +1414,15 @@ C_J^{out,H}-C_J^{out,L}
 <p>For a selected positive output occurrence <span class="math inline">\(\chi_+\)</span>, define the complete joint compatibility fiber</p>
 <p><span class="math display">\[
 \boxed{
-\mathfrak D_{J,\chi_+}
-=
-\left\{
+\mathfrak D_{J,\chi_+} =
+\left\lbrace
 (\mathcal C_a)_{a\in I},
 \gamma_{\mathrm{ref}},
 \gamma_\Phi:
 \text{the complete record is jointly compatible with }\chi_+
-\right\}.
+\right\rbrace.
 }
-\tag{115.11}
+\qquad\text{(115.11)}
 \]</span></p>
 <p>Here:</p>
 <ul>
@@ -1443,7 +1439,7 @@ C_J^{out,H}-C_J^{out,L}
 (\mathcal C_a,\gamma_{\mathrm{ref}},\gamma_\Phi)
 \in\mathfrak D_{J,\chi_+}.
 }
-\tag{115.12}
+\qquad\text{(115.12)}
 \]</span></p>
 <p>A completed subordinate closure can then be read from the enclosing boundary as belonging to that occurrence:</p>
 <p><span class="math display">\[
@@ -1478,11 +1474,10 @@ N_{\chi_+}
 <p>The canonical R²D law is</p>
 <p><span class="math display">\[
 \boxed{
-\Delta A_{\mathcal C_a}N_{\mathcal C_a}
-=
+\Delta A_{\mathcal C_a}N_{\mathcal C_a} =
 C_J\lambda_JN_{\chi_+}.
 }
-\tag{115.13}
+\qquad\text{(115.13)}
 \]</span></p>
 <p>The constraint is the complete enclosing constraint,</p>
 <p><span class="math display">\[
@@ -1492,12 +1487,11 @@ C_J=C_J^{out}+C_J^\Phi.
 <p>For nonzero enclosing constrained distinguishability,</p>
 <p><span class="math display">\[
 \boxed{
-\frac{N_{\chi_+}}{N_{\mathcal C_a}}
-=
+\frac{N_{\chi_+}}{N_{\mathcal C_a}} =
 \frac{\Delta A_{\mathcal C_a}}
 {C_J\lambda_J}.
 }
-\tag{115.14}
+\qquad\text{(115.14)}
 \]</span></p>
 <p>The left side compares completed occurrences at two boundaries.</p>
 <p>The right side compares complete local closure asymmetry with enclosing constrained distinguishability.</p>
@@ -1524,11 +1518,10 @@ N_{\chi_+}.
 <p>The Second Law separately relates those opposed-leg counts to nondirectional background:</p>
 <p><span class="math display">\[
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}.
 }
-\tag{115.15}
+\qquad\text{(115.15)}
 \]</span></p>
 <p>This relationship does not establish that every complete closure produces background or that the background-associated constraint is numerically identical to the background increment.</p>
 <p><strong>Directional flow, complete closure recurrence, and irreversible background realization are different R²D count relationships.</strong></p>
@@ -1564,10 +1557,8 @@ N_{\chi_+}.
 </table>
 <p>The closure possibility is</p>
 <p><span class="math display">\[
-\Delta P_{\mathcal C}
-=
-\ln\frac{2(1)}{1(1)}
-=
+\Delta P_{\mathcal C} =
+\ln\frac{2(1)}{1(1)} =
 \ln2.
 \]</span></p>
 <p>Let the opposed-leg productive retention contributions cancel:</p>
@@ -1586,9 +1577,8 @@ C_J\lambda_J=\ln2.
 \]</span></p>
 <p>The R²D law then gives</p>
 <p><span class="math display">\[
-\ln2\,N_{\mathcal C}
-=
-\ln2\,N_{\chi_+},
+\ln2\ N_{\mathcal C} =
+\ln2\ N_{\chi_+},
 \]</span></p>
 <p>so</p>
 <p><span class="math display">\[
@@ -1651,24 +1641,23 @@ N_{\chi_+}-N_{\chi_-}&gt;0
 <h2 class="anchored" data-anchor-id="the-physical-velocity-read-comes-after-enclosing-recurrence">115.12. The Physical Velocity Read Comes After Enclosing Recurrence</h2>
 <p>R²D Part IV locates velocity within a background-relative physical representation of enclosing occurrence.</p>
 <p>The dimensionless primitive architecture does not contain meters per second.</p>
-<p>Let a selected enclosing flow-output occurrence acquire a physical volume calibration <span class="math inline">\(v_*\)</span>.</p>
+<p>Let a selected enclosing flow-output occurrence acquire a physical volume calibration <span class="math inline">\(v_{\ast}\)</span>.</p>
 <p>Let a common completed comparison domain acquire physical duration <span class="math inline">\(\Delta t\)</span> through a separately established clock.</p>
 <p>Where the positive and negative output occurrences carry equal and opposite calibrated volume units, the net physical volumetric throughput is</p>
 <p><span class="math display">\[
 \boxed{
-Q
-=
-v_*
+Q =
+v_{\ast}
 \frac{N_{\chi_+}-N_{\chi_-}}{\Delta t}.
 }
-\tag{115.16}
+\qquad\text{(115.16)}
 \]</span></p>
 <p>If an appropriate physical section has area <span class="math inline">\(\mathcal A\)</span>, a bulk velocity read may then be</p>
 <p><span class="math display">\[
 \boxed{
 \bar u=\frac{Q}{\mathcal A}.
 }
-\tag{115.17}
+\qquad\text{(115.17)}
 \]</span></p>
 <p>These are downstream physical calibrations.</p>
 <p>The output coordinate is not an independently tracked molecular position, and the physical clock is not a primitive update rule that forces a local pair to exchange once per tick.</p>

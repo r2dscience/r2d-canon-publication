@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1088,9 +1103,9 @@ window.Quarto = {
 <p>In the mature quantum representation, the same measurement relation is represented through a state</p>
 <p><span class="math display">\[\rho_Q\]</span></p>
 <p>and detector measurement operators</p>
-<p><span class="math display">\[\{E_i\}\]</span></p>
+<p><span class="math display">\[\lbrace E_i\rbrace\]</span></p>
 <p>The conventional outcome weighting is</p>
-<p><span class="math display">\[ p(i)=\operatorname{Tr}(\rho_Q E_i). \]</span></p>
+<p><span class="math display">\[ p(i)=\mathrm{Tr}(\rho_Q E_i). \]</span></p>
 <!-- source_pdf_page: 2722 -->
 <p>R2D does not identify</p>
 <p><span class="math display">\[ A_{D\mid q}\]</span></p>
@@ -1134,7 +1149,7 @@ window.Quarto = {
 <p>The relevant compatibility belongs to</p>
 <p><span class="math display">\[ B_M\]</span></p>
 <p>Thus:</p>
-<p><span class="math display">\[ B_M\Longrightarrow\{B_Q,B_D\}. \]</span></p>
+<p><span class="math display">\[ B_M\Longrightarrow\lbrace B_Q,B_D\rbrace. \]</span></p>
 </section>
 <section id="this-is-the-same-causal-architecture-used-elsewhere-in-r2d" class="level2">
 <h2 class="anchored" data-anchor-id="this-is-the-same-causal-architecture-used-elsewhere-in-r2d">3. This Is the Same Causal Architecture Used Elsewhere in R2D</h2>
@@ -1334,13 +1349,13 @@ window.Quarto = {
 <p>Let the quantum-side state be represented by</p>
 <p><span class="math display">\[\rho_Q\]</span></p>
 <p>Let the measurement be represented by positive operators</p>
-<p><span class="math display">\[\{E_i\}\]</span></p>
+<p><span class="math display">\[\lbrace E_i\rbrace\]</span></p>
 <p>satisfying</p>
 <p><span class="math display">\[\sum_i E_i=I\]</span></p>
 </section>
 <section id="quantum-theory-assigns-outcome-weight" class="level2">
 <h2 class="anchored" data-anchor-id="quantum-theory-assigns-outcome-weight">29. Quantum Theory Assigns Outcome Weight</h2>
-<p><span class="math display">\[ p(i)=\operatorname{Tr}(\rho_Q E_i). \]</span></p>
+<p><span class="math display">\[ p(i)=\mathrm{Tr}(\rho_Q E_i). \]</span></p>
 </section>
 <section id="this-is-the-projected-quantum-realization-measure" class="level2">
 <h2 class="anchored" data-anchor-id="this-is-the-projected-quantum-realization-measure">30. This Is the Projected Quantum Realization Measure</h2>
@@ -1366,7 +1381,7 @@ window.Quarto = {
 <p>and</p>
 <p><span class="math display">\[ p_1\]</span></p>
 <p>then a detector asymmetry consistent with the same occupancy ratio satisfies</p>
-<p><span class="math display">\[ A_{D|q}=\ln\!\left(\frac{p_1}{p_0}\right) \]</span></p>
+<p><span class="math display">\[ A_{D|q}=\ln \left(\frac{p_1}{p_0}\right) \]</span></p>
 <p>when both weights are nonzero and equal native multiplicity is assumed.</p>
 </section>
 <section id="this-is-a-derived-coordinate-mapping" class="level2">
@@ -1382,7 +1397,7 @@ window.Quarto = {
 <p><span class="math display">\[ A_{D\mid q}\longrightarrow c_{D,i}\]</span></p>
 <!-- source_pdf_page: 2732 -->
 <p>Measurement requires</p>
-<p><span class="math display">\[ \frac{c_{D,i}}{\sum_j c_{D,j}}\;\widehat{=}\;p_i. \]</span></p>
+<p><span class="math display">\[ \frac{c_{D,i}}{\sum_j c_{D,j}}\ \widehat{=}\ p_i. \]</span></p>
 <p>The hat denotes physical calibration between the two representations.</p>
 </section>
 <section id="measurement-is-the-return-from-quantum-recurrence-to-thermodynamic-distinction" class="level2">
@@ -1475,7 +1490,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="this-clarifies-wavefunction-collapse">46. This Clarifies Wavefunction Collapse</h2>
 <p>Conventional quantum theory often represents measurement by an update of the state conditioned on outcome i.</p>
 <p>For a projective measurement,</p>
-<p><span class="math display">\[ \rho_Q\to\rho_{Q|i}=\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. \]</span></p>
+<p><span class="math display">\[ \rho_Q\to\rho_{Q|i}=\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. \]</span></p>
 <!-- source_pdf_page: 2735 -->
 </section>
 <section id="r2d-places-the-physical-event-before-this-update" class="level2">
@@ -1545,7 +1560,7 @@ window.Quarto = {
 <section id="the-corresponding-conditional-state-at-b-does-not-require-a-signal" class="level2">
 <h2 class="anchored" data-anchor-id="the-corresponding-conditional-state-at-b-does-not-require-a-signal">58. The Corresponding Conditional State at B Does Not Require a Signal</h2>
 <p>For a bipartite state,</p>
-<p><span class="math display">\[ \rho_{B|i,a}=\frac{\operatorname{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i|a)}. \]</span></p>
+<p><span class="math display">\[ \rho_{B|i,a}=\frac{\mathrm{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i|a)}. \]</span></p>
 <p>This is the conditional read of the existing joint relation.</p>
 </section>
 <section id="the-physical-event-is-local-detector-realization" class="level2">
@@ -1562,7 +1577,7 @@ window.Quarto = {
 <section id="no-signaling-is-consistent-with-the-measurement-architecture" class="level2">
 <h2 class="anchored" data-anchor-id="no-signaling-is-consistent-with-the-measurement-architecture">61. No-Signaling Is Consistent With the Measurement Architecture</h2>
 <p>When Alice’s outcome is not communicated, Bob’s unconditioned state remains</p>
-<p><span class="math display">\[ \rho_B=\operatorname{Tr}_A\rho_{AB}. \]</span></p>
+<p><span class="math display">\[ \rho_B=\mathrm{Tr}_A\rho_{AB}. \]</span></p>
 <p>No locally readable superluminal message appears.</p>
 <!-- source_pdf_page: 2738 -->
 </section>
@@ -1779,14 +1794,14 @@ window.Quarto = {
 <p>For a binary detector with equal native multiplicity,</p>
 <p><span class="math display">\[ \frac{c_{D1|q}}{c_{D0|q}}=e^{A_{D|q}}. \]</span></p>
 <p>Conventional Quantum Measurement Projection</p>
-<p><span class="math display">\[ p(i)=\operatorname{Tr}(\rho_Q E_i). \]</span></p>
+<p><span class="math display">\[ p(i)=\mathrm{Tr}(\rho_Q E_i). \]</span></p>
 <p>Conditional Consistency Mapping</p>
 <p>For binary outcomes with nonzero projected weights,</p>
-<p><span class="math display">\[ A_{D|q}\;\widehat{=}\;\ln\!\left(\frac{p_1}{p_0}\right) \]</span></p>
+<p><span class="math display">\[ A_{D|q}\ \widehat{=}\ \ln \left(\frac{p_1}{p_0}\right) \]</span></p>
 <p>when the detector realization and quantum outcome weighting are calibrated to the same measurement boundary.</p>
 <p>Conventional Conditional State Update</p>
 <p>For a projective measurement,</p>
-<p><span class="math display">\[ \rho_Q\to\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. \]</span></p>
+<p><span class="math display">\[ \rho_Q\to\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. \]</span></p>
 <p>R2D Interpretation</p>
 <p>The state update is downstream of the newly realized detector distinction.</p>
 <!-- source_pdf_page: 2745 -->
@@ -1818,12 +1833,12 @@ window.Quarto = {
 <blockquote class="blockquote">
 <p>↓</p>
 </blockquote>
-<p><span class="math display">\[\{D_i\}\]</span></p>
+<p><span class="math display">\[\lbrace D_i\rbrace\]</span></p>
 <p>An enclosing measurement boundary defines compatibility:</p>
 <blockquote class="blockquote">
 <p>↓</p>
 </blockquote>
-<p><span class="math display">\[ B_M\Longrightarrow\{B_Q,B_D\}\]</span></p>
+<p><span class="math display">\[ B_M\Longrightarrow\lbrace B_Q,B_D\rbrace\]</span></p>
 <p>The quantum relation induces conditional detector asymmetry:</p>
 <blockquote class="blockquote">
 <p>↓</p>
@@ -1888,12 +1903,12 @@ window.Quarto = {
 <p>It is the bridge</p>
 <p><span class="math display">\[ q\longmapsto A_{D\mid q}\]</span></p>
 <p>The mature quantum formalism represents the same measurement relation through</p>
-<p><span class="math display">\[ p(i)=\operatorname{Tr}(\rho_Q E_i). \]</span></p>
+<p><span class="math display">\[ p(i)=\mathrm{Tr}(\rho_Q E_i). \]</span></p>
 <p>The R2D detector law and the quantum realization measure must agree after physical calibration because both describe the same realized measurement boundary.</p>
 <p>Once outcome <span class="math inline">\(D_i\)</span> becomes readable, the quantum representation may be conditioned on that new fact.</p>
 <!-- source_pdf_page: 2748 -->
 <p>For a projective measurement,</p>
-<p><span class="math display">\[ \rho_Q\to\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. \]</span></p>
+<p><span class="math display">\[ \rho_Q\to\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. \]</span></p>
 <p>R2D therefore places the collapse update after the physical event.</p>
 <p>The state vector does not collapse in order to create the detector distinction.</p>
 <p>The detector distinction becomes physically realized, and the projected quantum description is then conditioned on the boundary that now exists.</p>

@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1101,7 +1116,7 @@ window.Quarto = {
 <p><span class="math display">\[ C_{K_n}\cong\mathbb Z/K_n\mathbb Z. \]</span></p>
 <p>This structure exists before quantum amplitude, before wave mechanics, and before a physical continuum coordinate is assigned.</p>
 <p>Its one-dimensional complex unitary representations are</p>
-<p><span class="math display">\[ \chi_m(j)=\exp\!\left(i\frac{2\pi mj}{K_n}\right), \]</span></p>
+<p><span class="math display">\[ \chi_m(j)=\exp \left(i\frac{2\pi mj}{K_n}\right), \]</span></p>
 <p>with m defined modulo Kn .</p>
 <p>These satisfy</p>
 <p><span class="math display">\[ \chi_m(j\oplus r)=\chi_m(j)\chi_m(r), \]</span></p>
@@ -1156,7 +1171,7 @@ window.Quarto = {
 <!-- source_pdf_page: 2386 -->
 <p>and correctly states that the amplitude A has not yet been identified term by term with primitive multiplicity or occupancy.</p>
 <p>It then proposes the stronger mapping</p>
-<p><span class="math display">\[\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>which implies</p>
 <p><span class="math display">\[|\psi_i|^2=c_i\]</span></p>
 <p>and yields a normalized occupancy weight.</p>
@@ -1168,7 +1183,7 @@ window.Quarto = {
 <p><span class="math display">\[ c_i\]</span></p>
 <p>does not yet.</p>
 <p>The mapping</p>
-<p><span class="math display">\[\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>must therefore remain a candidate bridge until R2D establishes why quantum amplitude magnitude is the square root of the relevant realized count rather than the count itself, multiplicity, occurrence count, or another boundary quantity.</p>
 <p>The burden of constructing the quantum state vector is therefore now sharply defined.</p>
 <p>R2D must explain:</p>
@@ -1187,12 +1202,12 @@ window.Quarto = {
 </ol>
 <p>One further result follows immediately from the cyclic representation.</p>
 <p>The characters of <span class="math inline">\(C_{K_n}\)</span> are orthogonal:</p>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Thus ordered closure gives not only complex phase but a natural set of orthogonal phase classes.</p>
 <p>Any function defined on the recurrent closure can therefore be expanded as</p>
 <p><span class="math display">\[ g(j)=\sum_m\widetilde g_m\chi_m(j)\]</span></p>
 <p>with</p>
-<p><span class="math display">\[\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^*(j)\]</span></p>
+<p><span class="math display">\[\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^{\ast}(j)\]</span></p>
 <p>The coefficients</p>
 <p><span class="math display">\[\widetilde g_m\]</span></p>
 <p>are complex.</p>
@@ -1413,7 +1428,7 @@ window.Quarto = {
 </section>
 <section id="the-continuous-phase-representation-is-u-1" class="level2">
 <h2 class="anchored" data-anchor-id="the-continuous-phase-representation-is-u-1">29. The Continuous Phase Representation Is U (1)</h2>
-<p><span class="math display">\[ U(1)=\{e^{i\phi}:\phi\in\mathbb R\}\]</span></p>
+<p><span class="math display">\[ U(1)=\lbrace e^{i\phi}:\phi\in\mathbb R\rbrace\]</span></p>
 <p>This is the continuously parameterized representation of cyclic closure.</p>
 </section>
 <section id="the-count-domain-still-comes-first" class="level2">
@@ -1551,7 +1566,7 @@ window.Quarto = {
 <p>and</p>
 <p><span class="math display">\[\chi_{m'}(j)\]</span></p>
 <p>Their normalized overlap over one complete closure is</p>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <!-- source_pdf_page: 2399 -->
 </section>
 <section id="substitute-the-character-form" class="level2">
@@ -1569,11 +1584,11 @@ window.Quarto = {
 <p>The terms form a complete set of equally spaced phases around the unit circle.</p>
 <p>Their sum vanishes.</p>
 <p>Thus:</p>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=0\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=0\]</span></p>
 </section>
 <section id="therefore-2" class="level2">
 <h2 class="anchored" data-anchor-id="therefore-2">53. Therefore</h2>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>The closure characters form an orthogonal basis on the cyclic count domain.</p>
 </section>
 <section id="this-is-potentially-the-first-bridge-toward-quantum-state-space" class="level2">
@@ -1597,7 +1612,7 @@ window.Quarto = {
 </section>
 <section id="the-coefficients-are" class="level2">
 <h2 class="anchored" data-anchor-id="the-coefficients-are">57. The Coefficients Are</h2>
-<p><span class="math display">\[\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^*(j)\]</span></p>
+<p><span class="math display">\[\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^{\ast}(j)\]</span></p>
 <p>These coefficients are naturally complex.</p>
 </section>
 <section id="complex-vector-coordinates-therefore-arise-naturally-from-closure-decomposition" class="level2">
@@ -1636,7 +1651,7 @@ window.Quarto = {
 <section id="the-candidate-occupancy-mapping-must-be-reclassified" class="level2">
 <h2 class="anchored" data-anchor-id="the-candidate-occupancy-mapping-must-be-reclassified">63. The Candidate Occupancy Mapping Must Be Reclassified</h2>
 <p>The current candidate is</p>
-<p><span class="math display">\[\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>This gives</p>
 <!-- source_pdf_page: 2402 -->
 <p>ψi∗ ψi = ci .</p>
@@ -1722,7 +1737,7 @@ window.Quarto = {
 <section id="the-fifth-burden-is-the-quadratic-norm" class="level2">
 <h2 class="anchored" data-anchor-id="the-fifth-burden-is-the-quadratic-norm">74. The Fifth Burden Is the Quadratic Norm</h2>
 <p>Quantum states use</p>
-<p><span class="math display">\[\|\psi\|^2=\langle\psi|\psi\rangle=\sum_i|\psi_i|^2\]</span></p>
+<p><span class="math display">\[\Vert\psi\Vert^2=\langle\psi|\psi\rangle=\sum_i|\psi_i|^2\]</span></p>
 <p>Why this quadratic form is the preserved physical count measure must be derived.</p>
 </section>
 <section id="the-sixth-burden-is-normalization" class="level2">
@@ -1857,7 +1872,7 @@ window.Quarto = {
 </section>
 <section id="principle-closure-characters-are-naturally-orthogonal" class="level2">
 <h2 class="anchored" data-anchor-id="principle-closure-characters-are-naturally-orthogonal">96. Principle — Closure Characters Are Naturally Orthogonal</h2>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Orthogonal complex phase classes therefore arise before a general Hilbert-space postulate.</p>
 </section>
 <section id="principle-orthogonality-does-not-yet-derive-quantum-state-space" class="level2">
@@ -1874,7 +1889,7 @@ window.Quarto = {
 </section>
 <section id="principle-c-is-a-candidate-mapping-not-yet-a-primitive-result" class="level2">
 <h2 class="anchored" data-anchor-id="principle-c-is-a-candidate-mapping-not-yet-a-primitive-result">99. Principle — c Is a Candidate Mapping, Not Yet a Primitive Result</h2>
-<p><span class="math display">\[\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <!-- source_pdf_page: 2410 -->
 <p>is compatible with</p>
 <p><span class="math display">\[|\psi_i|^2=c_i\]</span></p>
@@ -1905,7 +1920,7 @@ window.Quarto = {
 <p><span class="math display">\[\chi_m(j)=e^{i2\pi mj/K_n}\]</span></p>
 <!-- source_pdf_page: 2411 -->
 <p>New Orthogonality Result</p>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Continuous Physical Phase Representation</p>
 <p><span class="math display">\[ z(\phi)=e^{i\phi},\qquad z(\phi+2\pi)=z(\phi)\]</span></p>
 <p>Physical Clock Mapping</p>
@@ -1915,7 +1930,7 @@ window.Quarto = {
 <p>Later Wave Projection</p>
 <p><span class="math display">\[\phi(x,t)=\mathbf k\cdot\mathbf x-\omega t+\phi_0\]</span></p>
 <p>Candidate Amplitude Mapping</p>
-<p><span class="math display">\[\psi_i=\sqrt{c_i}\,e^{i\phi_i}\]</span></p>
+<p><span class="math display">\[\psi_i=\sqrt{c_i}\ e^{i\phi_i}\]</span></p>
 <p>Not Yet Established</p>
 <p>This addendum does not yet derive:</p>
 <ul>
@@ -2005,7 +2020,7 @@ window.Quarto = {
 <p>This is the count-theoretic seed of global phase freedom.</p>
 <p>Ordered cyclic closure supplies another important structure.</p>
 <p>Its complex characters are orthogonal:</p>
-<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
+<p><span class="math display">\[\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}\]</span></p>
 <p>Thus complex orthogonal phase coordinates arise directly from recurrent closure.</p>
 <p>This gives R2D a plausible mathematical path toward quantum state space.</p>
 <p>But it does not complete that path.</p>

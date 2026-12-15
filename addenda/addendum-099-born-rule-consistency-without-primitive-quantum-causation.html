@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1030,8 +1045,7 @@ window.Quarto = {
 \]</span></p>
 <p>For macrostate <span class="math inline">\(i\)</span>, native multiplicity is</p>
 <p><span class="math display">\[
-W_{n,i}
-=
+W_{n,i} =
 \left|\pi_n^{-1}(i)\right|.
 \]</span></p>
 <p>The fundamental direction of definition is:</p>
@@ -1043,7 +1057,7 @@ B_n
 \longrightarrow
 \pi_n
 \longrightarrow
-\{W_{n,i}\}.
+\lbrace W_{n,i}\rbrace.
 }
 \]</span></p>
 <p>Subordinate realizations do not independently assemble the enclosing compatibility domain.</p>
@@ -1104,7 +1118,7 @@ B_{P,M}.
 \]</span></p>
 <p>For a binary detector,</p>
 <p><span class="math display">\[
-\mathcal D_M=\{D_+,D_-\}.
+\mathcal D_M=\lbrace D_+,D_-\rbrace.
 \]</span></p>
 <p>The compatible realization domain belongs to <span class="math inline">\(B_{P,M}\)</span>.</p>
 <p>The state of the detector is not the state of an independently complete quantum particle subsequently observed from outside.</p>
@@ -1134,30 +1148,26 @@ i\in\mathcal D_\kappa.
 <p>An enclosing record-ensemble boundary <span class="math inline">\(B_{R,\kappa}\)</span> defines compatible joint realizations of these subordinate records.</p>
 <p>A realized record configuration may be represented by</p>
 <p><span class="math display">\[
-\mathbf r_\kappa
-=
+\mathbf r_\kappa =
 (r_1,r_2,\ldots,r_{N_\kappa}),
 \]</span></p>
 <p>where each <span class="math inline">\(r_s\)</span> is a readable record label.</p>
 <p>The observed count associated with outcome <span class="math inline">\(i\)</span> is</p>
 <p><span class="math display">\[
-c^{R}_{\kappa,i}
-=
+c^{R}_{\kappa,i} =
 \sum_{s=1}^{N_\kappa}
 \mathbf 1(r_s=i).
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
-\sum_i c^{R}_{\kappa,i}
-=
+\sum_i c^{R}_{\kappa,i} =
 N_\kappa.
 \]</span></p>
 <p>The record-ensemble boundary classifies the realized configuration by its complete outcome-count vector.</p>
 <p>Its normalized observable read is</p>
 <p><span class="math display">\[
 \boxed{
-\widehat\mu_\kappa(i)
-=
+\widehat\mu_\kappa(i) =
 \frac{c^{R}_{\kappa,i}}{N_\kappa}.
 }
 \]</span></p>
@@ -1284,15 +1294,14 @@ c_d=N-\sum_{i=1}^{d-1}c_i.
 <p>where <span class="math inline">\(\sigma_P\)</span> denotes a positive, normalized density operator.</p>
 <p>Let</p>
 <p><span class="math display">\[
-\{E_{M,i}\}
+\lbrace E_{M,i}\rbrace
 \]</span></p>
 <p>represent the experimentally calibrated measurement effects.</p>
 <p>The Born representation is</p>
 <p><span class="math display">\[
 \boxed{
-b(i\mid P,M)
-=
-\operatorname{Tr}(\sigma_PE_{M,i}).
+b(i\mid P,M) =
+\mathrm{Tr}(\sigma_PE_{M,i}).
 }
 \]</span></p>
 <p>With a complete measurement,</p>
@@ -1328,8 +1337,7 @@ b(i\mid P,M)\ge0,
 <p>The experimentally calibrated Born response for a two-outcome equatorial measurement is</p>
 <p><span class="math display">\[
 \boxed{
-b_\pm(\theta,\alpha)
-=
+b_\pm(\theta,\alpha) =
 \frac{
 1\pm V\cos(\theta-\alpha)
 }{2},
@@ -1399,31 +1407,27 @@ t_a\ge0,
 <p>For the corresponding observable response,</p>
 <p><span class="math display">\[
 \boxed{
-b(i\mid P_{\mathrm{mix}},M)
-=
+b(i\mid P_{\mathrm{mix}},M) =
 \sum_at_ab(i\mid P_a,M).
 }
 \]</span></p>
 <p>The fitted quantum representation expresses the same relation through</p>
 <p><span class="math display">\[
-\sigma_{\mathrm{mix}}
-=
+\sigma_{\mathrm{mix}} =
 \sum_at_a\sigma_{P_a}.
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
-\operatorname{Tr}(\sigma_{\mathrm{mix}}E_{M,i})
-=
+\mathrm{Tr}(\sigma_{\mathrm{mix}}E_{M,i}) =
 \sum_at_a
-\operatorname{Tr}(\sigma_{P_a}E_{M,i}).
+\mathrm{Tr}(\sigma_{P_a}E_{M,i}).
 \]</span></p>
 <p>The equality reflects one readable mixture protocol and its observable consequences.</p>
 <p>It does not establish that the distinct subordinate preparation histories possess the same primitive state identities.</p>
 <p><strong>Principle — Operationally Equivalent Preparations Need Not Have Identical Subordinate Realizations</strong></p>
 <p>Two preparation procedures are operationally equivalent over a specified family of measurements when</p>
 <p><span class="math display">\[
-b(i\mid P,M)
-=
+b(i\mid P,M) =
 b(i\mid P',M)
 \]</span></p>
 <p>for every admissible measurement and outcome in that family.</p>
@@ -1472,9 +1476,8 @@ P\rightarrow M_1\rightarrow M_2.
 <p>The fitted quantum representation expresses the joint outcome relationship as</p>
 <p><span class="math display">\[
 \boxed{
-b(i,j\mid P,M_1,M_2)
-=
-\operatorname{Tr}
+b(i,j\mid P,M_1,M_2) =
+\mathrm{Tr}
 \left[
 \mathcal I_{M_2,j}
 \left(
@@ -1487,8 +1490,7 @@ b(i,j\mid P,M_1,M_2)
 <p>For a normalized subsequent instrument,</p>
 <p><span class="math display">\[
 \boxed{
-\sum_j b(i,j\mid P,M_1,M_2)
-=
+\sum_j b(i,j\mid P,M_1,M_2) =
 b(i\mid P,M_1).
 }
 \]</span></p>
@@ -1513,9 +1515,8 @@ b(i\mid P,M_1).
 <p>For measurement settings <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span>, the fitted Born distribution is</p>
 <p><span class="math display">\[
 \boxed{
-b(a,b\mid x,y)
-=
-\operatorname{Tr}
+b(a,b\mid x,y) =
+\mathrm{Tr}
 \left[
 \sigma_{AB}
 (E_{a\mid x}\otimes F_{b\mid y})
@@ -1529,9 +1530,8 @@ b(a,b\mid x,y)
 \]</span></p>
 <p>so</p>
 <p><span class="math display">\[
-\sum_b b(a,b\mid x,y)
-=
-\operatorname{Tr}
+\sum_b b(a,b\mid x,y) =
+\mathrm{Tr}
 \left[
 \sigma_{AB}(E_{a\mid x}\otimes I_B)
 \right].
@@ -1558,27 +1558,22 @@ i\rightarrow k
 <p>at a fixed boundary <span class="math inline">\(B_n\)</span>, the canonical occupancy-realization postulate states</p>
 <p><span class="math display">\[
 \boxed{
-\Delta G_{n,i\rightarrow k}
-=
-\Delta\tau_{n,i\rightarrow k}
-+
-\Delta P_{n,i\rightarrow k}
--
+\Delta G_{n,i\rightarrow k} =
+\Delta\tau_{n,i\rightarrow k} +
+\Delta P_{n,i\rightarrow k} -
 \Delta R_{n,i\rightarrow k}.
 }
 \]</span></p>
 <p>The possibility difference depends on enclosing compatible extension multiplicity:</p>
 <p><span class="math display">\[
-\Delta P_{n,i\rightarrow k}
-=
+\Delta P_{n,i\rightarrow k} =
 \ln
 \frac{K_{n+1\mid n,k}}
 {K_{n+1\mid n,i}}.
 \]</span></p>
 <p>Retention is</p>
 <p><span class="math display">\[
-\Delta R_{n,i\rightarrow k}
-=
+\Delta R_{n,i\rightarrow k} =
 C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 \]</span></p>
 <p>These are R²D quantities defined by their respective boundaries.</p>
@@ -1595,8 +1590,7 @@ C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 <p><span class="math display">\[
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
@@ -1624,8 +1618,7 @@ N_{\mathcal D_R}(\chi_{n+1}).
 <p>The quantum horizon restricts the complementary subordinate structure recoverable through this observational relation.</p>
 <p>Different complete realizations may therefore share the same readable projection:</p>
 <p><span class="math display">\[
-\mathcal O_{B_O}(\mathcal R_1)
-=
+\mathcal O_{B_O}(\mathcal R_1) =
 \mathcal O_{B_O}(\mathcal R_2)
 \]</span></p>
 <p>without</p>
@@ -1813,9 +1806,8 @@ c^R_i
 <p><span class="math display">\[
 \widehat\mu_i
 \quad\longleftrightarrow\quad
-b_i
-=
-\operatorname{Tr}(\sigma_P E_{M,i}).
+b_i =
+\mathrm{Tr}(\sigma_P E_{M,i}).
 \]</span></p>
 <p><strong>Coherent observable family</strong></p>
 <p><span class="math display">\[

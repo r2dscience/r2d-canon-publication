@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -987,7 +1002,7 @@ c_J:\Gamma_J\longrightarrow\mathcal S_J.
 \]</span></p>
 <p>Its tagged native domain, readable map, and native multiplicity are</p>
 <p><span class="math display">\[
-\mathfrak M_J=\{(B_J,\mathbf x):\mathbf x\in\Gamma_J\},
+\mathfrak M_J=\lbrace(B_J,\mathbf x):\mathbf x\in\Gamma_J\rbrace,
 \qquad
 \pi_J(B_J,\mathbf x)=c_J(\mathbf x),
 \qquad
@@ -1043,11 +1058,11 @@ d\sim_\pi d'
 \boxed{
 W_J(s)=
 \left|
-\left\{
+\left\lbrace
 \rho_J(d):
 d\in\mathcal D_J,\
 \pi_J(\rho_J(d))=s
-\right\}
+\right\rbrace
 \right|.
 }
 \]</span></p>
@@ -1098,10 +1113,10 @@ u:D_L\to U_L.
 <p><span class="math display">\[
 K_L(s,t,v)=
 \left|
-\{d\in D_L:
+\lbrace d\in D_L:
 \pi_-(a(d))=s,\
 \pi_+(b(d))=t,\
-u(d)=v\}
+u(d)=v\rbrace
 \right|.
 \]</span></p>
 <p>Summing this count over source and context labels counts target extensions within D_L. It need not equal the target’s native multiplicity. A classification-respecting bijection from D_L to the target native domain is sufficient for equality: it restricts to a bijection on each target readable fiber. Without such an identification, the two counts retain their respective boundary meanings.</p>
@@ -1113,8 +1128,7 @@ u(d)=v\}
 \]</span></p>
 <p>On a complete tuple whose exports belong to Γ_J, the parent identification is</p>
 <p><span class="math display">\[
-\rho_J\bigl((d_a)_a\bigr)
-=
+\rho_J\bigl((d_a)_a\bigr) =
 \left(
 B_J,\bigl(\tau_{J,a}(\rho_a(d_a))\bigr)_a
 \right).
@@ -1152,7 +1166,7 @@ q(d)=q(d')\Longrightarrow\rho_J(d)=\rho_J(d').
 \bigl(g(\mu,c)\bigr)_{c\in C}
 \right),
 \qquad
-\gamma_J:\mathfrak M_J\to Q_J=\operatorname{im}\Phi_J,
+\gamma_J:\mathfrak M_J\to Q_J=\mathrm{im}\Phi_J,
 \qquad
 \gamma_J(\mu)=\Phi_J(\mu).
 \]</span></p>
@@ -1179,28 +1193,26 @@ W_J(s)=\sum_{q:\theta_J(q)=s}w_J(q).
 <h2 class="anchored" data-anchor-id="exact-aggregation-and-substitution">120.4. Exact aggregation and substitution</h2>
 <p>For a supplied finite count domain X, a surjection q to Y, and a nonnegative integer profile f, define aggregation by</p>
 <p><span class="math display">\[
-(q_*f)(y)=\sum_{x:q(x)=y}f(x).
+(q_{\ast}f)(y)=\sum_{x:q(x)=y}f(x).
 \]</span></p>
 <p>The domain identifies what the summands count. Taking X to be the native domain and f to be one gives native class weights. Taking X to be a presentation domain instead counts presentations unless its native identifications have already been accounted for.</p>
 <p><strong>Theorem 3 — Universal count substitution.</strong> A response g(x,c) with nonnegative integer values descends through q if and only if there is a response ḡ on Y satisfying, for every nonnegative integer profile f,</p>
 <p><span class="math display">\[
 \boxed{
-q_*(f\,g_c)=(q_*f)\,\bar g_c.
+q_{\ast}(f\ g_c)=(q_{\ast}f)\ \bar g_c.
 }
 \]</span></p>
 <p>The equality is pointwise on Y; products are ordinary multiplication.</p>
 <p><strong>Proof.</strong> If g descends, then for every y and c,</p>
 <p><span class="math display">\[
-\sum_{x:q(x)=y}f(x)g(x,c)
-=
-\sum_{x:q(x)=y}f(x)\bar g(y,c)
-=
+\sum_{x:q(x)=y}f(x)g(x,c) =
+\sum_{x:q(x)=y}f(x)\bar g(y,c) =
 \left(\sum_{x:q(x)=y}f(x)\right)\bar g(y,c).
 \]</span></p>
 <p>Conversely, choose f to be one at a single x and zero elsewhere. The identity requires ḡ(q(x),c) = g(x,c). Repeating this argument for each member of a q-fiber forces the response to be constant there. Theorem 2 gives the unique descended response. ∎</p>
 <p>For Boolean existence, replace addition by OR and multiplication by AND. The same proof applies, including the single-label profile used for necessity. Equivalently, for nonnegative counts the support map satisfies</p>
 <p><span class="math display">\[
-\mathbf1\!\left[\sum_i n_i&gt;0\right]
+\mathbf1 \left[\sum_i n_i&gt;0\right]
 =\bigvee_i\mathbf1[n_i&gt;0],
 \qquad
 \mathbf1[mn&gt;0]
@@ -1209,14 +1221,12 @@ q_*(f\,g_c)=(q_*f)\,\bar g_c.
 <p>Existence and exact multiplicity are distinct reads. Existence does not determine a positive count.</p>
 <p><strong>Theorem 4 — Composition of aggregation.</strong> For surjections q from X to Y and p from Y to Z,</p>
 <p><span class="math display">\[
-p_*(q_*f)=(p\circ q)_*f.
+p_{\ast}(q_{\ast}f)=(p\circ q)_{\ast}f.
 \]</span></p>
 <p><strong>Proof.</strong> Partition the direct fiber by its intermediate label:</p>
 <p><span class="math display">\[
-[p_*(q_*f)](z)
-=
-\sum_{y:p(y)=z}\sum_{x:q(x)=y}f(x)
-=
+[p_{\ast}(q_{\ast}f)] (z) =
+\sum_{y:p(y)=z}\sum_{x:q(x)=y}f(x) =
 \sum_{x:p(q(x))=z}f(x).
 \]</span></p>
 <p>Every source entry appears once in the relevant disjoint partition. ∎</p>
@@ -1226,9 +1236,8 @@ p_*(q_*f)=(p\circ q)_*f.
 <h2 class="anchored" data-anchor-id="shared-interfaces-and-exact-gluing">120.5. Shared interfaces and exact gluing</h2>
 <p>Composition across overlapping comparisons requires the shared read to remain consistent. Let counted domains D₁ and D₂ have interface maps into the same set U. Their matching-pair domain is</p>
 <p><span class="math display">\[
-D_1\times_U D_2
-=
-\{(d_1,d_2):u_1(d_1)=u_2(d_2)\}.
+D_1\times_U D_2 =
+\lbrace(d_1,d_2):u_1(d_1)=u_2(d_2)\rbrace.
 \]</span></p>
 <p>Matching labels refer to a supplied enclosing correspondence. Additional joint constraints must be included in the admitted pair domain.</p>
 <p><strong>Theorem 5 — Count multiplication under exact gluing.</strong> Suppose an enclosing boundary L defines a native domain with a bijection</p>
@@ -1238,9 +1247,9 @@ D_1\times_U D_2
 \]</span></p>
 <p>Let D₁ carry an outer read a and D₂ an outer read b, and suppose the native readable map satisfies π_L(λ(d₁,d₂)) = (a(d₁),b(d₂)). Define</p>
 <p><span class="math display">\[
-K_1(s,v)=|\{d_1:a(d_1)=s,\ u_1(d_1)=v\}|,
+K_1(s,v)=|\lbrace d_1:a(d_1)=s,\ u_1(d_1)=v\rbrace|,
 \qquad
-K_2(v,t)=|\{d_2:u_2(d_2)=v,\ b(d_2)=t\}|.
+K_2(v,t)=|\lbrace d_2:u_2(d_2)=v,\ b(d_2)=t\rbrace|.
 \]</span></p>
 <p>Then the native count for the joint read is</p>
 <p><span class="math display">\[
@@ -1290,32 +1299,27 @@ z\in\prod_{\ell\in L\setminus A}E_\ell.
 <p>Two block descriptions have the same formal interface when these functions agree. The profile retains both admissibility and target native identity for every complementary comparison. It is distinct from the Boolean response profile used to answer an existence query.</p>
 <p><strong>Theorem 6 — Native hierarchy coherence.</strong> For disjoint A and B, the operation</p>
 <p><span class="math display">\[
-\nu_{A,B}\bigl(\Psi_A(d_A),\Psi_B(d_B)\bigr)
-=
+\nu_{A,B}\bigl(\Psi_A(d_A),\Psi_B(d_B)\bigr) =
 \Psi_{A\cup B}(d_A,d_B)
 \]</span></p>
 <p>is well-defined and associative on disjoint blocks. Every binary hierarchy formed by these operations reaches the same target native realization or rejection value. With complete coverage, every hierarchy has the same admitted native image and native multiplicities.</p>
 <p><strong>Proof.</strong> Suppose representatives d_A and d′_A have equal A-profiles, and d_B and d′_B have equal B-profiles. For every remaining complement z,</p>
 <p><span class="math display">\[
-\widetilde\rho_J(d_A,d_B,z)
-=
-\widetilde\rho_J(d'_A,d_B,z)
-=
+\widetilde\rho_J(d_A,d_B,z) =
+\widetilde\rho_J(d'_A,d_B,z) =
 \widetilde\rho_J(d'_A,d'_B,z).
 \]</span></p>
 <p>The first equality uses A-profile equality and the second B-profile equality. Thus the union profile is independent of representatives.</p>
 <p>For three disjoint blocks, both parenthesizations identify the profile of the same combined comparison. Therefore</p>
 <p><span class="math display">\[
-\nu_{A\cup B,C}\bigl(\nu_{A,B}(u,v),w\bigr)
-=
+\nu_{A\cup B,C}\bigl(\nu_{A,B}(u,v),w\bigr) =
 \nu_{A,B\cup C}\bigl(u,\nu_{B,C}(v,w)\bigr).
 \]</span></p>
 <p>Inducting over a hierarchy shows that each node carries the profile of its combined comparison. At the root, the complement is empty, and the profile’s value is precisely the target native realization or rejection. Coverage identifies the admitted root values with the whole native domain. Counting each distinct admitted value once in its readable fiber gives W_J.</p>
 <p>An identically rejected partial profile can be discarded: it has no admitted continuation, including every possible later join. Thus rejection introduces neither missing admitted realizations nor spurious ones. ∎</p>
 <p><strong>Overlapping joins.</strong> A sufficient interface for overlapping A and B retains their shared comparison read S = A ∩ B:</p>
 <p><span class="math display">\[
-\widehat\Psi_{A\mid S}(d_A)
-=
+\widehat\Psi_{A\mid S}(d_A) =
 \bigl(d_S,\Psi_A(d_A)\bigr).
 \]</span></p>
 <p>Only matching shared reads are joined. Replacing an A representative with an equivalent one leaves S unchanged, and then replacing the B representative leaves it unchanged again. The two substitutions in Theorem 6 therefore preserve the glued comparison’s target identification.</p>
@@ -1360,9 +1364,8 @@ z\in\prod_{\ell\in L\setminus A}E_\ell.
 <p>A response-class representation of a fixed native boundary retains its native class weights. A recursive replacement can instead declare those classes to be native realization types at a new boundary.</p>
 <p>For a specified class map q and nonnegative profile f, let a = q_*f.&nbsp;Introduce B_+ with one newly tagged native type per supported q-class and a declared readable map r:</p>
 <p><span class="math display">\[
-\mathfrak M_+
-=
-\{(B_+,y):a(y)&gt;0\},
+\mathfrak M_+ =
+\lbrace(B_+,y):a(y)&gt;0\rbrace,
 \qquad
 \pi_+(B_+,y)=r(y).
 \]</span></p>
@@ -1375,15 +1378,14 @@ W_+(t)=\sum_{y:r(y)=t}\mathbf1[a(y)&gt;0].
 <p>The new identification on positive-support presentations is</p>
 <p><span class="math display">\[
 \rho_+(x)=(B_+,q(x)),
-\qquad x\in X^+=\{x:f(x)&gt;0\}.
+\qquad x\in X^+=\lbrace x:f(x)&gt;0\rbrace.
 \]</span></p>
 <p>This is an explicit new-boundary rule: the supported q-labels are stipulated as identifiers of the new compatible joint peer realizations. Their correspondence with those peer realizations is part of the target boundary specification in Definition 1. If q instead represents an existing native domain, its existing class weights continue to count realizations at that boundary. Equality of responses supplies sufficiency for the declared read; the new native specification supplies the changed count identity.</p>
 <p>Write η(n) = 1 when n is positive and η(0) = 0, with the result interpreted as a nonnegative unit count.</p>
 <p><strong>Theorem 8 — Support composition under unit replacement.</strong> For finite class maps q and p and a nonnegative profile f,</p>
 <p><span class="math display">\[
-\eta\!\left(p_*\eta(q_*f)\right)
-=
-\eta\!\left((p\circ q)_*f\right).
+\eta \left(p_{\ast}\eta(q_{\ast}f)\right) =
+\eta \left((p\circ q)_{\ast}f\right).
 \]</span></p>
 <p>Here η acts pointwise.</p>
 <p><strong>Proof.</strong> At a target label z, the left side is one exactly when some y with p(y) = z has a positive q-fiber sum. That occurs exactly when some x with p(q(x)) = z has positive f(x), which is the condition for the right side to be one. Both sides are zero otherwise. ∎</p>

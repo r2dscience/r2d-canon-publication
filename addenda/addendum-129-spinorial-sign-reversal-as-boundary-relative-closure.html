@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -146,6 +146,11 @@ window.Quarto = {
   <div class="sidebar-item-container"> 
   <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We Got Counting Backward</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -912,6 +917,16 @@ window.Quarto = {
   <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1072,7 +1087,7 @@ W_{B,i}=|\pi_B^{-1}(i)|.
 <p>Following Addendum 106, consider a finite compatible domain of <span class="math inline">\(L\)</span> equivalent formal binary distinctions.</p>
 <p>When all assignments are compatible,</p>
 <p><span class="math display">\[
-\mathfrak M_B=\{0,1\}^{L}.
+\mathfrak M_B=\lbrace0,1\rbrace^{L}.
 \]</span></p>
 <p>Let <span class="math inline">\(k\)</span> denote the number of positive assignments.</p>
 <p>The enclosing classification contains</p>
@@ -1128,20 +1143,17 @@ m=-\frac32,-\frac12,\frac12,\frac32.
 <p>The vectors <span class="math inline">\(|x\rangle\)</span> are formal coordinates of compatible assignments, not independently occupied physical microstates.</p>
 <p>Normalized incidence between adjacent classes gives</p>
 <p><span class="math display">\[
-J_+|k\rangle
-=
+J_+|k\rangle =
 \sqrt{(L-k)(k+1)}|k+1\rangle
 \]</span></p>
 <p>and</p>
 <p><span class="math display">\[
-J_-|k\rangle
-=
+J_-|k\rangle =
 \sqrt{k(L-k+1)}|k-1\rangle.
 \]</span></p>
 <p>Define</p>
 <p><span class="math display">\[
-J_z|k\rangle
-=
+J_z|k\rangle =
 \left(k-\frac L2\right)|k\rangle.
 \]</span></p>
 <p>Then</p>
@@ -1187,20 +1199,17 @@ U_z(\theta)=e^{-i\theta J_z}.
 <h3 class="anchored" data-anchor-id="proof">Proof</h3>
 <p>For orientation class <span class="math inline">\(|k\rangle\)</span>,</p>
 <p><span class="math display">\[
-J_z|k\rangle
-=
+J_z|k\rangle =
 \left(k-\frac L2\right)|k\rangle.
 \]</span></p>
 <p>Therefore,</p>
 <p><span class="math display">\[
-U_z(2\pi)|k\rangle
-=
+U_z(2\pi)|k\rangle =
 e^{-i2\pi(k-L/2)}|k\rangle.
 \]</span></p>
 <p>Separate the exponent:</p>
 <p><span class="math display">\[
-e^{-i2\pi(k-L/2)}
-=
+e^{-i2\pi(k-L/2)} =
 e^{-i2\pi k}e^{i\pi L}.
 \]</span></p>
 <p>Since <span class="math inline">\(k\)</span> and <span class="math inline">\(L\)</span> are integers,</p>
@@ -1213,8 +1222,7 @@ e^{i\pi L}=(-1)^L.
 \]</span></p>
 <p>Consequently,</p>
 <p><span class="math display">\[
-U_z(2\pi)|k\rangle
-=
+U_z(2\pi)|k\rangle =
 (-1)^L|k\rangle.
 \]</span></p>
 <p>The factor is independent of <span class="math inline">\(k\)</span>, so</p>
@@ -1283,8 +1291,7 @@ F_y|1\rangle=|0\rangle.
 <p>Since class <span class="math inline">\(k\)</span> contains <span class="math inline">\(L-k\)</span> negative coordinates, the normalized symmetric class acquires the factor <span class="math inline">\((-1)^{L-k}\)</span>.</p>
 <p>Apply the transformation again:</p>
 <p><span class="math display">\[
-F_y^2|k\rangle
-=
+F_y^2|k\rangle =
 (-1)^{L-k}(-1)^k|k\rangle.
 \]</span></p>
 <p>Therefore,</p>
@@ -1297,7 +1304,7 @@ F_y^2|k\rangle
 <h3 class="anchored" data-anchor-id="interpretation">Interpretation</h3>
 <p>Ordinary binary complementation satisfies</p>
 <p><span class="math display">\[
-\operatorname{comp}^2=\mathbf1.
+\mathrm{comp}^2=\mathbf1.
 \]</span></p>
 <p>The signed complement operation differs because it belongs to the oriented angular representation.</p>
 <p>It is important not to reverse the derivation here.</p>
@@ -1321,7 +1328,7 @@ U(2\pi)=-\mathbf1.
 <p>The rotation group <span class="math inline">\(SO(3)\)</span> and its double covering group <span class="math inline">\(SU(2)\)</span> encode different mathematical distinctions.</p>
 <p>The center of <span class="math inline">\(SU(2)\)</span> contains</p>
 <p><span class="math display">\[
-\{+\mathbf1,-\mathbf1\}.
+\lbrace+\mathbf1,-\mathbf1\rbrace.
 \]</span></p>
 <p>Both central elements correspond to the same identity orientation under the covering map to <span class="math inline">\(SO(3)\)</span>.</p>
 <p>The finite count-generated angular representation assigns the nontrivial central element the action</p>
@@ -1343,16 +1350,14 @@ U(2\pi)=-\mathbf1.
 <p>One alternative undergoes a controlled rotation represented by <span class="math inline">\(U(\theta)\)</span>. The other provides a reference.</p>
 <p>Within the conventional coherent quantum projection, the comparison factor is</p>
 <p><span class="math display">\[
-\Gamma(\theta)
-=
+\Gamma(\theta) =
 \langle\psi|U(\theta)|\psi\rangle.
 \]</span></p>
 <p>For a balanced two-output interferometer with calibrated visibility <span class="math inline">\(V\)</span>, reference phase <span class="math inline">\(\delta\)</span>, and no additional unaccounted relative phase, the detector probabilities are</p>
 <p><span class="math display">\[
-p_\pm(\theta,\delta)
-=
+p_\pm(\theta,\delta) =
 \frac12\left[
-1\pm V\operatorname{Re}
+1\pm V\mathrm{Re}
 \left(e^{i\delta}\Gamma(\theta)\right)
 \right].
 \]</span></p>
@@ -1363,8 +1368,7 @@ p_\pm(\theta,\delta)
 <p>Thus</p>
 <p><span class="math display">\[
 \boxed{
-p_\pm(2\pi,\delta)
-=
+p_\pm(2\pi,\delta) =
 \frac12\left[
 1\pm(-1)^L V\cos\delta
 \right].
@@ -1381,8 +1385,7 @@ p_\pm(2\pi,\delta)
 <p>Let <span class="math inline">\(c_+\)</span> and <span class="math inline">\(c_-\)</span> denote realized detector occurrences under a specified preparation.</p>
 <p>Their normalized read is</p>
 <p><span class="math display">\[
-\widehat p_\pm
-=
+\widehat p_\pm =
 \frac{c_\pm}{c_++c_-}.
 \]</span></p>
 <p>The conventional interference expression provides a calibrated prediction for these observed proportions.</p>
@@ -1462,8 +1465,7 @@ U(2\pi)=(-1)^L\mathbf1.
 \]</span></p>
 <p>The conventional fermionic exchange statement is</p>
 <p><span class="math display">\[
-\Psi(\ldots,x_a,\ldots,x_b,\ldots)
-=
+\Psi(\ldots,x_a,\ldots,x_b,\ldots) =
 -\Psi(\ldots,x_b,\ldots,x_a,\ldots).
 \]</span></p>
 <p>These statements concern different operations.</p>
