@@ -9,7 +9,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        edition: [html, pdf]
+        # Allow one format to be rendered while the other is already in progress.
+        edition: ${{ fromJSON(contains(github.event.head_commit.message, '[html only]') && '["html"]' || contains(github.event.head_commit.message, '[pdf only]') && '["pdf"]' || '["html","pdf"]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -40,7 +41,7 @@ jobs:
       - name: Check outputs and stage the edition for review
         run: |
           set -eu
-          git fetch --depth=1 origin gh-pages
+          git fetch --depth=8 origin gh-pages
           git worktree add --detach "$RUNNER_TEMP/public" FETCH_HEAD
           site="$RUNNER_TEMP/public"
           if [ "${{ matrix.edition }}" = html ]; then
