@@ -147,11 +147,11 @@ The enclosing ensemble does not retain this labeled vector as its own state.
 
 Instead, it distinguishes the occupancy
 
-$i=\#\{\alpha:x_\alpha=M_2\}$.
+$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace$.
 
 The replacement map is
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\}.$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace.$$
 
 The number of subordinate realizations compatible with state i is
 

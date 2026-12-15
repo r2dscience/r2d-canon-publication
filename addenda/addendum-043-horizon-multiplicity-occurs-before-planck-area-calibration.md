@@ -100,7 +100,7 @@ $$\frac{c_{H,i+1}}{c_{H,i}}\approx\frac{W_{H,i+1}}{W_{H,i}}.$$
 
 Hence
 
-$$\frac{c_{H,i+1}}{c_{H,i}}\approx\exp\!\left[\frac{A_{i+1}-A_i}{4\ell_P^2}\right].$$
+$$\frac{c_{H,i+1}}{c_{H,i}}\approx\exp \left[\frac{A_{i+1}-A_i}{4\ell_P^2}\right].$$
 
 The exponential is therefore first a relative count relation. Probability appears only after normalization.
 
@@ -405,7 +405,7 @@ $$\ln W_{H,i}=\frac{A_i}{4\ell_P^2}.$$
 
 Equivalently,
 
-$$W_{H,i}=\exp\!\left(\frac{A_i}{4\ell_P^2}\right).$$
+$$W_{H,i}=\exp \left(\frac{A_i}{4\ell_P^2}\right).$$
 
 This is a physical calibration of multiplicity.
 
@@ -453,7 +453,7 @@ $$\Delta S_{H,i}=\frac{A_{i+1}-A_i}{4\ell_P^2}.$$
 
 Hence
 
-$$\frac{W_{H,i+1}}{W_{H,i}}=\exp\!\left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
+$$\frac{W_{H,i+1}}{W_{H,i}}=\exp \left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
 
 ## 13. The Exponential Is First a Count Ratio
 
@@ -571,7 +571,7 @@ This is the precise sense in which the equilibrium horizon occupancy realizes it
 
 Using the Bekenstein–Hawking physical calibration,
 
-$$\frac{c_{H,i+1}}{c_{H,i}}\approx\exp\!\left[\frac{A_{i+1}-A_i}{4\ell_P^2}\right].$$
+$$\frac{c_{H,i+1}}{c_{H,i}}\approx\exp \left[\frac{A_{i+1}-A_i}{4\ell_P^2}\right].$$
 
 The right-hand side is first a relative count weight.
 
@@ -828,11 +828,11 @@ $$W\longrightarrow W+1.$$
 
 The entropy change is
 
-$$\Delta S=\ln\!\left(1+\frac1W\right).$$
+$$\Delta S=\ln \left(1+\frac1W\right).$$
 
 Therefore its Bekenstein–Hawking area read would be
 
-$$\Delta A=4\ell_P^2\ln\!\left(1+\frac1W\right).$$
+$$\Delta A=4\ell_P^2\ln \left(1+\frac1W\right).$$
 
 For
 
@@ -858,7 +858,7 @@ $$\Delta S_i=\pi(2i+1).$$
 
 Therefore
 
-$$\Delta S=1\;\not\Rightarrow\;\Delta r=\ell_P.\quad\text{[PDF callout glyph clipped; author review required.]}$$
+$$\Delta S=1\ \not\Rightarrow\ \Delta r=\ell_P.\quad\text{[PDF callout glyph clipped; author review required.]}$$
 
 The radial count radix and the logarithmic multiplicity radix are different quantities.
 
@@ -868,7 +868,7 @@ This distinction is necessary for the later gravitational well-depth analysis.
 
 Before normalization the relative horizon weights are
 
-$$W_{H,i}=\exp\!\left(\frac{A_i}{4\ell_P^2}\right).$$
+$$W_{H,i}=\exp \left(\frac{A_i}{4\ell_P^2}\right).$$
 
 If a normalized macrostate probability is desired, define
 
@@ -915,7 +915,7 @@ In an isothermal atmosphere, height labels distinguishable spatial macrostates.
 
 Their equilibrium occupancy obeys
 
-$$\frac{c(z_2)}{c(z_1)}=\exp\!\left[-\frac{mg(z_2-z_1)}{k_BT}\right].$$
+$$\frac{c(z_2)}{c(z_1)}=\exp \left[-\frac{mg(z_2-z_1)}{k_BT}\right].$$
 
 The exponential does not create the atmospheric occupancy landscape.
 
@@ -923,7 +923,7 @@ It restores a multiplicative occupancy ratio from a logarithmic thermodynamic co
 
 The horizon relation has the same architecture:
 
-$$\frac{c_{i+1}}{c_i}\approx\exp\!\left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
+$$\frac{c_{i+1}}{c_i}\approx\exp \left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
 
 In both cases, spatially distinguishable macrostates are occupied according to a larger equilibrium count
 relation.
@@ -1030,7 +1030,7 @@ Thus
 
 <!-- source_pdf_page: 1506 -->
 
-$$W_H=\exp\!\left(\frac{4\pi\mu_G^2}{\hbar Gc}\right).$$
+$$W_H=\exp \left(\frac{4\pi\mu_G^2}{\hbar Gc}\right).$$
 
 ## 40. Only Then Apply the Source Calibration
 
@@ -1044,7 +1044,7 @@ $$S_H=\frac{4\pi GM^2}{\hbar c}.$$
 
 Therefore,
 
-$$W_H=\exp\!\left(\frac{4\pi GM^2}{\hbar c}\right).$$
+$$W_H=\exp \left(\frac{4\pi GM^2}{\hbar c}\right).$$
 
 This is the effective Schwarzschild horizon multiplicity implied by the semiclassical entropy calibration.
 
@@ -1161,7 +1161,7 @@ Relative macrostate weights are therefore
 
 <!-- source_pdf_page: 1509 -->
 
-$$\frac{W_k}{W_i}=\exp\!\left[\frac{A_k-A_i}{4\ell_P^2}\right].$$
+$$\frac{W_k}{W_i}=\exp \left[\frac{A_k-A_i}{4\ell_P^2}\right].$$
 
 Only after normalization does this become probability.
 
@@ -1328,7 +1328,7 @@ $$\ln W_i=\frac{A_i}{4\ell_P^2}.$$
 
 For adjacent radial macrostates,
 
-$$\frac{W_{i+1}}{W_i}=\exp\!\left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
+$$\frac{W_{i+1}}{W_i}=\exp \left[\frac{\Delta A_i}{4\ell_P^2}\right].$$
 
 At complete retention, R²D proportional realization gives
 

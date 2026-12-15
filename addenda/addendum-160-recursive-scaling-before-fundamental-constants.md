@@ -58,7 +58,7 @@ Part I §3.9 states the recurrence-weighted constraint relation in a common recu
 $$
 \Delta A_{n,a,\mathcal C}N_{\mathcal D_R}(\mathcal C_{n,a})
 =C_{n+1}\lambda_{n+1}N_{\mathcal D_R}(\chi_{n+1}).
-\tag{160.1}
+\qquad\text{(160.1)}
 $$
 
 Here $\Delta A=\Delta P-\Delta R$ is the selected residual asymmetry, $C_{n+1}$ is the enclosing constraint, $\lambda_{n+1}$ is its native distinguishability read, and the two count factors compare the selected recurrence classes. Defining
@@ -67,14 +67,14 @@ $$
 \rho_{n+1|n,a}=
 \frac{N_{\mathcal D_R}(\chi_{n+1})}
 {N_{\mathcal D_R}(\mathcal C_{n,a})},
-\tag{160.2}
+\qquad\text{(160.2)}
 $$
 
 gives the existing primitive relation
 
 $$
 \Delta A=C_{n+1}\lambda_{n+1}\rho_{n+1|n,a}.
-\tag{160.3}
+\qquad\text{(160.3)}
 $$
 
 This is an enclosing compatibility relation. The subordinate count does not determine the boundary that gives it meaning.
@@ -85,7 +85,7 @@ $$
 \boxed{\mathcal S_{n+1|n}
 =\frac{\lambda_{n+1}}{\lambda_n}\rho_{n+1|n,a}
 =\frac{\Delta A}{C_{n+1}\lambda_n}.}
-\tag{160.4}
+\qquad\text{(160.4)}
 $$
 
 The equality follows algebraically from (160.3), not from an additional physical law. It identifies the product of two comparisons: the distinguishability read across the boundary and the recurrence read across the boundary.
@@ -98,7 +98,7 @@ In the Hill representation used in Part II §11.12, write
 
 $$
 (F_0-F)dr=(F+a_H)V,
-\tag{160.5}
+\qquad\text{(160.5)}
 $$
 
 where $F$ is the enclosing mechanical load, $V$ the shortening velocity, $d$ the native mechanical length calibration, and $r$ the appropriately normalized native switch recurrence rate, so that $dr=b_H$ is the Hill velocity scale in this mapping.
@@ -111,12 +111,12 @@ $$
 f=\frac{F}{F_0},\qquad
 u=\frac{V}{dr},\qquad
 \alpha_M=\frac{a_H}{F_0},
-\tag{160.6}
+\qquad\text{(160.6)}
 $$
 
 $$
 \boxed{u=\frac{1-f}{f+\alpha_M}.}
-\tag{160.7}
+\qquad\text{(160.7)}
 $$
 
 In the classical positive-load shortening branch with $a_H>0$, this relation distinguishes the diminishing productive asymmetry from the effective constraint read.
@@ -126,14 +126,14 @@ The proposed R²D thermal dictionary at absolute temperature $\mathcal T$ is
 $$
 k_B\mathcal T\Delta A=(F_0-F)d,\qquad
 k_B\mathcal T C_{n+1}\lambda_n=(F+a_H)d.
-\tag{160.8}
+\qquad\text{(160.8)}
 $$
 
 Substitution into (160.4) yields
 
 $$
 \boxed{\mathcal S_M=\frac{V}{dr}.}
-\tag{160.9}
+\qquad\text{(160.9)}
 $$
 
 Equation (160.8) is a candidate physical identification, not a further primitive law. It makes the recurrence-weighted constraint form consistent with the Hill relationship; it does not independently derive Hill's force–velocity curve.
@@ -142,7 +142,7 @@ If the encompassing boundary identifies a meaningful occurrence with length cali
 
 $$
 \mathcal S_M=\frac{D}{d}\frac{r_M}{r}.
-\tag{160.10}
+\qquad\text{(160.10)}
 $$
 
 The encompassing occurrence must be independently defined. Arbitrarily choosing $D$ and defining $r_M=V/D$ leaves the product unchanged but does not independently establish the two native count comparisons.
@@ -158,7 +158,7 @@ $$
 \qquad
 \boxed{\alpha_M=\frac{a_H}{F_0}=\frac{b_H}{V_0}
 =\frac{dr_0}{V_0}.}
-\tag{160.11}
+\qquad\text{(160.11)}
 $$
 
 Here $r_0$ is the native recurrence calibration for the unloaded comparison. The ratio is dimensionless. It compares the characteristic shortening scale assigned to native recurrence with the enclosing unloaded shortening rate.
@@ -172,42 +172,42 @@ This identification does not require the ATP-hydrolysis free energy to determine
 The binary mechanical model developed in Baker (2022) [6] establishes two representations of unloaded shortening. Use $a_e$ for the published ergodicity factor (denoted $a$ in that paper), to distinguish it from the Keplerian semimajor-axis notation and Hill's dimensional coefficient. For $N$ native switches and normalized recurrence rate $r_0$, the model gives
 
 $$
-d_{\rm eff}=\frac{d}{a_eN},
+d_{\mathrm{eff}}=\frac{d}{a_eN},
 \qquad
-V_0=Nr_0d_{\rm eff}=\frac{r_0d}{a_e}.
-\tag{160.12}
+V_0=Nr_0d_{\mathrm{eff}}=\frac{r_0d}{a_e}.
+\qquad\text{(160.12)}
 $$
 
 The energetic representation gives $V_0=F_0r_0d/F_f$, with $F_f=a_H$ in the model's physical frictional-load representation. Consequently,
 
 $$
 \boxed{a_e=\frac{F_f}{F_0}=\alpha_M.}
-\tag{160.13}
+\qquad\text{(160.13)}
 $$
 
-These are published model relationships, not a new derivation by R²D. The 2022 paper identifies $1/N$ as the minimum possible factor for its single-participant mechanical limit and discusses representative muscle ratios of approximately $0.1$–$0.2$. For its model class, define the effective multiplicity $M=a_eN$:
+These are published model relationships, not a new derivation by R²D. The 2022 paper identifies $1/N$ as the minimum possible factor for its single-participant mechanical limit and discusses representative muscle ratios of approximately $0.1\text{–}0.2$. For its model class, define the effective multiplicity $M=a_eN$:
 
 $$
-\alpha_M=\frac{M}{N},\qquad d_{\rm eff}=\frac{d}{M}.
-\tag{160.14}
+\alpha_M=\frac{M}{N},\qquad d_{\mathrm{eff}}=\frac{d}{M}.
+\qquad\text{(160.14)}
 $$
 
 $M$ need not designate a fixed subset of individually identifiable motors or be an integer in an ensemble-averaged read. Equation (160.14) is a re-expression of the published model; the independent selection of $M$ is the count-theoretic problem.
 
-Baker (2024) [7] employs the ergodicity factor in the transient force relationship $F_{\rm nonergodic}=a_eF_0$. Under matched mechanical and chemical comparison conditions, the hypothesis that the transient and steady-state factors describe the same enclosing compatibility gives an independently testable correspondence:
+Baker (2024) [7] employs the ergodicity factor in the transient force relationship $F_{\mathrm{nonergodic}}=a_eF_0$. Under matched mechanical and chemical comparison conditions, the hypothesis that the transient and steady-state factors describe the same enclosing compatibility gives an independently testable correspondence:
 
 $$
-\frac{F_{\rm nonergodic}}{F_0}
+\frac{F_{\mathrm{nonergodic}}}{F_0}
 \overset{?}{=}\frac{a_H}{F_0}
 =\frac{r_0d}{V_0}.
-\tag{160.15}
+\qquad\text{(160.15)}
 $$
 
 The transient reference force must be matched to the ergodic isotherm of that transient, rather than identified automatically with any experimentally measured plateau.
 
 ### 160.4.2. Shortening heat is a background read
 
-R²D does not introduce friction as a primitive. What the physical dictionary describes as the frictional load is here proposed to be a read of the enclosing thermal background and its compatibility with mechanical occurrence. In Hill's constant-coefficient representation the shortening-associated heat rate is $\dot Q_{\rm sh}=a_HV$. It excludes heat produced by ongoing chemical turnover at stall. The coefficient is not a fraction of total chemical energy dissipated: unloaded muscle produces no external mechanical work, regardless of the value of $a_e$.
+R²D does not introduce friction as a primitive. What the physical dictionary describes as the frictional load is here proposed to be a read of the enclosing thermal background and its compatibility with mechanical occurrence. In Hill's constant-coefficient representation the shortening-associated heat rate is $\dot Q_{\mathrm{sh}}=a_HV$. It excludes heat produced by ongoing chemical turnover at stall. The coefficient is not a fraction of total chemical energy dissipated: unloaded muscle produces no external mechanical work, regardless of the value of $a_e$.
 
 The ATP-supported chemical background sustains native recurrence. The thermal background accommodates reciprocal fluctuations and the exported shortening-associated heat. These roles are distinguished without assuming statistically independent reservoirs. The hypothesis is that the encompassing boundary selects the effective reference multiplicity $M$, and that its thermal read supplies the coefficient $a_H$; a physical friction law need not be imported to define the native count relationship. The mapping of the count selection to exported heat, including the appropriate energy balance, remains to be derived.
 
@@ -232,7 +232,7 @@ The dimensionless coefficient must be distinguished from the dimensional shorten
 $$
 \frac{\alpha_M'}{\alpha_M}
 =\frac{a_H'}{a_H}\frac{F_0}{F_0'}.
-\tag{160.16}
+\qquad\text{(160.16)}
 $$
 
 Consequently, variability in $a_H$ alone does not establish variability in $\alpha_M$. Proportional changes in $a_H$ and $F_0$ leave the scaling ratio unchanged. Whether particular environmental changes or sequence variants change the dimensionless coefficient is a question for later empirical investigation.
@@ -251,7 +251,7 @@ $$
 =\frac{\mathcal I}{\hbar}\frac{a\Omega}{c},
 \qquad
 \mathcal I=m_ra^2\Omega.
-\tag{160.17}
+\qquad\text{(160.17)}
 $$
 
 With the reduced Compton ruler $\ell_C=\hbar/(m_rc)$ and angular recurrence reference $\Omega_C=m_rc^2/\hbar$,
@@ -259,7 +259,7 @@ With the reduced Compton ruler $\ell_C=\hbar/(m_rc)$ and angular recurrence refe
 $$
 \alpha_B=\frac{\mathcal I}{\hbar}
 \frac{a}{\ell_C}\frac{\Omega}{\Omega_C}.
-\tag{160.18}
+\qquad\text{(160.18)}
 $$
 
 The physical comparison contains a ruler ratio and a recurrence-rate ratio, multiplied by the action-count calibration. The two-body gravitational and attractive electromagnetic dictionaries yield
@@ -268,7 +268,7 @@ $$
 \alpha_G=\frac{Gm_1m_2}{\hbar c},
 \qquad
 \alpha_E=\frac{|q_1q_2|}{4\pi\epsilon_0\hbar c}.
-\tag{160.19}
+\qquad\text{(160.19)}
 $$
 
 For a hydrogenic unit-action reference, $\mathcal I=\hbar$, equation (160.18) reduces to the product of the two physical scale ratios. More generally, in the semiclassical hydrogenic family with $\mathcal I=n\hbar$,
@@ -280,7 +280,7 @@ $$
 \qquad
 \boxed{\frac{a_n}{\ell_C}\frac{\Omega_n}{\Omega_C}
 =\frac{\alpha_E}{n}.}
-\tag{160.20}
+\qquad\text{(160.20)}
 $$
 
 This is the ideal bound-state calibration of Addendum 159, not a claim of a literal electron orbit or of an independently observable ground-state orbital frequency.
@@ -295,7 +295,7 @@ $$
 x=\left|\frac{\lambda_{n+1}}{\lambda_n}\right|,
 \qquad y=\rho_{n+1|n,a},\qquad
 \Lambda=\ln x,\qquad\Gamma=\ln y.
-\tag{160.21}
+\qquad\text{(160.21)}
 $$
 
 Then the horizon contrast $H$ and the logarithmic scaling product satisfy
@@ -303,18 +303,18 @@ Then the horizon contrast $H$ and the logarithmic scaling product satisfy
 $$
 H=\Lambda-\Gamma,
 \qquad \ln\mathcal S=\Lambda+\Gamma.
-\tag{160.22}
+\qquad\text{(160.22)}
 $$
 
 Equivalently,
 
 $$
-x=\sqrt{\mathcal S}\,e^{H/2},
-\qquad y=\sqrt{\mathcal S}\,e^{-H/2}.
-\tag{160.23}
+x=\sqrt{\mathcal S}\ e^{H/2},
+\qquad y=\sqrt{\mathcal S}\ e^{-H/2}.
+\qquad\text{(160.23)}
 $$
 
-For a family in which the normalized asymmetry–constraint ratio remains finite and tends to a nonzero value $s_*$, the primitive comparison gives $xy\to s_*$. As $H$ approaches the distinguishability-dominant limit, $x$ grows and $y$ declines; the reciprocal occurs on the recurrence-dominant side.
+For a family in which the normalized asymmetry–constraint ratio remains finite and tends to a nonzero value $s_{\ast}$, the primitive comparison gives $xy\to s_{\ast}$. As $H$ approaches the distinguishability-dominant limit, $x$ grows and $y$ declines; the reciprocal occurs on the recurrence-dominant side.
 
 The R²D horizon interpretation concerns the loss of independent readability, not merely large or small numerical ratios. Thermodynamics may expose both contributions, whereas the gravitational and quantum horizons may restrict access to complementary aspects of the relation.
 

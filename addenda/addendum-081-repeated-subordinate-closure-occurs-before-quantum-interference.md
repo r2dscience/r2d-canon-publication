@@ -148,7 +148,7 @@ $$ |\Psi(x)\rangle=\psi_a(x)|M_a\rangle+\psi_b(x)|M_b\rangle, $$
 
 and the local detector distribution is
 
-$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}\!\left[\langle M_a|M_b\rangle\psi_a^*\psi_b\right]$$
+$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re} \left[\langle M_a|M_b\rangle\psi_a^{\ast}\psi_b\right]$$
 
 The overlap
 
@@ -184,7 +184,7 @@ index radial or height macrostates within that boundary.
 
 The atmosphere defines a physically realized occupancy landscape
 
-$$\{\mu_{A,i}\}$$
+$$\lbrace\mu_{A,i}\rbrace$$
 
 ## 2. The Atmospheric Distribution Belongs to the Atmospheric Boundary
 
@@ -678,7 +678,7 @@ $$\mu_D(x)=|\psi_a(x)+\psi_b(x)|^2$$
 
 ## 46. Expanding Gives the Interference Law
 
-$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}(\psi_a^*\psi_b)$$
+$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re}(\psi_a^{\ast}\psi_b)$$
 
 Equivalently,
 
@@ -878,7 +878,7 @@ $$|\Psi(x)\rangle=\psi_a(x)|M_a\rangle+\psi_b(x)|M_b\rangle$$
 
 The local detector realization measure is
 
-$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}\!\left[\langle M_a|M_b\rangle\psi_a^*\psi_b\right]$$
+$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re} \left[\langle M_a|M_b\rangle\psi_a^{\ast}\psi_b\right]$$
 
 ## 67. Marker Overlap Quantifies Boundary-Relative Distinguishability
 
@@ -1167,7 +1167,7 @@ Conventional Distinguishability Projection
 
 With marker states,
 
-$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}\!\left[\langle M_a|M_b\rangle\psi_a^*\psi_b\right]$$
+$$\mu_D(x)=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re} \left[\langle M_a|M_b\rangle\psi_a^{\ast}\psi_b\right]$$
 
 <!-- source_pdf_page: 2683 -->
 
@@ -1196,7 +1196,7 @@ That relation constrains subordinate closure:
 
 > ↓
 
-$$\{\mathcal C_s\}$$
+$$\lbrace\mathcal C_s\rbrace$$
 
 Many subordinate closures realize one enclosing occurrence:
 

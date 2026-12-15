@@ -87,11 +87,11 @@ introduced.
 
 Only afterward are
 
-$$d\theta=a_\Phi\,dt,$$
+$$d\theta=a_\Phi\ dt,$$
 
 and
 
-$$d\chi=b_\Phi\,dx.$$
+$$d\chi=b_\Phi\ dx.$$
 
 assigned physical clock and ruler reads. Their ratio defines the dimensional conversion
 
@@ -99,7 +99,7 @@ $$c_{\Phi}=\frac{a_{\Phi}}{b_{\Phi}}.$$
 
 The resulting physical projection is
 
-$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\,2}},$$
+$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\ 2}},$$
 
 with
 
@@ -596,11 +596,11 @@ $$Z_-'=e^{+\bar\Xi}Z_-.$$
 
 Consequently,
 
-$$d\theta'=\cosh\bar\Xi\,d\theta-\sinh\bar\Xi\,d\chi,$$
+$$d\theta'=\cosh\bar\Xi\ d\theta-\sinh\bar\Xi\ d\chi,$$
 
 and
 
-$$d\chi'=-\sinh\bar\Xi\,d\theta+\cosh\bar\Xi\,d\chi.$$
+$$d\chi'=-\sinh\bar\Xi\ d\theta+\cosh\bar\Xi\ d\chi.$$
 
 Thus
 
@@ -623,17 +623,17 @@ $$b_{\Phi}.$$
 
 Assign
 
-$$d\theta=a_\Phi\,dt,$$
+$$d\theta=a_\Phi\ dt,$$
 
 and
 
 <!-- source_pdf_page: 1245 -->
 
-$$d\chi=b_{\Phi}\,dx.$$
+$$d\chi=b_{\Phi}\ dx.$$
 
 Then
 
-$$a_{\Phi}^{\,2}dt^2-b_{\Phi}^{\,2}dx^2=\rho_L^2.$$
+$$a_{\Phi}^{\ 2}dt^2-b_{\Phi}^{\ 2}dx^2=\rho_L^2.$$
 
 Define
 
@@ -645,7 +645,7 @@ $$d\tau=\frac{\rho_L}{a_{\Phi}}.$$
 
 Then
 
-$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\,2}}.$$
+$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\ 2}}.$$
 
 Minkowski geometry is therefore the clock-and-ruler projection of a prior enclosing count geometry.
 
@@ -701,7 +701,7 @@ $$dx'=0.$$
 
 The hyperbolic transformation yields
 
-$$\frac{dx}{c_{\Phi}\,dt}=\tanh\bar\Xi.$$
+$$\frac{dx}{c_{\Phi}\ dt}=\tanh\bar\Xi.$$
 
 Therefore,
 
@@ -815,7 +815,7 @@ The hidden rapidity landscape retains structure that the bounded velocity projec
 
 For the selected local boundary,
 
-$$dx=v\,dt.$$
+$$dx=v\ dt.$$
 
 The invariant gives
 
@@ -863,7 +863,7 @@ The enclosure determines how the local radius-like distinction is read.
 
 ## 27. Relativity of Simultaneity Has the Same Origin The physical transformation gives
 
-$$dt'=\gamma\left(dt-\frac{v\,dx}{c^2}\right).$$
+$$dt'=\gamma\left(dt-\frac{v\ dx}{c^2}\right).$$
 
 Two separated occurrences satisfying
 
@@ -1127,9 +1127,9 @@ Clock and ruler mappings
 
 <!-- source_pdf_page: 1256 -->
 
-$$d\theta=a_\Phi\,dt,$$
+$$d\theta=a_\Phi\ dt,$$
 
-$$d\chi=b_\Phi\,dx.$$
+$$d\chi=b_\Phi\ dx.$$
 
 define
 
@@ -1137,7 +1137,7 @@ $$c_{\Phi}=\frac{a_{\Phi}}{b_{\Phi}}$$
 
 and produce
 
-$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\,2}}.$$
+$$d\tau^2=dt^2-\frac{dx^2}{c_{\Phi}^{\ 2}}.$$
 
 Derived physical consequences
 

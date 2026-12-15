@@ -72,22 +72,22 @@ These are *comparison labels for one enclosing relation*, not independent agents
 
 **World-model representation.** Let $\widehat\Gamma_M$ be the model's represented joint alternatives. There may be no one-to-one correspondence between its records and $\Gamma_B$. The model can omit a physical alternative, duplicate descriptions of one realization, or join locally plausible records into an enclosing-inadmissible combination. Addendum 122 shows that even agreement on target native images or counts does not prove agreement on enclosing compatibility.
 
-**Goal-compatible continuation.** Let $S_*\subseteq S$ be the outcomes the controller is required to sustain. Define
+**Goal-compatible continuation.** Let $S_{\ast}\subseteq S$ be the outcomes the controller is required to sustain. Define
 
 $$
-\Gamma_{B,*}=\{(a,e,r,s)\in\Gamma_B:s\in S_*\}.
+\Gamma_{B,\ast }=\lbrace(a,e,r,s)\in\Gamma_B:s\in S_{\ast}\rbrace.
 $$
 
-The complement $\Gamma_B\setminus\Gamma_{B,*}$ remains physically possible. A collision is not removed from the world by the controller's intention to avoid it. The goal is an **operative constraint on the controller's actions**: it identifies the continuations its realized policy must sustain. The goal's physical implementation belongs to the controller's organization. It is not, merely by being a goal, the productive-retention coordinate $\Delta R$ defined in Part I.
+The complement $\Gamma_B\setminus\Gamma_{B,\ast }$ remains physically possible. A collision is not removed from the world by the controller's intention to avoid it. The goal is an **operative constraint on the controller's actions**: it identifies the continuations its realized policy must sustain. The goal's physical implementation belongs to the controller's organization. It is not, merely by being a goal, the productive-retention coordinate $\Delta R$ defined in Part I.
 
-For clarity below, suppress the explicit outcome label and write $\Gamma_*\subseteq A\times E\times R$ for those complete action–environment–response comparisons satisfying the stated goal.
+For clarity below, suppress the explicit outcome label and write $\Gamma_{\ast}\subseteq A\times E\times R$ for those complete action–environment–response comparisons satisfying the stated goal.
 
 ## 123.3. The finite decision without a stochastic transition law
 
 Let $A$ be a finite set of initial actions, $E$ a finite set of possible environmental distinctions, and $R$ a finite set of subsequent responses. For each $a,e$, define the set of responses compatible with the goal:
 
 $$
-\mathcal R_*(a,e)=\{r\in R:(a,e,r)\in\Gamma_*\}.
+\mathcal R_{\ast}(a,e)=\lbrace r\in R:(a,e,r)\in\Gamma_{\ast}\rbrace.
 $$
 
 A controller need not observe the whole environmental state. Let
@@ -102,12 +102,12 @@ be its actual readable observation classification. A contingent response rule is
 
 $$
 \boxed{
-\operatorname{Viable}_*(a;o)
+\mathrm{Viable}_{\ast}(a;o)
 \iff
-\exists f:O\to R\;\forall e\in E:
-(a,e,f(o(e)))\in\Gamma_*.
+\exists f:O\to R\ \forall e\in E:
+(a,e,f(o(e)))\in\Gamma_{\ast}.
 }
-\tag{123.1}
+\qquad\text{(123.1)}
 $$
 
 This is a condition on *complete compatible contingent realizations*. It contains no assigned probability of any environmental alternative and no Markov selection rule. It also does not claim that every physically operative controller requires a worst-case safety guarantee; that requirement is the particular goal adopted in this finite example.
@@ -117,15 +117,15 @@ This is a condition on *complete compatible contingent realizations*. It contain
 $$
 \boxed{
 \forall z\in o(E),\quad
-\bigcap_{e\,:\,o(e)=z}\mathcal R_*(a,e)
+\bigcap_{e\ :\ o(e)=z}\mathcal R_{\ast}(a,e)
 \ne\varnothing.
 }
-\tag{123.2}
+\qquad\text{(123.2)}
 $$
 
-**Proof.** Suppose a goal-compatible response rule $f$ exists. For each observed label $z$, the same response $f(z)$ must work for every $e$ yielding that label. Therefore $f(z)$ belongs to the displayed intersection. Conversely, if each intersection is nonempty, choose one member $r_z$ of each intersection and define $f(z)=r_z$ on the image of $o$. Then $(a,e,f(o(e)))\in\Gamma_*$ for every $e$. Values of $f$ outside $o(E)$ are irrelevant. $\square$
+**Proof.** Suppose a goal-compatible response rule $f$ exists. For each observed label $z$, the same response $f(z)$ must work for every $e$ yielding that label. Therefore $f(z)$ belongs to the displayed intersection. Conversely, if each intersection is nonempty, choose one member $r_z$ of each intersection and define $f(z)=r_z$ on the image of $o$. Then $(a,e,f(o(e)))\in\Gamma_{\ast}$ for every $e$. Values of $f$ outside $o(E)$ are irrelevant. $\square$
 
-**Corollary 1.1 — Unique admissible initial decision.** If exactly one $a^*\in A$ satisfies Equation (123.2), any controller whose operative requirement is to select a goal-viable action must select $a^*$. This is deterministic *decision admissibility*. It is not a claim that R²D's count relations uniquely select every individual physical occurrence.
+**Corollary 1.1 — Unique admissible initial decision.** If exactly one $a^{\ast}\in A$ satisfies Equation (123.2), any controller whose operative requirement is to select a goal-viable action must select $a^{\ast}$. This is deterministic *decision admissibility*. It is not a claim that R²D's count relations uniquely select every individual physical occurrence.
 
 The theorem is finite logic. Its R²D significance is that the possibility of realizing a complete response is defined by **enclosing joint compatibility together with readable distinctions**, not by independent forecasts of each participating actor.
 
@@ -134,7 +134,7 @@ The theorem is finite logic. Its R²D significance is that the possibility of re
 Consider a vehicle with two initial actions,
 
 $$
-A=\{Y,G\},
+A=\lbrace Y,G\rbrace,
 $$
 
 where $Y$ means Yield and $G$ means Go. Here no later contingent response is included, so $R$ is a singleton. A safe continuation is the declared goal; unsafe outcomes remain physically possible.
@@ -151,26 +151,26 @@ Specify two enclosing situations:
 For each fixed situation, all four action–environment combinations are physically admitted in this toy model. Only the outcome classification differs. Let
 
 $$
-q_*^X(a)=|\{e\in E_X:(a,e)\text{ has the goal-sustaining outcome}\}|,
-\qquad X\in\{H,L\}.
+q_{\ast}^X(a)=|\lbrace e\in E_X:(a,e)\text{ has the goal-sustaining outcome}\rbrace|,
+\qquad X\in\lbrace H,L\rbrace.
 $$
 
 The exact goal-compatible environmental counts are
 
 $$
 \boxed{
-q_*^H(Y)=2,\quad q_*^H(G)=1;
+q_{\ast}^H(Y)=2,\quad q_{\ast}^H(G)=1;
 \qquad
-q_*^L(Y)=1,\quad q_*^L(G)=2.
+q_{\ast}^L(Y)=1,\quad q_{\ast}^L(G)=2.
 }
-\tag{123.3}
+\qquad\text{(123.3)}
 $$
 
 The same universal safety requirement yields a unique viable action in each situation:
 
 $$
-\boxed{a^*(H)=Y,\qquad a^*(L)=G.}
-\tag{123.4}
+\boxed{a^{\ast}(H)=Y,\qquad a^{\ast}(L)=G.}
+\qquad\text{(123.4)}
 $$
 
 Neither decision requires a stochastic transition law. A complete goal-compatible relation fixes the viable action under each enclosing situation, while the local action repertoire is unchanged.
@@ -186,9 +186,9 @@ The proposition is a consequence of the stated *goal and finite compatibility do
 Let
 
 $$
- E=\{p,q,r,s\},\quad
- A=\{Y,G\},\quad
- R=\{r_0,r_1\}.
+ E=\lbrace p,q,r,s\rbrace,\quad
+ A=\lbrace Y,G\rbrace,\quad
+ R=\lbrace r_0,r_1\rbrace.
 $$
 
 Specify the following goal-sustaining complete comparisons. For each action–environment pair, the table gives the sole response that sustains the goal:
@@ -206,20 +206,20 @@ Now implement one of two physical observation classifications:
 
 $$
 \begin{aligned}
- o_A &: \{p,q\}\mapsto z_0,\quad \{r,s\}\mapsto z_1,\\
- o_B &: \{p,r\}\mapsto z_0,\quad \{q,s\}\mapsto z_1.
+ o_A &: \lbrace p,q\rbrace\mapsto z_0,\quad \lbrace r,s\rbrace\mapsto z_1,\\
+ o_B &: \lbrace p,r\rbrace\mapsto z_0,\quad \lbrace q,s\rbrace\mapsto z_1.
 \end{aligned}
 $$
 
-For controller A, yielding is viable: response $r_0$ works throughout $\{p,q\}$, and $r_1$ works throughout $\{r,s\}$. Going is not viable, because its required responses conflict within each observation class. For controller B, going is viable and yielding is not.
+For controller A, yielding is viable: response $r_0$ works throughout $\lbrace p,q\rbrace$, and $r_1$ works throughout $\lbrace r,s\rbrace$. Going is not viable, because its required responses conflict within each observation class. For controller B, going is viable and yielding is not.
 
 Therefore
 
 $$
 \boxed{
- a^*(o_A)=Y,\qquad a^*(o_B)=G.
+ a^{\ast}(o_A)=Y,\qquad a^{\ast}(o_B)=G.
 }
-\tag{123.5}
+\qquad\text{(123.5)}
 $$
 
 **Theorem 3 — Count equality does not determine contingent decision admissibility.** There exist two complete controller specifications with the same physical action–environment–response compatibility relation and equal counts of individually goal-compatible comparisons for both initial actions, but with opposite uniquely viable initial decisions, solely because their readable observation classifications differ.
@@ -268,7 +268,7 @@ $$
 {\Theta_{n+1\mid n,i}/W_{n,i}}
 \right).
 }
-\tag{123.6}
+\qquad\text{(123.6)}
 $$
 
 Structural occupancy additionally depends on occurrence realization and productive retention. Under the proportional state-occurrence postulate,
@@ -279,10 +279,10 @@ $$
 \frac{\Theta_{n+1\mid n,k}}{\Theta_{n+1\mid n,i}}
 \exp(-\Delta R_{i\to k}).
 }
-\tag{123.7}
+\qquad\text{(123.7)}
 $$
 
-The goal-compatible counts $q_*^X(Y),q_*^X(G)$ in Section 123.4 are initially **counts of environmental comparison alternatives**, not the canonical $\Theta_{n+1\mid n,i}$. If an independently established physical R²D mapping identifies the relevant goal-sustaining complete realizations with distinct native enclosing realizations of a specified boundary, and identifies the actions with readable local macrostate classes, then the goal-conditioned counts may be used in Equation (123.6). Additional native local multiplicities and productive-retention reads must be assigned at their proper boundaries.
+The goal-compatible counts $q_{\ast}^X(Y),q_{\ast}^X(G)$ in Section 123.4 are initially **counts of environmental comparison alternatives**, not the canonical $\Theta_{n+1\mid n,i}$. If an independently established physical R²D mapping identifies the relevant goal-sustaining complete realizations with distinct native enclosing realizations of a specified boundary, and identifies the actions with readable local macrostate classes, then the goal-conditioned counts may be used in Equation (123.6). Additional native local multiplicities and productive-retention reads must be assigned at their proper boundaries.
 
 Under the *illustrative additional assumptions* of equal local native multiplicity and zero differential retention, an admissible 2:1 enclosing mapping would yield
 
@@ -322,7 +322,7 @@ $$
 \text{Admissible complete decision and local realization}.
 \end{gathered}
 }
-\tag{123.8}
+\qquad\text{(123.8)}
 $$
 
 The arrows express the ordering of *defined compatibility and realization*, not a universal claim that a planner must first calculate every future. After an action, the realized observation may condition the next model read. That feedback does not mean the action retroactively created its original possibility domain.
@@ -369,7 +369,7 @@ What they share is the mathematical ordering:
 $$
 \boxed{
 \text{Complete enclosing compatibility}
-\;\text{precedes}\;
+\ \text{precedes}\ 
 \text{the classification and realization of its subordinate alternatives.}
 }
 $$
@@ -415,10 +415,10 @@ $$
 |---|---|
 | One-stage crossing condition $H$ | Goal-compatible counts: Yield 2, Go 1; uniquely universally safe: Yield |
 | One-stage close-follower condition $L$ | Goal-compatible counts: Yield 1, Go 2; uniquely universally safe: Go |
-| Same local action repertoire under $H,L$ | Exactly $\{Y,G\}$ in both |
+| Same local action repertoire under $H,L$ | Exactly $\lbrace Y,G\rbrace$ in both |
 | Four-environment response table | Four goal-compatible triples per initial action |
-| Sensor A read $\{p,q\},\{r,s\}$ | Only Yield satisfies the observation-class intersection criterion |
-| Sensor B read $\{p,r\},\{q,s\}$ | Only Go satisfies the criterion |
+| Sensor A read $\lbrace p,q\rbrace,\lbrace r,s\rbrace$ | Only Yield satisfies the observation-class intersection criterion |
+| Sensor B read $\lbrace p,r\rbrace,\lbrace q,s\rbrace$ | Only Go satisfies the criterion |
 | Native-count safeguard | A model's scenario duplicates do not add native multiplicity |
 | R²D coin comparison | $W_6/W_5=5/6$, $\Theta_6/\Theta_5=275/216$ |
 | Physical-mapping safeguard | Goal-compatible scenario counts are not automatically $\Theta_{n+1\mid n,i}$ |

@@ -105,7 +105,7 @@ $$k_B T_H dS_+ = - (\Omega_H dJ + \Phi_H dQ)$$
 
 Define the physical dimensionless retention differential
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}$$
 
 Then
 
@@ -117,11 +117,11 @@ Because S+ is a state function, the total coupled retention one-form is exact.
 
 The two conventional work channels may be written
 
-$$dR_J=\frac{\Omega_H\,dJ}{k_BT_H}$$
+$$dR_J=\frac{\Omega_H\ dJ}{k_BT_H}$$
 
 and
 
-$$dR_Q=\frac{\Phi_H\,dQ}{k_BT_H}$$
+$$dR_Q=\frac{\Phi_H\ dQ}{k_BT_H}$$
 
 But on the full two-dimensional Kerr–Newman macrostate domain, these channel contributions are not
 separately exact in general.
@@ -246,7 +246,7 @@ $$S_+ (j, q) = \ln W_+$$
 
 > ↓
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}=-dS_+$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}=-dS_+$$
 
 > ↓
 
@@ -595,7 +595,7 @@ can have equal gravitational horizon multiplicity while remaining physically dis
 
 Thus:
 
-> orientation distinction $\\ne$ multiplicity diff
+> orientation distinction $\ne$ multiplicity diff
 
 The boundary can own both.
 
@@ -641,13 +641,13 @@ $$k_B T_H dS_+ + \Omega_H dJ + \Phi_H dQ = 0$$
 
 Therefore,
 
-$$\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}=-dS_+$$
+$$\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}=-dS_+$$
 
 ## 19. Define the Coupled Physical Retention Read
 
 Map the dimensionless productive work coordinate to R²D retention:
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}$$
 
 Then
 
@@ -681,11 +681,11 @@ The physical coordinates J and Q describe how that relation is read.
 
 Define
 
-$$dR_J\equiv\frac{\Omega_H\,dJ}{k_BT_H}$$
+$$dR_J\equiv\frac{\Omega_H\ dJ}{k_BT_H}$$
 
 and
 
-$$dR_Q\equiv\frac{\Phi_H\,dQ}{k_BT_H}$$
+$$dR_Q\equiv\frac{\Phi_H\ dQ}{k_BT_H}$$
 
 Then
 
@@ -1234,7 +1234,7 @@ Rotation and charge are distinct physical macrostate coordinates belonging to on
 
 For fixed-mass stationary Kerr–Newman transitions, define
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}$$
 
 Then the first law gives
 
@@ -1383,7 +1383,7 @@ $$S_+ = 2\pi(j_M + \Delta_{\mathrm{KN}} ) - \pi q^2$$
 
 Physical Retention Mapping
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}$$
 
 At fixed mass,
 
@@ -1461,7 +1461,7 @@ $$S_+ (j, q) = \ln W_+$$
 
 > ↓
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}$$
 
 $$dR_{\mathrm{KN}} = -dS_+$$
 
@@ -1519,7 +1519,7 @@ $$\Delta_{\mathrm{KN}}=\sqrt{j_M^2-j^2-j_Mq^2}$$
 
 The black-hole first law then gives the coupled physical retention differential
 
-$$dR_{\mathrm{KN}}=\frac{\Omega_H\,dJ+\Phi_H\,dQ}{k_BT_H}=-dS_+$$
+$$dR_{\mathrm{KN}}=\frac{\Omega_H\ dJ+\Phi_H\ dQ}{k_BT_H}=-dS_+$$
 
 The two conventional work terms are physically distinguishable.
 

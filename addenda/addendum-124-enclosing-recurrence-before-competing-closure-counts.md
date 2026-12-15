@@ -78,7 +78,7 @@ Let an enclosing occurrence class $\chi$ admit two subordinate peers. The select
 
 $$
 \boxed{\mathfrak D_\chi
-=\{(\alpha,p),(\alpha,q),(\beta,p)\}.}
+=\lbrace(\alpha,p),(\alpha,q),(\beta,p)\rbrace.}
 $$
 
 The candidate $(\beta,q)$ is excluded by this enclosing specification. This domain is defined first; it is not obtained by assuming that independently completed subordinate events can be assembled in every combination.
@@ -86,10 +86,10 @@ The candidate $(\beta,q)$ is excluded by this enclosing specification. This doma
 For the present finite construction, specify that the three admitted joint realizations correspond to **three distinct native realizations** of the boundary that owns $\chi$. Denote them
 
 $$
-D=\{d_{\alpha p},d_{\alpha q},d_{\beta p}\},
+D=\lbrace d_{\alpha p},d_{\alpha q},d_{\beta p}\rbrace,
 $$
 
-and let the comparison classification $m:D\to\{\alpha,\beta\}$ read the selected peer's closure mode. Then
+and let the comparison classification $m:D\to\lbrace\alpha,\beta\rbrace$ read the selected peer's closure mode. Then
 
 $$
 D_\alpha=m^{-1}(\alpha),\quad |D_\alpha|=2,
@@ -115,30 +115,30 @@ is not, on its own, the realized recurrence ratio $N(\mathcal C_\alpha)/N(\mathc
 
 ## 124.3. The complete enclosing recurrence specification
 
-Now specify a **further enclosing comparison owner** $B_*$ for a complete organization of $M$ distinguishable closure positions. A position is a component of the declared comparison domain, not a physical time interval, a persistent particle, or a microscopic agent choosing a mode. The label $j\in\{1,\ldots,M\}$ identifies where a completed closure is compared within the whole.
+Now specify a **further enclosing comparison owner** $B_{\ast}$ for a complete organization of $M$ distinguishable closure positions. A position is a component of the declared comparison domain, not a physical time interval, a persistent particle, or a microscopic agent choosing a mode. The label $j\in\lbrace1,\ldots,M\rbrace$ identifies where a completed closure is compared within the whole.
 
 The enclosing owner must supply:
 
-1. A finite admitted complete joint domain $\mathfrak M_*$, together with its native-identification rule.
-2. A complete read $h_*:\mathfrak M_*\to\{0,\ldots,M\}$, where $h_*(\mu)$ is the number of α-mode closures in the complete configuration.
+1. A finite admitted complete joint domain $\mathfrak M_{\ast}$, together with its native-identification rule.
+2. A complete read $h_{\ast}:\mathfrak M_{\ast}\to\lbrace0,\ldots,M\rbrace$, where $h_{\ast}(\mu)$ is the number of α-mode closures in the complete configuration.
 3. The required compatibility among its closure positions, including any correlations or exclusions.
 
-If the count $k=h_*(\mu)$ is a **readable macrostate distinction at $B_*$**, write $\pi_*=h_*$ and define
+If the count $k=h_{\ast}(\mu)$ is a **readable macrostate distinction at $B_{\ast}$**, write $\pi_{\ast}=h_{\ast}$ and define
 
 $$
-\boxed{W_*(k)=|\pi_*^{-1}(k)|.}
-\tag{124.1}
+\boxed{W_{\ast}(k)=|\pi_{\ast}^{-1}(k)|.}
+\qquad\text{(124.1)}
 $$
 
 The total compatible native domain has count
 
 $$
-\Theta_*=\sum_{k=0}^{M}W_*(k).
+\Theta_{\ast}=\sum_{k=0}^{M}W_{\ast}(k).
 $$
 
-For a single admitted configuration $\mu$, define its **within-configuration** completed closure counts by $n_\alpha(\mu)=h_*(\mu)$ and $n_\beta(\mu)=M-h_*(\mu)$. These are not yet the canonical aggregate recurrence counts $N_{\mathcal D_R}(\mathcal C_m)$ of Part I.
+For a single admitted configuration $\mu$, define its **within-configuration** completed closure counts by $n_\alpha(\mu)=h_{\ast}(\mu)$ and $n_\beta(\mu)=M-h_{\ast}(\mu)$. These are not yet the canonical aggregate recurrence counts $N_{\mathcal D_R}(\mathcal C_m)$ of Part I.
 
-This is an enclosing-first specification: $B_*$ determines which whole configurations are admitted and which are native-distinct. A product or sequence notation used to enumerate them is **not** a claim that earlier completed lower-level objects causally construct the enclosing boundary. Conversely, neither existence nor readability of $B_*$ follows from $D$ alone. If no physical boundary actually supplies $h_*$ as a readable class and its native-identification rule, the enumeration remains a comparison count, not an established physical native multiplicity.
+This is an enclosing-first specification: $B_{\ast}$ determines which whole configurations are admitted and which are native-distinct. A product or sequence notation used to enumerate them is **not** a claim that earlier completed lower-level objects causally construct the enclosing boundary. Conversely, neither existence nor readability of $B_{\ast}$ follows from $D$ alone. If no physical boundary actually supplies $h_{\ast}$ as a readable class and its native-identification rule, the enumeration remains a comparison count, not an established physical native multiplicity.
 
 The following examples make those assumptions explicit.
 
@@ -147,14 +147,14 @@ The following examples make those assumptions explicit.
 **Definition 1 — Full-product enclosing compatibility.** Let $D=D_\alpha\sqcup D_\beta$ be a finite native realization domain with positive fiber sizes $u_\alpha,u_\beta$. For a specified $M$-position boundary, assume the enclosing owner admits the complete joint relation
 
 $$
-\mathfrak M_*^{\mathrm{prod}}=D^M,
+\mathfrak M_{\ast}^{\mathrm{prod}}=D^M,
 $$
 
 identifies distinct admitted tuples as distinct native realizations, and reads the α-mode count
 
 $$
-\pi_*(d_1,\ldots,d_M)
-=|\{j:m(d_j)=\alpha\}|.
+\pi_{\ast}(d_1,\ldots,d_M)
+=|\lbrace j:m(d_j)=\alpha\rbrace|.
 $$
 
 Full-product compatibility is a property of this **chosen enclosing relation**, not a universal independence law for physical recurrences.
@@ -166,7 +166,7 @@ $$
 W_M(k)=\binom{M}{k}u_\alpha^k u_\beta^{M-k},
 \qquad 0\le k\le M.
 }
-\tag{124.2}
+\qquad\text{(124.2)}
 $$
 
 Its generating polynomial is
@@ -176,7 +176,7 @@ $$
 H_M(z)=\sum_{k=0}^{M}W_M(k)z^k
 =(u_\beta+u_\alpha z)^M.
 }
-\tag{124.3}
+\qquad\text{(124.3)}
 $$
 
 **Proof.** A complete admitted tuple containing exactly $k$ α positions has $\binom Mk$ choices of the α-position subset. Each chosen α position has $u_\alpha$ admissible native labels and each remaining β position has $u_\beta$. Because the enclosing relation admits precisely all such tuples and native identification distinguishes them, multiplication gives the stated native count. Summing the coefficients of the formal variable $z$ gives Equation (124.3). $\square$
@@ -224,7 +224,7 @@ $$
 \frac{W_M(k+1)}{W_M(k)}
 =\frac{M-k}{k+1}\frac{u_\alpha}{u_\beta}.
 }
-\tag{124.4}
+\qquad\text{(124.4)}
 $$
 
 For this six-position system,
@@ -238,11 +238,11 @@ $$
 Thus the native multiplicity landscape rises through four α completions and falls thereafter. Its logarithmic adjacent native-count difference is
 
 $$
-\Delta S_{*,k\to k+1}
+\Delta S_{\ast ,k\to k+1}
 =\ln\frac{W_M(k+1)}{W_M(k)}.
 $$
 
-This is a comparison of *native possible counts at $B_*$*. It is not automatically the across-boundary directional possibility $\Delta P$, nor does its sign require every realized six-completion configuration to contain exactly four α closures. All seven count classes remain admitted under Definition 1.
+This is a comparison of *native possible counts at* $B_{\ast}$. It is not automatically the across-boundary directional possibility $\Delta P$, nor does its sign require every realized six-completion configuration to contain exactly four α closures. All seven count classes remain admitted under Definition 1.
 
 ## 124.6. Count-weighted closure incidences are not realized recurrence counts
 
@@ -270,7 +270,7 @@ Hence
 
 $$
 \boxed{\frac{I_\alpha}{I_\beta}=\frac{u_\alpha}{u_\beta}.}
-\tag{124.5}
+\qquad\text{(124.5)}
 $$
 
 **Proof.** Differentiate $H_M(z)=(u_\beta+u_\alpha z)^M$ and evaluate at $z=1$: $H_M'(1)=\sum_k kW_M(k)=M u_\alpha(u_\alpha+u_\beta)^{M-1}$. Since $\sum_k W_M(k)=(u_\alpha+u_\beta)^M$, the remaining-position incidence count is $M\sum_kW_M(k)-I_\alpha$, giving the expression for $I_\beta$. Division proves the ratio. $\square$
@@ -285,7 +285,7 @@ $$
 The native-count-weighted α count per complete native realization is
 
 $$
-\frac{I_\alpha}{\Theta_*}
+\frac{I_\alpha}{\Theta_{\ast}}
 =\frac{2916}{729}=4,
 $$
 
@@ -301,7 +301,7 @@ Retain exactly the same one-position domain $D=D_\alpha\sqcup D_\beta$, with $u_
 
 $$
 \boxed{
-\mathfrak M_*^{\mathrm{corr}}
+\mathfrak M_{\ast}^{\mathrm{corr}}
 =D_\alpha^M\ \sqcup\ D_\beta^M.
 }
 $$
@@ -328,23 +328,23 @@ This example makes the R²D causal ordering mathematically visible. The whole co
 
 ## 124.8. The general enclosing recurrence landscape and its support
 
-The product and homogeneous constructions are instances of the same general structure. For any finite enclosing-native domain $\mathfrak M_*$ with readable count classification $\pi_*$, define the **supported completed-count classes**
+The product and homogeneous constructions are instances of the same general structure. For any finite enclosing-native domain $\mathfrak M_{\ast}$ with readable count classification $\pi_{\ast}$, define the **supported completed-count classes**
 
 $$
-\mathcal K_* =\{k\in\{0,\ldots,M\}:W_*(k)>0\}.
+\mathcal K_{\ast} =\lbrace k\in\lbrace0,\ldots,M\rbrace:W_{\ast}(k)>0\rbrace.
 $$
 
 No probabilistic, product, or kinetic assumption is required.
 
-**Theorem 4 — Exact compatibility-determined recurrence support.** In every admitted complete native realization $\mu$, the number of α-mode completions belongs to $\mathcal K_*$. Every $k\in\mathcal K_*$ is realized by at least one admitted complete native realization, by the definition of native multiplicity. Hence:
+**Theorem 4 — Exact compatibility-determined recurrence support.** In every admitted complete native realization $\mu$, the number of α-mode completions belongs to $\mathcal K_{\ast}$. Every $k\in\mathcal K_{\ast}$ is realized by at least one admitted complete native realization, by the definition of native multiplicity. Hence:
 
-- The **exact admitted α-count domain** is $\mathcal K_*$.
-- The **exact admitted β-count domain** is $\{M-k:k\in\mathcal K_*\}$.
-- Every admitted realization has an α majority if and only if $\min\mathcal K_*>M/2$.
-- Every admitted realization has a β majority if and only if $\max\mathcal K_*<M/2$.
-- The completed count pair is uniquely fixed if and only if $|\mathcal K_*|=1$.
+- The **exact admitted α-count domain** is $\mathcal K_{\ast}$.
+- The **exact admitted β-count domain** is $\lbrace M-k:k\in\mathcal K_{\ast}\rbrace$.
+- Every admitted realization has an α majority if and only if $\min\mathcal K_{\ast}>M/2$.
+- Every admitted realization has a β majority if and only if $\max\mathcal K_{\ast}<M/2$.
+- The completed count pair is uniquely fixed if and only if $|\mathcal K_{\ast}|=1$.
 
-**Proof.** Equation (124.1) states that $W_*(k)>0$ precisely when at least one admitted native realization has count $k$. The displayed statements follow by comparing each possible $k$ with $M-k$ and by requiring the support to contain one element for unique completed counts. $\square$
+**Proof.** Equation (124.1) states that $W_{\ast}(k)>0$ precisely when at least one admitted native realization has count $k$. The displayed statements follow by comparing each possible $k$ with $M-k$ and by requiring the support to contain one element for unique completed counts. $\square$
 
 This theorem establishes the **extent of determination by enclosing admissibility**. The boundary may fix an exact count, a count range, an unconditional direction, or no directional majority at all. It need not select a particular subordinate history.
 
@@ -360,7 +360,7 @@ A\le n_\alpha(\mu)\le A+F,\qquad
 B\le n_\beta(\mu)\le B+F,
 \qquad n_\alpha(\mu)+n_\beta(\mu)=M.
 }
-\tag{124.6}
+\qquad\text{(124.6)}
 $$
 
 These are bounds, not necessarily realized endpoints. Other enclosing constraints may narrow them.
@@ -372,21 +372,21 @@ For $M=6$ with $A=4$, $B=1$, and $F=1$, only $(n_\alpha,n_\beta)=(4,2)$ or $(5,1
 A more enclosing condition can restrict the complete domain to one count class. In the six-position full-product example, suppose the enclosing owner admits precisely
 
 $$
-\mathfrak M_*^{(4)}
-=\{\mu\in D^6:\pi_*(\mu)=4\}.
+\mathfrak M_{\ast}^{(4)}
+=\lbrace\mu\in D^6:\pi_{\ast}(\mu)=4\rbrace.
 $$
 
 There are
 
 $$
-\boxed{|\mathfrak M_*^{(4)}|=\binom64 2^4=240}
+\boxed{|\mathfrak M_{\ast}^{(4)}|=\binom64 2^4=240}
 $$
 
 distinct admitted native realizations, but every one has
 
 $$
 \boxed{n_\alpha(\mu)=4,\qquad n_\beta(\mu)=2.}
-\tag{124.7}
+\qquad\text{(124.7)}
 $$
 
 If a complete configuration of this class occurs and each declared position corresponds to one completed subordinate closure, its total α and β closure counts are fixed exactly. It does not matter which of the 240 compatible native realizations is occupied.
@@ -397,21 +397,21 @@ The value 4:2 was imposed here by the additional enclosing constraint; it was **
 
 ## 124.10. Possible count, enclosing direction, and realized occupancy are distinct
 
-The foregoing results are exact statements about $W_*(k)$, its support, and the admitted complete configurations at $B_*$. They do not yet establish an observed recurrence distribution.
+The foregoing results are exact statements about $W_{\ast}(k)$, its support, and the admitted complete configurations at $B_{\ast}$. They do not yet establish an observed recurrence distribution.
 
 Part I supplies a separate **proportional state occurrence** postulate, for a specified sufficiently resolved realization domain,
 
 $$
-\frac{\nu_*(k)}{\nu_*(\ell)}
-\approx\frac{W_*(k)}{W_*(\ell)}.
+\frac{\nu_{\ast}(k)}{\nu_{\ast}(\ell)}
+\approx\frac{W_{\ast}(k)}{W_{\ast}(\ell)}.
 $$
 
-The approximate equality is not a combinatorial identity, and $\nu_*$ is not the count of completed subordinate closures merely because its macrostate label happens to be a completed-closure count.
+The approximate equality is not a combinatorial identity, and $\nu_{\ast}$ is not the count of completed subordinate closures merely because its macrostate label happens to be a completed-closure count.
 
-Similarly, a larger native count $W_*(k)$ does not by itself determine structural occupancy when $B_*$ has a further enclosing boundary $B_+$. With native enclosing-compatible counts $\Theta_{+\mid *,k}$, Part I defines
+Similarly, a larger native count $W_{\ast}(k)$ does not by itself determine structural occupancy when $B_{\ast}$ has a further enclosing boundary $B_+$. With native enclosing-compatible counts $\Theta_{+\mid \ast ,k}$, Part I defines
 
 $$
-P_{*,k}=\ln\frac{\Theta_{+\mid *,k}}{W_*(k)},
+P_{\ast ,k}=\ln\frac{\Theta_{+\mid \ast ,k}}{W_{\ast}(k)},
 $$
 
 and the realized structural occupancy relation
@@ -426,14 +426,14 @@ Under proportional occurrence realization this becomes
 
 $$
 \boxed{
-\frac{c_*(\ell)}{c_*(k)}
-\approx\frac{\Theta_{+\mid *,\ell}}{\Theta_{+\mid *,k}}
+\frac{c_{\ast}(\ell)}{c_{\ast}(k)}
+\approx\frac{\Theta_{+\mid \ast ,\ell}}{\Theta_{+\mid \ast ,k}}
  e^{-\Delta R_{k\to\ell}}.
 }
-\tag{124.8}
+\qquad\text{(124.8)}
 $$
 
-Thus the preferred native-count class at $B_*$, the enclosing-compatible possibility under $B_+$, and the physically realized occupancy are different readings. The exact 4:2 native multiplicity maximum in Section 124.5 is not a universal statement that the physical system must have 4:2 occupancy under arbitrary additional enclosing conditions.
+Thus the preferred native-count class at $B_{\ast}$, the enclosing-compatible possibility under $B_+$, and the physically realized occupancy are different readings. The exact 4:2 native multiplicity maximum in Section 124.5 is not a universal statement that the physical system must have 4:2 occupancy under arbitrary additional enclosing conditions.
 
 This preserves R²D's distinction between the organization of possibility and its realization, without importing an entropy-production requirement or a stochastic event selector.
 
@@ -448,7 +448,7 @@ N_{\mathcal D_R}(\mathcal C_{n,a})
 =C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
-\tag{124.9}
+\qquad\text{(124.9)}
 $$
 
 These are completed recurrence counts, not native possible multiplicities of complete configurations. The law does not authorize adding all competing closure recurrences as though their sum constructed the enclosing occurrence, nor does it imply that mode-specific closure recurrences are equivalent representative-peer counts.
@@ -486,7 +486,7 @@ That is also the useful point of contact with world models. A model may represen
 
 The addendum establishes the following finite results:
 
-**Result 1 — Complete recurrence multiplicity belongs to the enclosing boundary.** An admitted complete configuration domain and its native-identification and readable-class rules determine $W_*(k)$. Local mode-fiber sizes alone do not.
+**Result 1 — Complete recurrence multiplicity belongs to the enclosing boundary.** An admitted complete configuration domain and its native-identification and readable-class rules determine $W_{\ast}(k)$. Local mode-fiber sizes alone do not.
 
 **Result 2 — Product-compatible recurrence multiplicity has an exact binomial form.** Where the enclosing boundary explicitly admits every joint combination, $W_M(k)=\binom Mk u_\alpha^k u_\beta^{M-k}$. For the specified six-position example, the maximal native class is 4:2.
 

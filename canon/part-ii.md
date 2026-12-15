@@ -20,6 +20,8 @@ source_format: authoritative_markdown
 indexable: false
 ---
 
+> [Read Part II on GitHub with all equations](https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-ii)
+
 > **Authoritative Markdown Canon.** This file is the authoritative scientific source for this Part beginning with Canon revision 2026-09-25. Mathematical notation was normalized from the equation-preserving Word/OMML source into LaTeX. The September 14, 2026 integrated publication remains the archival publication baseline; explicitly listed semantic amendments define the current Markdown Canon revision.
 
 ## Preface
@@ -92,7 +94,7 @@ Part II therefore concerns more than the assignment of physical units to dimensi
 
 Schematically,
 
-$$\text{local~closure\:\,} \longleftrightarrow \text{\:\,enclosing~occurrence}$$
+$$\text{local~closure~} \longleftrightarrow \text{~enclosing~occurrence}$$
 
 can remain sufficiently readable from both sides that the abstract recursive relation can be compared with physical thermodynamic measurements.
 
@@ -172,7 +174,7 @@ At one readability horizon, the local distinguishability associated with the tur
 
 Schematically,
 
-$$\text{recurrence~readable\:\,} \mid \text{\:\,joint~readability\:\,} \mid \text{\:\,distinguishability~readable}$$
+$$\text{recurrence~readable~} \mid \text{~joint~readability~} \mid \text{~distinguishability~readable}$$
 
 describes three different observational regimes of the same recursive architecture rather than three primitive kinds of physical substance.
 
@@ -276,7 +278,9 @@ Let $B_{n}$ describe a local reacting thermodynamic system. Let $B_{n + 1}$ desc
 
 Consider two adjacent local composition macrostates,
 
-$$i \rightarrow k,$$that differ by one stoichiometric molecular reaction event. For local macrostate $i$, define
+$$i \rightarrow k,$$
+
+that differ by one stoichiometric molecular reaction event. For local macrostate $i$, define
 
 $$\mathcal{E}_{n + 1 \mid n,i}$$
 
@@ -394,21 +398,33 @@ $$\mu_{j} = \mu_{j}^{\circ} + RT\ln a_{j},$$
 
 where $a_{j}$ is its activity. Therefore,
 
-$$\Delta_{r}G = \Delta_{r}G^{\circ} + RT\ln Q,$$with
+$$\Delta_{r}G = \Delta_{r}G^{\circ} + RT\ln Q,$$
 
-$$Q = \prod_{j}a_{j}^{\nu_{j}}.$$At equilibrium,
+with
 
-$$\Delta_{r}G = 0$$and
+$$Q = \prod_{j}a_{j}^{\nu_{j}}.$$
 
-$$Q = K_{eq}.$$Thus,
+At equilibrium,
+
+$$\Delta_{r}G = 0$$
+
+and
+
+$$Q = K_{eq}.$$
+
+Thus,
 
 $$\Delta_{r}G^{\circ} = - RT\ln K_{eq}.$$
 
 Substituting into the reaction Gibbs equation gives
 
-$$\Delta_{r}G = - RT\ln K_{eq} + RT\ln Q.$$Therefore,
+$$\Delta_{r}G = - RT\ln K_{eq} + RT\ln Q.$$
 
-$$- \frac{\Delta_{r}G}{RT} = \ln K_{eq} - \ln Q$$or
+Therefore,
+
+$$- \frac{\Delta_{r}G}{RT} = \ln K_{eq} - \ln Q$$
+
+or
 
 $$- \frac{\Delta_{r}G}{RT} = \ln\left( \frac{K_{eq}}{Q} \right).$$
 
@@ -418,7 +434,9 @@ $$- \frac{\Delta_{r}G}{RT} = \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n 
 
 Hence,
 
-$$\ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right) = \ln\left( \frac{K_{eq}}{Q} \right).$$Exponentiating,
+$$\ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right) = \ln\left( \frac{K_{eq}}{Q} \right).$$
+
+Exponentiating,
 
 $$\frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} = \frac{K_{eq}}{Q}$$
 
@@ -426,31 +444,47 @@ This is the exact multiplicative thermodynamic mapping. The equilibrium constant
 
 The directional cases become
 
-$$\Theta_{n + 1 \mid n,k} > \Theta_{n + 1 \mid n,i}$$if and only if
+$$\Theta_{n + 1 \mid n,k} > \Theta_{n + 1 \mid n,i}$$
 
-$$Q < K_{eq},$$which is equivalent to
+if and only if
 
-$$\Delta_{r}G < 0.$$Likewise,
+$$Q < K_{eq},$$
 
-$$\Theta_{n + 1 \mid n,k} = \Theta_{n + 1 \mid n,i}$$if and only if
+which is equivalent to
 
-$$Q = K_{eq},$$which is equivalent to
+$$\Delta_{r}G < 0.$$
 
-$$\Delta_{r}G = 0.$$And
+Likewise,
 
-$$\Theta_{n + 1 \mid n,k} < \Theta_{n + 1 \mid n,i}$$if and only if
+$$\Theta_{n + 1 \mid n,k} = \Theta_{n + 1 \mid n,i}$$
 
-$$Q > K_{eq},$$which is equivalent to
+if and only if
+
+$$Q = K_{eq},$$
+
+which is equivalent to
+
+$$\Delta_{r}G = 0.$$
+
+And
+
+$$\Theta_{n + 1 \mid n,k} < \Theta_{n + 1 \mid n,i}$$
+
+if and only if
+
+$$Q > K_{eq},$$
+
+which is equivalent to
 
 $$\Delta_{r}G > 0.$$
 
 Thus,
 
-$$\Theta_{k} > \Theta_{i}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}Q < K_{eq}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}\Delta_{r}G < 0$$
+$$\Theta_{k} > \Theta_{i}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}Q < K_{eq}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}\Delta_{r}G < 0$$
 
-$$\Theta_{k} = \Theta_{i}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}Q = K_{eq}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}\Delta_{r}G = 0$$
+$$\Theta_{k} = \Theta_{i}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}Q = K_{eq}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}\Delta_{r}G = 0$$
 
-$$\Theta_{k} < \Theta_{i}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}Q > K_{eq}\mspace{6mu}\text{~}\,\text{~} \Longleftrightarrow \mspace{6mu}\text{~}\,\text{~}\Delta_{r}G > 0$$
+$$\Theta_{k} < \Theta_{i}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}Q > K_{eq}\mspace{6mu}\text{~}\ \text{~} \Longleftrightarrow \mspace{6mu}\text{~}\ \text{~}\Delta_{r}G > 0$$
 
 The familiar Gibbs criterion for reaction direction is therefore exactly the thermodynamic reading of the enclosing-compatible count criterion.
 
@@ -466,13 +500,21 @@ $$\Delta G^{pre, \circ} = \Delta S^{\circ} + \Delta P^{\circ}.$$
 
 For the same local boundary architecture evaluated under standard and nonstandard enclosing conditions, the native local multiplicity landscape is unchanged. Therefore,
 
-$$\Delta S^{\circ} = \Delta S.$$At the standard state,
+$$\Delta S^{\circ} = \Delta S.$$
 
-$$Q^{\circ} = 1.$$The Gibbs--R²D mapping then gives
+At the standard state,
 
-$$\Delta G^{pre, \circ} = - \frac{\Delta_{r}G^{\circ}}{RT}.$$Hence,
+$$Q^{\circ} = 1.$$
 
-$$\Delta S + \Delta P^{\circ} = - \frac{\Delta_{r}G^{\circ}}{RT},$$or
+The Gibbs--R²D mapping then gives
+
+$$\Delta G^{pre, \circ} = - \frac{\Delta_{r}G^{\circ}}{RT}.$$
+
+Hence,
+
+$$\Delta S + \Delta P^{\circ} = - \frac{\Delta_{r}G^{\circ}}{RT},$$
+
+or
 
 $$\Delta_{r}G^{\circ} = - RT\left( \Delta S + \Delta P^{\circ} \right)$$
 
@@ -488,29 +530,49 @@ The local multiplicity landscape remains embedded within an enclosing thermodyna
 
 The same construction identifies the thermodynamic meaning of chemical activity. At arbitrary thermodynamic conditions,
 
-$$\Delta G^{pre} = \Delta S + \Delta P.$$At the standard condition,
+$$\Delta G^{pre} = \Delta S + \Delta P.$$
 
-$$\Delta G^{pre, \circ} = \Delta S + \Delta P^{\circ}.$$Subtracting,
+At the standard condition,
 
-$$\Delta G^{pre} - \Delta G^{pre, \circ} = \Delta P - \Delta P^{\circ}.$$Using the Gibbs--R²D mapping,
+$$\Delta G^{pre, \circ} = \Delta S + \Delta P^{\circ}.$$
 
-$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}$$and
+Subtracting,
 
-$$\Delta G^{pre, \circ} = - \frac{\Delta_{r}G^{\circ}}{RT}.$$Therefore,
+$$\Delta G^{pre} - \Delta G^{pre, \circ} = \Delta P - \Delta P^{\circ}.$$
 
-$$\Delta P - \Delta P^{\circ} = - \frac{\Delta_{r}G - \Delta_{r}G^{\circ}}{RT}.$$Since
+Using the Gibbs--R²D mapping,
 
-$$\Delta_{r}G - \Delta_{r}G^{\circ} = RT\ln Q,$$we obtain
+$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}$$
 
-$$\Delta P - \Delta P^{\circ} = - \ln Q$$and therefore
+and
+
+$$\Delta G^{pre, \circ} = - \frac{\Delta_{r}G^{\circ}}{RT}.$$
+
+Therefore,
+
+$$\Delta P - \Delta P^{\circ} = - \frac{\Delta_{r}G - \Delta_{r}G^{\circ}}{RT}.$$
+
+Since
+
+$$\Delta_{r}G - \Delta_{r}G^{\circ} = RT\ln Q,$$
+
+we obtain
+
+$$\Delta P - \Delta P^{\circ} = - \ln Q$$
+
+and therefore
 
 $$\Delta P - \Delta P^{\circ} = - \sum_{j}\nu_{j}\ln a_{j}$$
 
 Chemical activity changes reaction direction precisely through the term that R²D identifies as changing compatible enclosing possibility. A dimensionless activity coordinate may therefore be defined as
 
-$$\phi_{j}^{(a)} = - \ln a_{j}.$$Then
+$$\phi_{j}^{(a)} = - \ln a_{j}.$$
 
-$$\Delta P - \Delta P^{\circ} = \sum_{j}\nu_{j}\phi_{j}^{(a)}.$$Equivalently,
+Then
+
+$$\Delta P - \Delta P^{\circ} = \sum_{j}\nu_{j}\phi_{j}^{(a)}.$$
+
+Equivalently,
 
 $$a_{j} = e^{- \phi_{j}^{(a)}}.$$
 
@@ -530,7 +592,9 @@ $$\Delta G^{pre}.$$
 
 Subordinate molecular occurrence does not contribute an independent directional term. The Gibbs--R²D mapping now gives
 
-$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}.$$Therefore,
+$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}.$$
+
+Therefore,
 
 $${sgn}\Delta G^{pre} = - {sgn}\Delta_{r}G.$$
 
@@ -560,13 +624,17 @@ $$\Delta G^{pre} = \ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right).$$
 
 Thermodynamics gives
 
-$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}$$and therefore
+$$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT}$$
+
+and therefore
 
 $$\frac{\Theta_{k}}{\Theta_{i}} = \frac{K_{eq}}{Q}.$$
 
 The standard-state relation is
 
-$$- \frac{\Delta_{r}G^{\circ}}{RT} = \Delta S + \Delta P^{\circ}$$and the activity-dependent shift is
+$$- \frac{\Delta_{r}G^{\circ}}{RT} = \Delta S + \Delta P^{\circ}$$
+
+and the activity-dependent shift is
 
 $$- \ln Q = \Delta P - \Delta P^{\circ}.$$
 
@@ -588,7 +656,7 @@ $$- \ln Q$$
 
 reads the change in enclosing possibility relative to that standard condition. The thermodynamic correspondence is therefore already deeper than a qualitative analogy between statistical mechanics and R²D. The same directional relation has been written in two coordinate systems:
 
-$$\text{dimensionless~compatible~count\:\,} \longleftrightarrow \text{\:\,molar~Gibbs~thermodynamics}$$
+$$\text{dimensionless~compatible~count~} \longleftrightarrow \text{~molar~Gibbs~thermodynamics}$$
 
 The first is written before thermodynamic units are assigned. The second is the conventional physical reading.
 
@@ -604,13 +672,17 @@ $$\Delta G^{pre} = - \frac{\Delta_{r}G}{RT},$$
 
 but it does not yet derive the thermodynamic quantities appearing on the right-hand side. Temperature has entered as
 
-$$T.$$Pressure has entered as
+$$T.$$
+
+Pressure has entered as
 
 $$p.$$
 
 The Boltzmann and gas constants have entered as
 
-$$k_{B}$$and
+$$k_{B}$$
+
+and
 
 $$R.$$
 
@@ -624,13 +696,13 @@ The remaining questions are more fundamental. How does dimensionless recursive c
 
 These questions require a thermodynamic dictionary that does not introduce temperature, energy, heat, or work as new primitives. The next chapter begins with the quantity that entered the Gibbs mapping but has not yet received an R²D derivation:
 
-$$Temperature,T.$$
+$$\text{Temperature},T.$$
 
 ## Chapter 2 — Thermal Background, Temperature, and Equilibrium
 
 ### 2.1 The Quantity Left Undefined by Chapter 1
 
-Chapter 1 established the first exact thermodynamic bridge from R²D. For a readable local transition $i \rightarrow k,$Part I defines the complete pre-realization directional count difference as
+Chapter 1 established the first exact thermodynamic bridge from R²D. For a readable local transition $i \rightarrow k,$ Part I defines the complete pre-realization directional count difference as
 
 $$\Delta G_{n,i \rightarrow k}^{pre} = \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k}.$$
 
@@ -686,7 +758,9 @@ Nor does thermal equilibrium require equality of either absolute quantity.
 
 The safest starting point is the result already established. At the molecular-event level, write the energetic Gibbs difference as $\Delta g$. Then
 
-$$\Delta G^{pre} = - \frac{\Delta g}{k_{B}T}.$$Equivalently,
+$$\Delta G^{pre} = - \frac{\Delta g}{k_{B}T}.$$
+
+Equivalently,
 
 $$\Delta g = - k_{B}T\text{ }\Delta G^{pre}.$$
 
@@ -748,7 +822,7 @@ Temperature is therefore not the amount of enclosing multiplicity. It is the sca
 
 ### 2.5 Restricted Bath Mapping
 
-Under the specific fixed-$T,p$ reservoir conditions used in the Gibbs construction, the energetic coordinate associated with transfer to the surroundings may be represented through enthalpy. Under those conditions, and only when the change in $P$ being considered is the thermal-reservoir contribution,
+Under the specific $\text{fixed-}T,p$ reservoir conditions used in the Gibbs construction, the energetic coordinate associated with transfer to the surroundings may be represented through enthalpy. Under those conditions, and only when the change in $P$ being considered is the thermal-reservoir contribution,
 
 $$\Delta P^{th} = - \frac{\Delta H}{k_{B}T}$$
 
@@ -768,7 +842,7 @@ The correct hierarchy is that $P$ is the general compatible enclosing possibilit
 
 Enthalpy is one dimensional read of that restricted thermal contribution. Chemical activity supplies another experimentally established change in $P$. Mechanical, field, biological, and other enclosing conditions may supply still other physical realizations.
 
-This preserves the generality of Part I while retaining the successful fixed-$T,p$ thermodynamic bridge.
+This preserves the generality of Part I while retaining the successful $\text{fixed-}T,p$ thermodynamic bridge.
 
 ### 2.6 Temperature Is Therefore a Read of a Compatibility Slope
 
@@ -1006,7 +1080,7 @@ Temperature belongs to the thermodynamic reading of compatible possibility. Back
 
 ### 2.16 The General $P$ Must Remain Broader Than the Thermal Read
 
-This point is especially important for the later biological chapters. The fixed-$T,p$ reservoir construction gives the restricted relation
+This point is especially important for the later biological chapters. The $\text{fixed-}T,p$ reservoir construction gives the restricted relation
 
 $$\Delta P^{th} \leftrightarrow - \frac{\Delta H}{k_{B}T}.$$
 
@@ -1048,7 +1122,7 @@ Chapter 9 develops this distinction explicitly. Temperature is an enclosing ther
 
 ### 2.18 What Has Been Established
 
-Chapter 1 established, within its stated fixed-$T,p$ chemical domain,
+Chapter 1 established, within its stated $\text{fixed-}T,p$ chemical domain,
 
 $$\Delta G^{pre} = \Delta S + \Delta P = - \frac{\Delta_{r}G}{RT}.$$
 
@@ -1082,7 +1156,7 @@ Fourth, the earlier relation
 
 $$\Delta P^{th} = - \frac{\Delta H}{k_{B}T}$$
 
-is retained only as a restricted fixed-$T,p$ thermal-bath mapping. It is not the universal definition of $P$. The general R²D possibility remains broad enough to accommodate the exact chemical-activity result
+is retained only as a restricted $\text{fixed-}T,p$ thermal-bath mapping. It is not the universal definition of $P$. The general R²D possibility remains broad enough to accommodate the exact chemical-activity result
 
 $$\Delta P - \Delta P^{\circ} = - \ln Q$$
 
@@ -1118,7 +1192,9 @@ $$\Delta G_{n,i \rightarrow k}^{pre} = \Delta S_{n,i \rightarrow k} + \Delta P_{
 
 has the exact thermodynamic reading
 
-$$\Delta G_{n,i \rightarrow k}^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T},$$where
+$$\Delta G_{n,i \rightarrow k}^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T},$$
+
+where
 
 $$\Delta G_{sys}^{th} = \frac{\Delta_{r}G}{N_{A}}$$
 
@@ -1134,7 +1210,9 @@ $$\Delta P_{n,i \rightarrow k} = \frac{\Delta S_{surr}^{th}}{k_{B}}.$$
 
 Under the fixed-temperature, fixed-pressure thermodynamic realization used in Chapter 1,
 
-$$\Delta P_{n,i \rightarrow k} = - \frac{\Delta H_{n,i \rightarrow k}}{k_{B}T}.$$Thus,
+$$\Delta P_{n,i \rightarrow k} = - \frac{\Delta H_{n,i \rightarrow k}}{k_{B}T}.$$
+
+Thus,
 
 $$\Delta S + \Delta P = \Delta S - \frac{\Delta H}{k_{B}T} = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$
 
@@ -1146,7 +1224,9 @@ $$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k}.$$
 
 The retaining/output component of enclosing constraint retains part of the enclosing directional possibility against locally distinguishable change. The resulting asymmetry is
 
-$$\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}$$or
+$$\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}$$
+
+or
 
 $\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - C_{n + 1}^{out}\lambda_{n,i \rightarrow k}$.
 
@@ -1158,63 +1238,84 @@ The problem of this chapter is therefore no longer where thermodynamic direction
 
 At boundary $B_{n}$, macrostate $i$ has native multiplicity
 
-$$W_{n,i}.$$Its dimensionless entropic coordinate is
+$$W_{n,i}.$$
 
-$$S_{n,i} = \ln W_{n,i}.$$The collection
+Its dimensionless entropic coordinate is
 
-$$\mathcal{S}_{n} = \left\{ S_{n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$S_{n,i} = \ln W_{n,i}.$$
+
+The collection
+
+$$\mathcal{S}_{n} = \left\lbrace S_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 defines the native entropic landscape. For a transition
 
-$$i \rightarrow k,$$the native difference is
+$$i \rightarrow k,$$
+
+the native difference is
 
 $$\Delta S_{n,i \rightarrow k} = \ln\left( \frac{W_{n,k}}{W_{n,i}} \right).$$
 
 This landscape is possible-count structure. It exists independently of which particular formal microstates occur and independently of how occupancy is distributed across its macrostates. Part I therefore distinguishes
 
-$$W_{n,i} = \text{possible~count},$$from occurrence count
+$$W_{n,i} = \text{possible~count},$$
 
-$$\nu_{n,i},$$and occupancy
+from occurrence count
+
+$$\nu_{n,i},$$
+
+and occupancy
 
 $$c_{n,i}.$$
 
 The corresponding logarithmic coordinates are
 
-$${S_{n,i} = \ln W_{n,i},
-}{\tau_{n,i} = \ln\nu_{n,i},
-}$$and
+$$\begin{gathered}
+{S_{n,i} = \ln W_{n,i},}\\
+{\tau_{n,i} = \ln\nu_{n,i},}
+\end{gathered}$$
+
+and
 
 $$G_{n,i}^{occ} = \ln c_{n,i}.$$
 
 Here the superscript "occ" is added only to distinguish the Part I occupancy coordinate $G$ from Gibbs free energy. The three quantities answer different questions:
 
-$${W_{n,i}: \text{How~many~compatible~realizations~are~possible?}
-}{\nu_{n,i}: \text{How~many~realizations~occur?}
-}{c_{n,i}: \text{What~realized~structure~is~expressed?}
-}$$
+$$\begin{gathered}
+{W_{n,i}: \text{How~many~compatible~realizations~are~possible?}}\\
+{\nu_{n,i}: \text{How~many~realizations~occur?}}\\
+{c_{n,i}: \text{What~realized~structure~is~expressed?}}
+\end{gathered}$$
 
 The thermodynamic landscape therefore must not be constructed by saying that possibility or constraint changes $W$. It does not. The native multiplicity landscape remains
 
-$$\mathcal{S}_{n}.$$What changes is its realization.
+$$\mathcal{S}_{n}.$$
+
+What changes is its realization.
 
 ### 3.3 Possibility Does Not Create a New Multiplicity Landscape
 
 The enclosing boundary $B_{n + 1}$ assigns different compatible enclosing support to different local macrostates. For state $i$,
 
-$$P_{n,i} = \ln K_{n + 1 \mid n,i}.$$For a transition $i \rightarrow k,$
+$$P_{n,i} = \ln K_{n + 1 \mid n,i}.$$
 
-*\*
+For a transition $i \rightarrow k,$
+
 $$\Delta P_{n,i \rightarrow k} = P_{n,k} - P_{n,i}.$$
 
 Part I proves
 
-$$\Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} = \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right)$$where
+$$\Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} = \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right)$$
+
+where
 
 $$\Theta_{n + 1 \mid n,i} = W_{n,i}K_{n + 1 \mid n,i}.$$
 
 Thus, native multiplicity and enclosing compatibility together determine the complete possible-count support of the local alternatives. But this does not mean
 
-$$W_{n,i} \rightarrow W_{n,i}^{effective}.$$The local multiplicity
+$$W_{n,i} \rightarrow W_{n,i}^{effective}.$$
+
+The local multiplicity
 
 $$W_{n,i}$$
 
@@ -1234,7 +1335,9 @@ $\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k}$.
 
 The retaining/output component does not alter the number of formal microstates belonging to either local macrostate. It acts on the distinguishable relation between those macrostates. The directional possibility remaining after retention is
 
-$$\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}.$$Hence,
+$$\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}.$$
+
+Hence,
 
 $\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - C_{n + 1}^{out}\lambda_{n,i \rightarrow k}$.
 
@@ -1252,7 +1355,9 @@ $$i \rightarrow k,$$
 
 the occurrence difference is
 
-$$\Delta\tau_{n,i \rightarrow k} = \ln\left( \frac{\nu_{n,k}}{\nu_{n,i}} \right),$$while the occupancy difference is
+$$\Delta\tau_{n,i \rightarrow k} = \ln\left( \frac{\nu_{n,k}}{\nu_{n,i}} \right),$$
+
+while the occupancy difference is
 
 $$\Delta G_{n,i \rightarrow k}^{occ} = \ln\left( \frac{c_{n,k}}{c_{n,i}} \right).$$
 
@@ -1312,7 +1417,7 @@ This is the primitive constrained realization equation. It describes a fixed nat
 
 We can now state precisely what is meant by a recursively realized thermodynamic landscape. The native landscape is
 
-$$\mathcal{S}_{n} = \left\{ S_{n,i} \right\}.$$
+$$\mathcal{S}_{n} = \left\lbrace S_{n,i} \right\rbrace.$$
 
 It defines possible structure. The enclosing boundary supplies the state-conditioned possibility relation
 
@@ -1328,7 +1433,7 @@ $$\Delta G_{n,i \rightarrow k}^{occ}.$$
 
 Thus, the recursively realized landscape is not a replacement for the native entropic landscape. It is the occupancy structure realized within that fixed landscape under enclosing possibility and local retention. Schematically,
 
-$\mathcal{S}_{n} + P_{n + 1 \mid n} + C_{n + 1}^{out} \longrightarrow \mathcal{G}_{n}^{occ}$.
+$\mathcal{S} _ {n} + P_{n + 1 \mid n} + C_{n + 1}^{out} \longrightarrow \mathcal{G} _ {n}^{occ}$.
 
 More precisely,
 
@@ -1340,10 +1445,11 @@ $\Delta G^{occ} \approx \Delta S + \Delta P - \Delta R$.
 
 The landscape therefore contains three logically distinct structures:
 
-$${\Delta S = \text{native~possible-count~geometry},
-}{\Delta P = \text{enclosing~directional~support},
-}{\Delta R = \text{retention~against~distinguishable~realization}.
-}$$
+$$\begin{gathered}
+{\Delta S = \text{native~possible-count~geometry},}\\
+{\Delta P = \text{enclosing~directional~support},}\\
+{\Delta R = \text{retention~against~distinguishable~realization}.}
+\end{gathered}$$
 
 Their realized consequence is
 
@@ -1353,11 +1459,17 @@ $$\Delta G^{occ}.$$
 
 Chapter 1 gives
 
-$$\Delta S + \Delta P = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$Therefore,
+$$\Delta S + \Delta P = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$
 
-$$\Delta G^{occ} \approx - \frac{\Delta G_{sys}^{th}}{k_{B}T} - \Delta R.$$Using
+Therefore,
 
-$$\Delta R = C_{n + 1}^{out}\lambda_{n,i \rightarrow k},$$gives
+$$\Delta G^{occ} \approx - \frac{\Delta G_{sys}^{th}}{k_{B}T} - \Delta R.$$
+
+Using
+
+$$\Delta R = C_{n + 1}^{out}\lambda_{n,i \rightarrow k},$$
+
+gives
 
 $\Delta G_{n,i \rightarrow k}^{occ} \approx - \frac{\Delta G_{sys}^{th}}{k_{B}T} - C_{n + 1}^{out}\lambda_{n,i \rightarrow k}$.
 
@@ -1381,13 +1493,17 @@ This equation gives the familiar language of thermodynamic landscapes a differen
 
 The primitive state structure is
 
-$$W_{n,i},$$or logarithmically,
+$$W_{n,i},$$
+
+or logarithmically,
 
 $$S_{n,i}.$$
 
 That multiplicity landscape exists before a thermodynamic energy coordinate has been assigned. Enclosing compatibility adds
 
-$$P_{n,i},$$and constraint adds
+$$P_{n,i},$$
+
+and constraint adds
 
 $$\Delta R_{n,i \rightarrow k}.$$
 
@@ -1401,11 +1517,17 @@ The familiar free-energy surface is not rejected. Its logical position changes. 
 
 The architecture becomes especially transparent when retention vanishes:
 
-$$\Delta R_{n,i \rightarrow k} = 0.$$Then
+$$\Delta R_{n,i \rightarrow k} = 0.$$
 
-$$\Delta G_{n,i \rightarrow k}^{occ} \approx \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k}.$$But Part I proves
+Then
 
-$$\Delta S + \Delta P = \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right).$$Therefore,
+$$\Delta G_{n,i \rightarrow k}^{occ} \approx \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k}.$$
+
+But Part I proves
+
+$$\Delta S + \Delta P = \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right).$$
+
+Therefore,
 
 $\Delta G_{n,i \rightarrow k}^{occ} \approx \ln\left( \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} \right)$.
 
@@ -1417,7 +1539,9 @@ Part I identifies this as the formal meaning of the statement: **Possibility pul
 
 Using the thermodynamic mapping,
 
-$$\frac{\Theta_{k}}{\Theta_{i}} = \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right),$$so
+$$\frac{\Theta_{k}}{\Theta_{i}} = \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right),$$
+
+so
 
 $$\frac{c_{k}}{c_{i}} \approx \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right)$$
 
@@ -1427,9 +1551,13 @@ This exponential has appeared without introducing a probability. It is first a r
 
 When retention is nonzero,
 
-$$\Delta R = C^{out}\lambda,$$the occupancy relation becomes
+$$\Delta R = C^{out}\lambda,$$
 
-$$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R}.$$Thus,
+the occupancy relation becomes
+
+$$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R}.$$
+
+Thus,
 
 $$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}\exp\left( - C_{n + 1}^{out}\lambda_{n,i \rightarrow k} \right).$$
 
@@ -1439,14 +1567,16 @@ $$\frac{c_{k}}{c_{i}} \approx \exp\left\lbrack - \frac{\Delta G_{sys}^{th} + \De
 
 Constraint therefore does not create a second multiplicity landscape. It changes realized occupancy relative to the complete enclosing-compatible support. That distinction is crucial.
 
-$${W\text{~remains~possible~structure}\text{;}
-}{c\text{~changes~as~realized~structure}.}$$
+$$\begin{gathered}
+{W\text{~remains~possible~structure}\text{;}}\\
+{c\text{~changes~as~realized~structure}.}
+\end{gathered}$$
 
 ### 3.12 Structural Mode Exchange
 
 The occupancy landscape defines the realized structural state. Where one macrostate has maximal occupancy,
 
-$$i_{n}^{*} = \underset{i}{\arg\,\max}c_{n,i},$$
+$$i_{n}^{\ast } = \underset{i}{\arg\ \max}c_{n,i},$$
 
 it is the structural macrostate. A structural transition occurs when the occupancy maximum changes from one macrostate to another. For two candidate macrostates $i$ and $k$, the exchange threshold satisfies
 
@@ -1458,13 +1588,21 @@ $$\Delta G_{n,i \rightarrow k}^{occ} = 0.$$
 
 Part I then gives
 
-$$\Delta\tau + \Delta A = 0.$$Under proportional realization,
+$$\Delta\tau + \Delta A = 0.$$
 
-$$\Delta\tau \approx \Delta S,$$so
+Under proportional realization,
 
-$$\Delta S + \Delta P - \Delta R \approx 0.$$Hence,
+$$\Delta\tau \approx \Delta S,$$
 
-$$\Delta R \approx \Delta S + \Delta P$$Using
+so
+
+$$\Delta S + \Delta P - \Delta R \approx 0.$$
+
+Hence,
+
+$$\Delta R \approx \Delta S + \Delta P$$
+
+Using
 
 $$\Delta S + \Delta P = \Delta G^{pre},$$
 
@@ -1474,9 +1612,13 @@ $$\Delta R \approx \Delta G^{pre}$$
 
 Part I derives this same condition as the point where retention offsets the complete enclosing-compatible multiplicity difference between competing states. Thermodynamically,
 
-$$\Delta G^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T},$$so
+$$\Delta G^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T},$$
 
-$$\Delta W^{ret} \approx - \Delta G_{sys}^{th}.$$Thus,
+so
+
+$$\Delta W^{ret} \approx - \Delta G_{sys}^{th}.$$
+
+Thus,
 
 $$\Delta G_{sys}^{th} + \Delta W^{ret} \approx 0.$$
 
@@ -1500,7 +1642,9 @@ A thermal turbine can therefore satisfy a local balance condition while remainin
 
 There is one mathematical qualification that should remain explicit. Native entropy
 
-$$S_{n,i}$$and possibility
+$$S_{n,i}$$
+
+and possibility
 
 $$P_{n,i}$$
 
@@ -1510,7 +1654,9 @@ $$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k}.$$
 
 Therefore, the most general recursively realized landscape is initially a **directed relation among macrostates**, not necessarily a globally integrable scalar potential. For each readable edge
 
-$$i \rightarrow k,$$we have
+$$i \rightarrow k,$$
+
+we have
 
 $$\Delta G_{n,i \rightarrow k}^{occ} \approx \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}.$$
 
@@ -1526,17 +1672,25 @@ while enclosing possibility and retention need not separately close. Thus, the p
 
 The constrained occupancy relation is
 
-$$\Delta G^{occ} \approx \Delta S + \Delta P - \Delta R.$$Exponentiating,
+$$\Delta G^{occ} \approx \Delta S + \Delta P - \Delta R.$$
+
+Exponentiating,
 
 $$\frac{c_{k}}{c_{i}} \approx \exp(\Delta S)\exp(\Delta P)\exp( - \Delta R).$$
 
 Because
 
-$$\exp(\Delta S) = \frac{W_{k}}{W_{i}},$$and
+$$\exp(\Delta S) = \frac{W_{k}}{W_{i}},$$
 
-$$\exp(\Delta P) = \frac{K_{k}}{K_{i}},$$we obtain
+and
 
-$$\frac{c_{k}}{c_{i}} \approx \frac{W_{k}K_{k}}{W_{i}K_{i}}e^{- \Delta R}.$$Therefore,
+$$\exp(\Delta P) = \frac{K_{k}}{K_{i}},$$
+
+we obtain
+
+$$\frac{c_{k}}{c_{i}} \approx \frac{W_{k}K_{k}}{W_{i}K_{i}}e^{- \Delta R}.$$
+
+Therefore,
 
 $$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R}.$$
 
@@ -1548,17 +1702,29 @@ The architecture of this chapter can now be summarized.
 
 **Native possible structure**
 
-$$S_{n,i} = \ln W_{n,i}$$**Enclosing support**
+$$S_{n,i} = \ln W_{n,i}$$
 
-$$P_{n,i} = \ln K_{n + 1 \mid n,i}$$**Pre-constraint direction**
+**Enclosing support**
 
-$$\Delta G^{pre} = \Delta S + \Delta P$$with thermodynamic read
+$$P_{n,i} = \ln K_{n + 1 \mid n,i}$$
 
-$$\Delta G^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$**Retention**
+**Pre-constraint direction**
 
-$$\Delta R = C_{n + 1}^{out}\lambda_{n}$$with thermodynamic dimensionalization
+$$\Delta G^{pre} = \Delta S + \Delta P$$
 
-$$\Delta W^{ret} = k_{B}T\text{ }\Delta R.$$**Local asymmetry**
+with thermodynamic read
+
+$$\Delta G^{pre} = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$
+
+**Retention**
+
+$$\Delta R = C_{n + 1}^{out}\lambda_{n}$$
+
+with thermodynamic dimensionalization
+
+$$\Delta W^{ret} = k_{B}T\text{ }\Delta R.$$
+
+**Local asymmetry**
 
 $$\Delta A = \Delta P - \Delta R.$$
 
@@ -1568,7 +1734,9 @@ $$\Delta G^{occ} = \Delta\tau + \Delta A.$$
 
 Under proportional occurrence realization,
 
-$$\Delta G^{occ} \approx \Delta S + \Delta P - \Delta R.$$Therefore,
+$$\Delta G^{occ} \approx \Delta S + \Delta P - \Delta R.$$
+
+Therefore,
 
 $$\Delta G^{occ} \approx - \frac{\Delta G_{sys}^{th} + \Delta W^{ret}}{k_{B}T}.$$
 
@@ -1606,21 +1774,31 @@ Probability has still not been introduced. Yet the familiar exponential thermody
 
 The first three chapters have reached the thermodynamic occupancy relation without introducing probability. At boundary $B_{n}$, native multiplicity is
 
-$$W_{n,i},$$with logarithmic coordinate
+$$W_{n,i},$$
 
-$$S_{n,i} = \ln W_{n,i}.$$Enclosing compatibility supplies
+with logarithmic coordinate
+
+$$S_{n,i} = \ln W_{n,i}.$$
+
+Enclosing compatibility supplies
 
 and the retaining/output component of constraint supplies retention
 
-$$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k}.$$Part I then gives
+$$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k}.$$
+
+Part I then gives
 
 $$\Delta G_{n,i \rightarrow k}^{occ} = \Delta\tau_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}.$$
 
 Under proportional occurrence realization,
 
-$$\Delta\tau_{n,i \rightarrow k} \approx \Delta S_{n,i \rightarrow k},$$so
+$$\Delta\tau_{n,i \rightarrow k} \approx \Delta S_{n,i \rightarrow k},$$
 
-$$\Delta G_{n,i \rightarrow k}^{occ} \approx \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}$$Thus
+so
+
+$$\Delta G_{n,i \rightarrow k}^{occ} \approx \Delta S_{n,i \rightarrow k} + \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}$$
+
+Thus
 
 $$\frac{c_{n,k}}{c_{n,i}} \approx \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}}e^{- \Delta R_{n,i \rightarrow k}}.$$
 
@@ -1632,11 +1810,17 @@ Probability enters only after one of these count structures is normalized. That 
 
 This distinction is important because R²D contains several different count types. Native multiplicity is
 
-$$W_{n,i}.$$Occurrence count is
+$$W_{n,i}.$$
 
-$$\nu_{n,i}.$$Occupancy is
+Occurrence count is
 
-$$c_{n,i}.$$They are not interchangeable.
+$$\nu_{n,i}.$$
+
+Occupancy is
+
+$$c_{n,i}.$$
+
+They are not interchangeable.
 
 Completed closure recurrence is a fourth realized count. Write N_Cₙ for the number of completed local closures in a specified recurrence-comparison domain. It should not be collapsed with state occurrence νₙ,ᵢ or occupancy cₙ,ᵢ.
 
@@ -1656,7 +1840,9 @@ $$p_{n,i}^{(c)} = \frac{c_{n,i}}{\sum_{j}c_{n,j}}.$$
 
 These quantities need not be equal. In particular,
 
-$$W_{n,i} \neq c_{n,i}$$in general.
+$$W_{n,i} \neq c_{n,i}$$
+
+in general.
 
 Part I explicitly distinguishes possible count from realized occupancy and warns against describing occupancy as "realized multiplicity." Probability therefore cannot be introduced before specifying **what is being normalized**. That gives a useful hierarchy:
 
@@ -1668,23 +1854,34 @@ Probability does not define the count domain. The boundary does.
 
 Let $q_{i} > 0$ be any count structure and define
 
-$$p_{i} = \frac{q_{i}}{Z},$$where
+$$p_{i} = \frac{q_{i}}{Z},$$
 
-$$Z = \sum_{j}q_{j}.$$For two alternatives $i$ and $k$,
+where
 
-$$\frac{p_{k}}{p_{i}} = \frac{q_{k}/Z}{q_{i}/Z}.$$Therefore,
+$$Z = \sum_{j}q_{j}.$$
 
-$$\frac{p_{k}}{p_{i}} = \frac{q_{k}}{q_{i}}.$$Taking logarithms,
+For two alternatives $i$ and $k$,
+
+$$\frac{p_{k}}{p_{i}} = \frac{q_{k}/Z}{q_{i}/Z}.$$
+
+Therefore,
+
+$$\frac{p_{k}}{p_{i}} = \frac{q_{k}}{q_{i}}.$$
+
+Taking logarithms,
 
 $$\ln\frac{p_{k}}{p_{i}} = \ln\frac{q_{k}}{q_{i}}.$$
 
 The normalization constant has disappeared. Consequently,
 
-$${q_{k} > q_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}p_{k} > p_{i},
-}{q_{k} = q_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}p_{k} = p_{i},
-}$$and
+$$\begin{gathered}
+{q_{k} > q_{i}\quad  \Longleftrightarrow \quad p_{k} > p_{i},}\\
+{q_{k} = q_{i}\quad  \Longleftrightarrow \quad p_{k} = p_{i},}
+\end{gathered}$$
 
-$$q_{k} < q_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}p_{k} < p_{i}.$$
+and
+
+$$q_{k} < q_{i}\quad  \Longleftrightarrow \quad p_{k} < p_{i}.$$
 
 This result is elementary, but its causal consequence is important. **Normalization preserves directional ordering. It cannot generate it.**
 
@@ -1706,9 +1903,13 @@ $$\frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} = \exp\left( - \frac{\
 
 This exponential relation exists before probability. It is a relation between compatible enclosing multiplicities. If the corresponding compatible counts are subsequently normalized,
 
-$$p_{i} = \frac{\Theta_{n + 1 \mid n,i}}{\sum_{j}\Theta_{n + 1 \mid n,j}},$$then
+$$p_{i} = \frac{\Theta_{n + 1 \mid n,i}}{\sum_{j}\Theta_{n + 1 \mid n,j}},$$
 
-$$\frac{p_{k}}{p_{i}} = \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}}.$$Hence,
+then
+
+$$\frac{p_{k}}{p_{i}} = \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}}.$$
+
+Hence,
 
 $$\frac{p_{k}}{p_{i}} = \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right).$$
 
@@ -1722,19 +1923,29 @@ Probability has converted a count relation into a fractional representation.
 
 If the thermodynamic relation is globally state-representable, choose a reference so that
 
-$$\Theta_{i} \propto \exp\left( - \frac{G_{i}^{th}}{k_{B}T} \right).$$Normalization gives
+$$\Theta_{i} \propto \exp\left( - \frac{G_{i}^{th}}{k_{B}T} \right).$$
 
-$$p_{i} = \frac{\exp\left( - G_{i}^{th}/k_{B}T \right)}{{\sum_{j}\exp}\left( - G_{j}^{th}/k_{B}T \right)}.$$Define
+Normalization gives
 
-$$Z_{G} = {\sum_{j}\exp}\left( - \frac{G_{j}^{th}}{k_{B}T} \right).$$Then
+$$p_{i} = \frac{\exp\left( - G_{i}^{th}/k_{B}T \right)}{{\sum_{j}\exp}\left( - G_{j}^{th}/k_{B}T \right)}.$$
+
+Define
+
+$$Z_{G} = {\sum_{j}\exp}\left( - \frac{G_{j}^{th}}{k_{B}T} \right).$$
+
+Then
 
 $$p_{i} = \frac{e^{- G_{i}^{th}/k_{B}T}}{Z_{G}}.$$
 
-Within the fixed-$T,p$ thermodynamic realization developed here, $Z_{G}$ is therefore the normalization associated with the already-existing compatible count structure. Its role is not to create the relative state weighting. That weighting is already determined by
+Within the $\text{fixed-}T,p$ thermodynamic realization developed here, $Z_{G}$ is therefore the normalization associated with the already-existing compatible count structure. Its role is not to create the relative state weighting. That weighting is already determined by
 
-$$\Theta_{i}.$$The normalization merely ensures
+$$\Theta_{i}.$$
 
-$$\sum_{i}p_{i} = 1.$$Thus, $Z$ is the normalization of possible count not the primitive source of the possible-count relation. This same reasoning can later be applied to other thermodynamic boundary conditions whose familiar energetic coordinates differ from Gibbs free energy. The present derivation should remain limited to the fixed-$T,p$ bridge already established in Chapters 1--3.
+The normalization merely ensures
+
+$$\sum_{i}p_{i} = 1.$$
+
+Thus, $Z$ is the normalization of possible count not the primitive source of the possible-count relation. This same reasoning can later be applied to other thermodynamic boundary conditions whose familiar energetic coordinates differ from Gibbs free energy. The present derivation should remain limited to the $\text{fixed-}T,p$ bridge already established in Chapters 1--3.
 
 ### 4.6 Probability of Occupancy Comes Later Still
 
@@ -1744,11 +1955,17 @@ $$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}.$$
 
 Therefore, after normalizing realized occupancy,
 
-$$p_{i}^{(c)} = \frac{c_{i}}{\sum_{j}c_{j}},$$we obtain
+$$p_{i}^{(c)} = \frac{c_{i}}{\sum_{j}c_{j}},$$
 
-$$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} = \frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}.$$Thus, in this limit,
+we obtain
 
-$$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} \approx \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right).$$But the logical sequence matters:
+$$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} = \frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}.$$
+
+Thus, in this limit,
+
+$$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} \approx \exp\left( - \frac{\Delta G_{sys}^{th}}{k_{B}T} \right).$$
+
+But the logical sequence matters:
 
 $$\Theta \rightarrow c \rightarrow p^{(c)}.$$
 
@@ -1758,13 +1975,17 @@ The probability distribution is not what pulls occupancy. Compatible enclosing m
 
 When retention is present,
 
-$$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R_{i \rightarrow k}}.$$Therefore,
+$$\frac{c_{k}}{c_{i}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R_{i \rightarrow k}}.$$
+
+Therefore,
 
 $$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} \approx \frac{\Theta_{k}}{\Theta_{i}}e^{- \Delta R_{i \rightarrow k}}.$$
 
 Using the thermodynamic dimensionalization
 
-$$\Delta W^{ret} = k_{B}T\Delta R,$$this becomes
+$$\Delta W^{ret} = k_{B}T\Delta R,$$
+
+this becomes
 
 $$\frac{p_{k}^{(c)}}{p_{i}^{(c)}} \approx \exp\left\lbrack - \frac{\Delta G_{sys}^{th} + \Delta W^{ret}}{k_{B}T} \right\rbrack.$$
 
@@ -1782,7 +2003,9 @@ $$e^{- \Delta G/k_{B}T}$$
 
 is often encountered as a probability or population factor. Within the present construction its origin is earlier. Chapter 1 established
 
-$$\ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right) = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$Exponentiation gives
+$$\ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right) = - \frac{\Delta G_{sys}^{th}}{k_{B}T}.$$
+
+Exponentiation gives
 
 $$\frac{\Theta_{k}}{\Theta_{i}} = e^{- \Delta G_{sys}^{th}/k_{B}T}.$$
 
@@ -1790,7 +2013,9 @@ The exponential therefore first restores a multiplicative count ratio from its l
 
 Only after normalization does the same exponential appear as a probability factor. Thus:
 
-$$\text{exponential} \neq \text{probability~assumption}\text{.}$$Rather,
+$$\text{exponential} \neq \text{probability~assumption}\text{.}$$
+
+Rather,
 
 $$\text{exponential} = \text{return~from~logarithmic~count~to~multiplicative~count}\text{.}$$
 
@@ -1814,7 +2039,9 @@ $$\Theta_{k} > \Theta_{i}$$
 
 means that the enclosing boundary contains more compatible realizations associated with $k$ than with $i$. Chapter 1 showed that this is exactly equivalent to
 
-$$\Delta G_{sys}^{th} < 0$$under the thermodynamic mapping.
+$$\Delta G_{sys}^{th} < 0$$
+
+under the thermodynamic mapping.
 
 Probability therefore accurately describes the direction. It does not supply its causal origin.
 
@@ -1870,7 +2097,7 @@ $$\text{probability} \rightarrow \text{occupancy}.$$
 
 The R²D sequence is more explicit:
 
-$$boundary \rightarrow multiplicity \rightarrow enclosing compatibility \rightarrow constraint \rightarrow occurrence \rightarrow occupancy \rightarrow normalized probability read.$$
+$$\text{boundary} \rightarrow \text{multiplicity} \rightarrow \text{enclosing~compatibility} \rightarrow \text{constraint} \rightarrow \text{occurrence} \rightarrow \text{occupancy} \rightarrow \text{normalized~probability~read}.$$
 
 Not every application requires every term to be displayed. But normalization belongs downstream of the count structure it represents. The phrase
 
@@ -1898,9 +2125,13 @@ $$\ln\frac{p_{k}}{p_{i}} = \ln\frac{\Theta_{k}}{\Theta_{i}} = - \frac{\Delta G_{
 
 in the unconstrained proportional-realization limit. The causal content lies in
 
-$$\Theta_{k}/\Theta_{i}.$$The thermodynamic read lies in
+$$\Theta_{k}/\Theta_{i}.$$
 
-$$- \Delta G_{sys}^{th}/k_{B}T.$$The normalized statistical read lies in
+The thermodynamic read lies in
+
+$$- \Delta G_{sys}^{th}/k_{B}T.$$
+
+The normalized statistical read lies in
 
 $$p_{k}/p_{i}.$$
 
@@ -1912,7 +2143,9 @@ They are three representations of one directional relation, but they do not have
 
 Chapter 4 established that probability does not generate statistical direction. If a positive count structure $q_{i}$ is normalized as
 
-$$p_{i} = \frac{q_{i}}{\sum_{j}q_{j}},$$then
+$$p_{i} = \frac{q_{i}}{\sum_{j}q_{j}},$$
+
+then
 
 $$\frac{p_{k}}{p_{i}} = \frac{q_{k}}{q_{i}}.$$
 
@@ -1982,7 +2215,9 @@ The collision remains physically real. Its causal role is narrowed. It realizes 
 
 This distinction was exposed historically by Loschmidt. Suppose a mechanically evolving gas proceeds from a nonequilibrium condition toward equilibrium. At some point reverse every molecular velocity:
 
-$$\mathbf{v}_{a} \rightarrow - \mathbf{v}_{a}$$for every molecule $a$.
+$$\mathbf{v}_{a} \rightarrow - \mathbf{v}_{a}$$
+
+for every molecule $a$.
 
 The trajectory language used in Loschmidt's construction belongs to the conventional continuous mechanical representations. R²D accepts the reversibility result of that representation without treating the continuously traversed trajectory as a primitive object. The primitive R²D content is the reversibility of the corresponding sequence of distinguishable realization.
 
@@ -2014,7 +2249,7 @@ Historically, this became the crucial clarification of the reversibility problem
 
 Forward kinetic construction:
 
-$$uncorrelated incoming ensemble \longrightarrow collision \longrightarrow correlated outgoing ensemble.$$
+$$\text{uncorrelated~incoming~ensemble} \longrightarrow \text{collision} \longrightarrow \text{correlated~outgoing~ensemble}.$$
 
 Velocity reversal gives
 
@@ -2028,10 +2263,14 @@ This allows the paradox to be stated more precisely. Loschmidt proves that the s
 
 If the same reversible mechanical laws can realize both
 
-$$\text{high~}H \rightarrow \text{low~}H$$and
+$$\text{high~}H \rightarrow \text{low~}H$$
+
+and
 
 $${\text{low~}H \rightarrow \text{high~}H,
-}$$then those mechanical laws cannot, by themselves, determine which statistical orientation is present. They specify how either trajectory representation can be realized once the relevant realized state is given. The directional distinction must reside in something not contained in the reversible local law alone.
+}$$
+
+then those mechanical laws cannot, by themselves, determine which statistical orientation is present. They specify how either trajectory representation can be realized once the relevant realized state is given. The directional distinction must reside in something not contained in the reversible local law alone.
 
 This is exactly the separation Part I establishes abstractly. Subordinate occurrence may realize a direction. It supplies no independent term determining the pre-realization statistical direction.
 
@@ -2043,9 +2282,13 @@ Microscopic reversibility is evidence that local mechanics is not the primitive 
 
 Consider a nonequilibrium macrostate whose possible-count structure favors relaxation toward a larger compatible multiplicity. That directional relation can be represented as
 
-$$\Delta G^{pre} = \ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right).$$Suppose
+$$\Delta G^{pre} = \ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right).$$
 
-$$\Theta_{k} > \Theta_{i}.$$Then
+Suppose
+
+$$\Theta_{k} > \Theta_{i}.$$
+
+Then
 
 $$\Delta G^{pre} > 0.$$
 
@@ -2217,8 +2460,10 @@ $$\text{statistical~condition} \longrightarrow \text{local~collision~realization
 
 This conclusion extends directly into chemistry:
 
-$${\text{Boltzmann:~enclosing~statistical~asymmetry} \longrightarrow \text{collision~realization},
-}{\text{chemistry:~enclosing~chemical~asymmetry} \longrightarrow \text{reaction~realization}.}$$
+$$\begin{gathered}
+{\text{Boltzmann:~enclosing~statistical~asymmetry} \longrightarrow \text{collision~realization},}\\
+{\text{chemistry:~enclosing~chemical~asymmetry} \longrightarrow \text{reaction~realization}.}
+\end{gathered}$$
 
 ### 5.18 Transition to Clausius
 
@@ -2256,13 +2501,17 @@ while the opposed legs of the closure need not be realized with equal directiona
 
 Boltzmann approached irreversibility through molecular realization. Clausius approached it through whole thermodynamic processes. For a reversible process, the thermodynamic entropy change is
 
-$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}.$$For an irreversible process,
+$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}.$$
+
+For an irreversible process,
 
 $$dS_{sys}^{th} > \frac{\delta Q}{T}$$
 
 for the corresponding actual thermal exchange under the usual closed-system conditions. More generally,
 
-$$dS_{sys}^{th} = d_{e}S^{th} + d_{i}S^{th}$$where
+$$dS_{sys}^{th} = d_{e}S^{th} + d_{i}S^{th}$$
+
+where
 
 $$d_{e}S^{th} = \frac{\delta Q}{T_{b}}$$
 
@@ -2282,15 +2531,21 @@ $$\oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} = - S_{gen,\mathcal{C}}^{th} \leq 0.
 
 At boundary $B_{n}$, Part I defines the native multiplicity of macrostate $i$ as
 
-$$W_{n,i}.$$Its logarithmic coordinate is
+$$W_{n,i}.$$
+
+Its logarithmic coordinate is
 
 $$S_{n,i} = \ln W_{n,i}.$$
 
 Chapter 1 gave its thermodynamic reading:
 
-$$S_{sys}^{th} = k_{B}S_{n} + S_{0},$$so that
+$$S_{sys}^{th} = k_{B}S_{n} + S_{0},$$
 
-$$\Delta S_{sys}^{th} = k_{B}\Delta S_{n}.$$For a completed local closure,
+so that
+
+$$\Delta S_{sys}^{th} = k_{B}\Delta S_{n}.$$
+
+For a completed local closure,
 
 $$\mathcal{C}_{n,a}:i \rightarrow \cdots \rightarrow i,$$
 
@@ -2308,13 +2563,17 @@ This is precisely what a thermodynamic state function must do around a cycle. Th
 
 Consider the two opposed complete legs of a representative closure. Let
 
-$$\nu_{n,a,H}$$and
+$$\nu_{n,a,H}$$
+
+and
 
 $$\nu_{n,a,L}$$
 
 be their occurrence counts. Choose the orientation so that
 
-$$0 < \eta_{n,a,\mathcal{C}} \leq 1,$$with
+$$0 < \eta_{n,a,\mathcal{C}} \leq 1,$$
+
+with
 
 $$\eta_{n,a,\mathcal{C}} = \frac{\nu_{n,a,L}}{\nu_{n,a,H}}.$$
 
@@ -2342,7 +2601,7 @@ means irreversible realization. This definition does not depend on whether produ
 
 Closure recurrence frequency is a different realized quantity. The number of completed closures $N_{C,n}$ in a common comparison domain may increase or decrease while the opposed-leg occurrence ratio remains unchanged. Thus a process can become faster or slower without becoming more or less irreversible.
 
-$$rₙ \neq L\tau$$
+$$r_{n} \neq L\tau$$
 
 The Second Law concerns reciprocity of opposed complete-leg realization, not the absolute frequency with which the closure is completed. This distinction will be used explicitly in Chapter 9.
 
@@ -2354,7 +2613,9 @@ $$\Phi_{n + 1} = \ln b_{n + 1}.$$
 
 Background is realized count whose subordinate directional classification is no longer readable at the boundary where it is background. It is not possibility:
 
-$$\Phi \neq P$$in general.
+$$\Phi \neq P$$
+
+in general.
 
 Part I's Second Law then postulates that local occurrence-count loss and the corresponding enclosing background increment are two boundary-relative readings of the same recursively realized relation:
 
@@ -2362,9 +2623,13 @@ $$\delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}}.$$
 
 Therefore,
 
-$$\delta_{\mathcal{C}}\Phi_{n + 1} \geq 0.$$For reciprocal realization,
+$$\delta_{\mathcal{C}}\Phi_{n + 1} \geq 0.$$
 
-$$\delta_{\mathcal{C}}\Phi_{n + 1} = 0.$$For nonreciprocal realization,
+For reciprocal realization,
+
+$$\delta_{\mathcal{C}}\Phi_{n + 1} = 0.$$
+
+For nonreciprocal realization,
 
 $$\delta_{\mathcal{C}}\Phi_{n + 1} > 0.$$
 
@@ -2384,9 +2649,13 @@ $$S_{gen,\mathcal{C}}^{th} \equiv k_{B}\text{ }\delta_{\mathcal{C}}\Phi_{n + 1
 
 This is the **thermodynamic background mapping**. Using the R²D Second Law,
 
-$$\delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}},$$gives
+$$\delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}},$$
 
-$$\frac{S_{gen,\mathcal{C}}^{th}}{k_{B}} = \delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}}.$$Thus,
+gives
+
+$$\frac{S_{gen,\mathcal{C}}^{th}}{k_{B}} = \delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}}.$$
+
+Thus,
 
 $$S_{gen,\mathcal{C}}^{th} = k_{B}L_{\tau,n,a,\mathcal{C}} \geq 0.$$
 
@@ -2418,7 +2687,9 @@ $$\oint_{\mathcal{C}}dS_{sys}^{th} = 0.$$
 
 Hence,
 
-$$0 = \oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} + k_{B}\delta_{\mathcal{C}}\Phi_{n + 1}.$$Therefore,
+$$0 = \oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} + k_{B}\delta_{\mathcal{C}}\Phi_{n + 1}.$$
+
+Therefore,
 
 $$\oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} = - k_{B}\delta_{\mathcal{C}}\Phi_{n + 1}.$$
 
@@ -2448,9 +2719,10 @@ $$\oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} < 0.$$
 
 Thus, the Clausius equality and inequality acquire a direct R2D interpretation:
 
-$${\text{Clausius~equality\:\,} \Longleftrightarrow \text{\:\,reciprocal~occurrence~realization}
-}{\text{Clausius~inequality\:\,} \Longleftrightarrow \text{\:\,nonreciprocal~occurrence~realization}\text{.}
-}$$
+$$\begin{gathered}
+{\text{Clausius~equality~} \Longleftrightarrow \text{~reciprocal~occurrence~realization}}\\
+{\text{Clausius~inequality~} \Longleftrightarrow \text{~nonreciprocal~occurrence~realization}\text{.}}
+\end{gathered}$$
 
 The distinction is not zero constraint versus nonzero constraint. It is reciprocity versus nonreciprocity.
 
@@ -2500,13 +2772,17 @@ The first concerns productive retention. The second concerns irreversibility.
 
 This distinction also clarifies heat. The earlier Part II draft treated heat too closely as the exported or dissipated part of closure. That conflated thermal exchange with irreversible production. A reversible process may involve
 
-$$\delta Q \neq 0$$while
+$$\delta Q \neq 0$$
+
+while
 
 $$d_{i}S^{th} = 0.$$
 
 Therefore, heat is not entropy production. Likewise,
 
-$$\frac{\delta Q}{T} \neq d_{i}S^{th}.$$The quantity
+$$\frac{\delta Q}{T} \neq d_{i}S^{th}.$$
+
+The quantity
 
 $$\frac{\delta Q}{T_{b}}$$
 
@@ -2516,7 +2792,7 @@ $$k_{B}d\Phi$$
 
 is the entropy **generated** by irreversible realization. Thus, the correct decomposition is
 
-$$dS_{sys}^{th} = \underset{\text{entropy~exchange}}{\overset{\frac{\delta Q}{T_{b}}}{︸}} + \underset{\text{entropy~production}}{\overset{k_{B}d\Phi}{︸}}.$$
+$$dS_{sys}^{th} = \underbrace{\frac{\delta Q}{T_{b}}}_{\text{entropy~exchange}} + \underbrace{k_{B}d\Phi}_{\text{entropy~production}}.$$
 
 This gives heat and background different logical positions. Heat changes which boundary carries the thermal realization. Background records loss of directional readability. A reversible thermal exchange transfers entropy without generating background. An irreversible realization generates background.
 
@@ -2540,9 +2816,13 @@ $$k_{B}T$$
 
 converts the energetic heat read into the logarithmic count coordinate that Clausius entropy measures. The relation
 
-$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}$$then becomes
+$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}$$
 
-$$dS_{n} = \frac{\delta Q_{rev}}{k_{B}T}$$for reversible thermal realization, because
+then becomes
+
+$$dS_{n} = \frac{\delta Q_{rev}}{k_{B}T}$$
+
+for reversible thermal realization, because
 
 $$dS_{sys}^{th} = k_{B}dS_{n}.$$
 
@@ -2552,7 +2832,9 @@ Clausius entropy and Boltzmann count are therefore not competing definitions. Th
 
 The thermal turbine from Chapter 2 makes the distinction transparent. Let a cyclic system operate between
 
-$$T_{H} > T_{L}.$$Let it absorb heat of magnitude
+$$T_{H} > T_{L}.$$
+
+Let it absorb heat of magnitude
 
 $$Q_{H} > 0$$
 
@@ -2562,31 +2844,45 @@ $$Q_{L} > 0$$
 
 to the cold reservoir. Over a complete cycle,
 
-$$\Delta S_{sys}^{th} = 0.$$For reversible realization,
+$$\Delta S_{sys}^{th} = 0.$$
 
-$$S_{gen}^{th} = 0.$$Therefore,
+For reversible realization,
 
-$$- \frac{Q_{H}}{T_{H}} + \frac{Q_{L}}{T_{L}} = 0,$$or
+$$S_{gen}^{th} = 0.$$
+
+Therefore,
+
+$$- \frac{Q_{H}}{T_{H}} + \frac{Q_{L}}{T_{L}} = 0,$$
+
+or
 
 $$\frac{Q_{H}}{T_{H}} = \frac{Q_{L}}{T_{L}}.$$
 
 In R²D terms,
 
-$$\delta_{\mathcal{C}}\Phi = 0,$$so
+$$\delta_{\mathcal{C}}\Phi = 0,$$
+
+so
 
 $$L_{\tau,\mathcal{C}} = 0.$$
 
 Yet the turbine can still retain distinguishable output. If
 
-$$W_{out} = Q_{H} - Q_{L},$$then generally
+$$W_{out} = Q_{H} - Q_{L},$$
 
-$$W_{out} > 0.$$Thus,
+then generally
+
+$$W_{out} > 0.$$
+
+Thus,
 
 $$W_{out} > 0 \text{and} \delta_{\mathcal{C}}\Phi = 0$$
 
 can hold simultaneously. This is the decisive demonstration that productive output is not entropy production. Indeed, the usual reversible Carnot relation follows immediately:
 
-$$\frac{Q_{L}}{Q_{H}} = \frac{T_{L}}{T_{H}},$$and hence
+$$\frac{Q_{L}}{Q_{H}} = \frac{T_{L}}{T_{H}},$$
+
+and hence
 
 $$\frac{W_{out}}{Q_{H}} = 1 - \frac{T_{L}}{T_{H}}.$$
 
@@ -2608,21 +2904,36 @@ $$\Delta S_{H}^{th} = - \frac{q}{T_{H}}.$$
 
 The cold reservoir changes entropy by
 
-$$\Delta S_{L}^{th} = \frac{q}{T_{L}}.$$Therefore, the total entropy generated is
+$$\Delta S_{L}^{th} = \frac{q}{T_{L}}.$$
 
-$$S_{gen}^{th} = q\left( \frac{1}{T_{L}} - \frac{1}{T_{H}} \right) > 0.$$Dividing by $k_{B}$,
+Therefore, the total entropy generated is
 
-$$\frac{S_{gen}^{th}}{k_{B}} = q\left( \frac{1}{k_{B}T_{L}} - \frac{1}{k_{B}T_{H}} \right).$$Chapter 2 defined
+$$S_{gen}^{th} = q\left( \frac{1}{T_{L}} - \frac{1}{T_{H}} \right) > 0.$$
 
-$${\beta_{H} = \frac{1}{k_{B}T_{H}},
-}{\beta_{L} = \frac{1}{k_{B}T_{L}}.
-}$$Therefore,
+Dividing by $k_{B}$,
 
-$$\delta\Phi = q\left( \beta_{L} - \beta_{H} \right).$$Because
+$$\frac{S_{gen}^{th}}{k_{B}} = q\left( \frac{1}{k_{B}T_{L}} - \frac{1}{k_{B}T_{H}} \right).$$
 
-$$T_{H} > T_{L},$$we have
+Chapter 2 defined
 
-$$\beta_{L} > \beta_{H},$$and therefore
+$$\begin{gathered}
+{\beta_{H} = \frac{1}{k_{B}T_{H}},}\\
+{\beta_{L} = \frac{1}{k_{B}T_{L}}.}
+\end{gathered}$$
+
+Therefore,
+
+$$\delta\Phi = q\left( \beta_{L} - \beta_{H} \right).$$
+
+Because
+
+$$T_{H} > T_{L},$$
+
+we have
+
+$$\beta_{L} > \beta_{H},$$
+
+and therefore
 
 $$\delta\Phi > 0.$$
 
@@ -2642,7 +2953,9 @@ $$\delta\Phi.$$
 
 The two should not be conflated. A reversible turbine may operate with
 
-$$\Delta\beta_{H \mid L} > 0$$while
+$$\Delta\beta_{H \mid L} > 0$$
+
+while
 
 $$\delta\Phi = 0.$$
 
@@ -2656,13 +2969,17 @@ Thus, **thermal asymmetry does not equal irreversibility**. The gradient supplie
 
 Part I introduces the dissipative constraint component
 
-$$C_{n + 1}^{\Phi}$$and states that
+$$C_{n + 1}^{\Phi}$$
+
+and states that
 
 $$C_{n + 1}^{\Phi}\lambda_{n + 1}$$
 
 is read after realization as background-associated realization. But Part I deliberately does **not** postulate a quantitative equality between
 
-$$C_{n + 1}^{\Phi}\lambda_{n + 1}$$and
+$$C_{n + 1}^{\Phi}\lambda_{n + 1}$$
+
+and
 
 $$\delta_{\mathcal{C}}\Phi_{n + 1}.$$
 
@@ -2682,17 +2999,23 @@ This separation prevents heat, dissipation, entropy generation, and constraint f
 
 [The reversible Clausius equality is]{.mark}
 
-$$\oint_{}\frac{\delta Q_{rev}}{T} = 0.$$[Within R²D this means]{.mark}
+$$\oint_{}\frac{\delta Q_{rev}}{T} = 0.$$
 
-$$\delta_{\mathcal{C}}\Phi = 0.$$[Therefore,]{.mark}
+[Within R²D this means]{.mark}
 
-$$L_{\tau,\mathcal{C}} = 0,$$[and hence]{.mark}
+$$\delta_{\mathcal{C}}\Phi = 0.$$
+
+[Therefore,]{.mark}
+
+$$L_{\tau,\mathcal{C}} = 0,$$
+
+[and hence]{.mark}
 
 $$\eta_{\mathcal{C}} = 1.$$
 
 [Thus,]{.mark}
 
-$$\oint_{}\frac{\delta Q_{rev}}{T} = 0\text{\:\,} \Longleftrightarrow \text{\:\,}\delta_{\mathcal{C}}\Phi = 0\text{\:\,} \Longleftrightarrow \text{\:\,}L_{\tau,\mathcal{C}} = 0\text{\:\,} \Longleftrightarrow \text{\:\,}\eta_{\mathcal{C}} = 1.$$
+$$\oint_{}\frac{\delta Q_{rev}}{T} = 0\quad  \Longleftrightarrow \quad \delta_{\mathcal{C}}\Phi = 0\quad  \Longleftrightarrow \quad L_{\tau,\mathcal{C}} = 0\quad  \Longleftrightarrow \quad \eta_{\mathcal{C}} = 1.$$
 
 [The physical meaning is not that nothing happens. Heat may be exchanged. Work may be performed. The local system may traverse a large state-space cycle.]{.mark}
 
@@ -2702,13 +3025,17 @@ $$\oint_{}\frac{\delta Q_{rev}}{T} = 0\text{\:\,} \Longleftrightarrow \text{\:\,
 
 [For an irreversible cycle,]{.mark}
 
-$$\oint_{}\frac{\delta Q}{T_{b}} < 0.$$[R²D gives]{.mark}
+$$\oint_{}\frac{\delta Q}{T_{b}} < 0.$$
+
+[R²D gives]{.mark}
 
 $$\delta_{\mathcal{C}}\Phi > 0,$$
 
 [so]{.mark}
 
-$$L_{\tau,\mathcal{C}} > 0$$[and]{.mark}
+$$L_{\tau,\mathcal{C}} > 0$$
+
+[and]{.mark}
 
 $$0 < \eta_{\mathcal{C}} < 1.$$
 
@@ -2728,20 +3055,24 @@ $$\eta_{\mathcal{C}} = 1.$$
 
 $$0 < \eta_{\mathcal{C}} < 1.$$
 
-[This relation does not identify]{.mark}$\eta_{\mathcal{C}}$[with ordinary thermodynamic engine efficiency. It is the R²D **directional occurrence-count efficiency**. The distinction should remain explicit.]{.mark}
+[This relation does not identify]{.mark} $\eta_{\mathcal{C}}$ [with ordinary thermodynamic engine efficiency. It is the R²D **directional occurrence-count efficiency**. The distinction should remain explicit.]{.mark}
 
 ### 6.16 Entropy Production Is Boundary-Relative
 
 There is another important consequence. At the local thermodynamic boundary,
 
-$$\Delta S_{n,\mathcal{C}} = 0.$$At the enclosing boundary,
+$$\Delta S_{n,\mathcal{C}} = 0.$$
+
+At the enclosing boundary,
 
 $$\delta_{\mathcal{C}}\Phi_{n + 1} > 0$$
 
 may nevertheless occur. Thus, the same completed thermodynamic realization has two different readings:
 
-$${B_{n}: \text{local~state~entropy~closes},
-}{B_{n + 1}: \text{background~may~increase}.}$$
+$$\begin{gathered}
+{B_{n}: \text{local~state~entropy~closes},}\\
+{B_{n + 1}: \text{background~may~increase}.}
+\end{gathered}$$
 
 This is not a contradiction. It is exactly the boundary-relative structure established in Part I. Entropy production does not mean that the local state function fails to be a state function. It means that a local closed path can be realized nonreciprocally and that the nonreciprocity has an enclosing nondirectional reading.
 
@@ -2757,23 +3088,30 @@ $$S_{n} = \ln W_{n}.$$
 
 Clausius gives its reversible thermodynamic differential:
 
-$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}.$$Using
+$$dS_{sys}^{th} = \frac{\delta Q_{rev}}{T}.$$
 
-$$S_{sys}^{th} = k_{B}S_{n},$$we obtain
+Using
+
+$$S_{sys}^{th} = k_{B}S_{n},$$
+
+we obtain
 
 $$dS_{n} = \frac{\delta Q_{rev}}{k_{B}T}.$$
 
 That is the state-coordinate relation. Irreversibility adds a different count coordinate:
 
-$$d\Phi = \frac{d_{i}S^{th}}{k_{B}}.$$Therefore,
+$$d\Phi = \frac{d_{i}S^{th}}{k_{B}}.$$
+
+Therefore,
 
 $$\frac{dS_{sys}^{th}}{k_{B}} = \frac{\delta Q}{k_{B}T_{b}} + d\Phi.$$
 
 The two logarithmic count variables have distinct meanings:
 
-$${S = \text{native~possible~multiplicity~coordinate},
-}{\Phi = \text{realized~nondirectional~background~coordinate}.
-}$$
+$$\begin{gathered}
+{S = \text{native~possible~multiplicity~coordinate},}\\
+{\Phi = \text{realized~nondirectional~background~coordinate}.}
+\end{gathered}$$
 
 Clausius thermodynamics contains both once irreversible processes are admitted.
 
@@ -2793,7 +3131,9 @@ $$\delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau,n,a,\mathcal{C}}.$$
 
 Part II now gives that background a thermodynamic read:
 
-$$S_{gen,\mathcal{C}}^{th} = k_{B}\delta_{\mathcal{C}}\Phi_{n + 1}.$$Therefore,
+$$S_{gen,\mathcal{C}}^{th} = k_{B}\delta_{\mathcal{C}}\Phi_{n + 1}.$$
+
+Therefore,
 
 $$S_{gen,\mathcal{C}}^{th} = k_{B}L_{\tau,n,a,\mathcal{C}}.$$
 
@@ -2803,16 +3143,17 @@ $$\oint_{\mathcal{C}}\frac{\delta Q}{T_{b}} = - k_{B}\delta_{\mathcal{C}}\Phi_{n
 
 This produces a clean thermodynamic dictionary:
 
-$${\frac{\delta Q}{T} \longleftrightarrow \text{entropy~exchange}
-}{k_{B}\delta\Phi \longleftrightarrow \text{entropy~production}
-}{L_{\tau} \longleftrightarrow \text{local~nonreciprocal~realization}\text{.}
-}$$
+$$\begin{gathered}
+{\frac{\delta Q}{T} \longleftrightarrow \text{entropy~exchange}}\\
+{k_{B}\delta\Phi \longleftrightarrow \text{entropy~production}}\\
+{L_{\tau} \longleftrightarrow \text{local~nonreciprocal~realization}\text{.}}
+\end{gathered}$$
 
 Heat is not entropy production. Work is not entropy production. Constraint is not entropy production. A temperature gradient is not entropy production. All of these may exist in a reversible process.
 
 The irreversible quantity is the failure of opposed realization to remain reciprocal, whose enclosing thermodynamic reading is generated entropy. The causal structure is therefore
 
-$$\text{enclosing~directional~relation} \longrightarrow \text{local~thermodynamic~realization} \longrightarrow \left\{ \begin{matrix}
+$$\text{enclosing~directional~relation} \longrightarrow \text{local~thermodynamic~realization} \longrightarrow \left\lbrace\begin{matrix}
 \text{reciprocal~realization:~}\delta\Phi = 0, \\
 \text{nonreciprocal~realization:~}\delta\Phi > 0.
 \end{matrix} \right.$$
@@ -2825,7 +3166,9 @@ This completes the bridge from Part I's Second Law of Recursive Counting to the 
 
 Part I defines R²D before energy is introduced. At a readable boundary $B_{n}$, native multiplicity supplies
 
-$$S_{n,i} = \ln W_{n,i}.$$For a transition
+$$S_{n,i} = \ln W_{n,i}.$$
+
+For a transition
 
 $$i \rightarrow k,$$
 
@@ -2835,7 +3178,9 @@ $$\Delta P_{n,i \rightarrow k},$$
 
 the retaining/output component of enclosing constraint supplies retention
 
-$$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k},$$and the resulting local asymmetry is
+$$\Delta R_{n,i \rightarrow k} = C_{n + 1}^{out}\lambda_{n,i \rightarrow k},$$
+
+and the resulting local asymmetry is
 
 $$\Delta A_{n,i \rightarrow k} = \Delta P_{n,i \rightarrow k} - \Delta R_{n,i \rightarrow k}.$$
 
@@ -2883,7 +3228,9 @@ $$\Sigma_{n} = k_{B}S_{n}.$$
 
 Then
 
-$$\Sigma_{n} = k_{B}\ln W_{n}.$$For a transition,
+$$\Sigma_{n} = k_{B}\ln W_{n}.$$
+
+For a transition,
 
 $$d\Sigma_{n} = k_{B}\text{ }dS_{n}.$$
 
@@ -2899,7 +3246,7 @@ Conservation requires a domain over which a quantity is defined and a closure ac
 
 Therefore R²D does not postulate
 
-$$E_{universe} = constant$$
+$$E_{universe} = \text{constant}$$
 
 Nor does it postulate a finite primitive reservoir
 
@@ -2921,11 +3268,13 @@ $$dU_{n} = \delta Q_{n} + \delta W_{n,on}.$$
 
 For a cycle that returns to the same energetic state,
 
-$$\oint_{}dU_{n} = 0.$$Therefore,
+$$\oint_{}dU_{n} = 0.$$
+
+Therefore,
 
 $$\oint_{}\delta Q_{n} + \oint_{}\delta W_{n,on} = 0.$$
 
-R²D interprets this as **energetic closure at the boundary where** $U_{n}$\*\* is a valid state coordinate\*\*. Thus, the First Law describes energetic closure.
+R²D interprets this as **energetic closure at the boundary where** $U_{n}$ **is a valid state coordinate**. Thus, the First Law describes energetic closure.
 
 Within a thermodynamic boundary for which a dimensional energetic state coordinate is defined, closure of that energetic state requires the specified energetic reads of the process to balance. This is a conditional physical law of the thermodynamic read. It is not a statement that the complete recursive hierarchy contains a globally conserved quantity called energy.
 
@@ -2937,7 +3286,7 @@ $$\oint_{}dU_{n} = 0$$
 
 may hold exactly. But this does not imply
 
-$$\sum_{n}U_{n} = constant.$$
+$$\sum_{n}U_{n} = \text{constant}.$$
 
 The $U_{n}$ belong to different count domains and need not constitute additive pieces of one universal state function. Likewise, recursive carry
 
@@ -2953,13 +3302,17 @@ $$U_{n} = U_{n}\left( \Sigma_{n},V_{n},N_{1,n},N_{2,n},\ldots \right).$$
 
 It is a state function of whatever thermodynamic coordinates define that boundary. For a completed thermodynamic state cycle,
 
-$$\oint_{}dU_{n} = 0.$$R²D local asymmetry, however, is
+$$\oint_{}dU_{n} = 0.$$
+
+R²D local asymmetry, however, is
 
 $$A_{n} = P_{n} - R_{n}.$$
 
 These are different structures. Thus,
 
-$$A_{n} \neq U_{n}$$in general. The energetic read
+$$A_{n} \neq U_{n}$$
+
+in general. The energetic read
 
 $$\mathcal{A}_{n} = k_{B}T_{n}A_{n}$$
 
@@ -2978,7 +3331,9 @@ Work is an energetic boundary exchange: $\delta W.$
 
 Neither heat nor work is generally a state function. This agrees with Chapter 6, which already established that heat exchange and entropy production are distinct. For reversible thermal exchange,
 
-$$\delta Q_{rev} = T\text{ }d\Sigma$$For an irreversible process,
+$$\delta Q_{rev} = T\text{ }d\Sigma$$
+
+For an irreversible process,
 
 $$d\Sigma = \frac{\delta Q}{T_{b}} + d\Sigma_{gen}$$
 
@@ -3000,7 +3355,9 @@ $$\Sigma, V, N_{i}, X_{\alpha},$$
 
 write
 
-$$dU = T\text{ }d\Sigma - p\text{ }dV + \sum_{i}\mu_{i}dN_{i} + \sum_{\alpha}Y_{\alpha}dX_{\alpha}.$$Here:
+$$dU = T\text{ }d\Sigma - p\text{ }dV + \sum_{i}\mu_{i}dN_{i} + \sum_{\alpha}Y_{\alpha}dX_{\alpha}.$$
+
+Here:
 
 - $T$ is conjugate to thermodynamic entropy $\Sigma$,
 
@@ -3016,11 +3373,17 @@ This equation is standard thermodynamics used here as a physical mapping. Part I
 
 Using
 
-$$\Sigma = k_{B}S,$$the fundamental differential becomes
+$$\Sigma = k_{B}S,$$
 
-$$dU = k_{B}T\text{ }dS - p\text{ }dV + \sum_{i}\mu_{i}\text{ }dN_{i} + \sum_{\alpha}Y_{\alpha}\text{ }dX_{\alpha}.$$Dividing by $k_{B}T$,
+the fundamental differential becomes
 
-$$dS = \frac{1}{k_{B}T}\text{ }dU + \frac{p}{k_{B}T}\text{ }dV - \sum_{i}\frac{\mu_{i}}{k_{B}T}\text{ }dN_{i} - \sum_{\alpha}\frac{Y_{\alpha}}{k_{B}T}\text{ }dX_{\alpha}$$But
+$$dU = k_{B}T\text{ }dS - p\text{ }dV + \sum_{i}\mu_{i}\text{ }dN_{i} + \sum_{\alpha}Y_{\alpha}\text{ }dX_{\alpha}.$$
+
+Dividing by $k_{B}T$,
+
+$$dS = \frac{1}{k_{B}T}\text{ }dU + \frac{p}{k_{B}T}\text{ }dV - \sum_{i}\frac{\mu_{i}}{k_{B}T}\text{ }dN_{i} - \sum_{\alpha}\frac{Y_{\alpha}}{k_{B}T}\text{ }dX_{\alpha}$$
+
+But
 
 $$S = \ln W.$$
 
@@ -3042,7 +3405,9 @@ This gives a common R²D interpretation: thermodynamic conjugates are energetic 
 
 Chapter 2 developed temperature from an enclosing thermal-reservoir read. For a local energetic change $d\varepsilon$,
 
-$$dP^{th} = - \frac{d\varepsilon}{k_{B}T}.$$Thus
+$$dP^{th} = - \frac{d\varepsilon}{k_{B}T}.$$
+
+Thus
 
 $$\frac{1}{k_{B}T} = - \frac{\partial P^{th}}{\partial\varepsilon}$$
 
@@ -3068,7 +3433,9 @@ Chapter 2 already establishes this intensive compatibility-slope interpretation.
 
 From the fundamental differential,
 
-$$p = - \left( \frac{\partial U}{\partial V} \right)_{\Sigma,N,X}.$$Equivalently,
+$$p = - \left( \frac{\partial U}{\partial V} \right)_{\Sigma,N,X}.$$
+
+Equivalently,
 
 $$\frac{p}{k_{B}T} = \left( \frac{\partial\ln W}{\partial V} \right)_{U,N,X}.$$
 
@@ -3082,7 +3449,9 @@ Molecular collisions remain a valid mechanical realization of pressure. They nee
 
 For species $i$,
 
-$$\mu_{i} = \left( \frac{\partial U}{\partial N_{i}} \right)_{\Sigma,V,N_{j \neq i},X}$$In the entropy representation,
+$$\mu_{i} = \left( \frac{\partial U}{\partial N_{i}} \right)_{\Sigma,V,N_{j \neq i},X}$$
+
+In the entropy representation,
 
 $$- \frac{\mu_{i}}{k_{B}T} = \left( \frac{\partial\ln W}{\partial N_{i}} \right)_{U,V,N_{j \neq i},X}.$$
 
@@ -3120,7 +3489,9 @@ $C^{out} = F$ or $C^{out} = p$
 
 or any other universal dimensional identity. Rather,
 
-$$C^{out}\text{ }d\lambda \longleftrightarrow \frac{Y_{\alpha}dX_{\alpha}}{k_{B}T}$$under the specified physical read.
+$$C^{out}\text{ }d\lambda \longleftrightarrow \frac{Y_{\alpha}dX_{\alpha}}{k_{B}T}$$
+
+under the specified physical read.
 
 Retention therefore remains a generalized work-like relation rather than one particular form of mechanical work.
 
@@ -3154,7 +3525,9 @@ $$T, p, \mu_{i}, Y_{\alpha}$$
 
 specify energetic slopes of that extent. Thus, schematically,
 
-$$\text{extensive~variable} = \text{readable~thermodynamic~distinction}$$while
+$$\text{extensive~variable} = \text{readable~thermodynamic~distinction}$$
+
+while
 
 $$\text{intensive~variable} = \text{energetic~slope~of~that~distinction}\text{.}$$
 
@@ -3168,9 +3541,12 @@ $$U\left( \Sigma,V,N_{i},\ldots \right),$$
 
 conventional thermodynamics constructs other potentials by Legendre transformation. For a simple compressible system,
 
-$${H = U + pV
-}{F = U - T\Sigma
-}$$and
+$$\begin{gathered}
+{H = U + pV}\\
+{F = U - T\Sigma}
+\end{gathered}$$
+
+and
 
 $$G = U + pV - T\Sigma.$$
 
@@ -3190,7 +3566,7 @@ Thus, Legendre transformation exchanges a readable extensive coordinate for its 
 
 In R²D language, thermodynamic potentials are **boundary-adapted energetic coordinate systems**.
 
-### 7.18 Gibbs Free Energy Is the Natural Fixed-$T,p$ Read
+### 7.18 Gibbs Free Energy Is the Natural $\text{Fixed-}T,p$ Read
 
 The Chapter 1 result now has a clearer thermodynamic location. For Gibbs free energy,
 
@@ -3198,7 +3574,9 @@ $$G = G\left( T,p,N_{i},\ldots \right).$$
 
 Its differential is
 
-$$dG = - \Sigma\text{ }dT + V\text{ }dp + \sum_{i}\mu_{i}\text{ }dN_{i} + \cdots.$$At fixed
+$$dG = - \Sigma\text{ }dT + V\text{ }dp + \sum_{i}\mu_{i}\text{ }dN_{i} + \cdots.$$
+
+At fixed
 
 $$T, p,$$
 
@@ -3210,7 +3588,7 @@ For one reaction event,
 
 $$\Delta g$$
 
-is therefore the natural energetic directional coordinate of that fixed-$T,p$ boundary. Chapter 1 established
+is therefore the natural energetic directional coordinate of that $\text{fixed-}T,p$ boundary. Chapter 1 established
 
 $$\Delta S + \Delta P = - \frac{\Delta g}{k_{B}T}.$$
 
@@ -3218,7 +3596,7 @@ The exactness of this mapping does not require Gibbs free energy to be primitive
 
 ### 7.19 Possibility Is Not Universally Enthalpy
 
-The restricted thermal-bath mapping remains valid. Under the fixed-$T,p$ reservoir construction,
+The restricted thermal-bath mapping remains valid. Under the $\text{fixed-}T,p$ reservoir construction,
 
 $$\Delta P^{th} = - \frac{\Delta H}{k_{B}T}$$
 
@@ -3254,15 +3632,21 @@ This is a load-dependent directional energy coordinate. It is not the total inte
 
 Complete retention occurs when
 
-$$A_{\mathcal{C}} = 0.$$Equivalently,
+$$A_{\mathcal{C}} = 0.$$
 
-$$P_{\mathcal{C}} = R_{\mathcal{C}}.$$Energetically,
+Equivalently,
+
+$$P_{\mathcal{C}} = R_{\mathcal{C}}.$$
+
+Energetically,
 
 $$\mathcal{P}_{\mathcal{C}} = \mathcal{R}_{\mathcal{C}}.$$
 
 This is the primitive R²D stall condition. It should not be replaced by a kinetic criterion. Zero displacement or zero velocity may follow from stall under a particular mechanical read. They do not define it. For muscle,
 
-$$F_{o}d = Fd$$gives
+$$F_{o}d = Fd$$
+
+gives
 
 $$F = F_{o}.$$
 
@@ -3290,9 +3674,9 @@ Chapter 11 develops this thermodynamic-rate read explicitly. This is not a unive
 
 Thus, the R²D law is recursive cross-boundary invariance whereas the first law is energetic closure of a specified thermodynamic read. The two should not be collapsed.
 
-A mechanical read of the local asymmetry can itself contain a local distinguishability. In muscle, for example, $k_{B}TAₙ$ is read as a force-like asymmetry multiplied by the local mechanical interval dₙ. The local energetic-rate read therefore contains the product dₙrₙ.
+A mechanical read of the local asymmetry can itself contain a local distinguishability. In muscle, for example, $k_{B}TA_{n}$ is read as a force-like asymmetry multiplied by the local mechanical interval dₙ. The local energetic-rate read therefore contains the product dₙrₙ.
 
-$$b_{H} \equiv \lambda_{n} r_{n} \rightarrow d_{n} r_{n} (muscle read)$$
+$$b_{H} \equiv \lambda_{n} r_{n} \rightarrow d_{n} r_{n}\text{~(muscle~read)}$$
 
 Hill's $b_{H}$ therefore need not be interpreted as an intrinsic constant of the multiplicity landscape. It is the mechanical read of local recurrence-weighted distinguishability. Chapter 11 develops this calibration quantitatively.
 
@@ -3324,7 +3708,9 @@ $$\delta\Phi.$$
 
 Therefore,
 
-$$C^{\Phi}\lambda \neq \delta\Phi$$as a primitive identity.
+$$C^{\Phi}\lambda \neq \delta\Phi$$
+
+as a primitive identity.
 
 The First Law governs energetic closure. The Second Law governs reciprocal versus nonreciprocal realization. A particular physical system may establish a quantitative bridge between frictional work and generated entropy. That bridge is a thermodynamic realization, not a definition inserted into R²D.
 
@@ -3348,7 +3734,9 @@ $$\mathcal{P =}F_{o}d.$$
 
 At load $F$,
 
-$$\mathcal{R =}Fd.$$Thus,
+$$\mathcal{R =}Fd.$$
+
+Thus,
 
 $$\mathcal{A =}\left( F_{o} - F \right)d.$$
 
@@ -3356,9 +3744,9 @@ The local closure recurrence rate provides a physical recurrence read. Define th
 
 $$b_{H} = \lambda_{n} r_{n}$$
 
-For muscle, λₙ has the mechanical read dₙ, so $b_{H} = dₙrₙ$. The enclosing muscle boundary reads shortening through
+For muscle, λₙ has the mechanical read dₙ, so $b_{H} = d_{n}r_{n}$. The enclosing muscle boundary reads shortening through
 
-$$V = \lambda ₙ₊₁ rₙ₊₁$$
+$$V = \lambda_{n+1} r_{n+1}$$
 
 Chapter 11 then identifies the productive and frictional mechanical reads and obtains
 
@@ -3380,7 +3768,9 @@ $$T = \left( \frac{\partial U}{\partial\Sigma} \right)_{V}$$
 
 and
 
-$$- p = \left( \frac{\partial U}{\partial V} \right)_{\Sigma}.$$Therefore,
+$$- p = \left( \frac{\partial U}{\partial V} \right)_{\Sigma}.$$
+
+Therefore,
 
 $$\left( \frac{\partial T}{\partial V} \right)_{\Sigma} = - \left( \frac{\partial p}{\partial\Sigma} \right)_{V}.$$
 
@@ -3434,9 +3824,9 @@ $$A = P - R.$$
 
 Stall:
 
-$$P = R\text{\:\,} \Longleftrightarrow \text{\:\,}A = 0.$$
+$$P = R\quad  \Longleftrightarrow \quad A = 0.$$
 
-Fixed-$T,p$ Gibbs read:
+$\text{Fixed-}T,p$ Gibbs read:
 
 $$\Delta S + \Delta P = - \frac{\Delta g}{k_{B}T}.$$
 
@@ -3444,19 +3834,21 @@ Restricted thermal possibility read:
 
 $$\Delta P^{th} = - \frac{\Delta H}{k_{B}T}.$$
 
-First Law: $\text{energetic~closure~within~a~specified~thermodynamic~boundary}\text{.}$
+First Law: $\text{energetic closure within a specified thermodynamic boundary}\text{.}$
 
-R²D Law: $\text{recurrence-weighted~relation~between~adjacent-boundary~reads}\text{.}$
+R²D Law: $\text{recurrence-weighted relation between adjacent-boundary reads}\text{.}$
 
-Second Law: $\text{nonreciprocal~realization} \leftrightarrow \text{enclosing~background~production}\text{.}$
+Second Law: $\text{nonreciprocal realization} \leftrightarrow \text{enclosing background production}\text{.}$
 
 ### 7.29 What Has Been Established and What Has Been Mapped
 
 The logical status should remain explicit. Part I establishes the dimensionless count architecture:
 
-$${S = \ln W,
-}{R = C^{out}\lambda,
-}{A = P - R,}$$
+$$\begin{gathered}
+{S = \ln W,}\\
+{R = C^{out}\lambda,}\\
+{A = P - R,}
+\end{gathered}$$
 
 the recurrence-weighted R²D law, and the decomposition
 
@@ -3502,9 +3894,11 @@ $$A = P - R.$$
 
 The R²D law relates recurrence-weighted reads of the same recursive occurrence across adjacent boundaries. The First Law requires energetic closure when a valid thermodynamic energetic boundary closes. The Second Law determines whether realization is reciprocal or produces enclosing background. Thus:
 
-$${R^{2}\text{D~Law} = \text{recursive~readability}
-}{\text{First~Law} = \text{local~energetic~closure}
-}{\text{Second~Law} = \text{realization~reciprocity~and~background}\text{.}}$$
+$$\begin{gathered}
+{R^{2}\text{D~Law} = \text{recursive~readability}}\\
+{\text{First~Law} = \text{local~energetic~closure}}\\
+{\text{Second~Law} = \text{realization~reciprocity~and~background}\text{.}}
+\end{gathered}$$
 
 None requires a universally conserved primitive energy object. The thermodynamic regime is instead the regime in which recursive count, energetic state, conjugate constraint, recurrence, work, heat, and background are sufficiently jointly readable to support a closed thermodynamic description.
 
@@ -3688,11 +4082,14 @@ $$\frac{\Theta_{k}}{\Theta_{i}} = \frac{K_{eq}}{Q}.$$
 
 Therefore,
 
-$${Q < K_{eq}\text{\:\,} \Longleftrightarrow \text{\:\,}\Theta_{k} > \Theta_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}\Delta_{r}G < 0,
-}{Q = K_{eq}\text{\:\,} \Longleftrightarrow \text{\:\,}\Theta_{k} = \Theta_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}\Delta_{r}G = 0,
-}$$and
+$$\begin{gathered}
+{Q < K_{eq}\quad  \Longleftrightarrow \quad \Theta_{k} > \Theta_{i}\quad  \Longleftrightarrow \quad \Delta_{r}G < 0,}\\
+{Q = K_{eq}\quad  \Longleftrightarrow \quad \Theta_{k} = \Theta_{i}\quad  \Longleftrightarrow \quad \Delta_{r}G = 0,}
+\end{gathered}$$
 
-$$Q > K_{eq}\text{\:\,} \Longleftrightarrow \text{\:\,}\Theta_{k} < \Theta_{i}\text{\:\,} \Longleftrightarrow \text{\:\,}\Delta_{r}G > 0.$$
+and
+
+$$Q > K_{eq}\quad  \Longleftrightarrow \quad \Theta_{k} < \Theta_{i}\quad  \Longleftrightarrow \quad \Delta_{r}G > 0.$$
 
 The same chemical reaction mechanism can therefore be supported in opposite directions simply by changing the enclosing chemical state.
 
@@ -3704,7 +4101,7 @@ Thus, the same local mechanism with different enclosing compatibility can have d
 
 The H-theorem now reappears in a more revealing role. Chapter 5 treated it as the historical statistical-mechanical problem of irreversible direction. The conventional kinetic narrative is
 
-$$molecular collisions \longrightarrow distribution change \longrightarrow relaxation.$$
+$$\text{molecular~collisions} \longrightarrow \text{distribution~change} \longrightarrow \text{relaxation}.$$
 
 But the H-theorem requires statistical organization of the incoming molecular ensemble that is not supplied by the reversible collision law itself. The attached notes therefore rewrite the causal architecture as
 
@@ -3770,9 +4167,13 @@ The local event remains necessary. It is not thereby the source of the state-lev
 
 Equilibrium makes the separation particularly clear. At chemical equilibrium,
 
-$$Q = K_{eq},$$so
+$$Q = K_{eq},$$
 
-$$\Delta_{r}G = 0.$$Equivalently,
+so
+
+$$\Delta_{r}G = 0.$$
+
+Equivalently,
 
 $$\Theta_{k} = \Theta_{i}.$$
 
@@ -3802,9 +4203,9 @@ $$\text{collisions} \neq 0.$$
 
 Thus, in both cases direction can vanish while the mechanism remains active. This is strong evidence that mechanism and direction are different causal objects.
 
-The mechanism answers: $\text{How~is~the~state~relation~locally~realized?}$
+The mechanism answers: $\text{How is the state relation locally realized?}$
 
-The enclosing thermodynamic or statistical state answers: $\text{Which~direction~is~supported?}$
+The enclosing thermodynamic or statistical state answers: $\text{Which direction is supported?}$
 
 ### 8.13 Mass Action Is a Realization Law
 
@@ -3852,11 +4253,11 @@ $$\Theta \longrightarrow \text{direction}$$
 
 is the possible-count relation.
 
-$$a_{j},\text{\:\,}Q,\text{\:\,}\Delta_{r}G$$
+$$a_{j},\quad Q,\quad \Delta_{r}G$$
 
 are thermodynamic reads of that chemical directional structure.
 
-$$r_{+},\text{\:\,}r_{-},\text{\:\,}k_{+},\text{\:\,}k_{-}$$
+$$r_{+},\quad r_{-},\quad k_{+},\quad k_{-}$$
 
 describe kinetic realization. The conceptual error occurs only when the last layer is promoted to the causal source of the first. The reaction events are real. The rates are real. The molecular encounters are real. What R²D rejects is the inference:
 
@@ -3942,7 +4343,7 @@ That is the problem of chemical kinetics, mass action, detailed balance, and cou
 
 ### 9.1 The Question Changes from Direction to Realization
 
-The preceding chapters have already determined chemical direction. For a reaction under the fixed-$T,p$ thermodynamic conditions of the Gibbs bridge,
+The preceding chapters have already determined chemical direction. For a reaction under the $\text{fixed-}T,p$ thermodynamic conditions of the Gibbs bridge,
 
 $$\Delta G^{pre} = \Delta S + \Delta P = - \frac{\Delta_{r}G}{RT}.$$
 
@@ -3958,9 +4359,10 @@ But: **How frequently is an already-defined chemical direction locally realized?
 
 Mass-action kinetics can accurately describe how often a chemical relation is realized without thereby establishing that molecular encounters are the source of the direction being realized. The separation is
 
-$${\text{t}\text{hermodynamics} \rightarrow \text{direction}
-}{\text{kinetics} \rightarrow \text{realization}\text{.}
-}$$
+$$\begin{gathered}
+{\text{t}\text{hermodynamics} \rightarrow \text{direction}}\\
+{\text{kinetics} \rightarrow \text{realization}\text{.}}
+\end{gathered}$$
 
 The two must subsequently be consistent. They are not the same relation.
 
@@ -3972,15 +4374,21 @@ $$\nu_{n,i}$$
 
 be the number of realized occurrences associated with macrostate $i$ within a specified finite realization domain. Its logarithmic coordinate is
 
-$$\tau_{n,i} = \ln\nu_{n,i}.$$For two macrostates,
+$$\tau_{n,i} = \ln\nu_{n,i}.$$
+
+For two macrostates,
 
 $$\Delta\tau_{n,i \rightarrow k} = \ln\left( \frac{\nu_{n,k}}{\nu_{n,i}} \right).$$
 
 But Part I is explicit about what this does **not** mean. The realization domain defining $\nu$ is not assumed to be a physical time interval. Therefore,
 
-$$\tau$$is not physical time, and
+$$\tau$$
 
-$$\Delta\tau$$is not a rate.
+is not physical time, and
+
+$$\Delta\tau$$
+
+is not a rate.
 
 Chemical kinetics therefore requires a physical readout of occurrence count. It does not permit physical rate to be inserted into Part I retroactively.
 
@@ -3994,7 +4402,9 @@ When a physical time coordinate is supplied, closure recurrence acquires the rat
 
 Suppose a reversible chemical transformation is observed during a physical interval
 
-$$\Delta t.$$Let
+$$\Delta t.$$
+
+Let
 
 $$N_{+}$$
 
@@ -4004,15 +4414,21 @@ $$N_{-}$$
 
 the number of reverse events. The corresponding one-way reaction fluxes are
 
-$$J_{+} = \frac{N_{+}}{\Delta t}$$and
+$$J_{+} = \frac{N_{+}}{\Delta t}$$
+
+and
 
 $$J_{-} = \frac{N_{-}}{\Delta t}.$$
 
 Absolute flux therefore requires a physical time coordinate. But the ratio does not:
 
-$$\frac{J_{+}}{J_{-}} = \frac{N_{+}/\Delta t}{N_{-}/\Delta t}.$$Hence,
+$$\frac{J_{+}}{J_{-}} = \frac{N_{+}/\Delta t}{N_{-}/\Delta t}.$$
 
-$$\frac{J_{+}}{J_{-}} = \frac{N_{+}}{N_{-}}.$$Taking logarithms,
+Hence,
+
+$$\frac{J_{+}}{J_{-}} = \frac{N_{+}}{N_{-}}.$$
+
+Taking logarithms,
 
 $$\ln\left( \frac{J_{+}}{J_{-}} \right) = \ln\left( \frac{N_{+}}{N_{-}} \right).$$
 
@@ -4036,17 +4452,25 @@ $$J_{-} = k_{-}\prod_{j}a_{j}^{\beta_{j}}.$$
 
 The reaction quotient is
 
-$$Q = \frac{\prod_{j}a_{j}^{\beta_{j}}}{\prod_{j}a_{j}^{\alpha_{j}}}.$$Therefore,
+$$Q = \frac{\prod_{j}a_{j}^{\beta_{j}}}{\prod_{j}a_{j}^{\alpha_{j}}}.$$
 
-$$\frac{J_{+}}{J_{-}} = \frac{k_{+}}{k_{-}}\frac{1}{Q}.$$At equilibrium,
+Therefore,
 
-$$J_{+} = J_{-},$$and
+$$\frac{J_{+}}{J_{-}} = \frac{k_{+}}{k_{-}}\frac{1}{Q}.$$
+
+At equilibrium,
+
+$$J_{+} = J_{-},$$
+
+and
 
 $$Q = K_{eq}.$$
 
 Thus, for this reversible elementary mass-action realization,
 
-$$\frac{k_{+}}{k_{-}} = K_{eq}.$$Consequently,
+$$\frac{k_{+}}{k_{-}} = K_{eq}.$$
+
+Consequently,
 
 $$\frac{J_{+}}{J_{-}} = \frac{K_{eq}}{Q}.$$
 
@@ -4060,13 +4484,21 @@ $$\frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}} = \frac{K_{eq}}{Q}.$$
 
 The mass-action result therefore gives
 
-$$\frac{J_{+}}{J_{-}} = \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}}.$$And because
+$$\frac{J_{+}}{J_{-}} = \frac{\Theta_{n + 1 \mid n,k}}{\Theta_{n + 1 \mid n,i}}.$$
 
-$$\ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right) = - \frac{\Delta_{r}G}{RT},$$we obtain
+And because
 
-$$\ln\left( \frac{J_{+}}{J_{-}} \right) = - \frac{\Delta_{r}G}{RT}.$$Equivalently,
+$$\ln\left( \frac{\Theta_{k}}{\Theta_{i}} \right) = - \frac{\Delta_{r}G}{RT},$$
 
-$$\frac{J_{+}}{J_{-}} = \exp\left( - \frac{\Delta_{r}G}{RT} \right).$$For one molecular reaction event,
+we obtain
+
+$$\ln\left( \frac{J_{+}}{J_{-}} \right) = - \frac{\Delta_{r}G}{RT}.$$
+
+Equivalently,
+
+$$\frac{J_{+}}{J_{-}} = \exp\left( - \frac{\Delta_{r}G}{RT} \right).$$
+
+For one molecular reaction event,
 
 $$\frac{J_{+}}{J_{-}} = \exp\left( - \frac{\Delta G_{sys}}{k_{B}T} \right).$$
 
@@ -4096,7 +4528,7 @@ The first is directional:
 
 $$\frac{J_{+}}{J_{-}} = e^{- \Delta_{r}G/RT}.$$
 
-The second is kinetic: $\text{How~large~are~}J_{+}\text{~and~}J_{-}\text{~individually?}$
+The second is kinetic: $\text{How large are }J_{+}\text{ and }J_{-}\text{ individually?}$
 
 The first is fixed by thermodynamic direction. The second depends on the local realization geometry and on the enclosing compatibility and constraint relations under which that geometry is realized. Mechanism therefore matters, but it does not set an absolute recurrence scale independently of the thermodynamic boundary.
 
@@ -4104,7 +4536,7 @@ $$\text{thermodynamic~asymmetry} \rightarrow \text{forward/reverse~bias}.$$
 
 while
 
-$$local realization geometry + enclosing relation \rightarrow recurrence frequency$$
+$$\text{local~realization~geometry} + \text{enclosing~relation} \rightarrow \text{recurrence~frequency}$$
 
 A mechanism can change recurrence without changing thermodynamic direction; conversely, enclosing temperature, pressure, activity, or mechanical constraint can change recurrence while the local mechanism and native multiplicity classification remain available.
 
@@ -4118,7 +4550,9 @@ $$\Delta W_{n} = 0 \nRightarrow \Delta N_{C,n} = 0.$$
 
 This immediately explains the logical role of catalysis. A catalyst alters local realization geometry and recurrence, not a traversed pathway. dIt may change the magnitudes of
 
-$$k_{+}$$and
+$$k_{+}$$
+
+and
 
 $$k_{-}.$$
 
@@ -4128,9 +4562,13 @@ $$\frac{k_{+}}{k_{-}} = K_{eq}$$
 
 for the corresponding elementary reversible step. Thus, the catalyst may strongly alter
 
-$$J_{+}$$and
+$$J_{+}$$
 
-$$J_{-},$$while leaving
+and
+
+$$J_{-},$$
+
+while leaving
 
 $$\frac{J_{+}}{J_{-}}$$
 
@@ -4142,17 +4580,25 @@ This provides a particularly clear example of the difference between **mechanism
 
 At equilibrium,
 
-$$Q = K_{eq}.$$Therefore,
+$$Q = K_{eq}.$$
+
+Therefore,
 
 $$\Delta_{r}G = 0.$$
 
 The forward-to-reverse flux relation becomes
 
-$$\frac{J_{+}}{J_{-}} = 1.$$Hence,
+$$\frac{J_{+}}{J_{-}} = 1.$$
 
-$$J_{+} = J_{-}.$$But generally,
+Hence,
 
-$$J_{+} \neq 0$$and
+$$J_{+} = J_{-}.$$
+
+But generally,
+
+$$J_{+} \neq 0$$
+
+and
 
 $$J_{-} \neq 0.$$
 
@@ -4160,7 +4606,9 @@ Forward and reverse reaction occurrences remain active. Forward reactions contin
 
 This as the decisive conceptual experiment: the molecular mechanism remains while net chemical direction disappears. Thus,
 
-$$\text{equilibrium} \neq \text{absence~of~occurrence}\text{.}$$Instead,
+$$\text{equilibrium} \neq \text{absence~of~occurrence}\text{.}$$
+
+Instead,
 
 $$\text{equilibrium} = \text{reciprocal~forward/reverse~realization}\text{.}$$
 
@@ -4180,7 +4628,9 @@ $$\Delta G^{pre} = 0.$$
 
 The enclosing boundary supplies no net directional preference between the two chemical alternatives. The local kinetic realization then satisfies
 
-$$J_{+} = J_{-}.$$Thus:
+$$J_{+} = J_{-}.$$
+
+Thus:
 
 $$\text{equal~enclosing~directional~support} \longleftrightarrow \text{equal~opposed~kinetic~realization}\text{.}$$
 
@@ -4200,7 +4650,9 @@ Chemical detailed balance, however, is usually written for opposed transitions o
 
 For a minimal two-state chemical closure in which the forward and reverse reaction events are themselves the two complete opposed legs, the identification may be direct:
 
-$$\nu_{H} = N_{+}, \nu_{L} = N_{-}.$$Then equilibrium gives
+$$\nu_{H} = N_{+}, \nu_{L} = N_{-}.$$
+
+Then equilibrium gives
 
 $$\eta_{\mathcal{C}} = 1.$$
 
@@ -4220,11 +4672,17 @@ This establishes a directional kinetic bias. But Part I explicitly states that a
 
 A closure may possess
 
-$$\Delta P_{\mathcal{C}} \neq 0$$while nevertheless satisfying
+$$\Delta P_{\mathcal{C}} \neq 0$$
 
-$$\eta_{\mathcal{C}} = 1.$$Or it may satisfy
+while nevertheless satisfying
 
-$$\Delta P_{\mathcal{C}} \neq 0$$and
+$$\eta_{\mathcal{C}} = 1.$$
+
+Or it may satisfy
+
+$$\Delta P_{\mathcal{C}} \neq 0$$
+
+and
 
 $$0 < \eta_{\mathcal{C}} < 1.$$
 
@@ -4252,7 +4710,9 @@ $$\frac{J_{+}}{J_{-}}$$
 
 is already constrained by
 
-$$\frac{K_{eq}}{Q}.$$And Chapter 8 showed that
+$$\frac{K_{eq}}{Q}.$$
+
+And Chapter 8 showed that
 
 $$- \ln Q = \Delta P - \Delta P^{\circ}.$$
 
@@ -4266,13 +4726,21 @@ $$\frac{\Theta_{k}}{\Theta_{i}} = \frac{K_{eq}}{Q} = \exp\left( - \frac{\Delta_{
 
 Each term belongs to a different scientific language.
 
-$$\frac{\Theta_{k}}{\Theta_{i}}$$is the primitive compatible-count ratio.
+$$\frac{\Theta_{k}}{\Theta_{i}}$$
 
-$$\frac{K_{eq}}{Q}$$is the chemical-state ratio.
+is the primitive compatible-count ratio.
 
-$$- \frac{\Delta_{r}G}{RT}$$is its logarithmic energetic read.
+$$\frac{K_{eq}}{Q}$$
 
-$$\frac{J_{+}}{J_{-}}$$is its kinetic realization ratio.
+is the chemical-state ratio.
+
+$$- \frac{\Delta_{r}G}{RT}$$
+
+is its logarithmic energetic read.
+
+$$\frac{J_{+}}{J_{-}}$$
+
+is its kinetic realization ratio.
 
 The directional organization does not first appear at the final term. The final term realizes a relation already present in the first. This is the chemical version of the R²D causal architecture:
 
@@ -4286,13 +4754,13 @@ $$r_{n} = \frac{N_{C,n}}{\Delta t}$$
 
 This physical rate is not 1/ν and not 1/τ. The primitive realization domain defining occurrence count need not be a time interval, and τ=lnν remains a logarithmic occurrence coordinate. Physical rate is a later read of raw recurrence count relative to a physical clock.
 
-$$r_{n} \neq \frac{1}{\nu_{n}} and r_{n} \neq \frac{1}{\tau_{n}}$$
+$$r_{n} \neq \frac{1}{\nu_{n}}\text{~and~}r_{n} \neq \frac{1}{\tau_{n}}$$
 
 The important consequence is that closure recurrence can vary while native multiplicity remains fixed. The physical rate therefore reads realized recurrence, not a constant of the multiplicity landscape.
 
 ### 9.15 Rate Is Defined Before Activation Barriers
 
-A chemical rate does not require an activation barrier for its definition. For a completed local realization $\mathcal{C}_{n}$, let
+A chemical rate does not require an activation barrier for its definition. For a completed local realization $\mathcal{C} _ {n}$, let
 
 $$N_{\mathcal{C}_{n}}$$
 
@@ -4308,7 +4776,9 @@ The native state architecture may remain unchanged while the recurrence rate cha
 
 Arrhenius and Eyring relations provide successful thermodynamic representations of this dependence. They assign quantities such as
 
-$$E_{a}$$and
+$$E_{a}$$
+
+and
 
 $$\Delta G^{\ddagger}$$
 
@@ -4316,7 +4786,9 @@ to the observed variation of recurrence with thermodynamic conditions.
 
 Within R²D, these quantities are therefore not required to define rate. They are later physical coordinates used to represent the dependence of rate on enclosing conditions. Thus,
 
-$$\text{recurrence} \rightarrow \text{physical~rate} \rightarrow \text{activation~representation}$$Not
+$$\text{recurrence} \rightarrow \text{physical~rate} \rightarrow \text{activation~representation}$$
+
+Not
 
 $$\text{activation~barrier} \rightarrow \text{primitive~occurrence}\text{.}$$
 
@@ -4402,7 +4874,9 @@ $$J_{\pm} = \frac{N_{\pm}}{\Delta t}.$$
 
 Thus, thermodynamics determines directional ratio, while the absolute recurrence scale is jointly conditioned by local realization geometry and the enclosing thermodynamic relation. At equilibrium, direction can vanish while forward and reverse realizations remain nonzero.
 
-$$\Delta_{r}G = 0$$and
+$$\Delta_{r}G = 0$$
+
+and
 
 $$J_{+} = J_{-},$$
 
@@ -4448,15 +4922,21 @@ $$\Delta G_{1}^{pre} = - \frac{\Delta_{r}G_{1}}{RT},$$
 
 so
 
-$$\Delta G_{1}^{pre} < 0.$$Now consider a second reaction,
+$$\Delta G_{1}^{pre} < 0.$$
 
-$$A \rightleftharpoons B,$$with
+Now consider a second reaction,
+
+$$A \rightleftharpoons B,$$
+
+with
 
 $$\Delta_{r}G_{2} < 0.$$
 
 If the two reactions are physically coupled so that the relevant thermodynamic transformation is
 
-$$X + A \rightarrow Y + B,$$conventional thermodynamics gives
+$$X + A \rightarrow Y + B,$$
+
+conventional thermodynamics gives
 
 $$\Delta_{r}G_{coup} = \Delta_{r}G_{1} + \Delta_{r}G_{2}.$$
 
@@ -4522,15 +5002,21 @@ This mirrors Part I's distinction between causal realization and recursive carry
 
 The same result can be written entirely in count form. For the first reaction,
 
-$$\Delta G_{1}^{pre} = \ln\left( \frac{\Theta_{1, +}}{\Theta_{1, -}} \right).$$For the second,
+$$\Delta G_{1}^{pre} = \ln\left( \frac{\Theta_{1, +}}{\Theta_{1, -}} \right).$$
+
+For the second,
 
 $$\Delta G_{2}^{pre} = \ln\left( \frac{\Theta_{2, +}}{\Theta_{2, -}} \right).$$
 
 For a coupled relation in which the compatible multiplicities compose multiplicatively,
 
-$$\Delta G_{coup}^{pre} = \Delta G_{1}^{pre} + \Delta G_{2}^{pre}.$$Therefore,
+$$\Delta G_{coup}^{pre} = \Delta G_{1}^{pre} + \Delta G_{2}^{pre}.$$
 
-$$\Delta G_{coup}^{pre} = \ln\left\lbrack \frac{\Theta_{1, +}}{\Theta_{1, -}}\frac{\Theta_{2, +}}{\Theta_{2, -}} \right\rbrack.$$Exponentiating,
+Therefore,
+
+$$\Delta G_{coup}^{pre} = \ln\left\lbrack \frac{\Theta_{1, +}}{\Theta_{1, -}}\frac{\Theta_{2, +}}{\Theta_{2, -}} \right\rbrack.$$
+
+Exponentiating,
 
 $$\frac{\Theta_{coup, +}}{\Theta_{coup, -}} = \frac{\Theta_{1, +}}{\Theta_{1, -}}\frac{\Theta_{2, +}}{\Theta_{2, -}}.$$
 
@@ -4540,7 +5026,9 @@ This is the primitive reason logarithmic free-energy coordinates add when compat
 
 ATP provides the most familiar biological example. For ATP hydrolysis, conventional chemical thermodynamics writes
 
-$$ATP + H_{2}O \rightleftharpoons ADP + P_{i},$$with
+$$ATP + H_{2}O \rightleftharpoons ADP + P_{i},$$
+
+with
 
 $$\Delta_{r}G_{ATP} = \Delta_{r}G_{ATP}^{\circ} + RT\ln Q_{ATP}.$$
 
@@ -4599,7 +5087,7 @@ Thus, a coupled protein is still a passive turbine with respect to the **origin*
 
 If two reactions occur independently, realization of one need not imply realization of the other. Coupling changes that. A protein architecture can make one transition conditional on another.
 
-Schematically, $\chi_{1}$ and $\chi_{2}$ cease to be independently realizable transitions/closures and instead become conditionally-linked parts of a common allowed closure $\mathcal{C}_{coup}.$
+Schematically, $\chi_{1}$ and $\chi_{2}$ cease to be independently realizable transitions/closures and instead become conditionally-linked parts of a common allowed closure $\mathcal{C} _ {coup}.$
 
 The coupling mechanism therefore changes the compatibility structure. It determines which combinations of subordinate realizations belong to the larger occurrence. In R²D language, coupling does not create possibility; coupling constraints how possibility can be jointly realized.
 
@@ -4753,7 +5241,9 @@ $$\Delta G_{coup}^{pre} = \sum_{j}\Delta G_{j}^{pre}$$
 
 A locally unfavorable reaction may therefore be embedded within a larger favorable relation:
 
-$$\Delta_{r}G_{local} > 0$$while
+$$\Delta_{r}G_{local} > 0$$
+
+while
 
 $$\Delta_{r}G_{coup} < 0.$$
 
@@ -4771,7 +5261,7 @@ This brings Part II to the next question. Once a thermal turbine is embedded wit
 
 Part I defines a turbine as a local closure through which an enclosing occurrence is realized. The local closure does not generate the enclosing occurrence. Rather, the enclosing occurrence defines the compatible local realization through which it becomes readable. The revised R²D law makes the recurrence relation between these two boundary readings explicit.
 
-For a representative closure $\mathcal{C}_{n,a}$ at $B_{n}$, let
+For a representative closure $\mathcal{C} _ {n,a}$ at $B_{n}$, let
 
 $$\Delta A_{n,a,\mathcal{C}}$$
 
@@ -4793,21 +5283,27 @@ count completed local closure recurrences and
 
 $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$
 
-count completed enclosing occurrences over one common recurrence-comparison domain $\mathcal{D}_{R}$. Part I postulates
+count completed enclosing occurrences over one common recurrence-comparison domain $\mathcal{D} _ {R}$. Part I postulates
 
 $$\Delta A_{n,a,\mathcal{C}}N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) = C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right).$$
 
 Equivalently, defining
 
-$$\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)},$$the R²D law becomes
+$$\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)},$$
+
+the R²D law becomes
 
 $$\Delta A_{n,a,\mathcal{C}} = C_{n + 1}\lambda_{n + 1}\rho_{n + 1 \mid n,a}.$$
 
 This relation remains dimensionless. Part I assigns no elapsed time to either recurrence count and explicitly leaves a physical-rate interpretation to later domain-specific mapping. Thermodynamics supplies that mapping. When both recurrence counts are observed over the same physical interval $\Delta t$,
 
-$$r_{n} = \frac{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n} \right)}{\Delta t}$$and
+$$r_{n} = \frac{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n} \right)}{\Delta t}$$
 
-$$r_{n + 1} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{\Delta t}.$$Therefore,
+and
+
+$$r_{n + 1} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{\Delta t}.$$
+
+Therefore,
 
 $$\rho_{n + 1 \mid n} = \frac{r_{n + 1}}{r_{n}}.$$
 
@@ -4861,7 +5357,9 @@ The two components are not separate transitions and not separate microscopic pat
 
 The rate-read R²D law therefore becomes
 
-$$\Delta A_{n}r_{n} = \left( C_{n + 1}^{out} + C_{n + 1}^{\Phi} \right)\lambda_{n + 1}r_{n + 1}$$or
+$$\Delta A_{n}r_{n} = \left( C_{n + 1}^{out} + C_{n + 1}^{\Phi} \right)\lambda_{n + 1}r_{n + 1}$$
+
+or
 
 $$\Delta A_{n}r_{n} = C_{n + 1}^{out}\lambda_{n + 1}r_{n + 1} + C_{n + 1}^{\Phi}\lambda_{n + 1}r_{n + 1}.$$
 
@@ -4874,9 +5372,13 @@ Chapter 7 introduced energetic reads of the primitive quantities. For an isother
 $$\mathcal{P}_{n} = k_{B}T\text{ }P_{n},$$
 
 $${\mathcal{R}_{n} = k_{B}T\text{ }R_{n},
-}$$and
+}$$
 
-$$\mathcal{A}_{n} = k_{B}T\text{ }A_{n}.$$Thus,
+and
+
+$$\mathcal{A}_{n} = k_{B}T\text{ }A_{n}.$$
+
+Thus,
 
 $$\mathcal{A}_{n} = \mathcal{P}_{n} - \mathcal{R}_{n}.$$
 
@@ -4910,15 +5412,21 @@ $$d$$
 
 be the locally readable myosin mechanical interval. The muscle energetic read of possibility is
 
-$\mathcal{P}_{n} = F_{o}d$.
+$\mathcal{P} _ {n} = F_{o}d$.
 
 Under load $F$, the energetic read of local retention is
 
-$$\mathcal{R}_{n} = Fd.$$Therefore,
+$$\mathcal{R}_{n} = Fd.$$
 
-$$\mathcal{A}_{n} = \mathcal{P}_{n} - \mathcal{R}_{n} = \left( F_{o} - F \right)d.$$The R²D sequence
+Therefore,
 
-$$P \rightarrow R \rightarrow A$$therefore acquires the muscle read
+$$\mathcal{A}_{n} = \mathcal{P}_{n} - \mathcal{R}_{n} = \left( F_{o} - F \right)d.$$
+
+The R²D sequence
+
+$$P \rightarrow R \rightarrow A$$
+
+therefore acquires the muscle read
 
 $$F_{o}d \rightarrow Fd \rightarrow \left( F_{o} - F \right)d.$$
 
@@ -4928,13 +5436,21 @@ This is not a microscopic power-stroke equation. It is the energetic relation of
 
 The stall condition follows directly. Complete retention satisfies
 
-$$A_{n} = 0.$$Equivalently,
+$$A_{n} = 0.$$
 
-$$P_{n} = R_{n}.$$Energetically,
+Equivalently,
 
-$$\mathcal{P}_{n} = \mathcal{R}_{n}.$$For muscle
+$$P_{n} = R_{n}.$$
 
-$$F_{o}d = Fd,$$so
+Energetically,
+
+$$\mathcal{P}_{n} = \mathcal{R}_{n}.$$
+
+For muscle
+
+$$F_{o}d = Fd,$$
+
+so
 
 $$F = F_{o}.$$
 
@@ -4944,7 +5460,7 @@ $$F_{stall} = \frac{\Delta CP}{d}.$$
 
 It identifies the same condition for thermal ratchets and biological molecular motors. Thus:
 
-$$\text{stall\:\,} \Longleftrightarrow \text{\:\,}P = R\text{\:\,} \Longleftrightarrow \text{\:\,}A = 0.$$
+$$\text{stall~} \Longleftrightarrow \quad P = R\quad  \Longleftrightarrow \quad A = 0.$$
 
 Zero shortening velocity is not the primitive definition of stall. It is the enclosing mechanical consequence. Complete retention gives
 
@@ -5054,7 +5570,7 @@ $$b_{H} = d_{n} r_{n}$$
 
 $$V = \lambda_{n + 1} r_{n + 1}$$
 
-$$C^{out} \rightarrow F, C^{\Phi} \rightarrow a_{H} (boundary - specific force - coordinate reads)$$
+$$C^{out} \rightarrow F, C^{\Phi} \rightarrow a_{H}\text{~(boundary~-~specific~force~-~coordinate~reads)}$$
 
 Under these mappings the R²D relation becomes Hill's equation exactly. Every parameter can been experimentally measured, and the relation holds under many different parameter perturbations. Hill is therefore an empirical thermodynamic calibration of the abstract R²D law, not a first-principles derivation of the muscle parameters.
 
@@ -5066,17 +5582,25 @@ $$F = F_{o}.$$
 
 Then
 
-$$\mathcal{A} = 0$$and therefore
+$$\mathcal{A} = 0$$
 
-$$V = 0.$$External mechanical power vanishes:
+and therefore
+
+$$V = 0.$$
+
+External mechanical power vanishes:
 
 $$FV = 0.$$
 
 But it vanishes because there is no residual local asymmetry available for enclosing realization. At zero load,
 
-$$F = 0.$$Then
+$$F = 0.$$
 
-$$\mathcal{R =}0$$and
+Then
+
+$$\mathcal{R =}0$$
+
+and
 
 $$\mathcal{A = P =}F_{o}d.$$
 
@@ -5086,7 +5610,9 @@ $$FV = 0.$$
 
 The two conditions therefore have opposite local meanings. At stall:
 
-$$A = 0.$$At zero load:
+$$A = 0.$$
+
+At zero load:
 
 $$A = P.$$
 
@@ -5104,7 +5630,9 @@ $${\dot{Q}}_{short} \longleftrightarrow k_{B}TC^{\Phi}\lambda_{n + 1}r_{n + 1}.$
 
 This gives $C^{\Phi}$ a much clearer physical interpretation than the previous manuscript had available. It is not itself heat. It is the constraint component whose realized mechanical work is read as heat when the enclosing directional realization thermalizes. Thus:
 
-$$C^{\Phi} \rightarrow F_{\Phi} \rightarrow F_{\Phi}V \rightarrow {\dot{Q}}_{\Phi}.$$For muscle,
+$$C^{\Phi} \rightarrow F_{\Phi} \rightarrow F_{\Phi}V \rightarrow {\dot{Q}}_{\Phi}.$$
+
+For muscle,
 
 $$F_{\Phi} = aF_{o}.$$
 
@@ -5130,7 +5658,9 @@ $$F_{\Phi}V$$
 
 is irreversibly thermalized at temperature $T$, then
 
-$${\dot{S}}_{gen} = \frac{F_{\Phi}V}{T}.$$For muscle,
+$${\dot{S}}_{gen} = \frac{F_{\Phi}V}{T}.$$
+
+For muscle,
 
 $${\dot{S}}_{gen} = \frac{aF_{o}V}{T}.$$
 
@@ -5154,13 +5684,17 @@ The Hill calibration makes productive and frictional reads visible, but it must 
 
 If
 
-$$\nu_{H}$$and
+$$\nu_{H}$$
+
+and
 
 $$\nu_{L}$$
 
 are the complete occurrence counts of the two opposed closure legs, then
 
-$$\eta_{\mathcal{C}} = \frac{\nu_{L}}{\nu_{H}},$$and occurrence-count loss is
+$$\eta_{\mathcal{C}} = \frac{\nu_{L}}{\nu_{H}},$$
+
+and occurrence-count loss is
 
 $$L_{\tau} = - \ln\eta_{\mathcal{C}}.$$
 
@@ -5170,7 +5704,9 @@ $$\delta_{\mathcal{C}}\Phi_{n + 1} = L_{\tau}.$$
 
 Productive output instead belongs to
 
-$$C^{out}\lambda_{n + 1}r_{n + 1}.$$Thus
+$$C^{out}\lambda_{n + 1}r_{n + 1}.$$
+
+Thus
 
 $$\text{productive~output} \neq \text{irreversibility}\text{.}$$
 
@@ -5184,17 +5720,29 @@ The first relation partitions how the enclosing constrained occurrence is physic
 
 This distinction is required by ordinary reversible thermodynamics. For reciprocal realization,
 
-$$\eta_{\mathcal{C}} = 1,$$so
+$$\eta_{\mathcal{C}} = 1,$$
 
-$$L_{\tau} = 0$$and
+so
 
-$$\delta_{\mathcal{C}}\Phi = 0.$$Yet
+$$L_{\tau} = 0$$
 
-$$C^{out} > 0$$and
+and
 
-$$\lambda_{n + 1}r_{n + 1} > 0$$may remain possible. Therefore,
+$$\delta_{\mathcal{C}}\Phi = 0.$$
 
-$${\dot{W}}_{out} > 0$$can coexist with
+Yet
+
+$$C^{out} > 0$$
+
+and
+
+$$\lambda_{n + 1}r_{n + 1} > 0$$
+
+may remain possible. Therefore,
+
+$${\dot{W}}_{out} > 0$$
+
+can coexist with
 
 $$S_{gen} = 0.$$
 
@@ -5222,7 +5770,9 @@ The recursive architecture is unchanged.
 
 The thermal ratchet provides a useful nonbiological comparison. A ratchet can fluctuate continuously at the subordinate level. Local motion alone does not generate thermodynamic direction. When a directional potential is opposed by mechanical retention, productive realization continues only while
 
-$$P > R.$$Stall occurs at
+$$P > R.$$
+
+Stall occurs at
 
 $$P = R.$$
 
@@ -5278,7 +5828,7 @@ $$b_{H} = d_{n} r_{n}$$
 
 Enclosing recurrence-weighted displacement:
 
-$$V = \lambda ₙ₊₁rₙ₊₁$$
+$$V = \lambda_{n+1}r_{n+1}$$
 
 Boundary-specific constraint reads:
 
@@ -5294,15 +5844,15 @@ This is the Hill relation and the quantitative mechanical calibration of the rec
 
 Part I establishes the dimensionless local relation A=P−R with local retention defined by the retaining/output constraint component, complete retention A=0 iff P=R, the enclosing constraint decomposition into retaining/output and background-associated components, and the recurrence-weighted R2D relation.
 
-$$Aₙ = Cₙ₊₁ \lambda ₙ₊₁ \rho ₙ₊₁|ₙ$$
+$$A_{n} = C_{n+1} \lambda_{n+1} \rho_{n+1}|_{n}$$
 
 Part II supplies the physical recurrence read
 
-$$\rho ₙ₊₁|ₙ = rₙ₊₁ / rₙ$$
+$$\rho_{n+1}|_{n} = r_{n+1} / r_{n}$$
 
 and therefore
 
-$$Aₙrₙ = Cₙ₊₁\lambda ₙ₊₁rₙ₊₁$$
+$$A_{n}r_{n} = C_{n+1}\lambda_{n+1}r_{n+1}$$
 
 Chapter 7 locates the First Law as local energetic closure rather than universal primitive conservation. Muscle then supplies the empirical reads b_H=dₙrₙ and V=λₙ₊₁rₙ₊₁, with the retaining/output constraint read as F and the background-associated constraint read as a_H.
 
@@ -5314,11 +5864,11 @@ The Hill relation therefore calibrates the R2D law without requiring b_H, dₙ, 
 
 The complete architecture is now explicit. Enclosing compatibility supplies possibility; the retaining/output component of enclosing constraint supplies local retention; residual local direction is A=P−R. The background-associated constraint does not enter R and instead appears separately in the enclosing realization. The enclosing relation also organizes how frequently the local closure is realized.
 
-$$Wₙ fixed does not require rₙ fixed$$
+$$W_{n}\text{~fixed~does~not~require~}r_{n}\text{~fixed}$$
 
 The R2D law relates the local recurrence-weighted asymmetry to the enclosing recurrence-weighted constrained occurrence:
 
-$$Aₙrₙ = Cₙ₊₁\lambda ₙ₊₁rₙ₊₁$$
+$$A_{n}r_{n} = C_{n+1}\lambda_{n+1}r_{n+1}$$
 
 In muscle, the energetic and mechanical reads are
 
@@ -5424,15 +5974,25 @@ $$W_{conf} \propto V^{N}.$$
 
 Therefore, the dimensionless configurational entropy is
 
-$$S_{conf} = \ln W_{conf} = N\ln V + \text{constant}.$$Hence,
+$$S_{conf} = \ln W_{conf} = N\ln V + \text{constant}.$$
 
-$$\frac{\partial S_{conf}}{\partial V} = \frac{N}{V}.$$But the ideal gas law gives
+Hence,
 
-$$\frac{N}{V} = \frac{p}{k_{B}T}.$$Therefore,
+$$\frac{\partial S_{conf}}{\partial V} = \frac{N}{V}.$$
 
-$$\frac{p}{k_{B}T} = \frac{\partial S_{conf}}{\partial V}.$$Equivalently,
+But the ideal gas law gives
 
-$$p = k_{B}T\frac{\partial S_{conf}}{\partial V}.$$Pressure is therefore the thermal energetic read of the slope of logarithmic configurational multiplicity with respect to volume. This is closely analogous to the temperature construction in Chapter 2. There,
+$$\frac{N}{V} = \frac{p}{k_{B}T}.$$
+
+Therefore,
+
+$$\frac{p}{k_{B}T} = \frac{\partial S_{conf}}{\partial V}.$$
+
+Equivalently,
+
+$$p = k_{B}T\frac{\partial S_{conf}}{\partial V}.$$
+
+Pressure is therefore the thermal energetic read of the slope of logarithmic configurational multiplicity with respect to volume. This is closely analogous to the temperature construction in Chapter 2. There,
 
 $$\frac{1}{k_{B}T}$$
 
@@ -5470,9 +6030,13 @@ This is exactly the same causal distinction developed for the H-theorem and enzy
 
 For Boltzmann kinetics,
 
-$$\text{statistical~relation} \longrightarrow \text{collision~realization}.$$For enzyme kinetics,
+$$\text{statistical~relation} \longrightarrow \text{collision~realization}.$$
 
-$$\text{chemical~relation} \longrightarrow \text{catalytic~realization}.$$For the ideal gas,
+For enzyme kinetics,
+
+$$\text{chemical~relation} \longrightarrow \text{catalytic~realization}.$$
+
+For the ideal gas,
 
 $$\text{thermodynamic~pressure~relation} \longrightarrow \text{molecular~collision~realization}\text{.}$$
 
@@ -5546,9 +6110,13 @@ The simple atmospheric relation used here is valid only as an **isothermal Boltz
 
 The following equations are standard thermodynamics and mechanics used here as the physical realization of the R²D architecture. Hydrostatic equilibrium satisfies
 
-$$\frac{dp}{dz} = - \rho g.$$For particles of mass $m$,
+$$\frac{dp}{dz} = - \rho g.$$
 
-$$\rho = mn,$$where
+For particles of mass $m$,
+
+$$\rho = mn,$$
+
+where
 
 $$n(z)$$
 
@@ -5558,15 +6126,25 @@ $$p(z) = n(z)k_{B}T.$$
 
 For constant $T$,
 
-$$\frac{dp}{dz} = k_{B}T\frac{dn}{dz}.$$Therefore,
+$$\frac{dp}{dz} = k_{B}T\frac{dn}{dz}.$$
 
-$$k_{B}T\frac{dn}{dz} = - mgn.$$Dividing by $n$,
+Therefore,
 
-$$\frac{d\ln n}{dz} = - \frac{mg}{k_{B}T}.$$Integrating from $z_{0}$ to $z$,
+$$k_{B}T\frac{dn}{dz} = - mgn.$$
 
-$$\ln\left\lbrack \frac{n(z)}{n\left( z_{0} \right)} \right\rbrack = - \frac{mg\left( z - z_{0} \right)}{k_{B}T}.$$Exponentiating,
+Dividing by $n$,
 
-$$n(z) = n\left( z_{0} \right)\exp\left\lbrack - \frac{mg\left( z - z_{0} \right)}{k_{B}T} \right\rbrack.$$Since
+$$\frac{d\ln n}{dz} = - \frac{mg}{k_{B}T}.$$
+
+Integrating from $z_{0}$ to $z$,
+
+$$\ln\left\lbrack \frac{n(z)}{n\left( z_{0} \right)} \right\rbrack = - \frac{mg\left( z - z_{0} \right)}{k_{B}T}.$$
+
+Exponentiating,
+
+$$n(z) = n\left( z_{0} \right)\exp\left\lbrack - \frac{mg\left( z - z_{0} \right)}{k_{B}T} \right\rbrack.$$
+
+Since
 
 $$p = nk_{B}T,$$
 
@@ -5580,13 +6158,17 @@ This is the canonical barometric bridge.
 
 The atmosphere provides another example of the exponential structure developed in Chapter 4. The primitive observable ratio is
 
-$$\frac{n(z)}{n\left( z_{0} \right)}.$$Taking the logarithm gives
+$$\frac{n(z)}{n\left( z_{0} \right)}.$$
+
+Taking the logarithm gives
 
 $$\ln\left\lbrack \frac{n(z)}{n\left( z_{0} \right)} \right\rbrack.$$
 
 The thermodynamic read of that logarithmic occupancy ratio is
 
-$$- \frac{\Delta E_{g}}{k_{B}T},$$where
+$$- \frac{\Delta E_{g}}{k_{B}T},$$
+
+where
 
 $$\Delta E_{g} = mg\left( z - z_{0} \right)$$
 
@@ -5676,7 +6258,9 @@ This is another example of the Part II principle that physical direction is read
 
 The barometric equation is often written
 
-$$n(z) = n_{0}e^{- z/H},$$where
+$$n(z) = n_{0}e^{- z/H},$$
+
+where
 
 $$H = \frac{k_{B}T}{mg}.$$
 
@@ -5694,7 +6278,9 @@ This makes scale height a particularly simple physical read of the balance betwe
 
 The rigid-container ideal gas gives
 
-$$\frac{p}{k_{B}T} = \frac{N}{V}.$$The isothermal atmosphere gives
+$$\frac{p}{k_{B}T} = \frac{N}{V}.$$
+
+The isothermal atmosphere gives
 
 $$\frac{d\ln n}{dz} = - \frac{mg}{k_{B}T}.$$
 
@@ -5754,7 +6340,9 @@ $$\frac{p}{k_{B}T} = \frac{N}{V}.$$
 
 For ideal-gas configurational multiplicity,
 
-$$S_{conf} = N\ln V + \text{constant},$$so
+$$S_{conf} = N\ln V + \text{constant},$$
+
+so
 
 $$p = k_{B}T\frac{\partial S_{conf}}{\partial V}.$$
 
@@ -5824,11 +6412,17 @@ $$\Delta_{r}G = RT\ln\left( \frac{a_{2}}{a_{1}} \right).$$
 
 The Gibbs--R²D bridge established earlier gives
 
-$$\Delta G_{1 \rightarrow 2}^{pre} = - \frac{\Delta_{r}G}{RT}.$$Thus,
+$$\Delta G_{1 \rightarrow 2}^{pre} = - \frac{\Delta_{r}G}{RT}.$$
 
-$$\Delta G_{1 \rightarrow 2}^{pre} = \ln\left( \frac{a_{1}}{a_{2}} \right).$$If
+Thus,
 
-$$a_{1} > a_{2},$$then
+$$\Delta G_{1 \rightarrow 2}^{pre} = \ln\left( \frac{a_{1}}{a_{2}} \right).$$
+
+If
+
+$$a_{1} > a_{2},$$
+
+then
 
 $$\Delta G_{1 \rightarrow 2}^{pre} > 0.$$
 
@@ -5860,7 +6454,9 @@ Thus, diffusion is not a new thermodynamic principle. It is the spatial realizat
 
 For an ideal dilute solution,
 
-$$a \propto c.$$Therefore,
+$$a \propto c.$$
+
+Therefore,
 
 $$\Delta P_{1 \rightarrow 2} = \ln\left( \frac{c_{1}}{c_{2}} \right).$$
 
@@ -5884,7 +6480,9 @@ High-to-low concentration is the ideal dilute limit. This is exactly analogous t
 
 Now allow activity to vary continuously with position. At constant temperature,
 
-$$\mu\left( \mathbf{x} \right) = \mu^{\circ} + RT\ln a\left( \mathbf{x} \right).$$Therefore,
+$$\mu\left( \mathbf{x} \right) = \mu^{\circ} + RT\ln a\left( \mathbf{x} \right).$$
+
+Therefore,
 
 $$\nabla\mu = RT\nabla\ln a.$$
 
@@ -5910,11 +6508,17 @@ $$\mathbf{J} = - D\nabla c.$$
 
 This equation is introduced here as the standard physical transport law. It is not derived from Part I. Because
 
-$$\nabla\ln c = \frac{1}{c}\nabla c,$$we may write
+$$\nabla\ln c = \frac{1}{c}\nabla c,$$
 
-$$\mathbf{J} = - Dc\nabla\ln c.$$In the ideal dilute spatial mapping,
+we may write
 
-$$\nabla P = - \nabla\ln c.$$Therefore,
+$$\mathbf{J} = - Dc\nabla\ln c.$$
+
+In the ideal dilute spatial mapping,
+
+$$\nabla P = - \nabla\ln c.$$
+
+Therefore,
 
 $$\mathbf{J} = Dc\nabla P.$$
 
@@ -5924,9 +6528,13 @@ $$\nabla P.$$
 
 The realized amount per area per time is scaled by
 
-$$Dc.$$Thus:
+$$Dc.$$
 
-$$P \rightarrow \text{direction}\text{,}$$while
+Thus:
+
+$$P \rightarrow \text{direction}\text{,}$$
+
+while
 
 $$D \rightarrow \text{kinetic~realization~scale}\text{.}$$
 
@@ -5940,15 +6548,21 @@ $$D.$$
 
 If their concentration gradients are opposite,
 
-$$\nabla c_{A} = - \nabla c_{B},$$then Fick's law gives
+$$\nabla c_{A} = - \nabla c_{B},$$
+
+then Fick's law gives
 
 $$\mathbf{J}_{A} = - \mathbf{J}_{B}.$$
 
 The same diffusion coefficient realizes opposite directions. Therefore, $D$ cannot be the source of diffusive direction. Likewise, if
 
-$$\nabla c = 0,$$then
+$$\nabla c = 0,$$
 
-$$\mathbf{J} = 0$$even though
+then
+
+$$\mathbf{J} = 0$$
+
+even though
 
 $$D > 0.$$
 
@@ -5992,11 +6606,17 @@ Diffusion is a particularly familiar physical realization of that sequence.
 
 Consider equilibrium. When
 
-$$\mu\left( \mathbf{x} \right) = \text{constant},$$then
+$$\mu\left( \mathbf{x} \right) = \text{constant},$$
 
-$$\nabla\mu = 0.$$Therefore,
+then
 
-$$\nabla P = 0$$and
+$$\nabla\mu = 0.$$
+
+Therefore,
+
+$$\nabla P = 0$$
+
+and
 
 $$\mathbf{J} = 0.$$
 
@@ -6014,7 +6634,9 @@ Diffusive equilibrium is a balanced realization, not molecular stillness.
 
 Mass conservation gives
 
-$$\frac{\partial c}{\partial t} = - \nabla \cdot \mathbf{J}.$$Using
+$$\frac{\partial c}{\partial t} = - \nabla \cdot \mathbf{J}.$$
+
+Using
 
 $$\mathbf{J} = - D\nabla c$$
 
@@ -6082,9 +6704,13 @@ $$RT\frac{d\ln c}{dz} + Mg = 0.$$
 
 Therefore,
 
-$$\frac{d\ln c}{dz} = - \frac{Mg}{RT}.$$Integrating,
+$$\frac{d\ln c}{dz} = - \frac{Mg}{RT}.$$
 
-$$c(z) = c_{0}e^{- Mgz/RT}.$$Equivalently, on the molecular scale,
+Integrating,
+
+$$c(z) = c_{0}e^{- Mgz/RT}.$$
+
+Equivalently, on the molecular scale,
 
 $$c(z) = c_{0}e^{- mgz/k_{B}T}.$$
 
@@ -6096,7 +6722,9 @@ This is an important result conceptually: diffusive equilibrium does not require
 
 Biology provides another version of the same structure. A membrane can prevent or selectively limit the spatial realization of a chemical-potential gradient. The gradient may remain present while flux is reduced or eliminated. Thus,
 
-$$\nabla\mu \neq 0$$can coexist with
+$$\nabla\mu \neq 0$$
+
+can coexist with
 
 $$\mathbf{J} = 0$$
 
@@ -6138,15 +6766,25 @@ sets the physical realization scale. A future theory of recurrence and physical 
 
 Diffusion also reconnects naturally to Chapter 6. For a species diffusing at fixed temperature, conventional nonequilibrium thermodynamics writes the local entropy-production rate schematically as
 
-$$\sigma = - \frac{1}{T}\mathbf{J} \cdot \nabla\mu.$$For ordinary passive diffusion,
+$$\sigma = - \frac{1}{T}\mathbf{J} \cdot \nabla\mu.$$
 
-$$\mathbf{J}$$points down the chemical-potential gradient, so
+For ordinary passive diffusion,
 
-$$\mathbf{J} \cdot \nabla\mu \leq 0.$$Therefore,
+$$\mathbf{J}$$
 
-$$\sigma \geq 0.$$In the ideal dilute case,
+points down the chemical-potential gradient, so
 
-$$\mathbf{J} = - \frac{Dc}{RT}\nabla\mu,$$so
+$$\mathbf{J} \cdot \nabla\mu \leq 0.$$
+
+Therefore,
+
+$$\sigma \geq 0.$$
+
+In the ideal dilute case,
+
+$$\mathbf{J} = - \frac{Dc}{RT}\nabla\mu,$$
+
+so
 
 $$\sigma = \frac{Dc}{RT^{2}} \mid \nabla\mu \mid^{2} \geq 0.$$
 
@@ -6176,7 +6814,9 @@ $$\mathbf{J} \neq 0,$$
 
 and irreversible relaxation may produce entropy. Thus:
 
-$$\text{gradient} \neq \text{flux} \neq \text{entropy~production}$$In R²D language:
+$$\text{gradient} \neq \text{flux} \neq \text{entropy~production}$$
+
+In R²D language:
 
 $$\text{possibility} \neq \text{realization} \neq \text{irreversibility}\text{.}$$
 
@@ -6200,11 +6840,17 @@ $$\text{loss~of~subordinate~readable~distinction} \neq \text{destruction~of~phys
 
 The major equations can now be placed side by side. Gibbs direction:
 
-$$- \frac{\Delta_{r}G}{RT} = \Delta G^{pre}.$$Chemical activity:
+$$- \frac{\Delta_{r}G}{RT} = \Delta G^{pre}.$$
 
-$$\Delta P - \Delta P^{\circ} = - \ln Q.$$Spatial activity:
+Chemical activity:
 
-$$\nabla P = - \frac{1}{RT}\nabla\mu.$$Ideal diffusion:
+$$\Delta P - \Delta P^{\circ} = - \ln Q.$$
+
+Spatial activity:
+
+$$\nabla P = - \frac{1}{RT}\nabla\mu.$$
+
+Ideal diffusion:
 
 $$\mathbf{J} = Dc\nabla P.$$
 
@@ -6222,7 +6868,9 @@ $$\Delta G_{1 \rightarrow 2}^{pre} = \ln\left( \frac{a_{1}}{a_{2}} \right).$$
 
 Thus, diffusive direction is a chemical-activity relation. In the continuum limit,
 
-$$\nabla P = - \frac{1}{RT}\nabla\mu.$$For an ideal dilute species,
+$$\nabla P = - \frac{1}{RT}\nabla\mu.$$
+
+For an ideal dilute species,
 
 $$\nabla P = - \nabla\ln c.$$
 
@@ -6232,9 +6880,13 @@ $$\mathbf{J} = Dc\nabla P.$$
 
 This cleanly separates directional thermodynamic support, $P$, from kinetic realization scale, *D*. At equilibrium,
 
-$$\nabla\mu = 0$$and therefore
+$$\nabla\mu = 0$$
 
-$$\mathbf{J} = 0,$$while molecular motion continues.
+and therefore
+
+$$\mathbf{J} = 0,$$
+
+while molecular motion continues.
 
 An external potential or membrane can retain a chemical-potential relation without eliminating it. And when an unretained gradient relaxes irreversibly, conventional entropy production is nonnegative:
 
@@ -6290,9 +6942,13 @@ $$N_{\mathcal{C}_{n,a}}$$
 
 count completed local closure recurrences within one recurrence-comparison domain. At $B_{n + 1}$, the same recursively organized relation is readable through enclosing distinguishability
 
-$$\lambda_{n + 1}$$and total enclosing constraint
+$$\lambda_{n + 1}$$
 
-$$C_{n + 1} = C_{n + 1}^{out} + C_{n + 1}^{\Phi}.$$Let
+and total enclosing constraint
+
+$$C_{n + 1} = C_{n + 1}^{out} + C_{n + 1}^{\Phi}.$$
+
+Let
 
 $$N_{\chi_{n + 1}}$$
 
@@ -6314,7 +6970,9 @@ $$YX,$$
 
 where $X$ is a readable extensive distinction and $Y$ is its conjugate intensive coordinate. The algebraic product can remain finite while
 
-$$X \rightarrow 0$$if
+$$X \rightarrow 0$$
+
+if
 
 $$Y \rightarrow \infty.$$
 
@@ -6344,7 +7002,9 @@ Therefore, an enclosing physical law cannot be extrapolated indefinitely toward 
 
 Schematically,
 
-$$B_{n}\overset{\text{sufficient~readable~recursive~realization}}{\rightarrow}B_{n + 1}.$$But
+$$B_{n}\overset{\text{sufficient~readable~recursive~realization}}{\rightarrow}B_{n + 1}.$$
+
+But
 
 $$B_{n}\overset{\text{insufficient~readable~recursive~realization}}{\not\Rightarrow }B_{n + 1}.$$
 
@@ -6402,7 +7062,9 @@ The Gibbs paradox provides the cleanest finite example. Consider two species $A$
 
 For
 
-$$N_{A}$$members of species $A$ and
+$$N_{A}$$
+
+members of species $A$ and
 
 $$N_{B}$$
 
@@ -6440,7 +7102,9 @@ The Gibbs paradox is often expressed as a puzzling discontinuity. Two gases may 
 
 A count does not depend on how close two labels are in some independently primitive description. It depends on whether the boundary distinguishes them. Thus, the relevant relation is not merely
 
-$$\text{physical~difference} \rightarrow 0.$$It is
+$$\text{physical~difference} \rightarrow 0.$$
+
+It is
 
 $$\text{physical~difference} \rightarrow \text{boundary-relative~readability~of~that~difference}\text{.}$$
 
@@ -6488,7 +7152,9 @@ $$P_{n} = R_{n}.$$
 
 The energetic muscle calibration is
 
-$$\mathcal{P}_{n} = F_{o}d_{n}.$$Therefore,
+$$\mathcal{P}_{n} = F_{o}d_{n}.$$
+
+Therefore,
 
 $$F_{o} = \frac{\mathcal{P}_{n}}{d_{n}}.$$
 
@@ -6526,9 +7192,13 @@ $$d_{n}$$
 
 becomes too small to remain recursively consequential as a muscle-scale mechanical distinction, then the myosin closure may continue while the muscle-scale mechanical well ceases to be realized. Thus, before
 
-$$F_{o} \rightarrow \infty$$can acquire physical meaning,
+$$F_{o} \rightarrow \infty$$
 
-$$d_{n} \rightarrow \text{unreadable~at~the~muscle-scale~relation}$$and therefore
+can acquire physical meaning,
+
+$$d_{n} \rightarrow \text{unreadable~at~the~muscle-scale~relation}$$
+
+and therefore
 
 $$B_{n + 1}^{muscle} \rightarrow \text{collapse~of~the~corresponding~mechanical~landscape}\text{.}$$
 
@@ -6550,11 +7220,17 @@ This thought experiment makes the recursive distinction particularly clear. Even
 
 What fails is the larger relation
 
-$$\text{myosin~recurrence} \rightarrow \text{distinguishable~muscle-scale~mechanical~realization}.$$Thus,
+$$\text{myosin~recurrence} \rightarrow \text{distinguishable~muscle-scale~mechanical~realization}.$$
 
-$$N_{\mathcal{C}_{n}} > 0$$need not imply
+Thus,
 
-$$N_{\chi_{n + 1}} > 0$$for a particular enclosing transition class.
+$$N_{\mathcal{C}_{n}} > 0$$
+
+need not imply
+
+$$N_{\chi_{n + 1}} > 0$$
+
+for a particular enclosing transition class.
 
 This possibility is already permitted by the recurrence architecture of Part I. The new point is physical: loss of enclosing recurrence can correspond to loss of the enclosing thermodynamic landscape itself.
 
@@ -6562,11 +7238,17 @@ This possibility is already permitted by the recurrence architecture of Part I. 
 
 The distinction from stall must remain explicit. At stall,
 
-$$P_{n} = R_{n},$$so
+$$P_{n} = R_{n},$$
 
-$$A_{n} = 0.$$For muscle,
+so
 
-$$F = F_{o}.$$Macroscopic shortening vanishes,
+$$A_{n} = 0.$$
+
+For muscle,
+
+$$F = F_{o}.$$
+
+Macroscopic shortening vanishes,
 
 $$V = 0,$$
 
@@ -6574,7 +7256,9 @@ but the muscle boundary remains highly distinguishable. Force remains readable. 
 
 By contrast, in the vanishing-step thought experiment, the problem is not complete retention of a still-readable local distinction. The problem is that the subordinate mechanical distinction required to sustain the muscle-scale landscape itself disappears. Therefore,
 
-$$\text{stall} = \text{balance~within~a~realized~landscape}$$whereas
+$$\text{stall} = \text{balance~within~a~realized~landscape}$$
+
+whereas
 
 $$\text{collapse} = \text{loss~of~the~realized~landscape}\text{.}$$
 
@@ -6672,7 +7356,7 @@ $$\text{robust~enclosing~distinction} \rightarrow \text{marginal~enclosing~disti
 
 This suggests that a critical point may be interpreted as a boundary at which the recursive realization of one enclosing distinction becomes marginal.
 
-Conventional critical phenomena also exhibit growing correlation lengths. That observation suggests a possible connection between $\text{correlation~length}$ and the scale over which subordinate realizations remain jointly compatible with one enclosing state.
+Conventional critical phenomena also exhibit growing correlation lengths. That observation suggests a possible connection between $\text{correlation length}$ and the scale over which subordinate realizations remain jointly compatible with one enclosing state.
 
 Part II does not derive that relationship. It does not derive critical exponents, scaling laws, universality classes, or renormalization-group fixed points. The narrower claim is sufficient here: critical behavior is naturally associated with the boundary of recursive realizability of an enclosing thermodynamic landscape. The quantitative theory remains open.
 
@@ -6752,7 +7436,7 @@ The muscle relation gives an equally simple mathematical result. Under the fixed
 
 $$\mathcal{P}_{n} = F_{o}d_{n},$$
 
-holding $\mathcal{P}_{n}$ fixed while taking
+holding $\mathcal{P} _ {n}$ fixed while taking
 
 $$d_{n} \rightarrow 0$$
 
@@ -6816,17 +7500,25 @@ The attached sources do not yet derive protein-folding thermodynamics specifical
 
 Let $B_{n}$ define a protein as the count boundary. Suppose, for simplicity, that its readable structural macrostates are
 
-$$U$$and
+$$U$$
+
+and
 
 $$F,$$
 
 representing unfolded and folded structural classes. These are not individual molecular conformations. Each contains many compatible subordinate realizations. Their multiplicities are
 
-$$W_{n,U}$$and
+$$W_{n,U}$$
 
-$$W_{n,F}.$$Their logarithmic coordinates are
+and
 
-$$S_{n,U} = \ln W_{n,U},$$and
+$$W_{n,F}.$$
+
+Their logarithmic coordinates are
+
+$$S_{n,U} = \ln W_{n,U},$$
+
+and
 
 $$S_{n,F} = \ln W_{n,F}.$$
 
@@ -6840,7 +7532,9 @@ This equation refers only to the protein boundary's native multiplicity classifi
 
 In the usual coarse description of protein folding, an unfolded chain can access more chain conformations than a compact folded structural class. Thus, one often expects
 
-$$W_{U} > W_{F},$$so that
+$$W_{U} > W_{F},$$
+
+so that
 
 $$\Delta S_{U \rightarrow F} < 0.$$
 
@@ -6882,7 +7576,9 @@ $$\Delta G_{U \rightarrow F}^{pre} = \ln\left( \frac{W_{F}K_{F}}{W_{U}K_{U}} \ri
 
 But
 
-$$\Theta_{i} = W_{i}K_{i}.$$Hence,
+$$\Theta_{i} = W_{i}K_{i}.$$
+
+Hence,
 
 $$\Delta G_{U \rightarrow F}^{pre} = \ln\left( \frac{\Theta_{F}}{\Theta_{U}} \right).$$
 
@@ -7034,18 +7730,20 @@ This is almost a direct biological realization of the enclosing-reversal theorem
 
 ### 15.14 Ligand Binding Is a Particularly Clean Enclosing Control
 
-Suppose a protein has two conformational macrostates, $A$and $B.$In the absence of ligand, their complete compatible multiplicities may satisfy
+Suppose a protein has two conformational macrostates, $A$ and $B.$ In the absence of ligand, their complete compatible multiplicities may satisfy
 
 $$\Theta_{A} > \Theta_{B}.$$
 
 Now introduce a ligand that is more compatible with conformational state $B$. The local protein multiplicities
 
-$$W_{A},\text{\:\,}W_{B}$$
+$$W_{A},\quad W_{B}$$
 
 may remain approximately the same under the chosen structural classification, while the compatible enclosing multiplicities change:
 
-$${K_{A} \rightarrow K_{A}^{'},
-}{K_{B} \rightarrow K_{B}^{'}.}$$
+$$\begin{gathered}
+{K_{A} \rightarrow K_{A}^{'},}\\
+{K_{B} \rightarrow K_{B}^{'}.}
+\end{gathered}$$
 
 If the ligand changes the ratio sufficiently,
 
@@ -7073,7 +7771,7 @@ A protein can aggregate. It can be cleaved. It can form a complex. It can underg
 
 Part I explicitly allows this possibility: a consequential realization may alter classification, compatibility, or the boundary-defined state architecture. The subsequent directional problem is then defined by the new $W^{'}$ and $K^{'}$, rather than by treating the occurrence as an independent directional term within the old landscape.
 
-Thus protein biology gives both cases: same $W$, changed $K$for an environmental shift within a stable state architecture, and new $W^{'} and K^{'}$ when the protein's structural classification itself changes. Keeping these cases distinct will matter later for biological emergence.
+Thus protein biology gives both cases: same $W$, changed $K$ for an environmental shift within a stable state architecture, and new $W^{'}\text{ and }K^{'}$ when the protein's structural classification itself changes. Keeping these cases distinct will matter later for biological emergence.
 
 ### 15.17 Chaperones Separate Kinetics from Thermodynamic Direction
 
@@ -7187,19 +7885,29 @@ Thus, biological function is the boundary-relative role of a subordinate state l
 
 Let a protein boundary $B_{n}$ contain readable structural macrostates
 
-$$i \in \mathcal{M}_{n}.$$Their native multiplicities are
+$$i \in \mathcal{M}_{n}.$$
 
-$$W_{n,i},$$with logarithmic coordinates
+Their native multiplicities are
 
-$$S_{n,i} = \ln W_{n,i}.$$The realized occupancy landscape is
+$$W_{n,i},$$
 
-$$\left\{ c_{n,i} \right\},$$with
+with logarithmic coordinates
+
+$$S_{n,i} = \ln W_{n,i}.$$
+
+The realized occupancy landscape is
+
+$$\left\lbrace c_{n,i} \right\rbrace,$$
+
+with
 
 $$G_{n,i} = \ln c_{n,i}.$$
 
 Part I distinguishes these quantities sharply. Multiplicity defines possible structure. Occupancy records which portion of that structure is realized. Changing realization does not, by itself, alter the native multiplicity landscape. Thus:
 
-$$W = \text{fixed~possible-state~architecture}\text{.}$$while
+$$W = \text{fixed~possible-state~architecture}\text{.}$$
+
+while
 
 $$c = \text{realized~occupancy~within~that~architecture}\text{.}$$
 
@@ -7257,7 +7965,7 @@ The energetic reads can satisfy the appropriate boundary-specific First-Law clos
 
 Muscle is unusually useful because the intermediate protein-state landscape can be measured while the enclosing mechanical realization is also measured. The experimental origin of R²D was the observation that the contractile state tracks the distribution of protein-switch states rather than the trajectory of one uniquely identifiable myosin molecule. Individual molecular transitions remain necessary. The experimentally readable structural variable is the ensemble relation. The relevant hierarchy is therefore not
 
-$$ATP \rightarrow one\text{~}myosin \rightarrow force.$$
+$$ATP \rightarrow \text{one}\text{~}\text{myosin} \rightarrow \text{force}.$$
 
 It is
 
@@ -7289,7 +7997,9 @@ $$W_{i}.$$
 
 One ATP-binding event does not change
 
-$$W_{i}.$$Rather,
+$$W_{i}.$$
+
+Rather,
 
 $$\Delta W_{i} = 0$$
 
@@ -7323,7 +8033,7 @@ This is also consistent with the earlier muscle treatment in which the ATPase re
 
 ATP binding is one event in the larger nucleotide-coupled myosin cycle. Hydrolysis, actin rebinding, phosphate release, ADP release, nucleotide rebinding, calcium-regulated actin availability, and mechanical constraint participate in maintaining recurrent realization. The important ensemble consequence is not merely a sequence of molecular events. It is sustained displacement of occupancy away from the state distribution that would otherwise be realized under the opposing local and enclosing relations. Let the active occupancy landscape be
 
-$$\left\{ c_{i} \right\}^{active}.$$
+$$\left\lbrace c_{i} \right\rbrace^{active}.$$
 
 The ATPase cycle continually perturbs this landscape by moving myosin realizations through the available states.
 
@@ -7347,7 +8057,7 @@ An individual myosin can
 
 These occurrences are necessary. But one myosin occupies one local state at a time. It does not contain the ensemble occupancy relation
 
-$$\left\{ c_{i} \right\}.$$
+$$\left\lbrace c_{i} \right\rbrace.$$
 
 The directional protein-state landscape exists only as a relation among realized occupancies across the ensemble. Thus:
 
@@ -7371,7 +8081,9 @@ $$\mathcal{C}_{n} \mapsto \chi_{n + 1}.$$
 
 Chapter 7 established the muscle energetic calibration. Let
 
-$$F_{o}$$be maximum isometric force and
+$$F_{o}$$
+
+be maximum isometric force and
 
 $$d$$
 
@@ -7381,7 +8093,9 @@ $$\mathcal{P =}F_{o}d.$$
 
 Under load F, energetic retention - the mechanical read of the retaining/output constraint component - is
 
-$$\mathcal{R =}Fd.$$Therefore,
+$$\mathcal{R =}Fd.$$
+
+Therefore,
 
 $$\mathcal{A = P - R =}\left( F_{o} - F \right)d.$$
 
@@ -7391,11 +8105,17 @@ $$F_{o}d = Fd + \left( F_{o} - F \right)d.$$
 
 At stall,
 
-$$F = F_{o},$$so
+$$F = F_{o},$$
 
-$$\mathcal{A} = 0.$$At zero load,
+so
 
-$$F = 0,$$so
+$$\mathcal{A} = 0.$$
+
+At zero load,
+
+$$F = 0,$$
+
+so
 
 $$\mathcal{A = P.}$$
 
@@ -7417,7 +8137,7 @@ $$\Delta W_{n} = 0, \Delta N_{sw} = 0, r_{n} = r_{n}(C_{n + 1}, P_{n}, \ldots)$$
 
 The ATPase cycle can therefore change both state occupancy and closure recurrence while leaving the native multiplicity well unchanged.
 
-### 16.13 Hill's $b_{H}$and Shortening Are Adjacent Recurrence Reads
+### 16.13 Hill's $b_{H}$ and Shortening Are Adjacent Recurrence Reads
 
 Let λₙ have the local mechanical read dₙ. Define Hill's local recurrence-weighted distinguishability
 
@@ -7431,7 +8151,7 @@ Hill therefore compares two adjacent recurrence-weighted distinguishabilities: $
 
 ### 16.14 Hill's Equation Is the Quantitative Enclosing Read
 
-Chapter 11 established the mechanical calibration. The energetic read of local asymmetry is $k_{B}TAₙ = (Fₒ - F)dₙ$. Multiplying by rₙ gives the local side of the Hill relation:
+Chapter 11 established the mechanical calibration. The energetic read of local asymmetry is $k_{B}TA_{n} = (F_{o} - F)d_{n}$. Multiplying by rₙ gives the local side of the Hill relation:
 
 $$k_{B}T A_{n} r_{n} = (F_{o} - F)b_{H}$$
 
@@ -7449,7 +8169,9 @@ For a force-velocity curve fitted under a specified thermodynamic condition, app
 
 The productive term is
 
-$$FV.$$Thus
+$$FV.$$
+
+Thus
 
 $${\dot{W}}_{out} = FV.$$
 
@@ -7473,7 +8195,9 @@ $${\dot{Q}}_{short} = a_{H}V.$$
 
 The complete muscle relation is therefore
 
-$$\left( F_{o} - F \right)d\text{ }v = {\dot{W}}_{out} + {\dot{Q}}_{short}$$or
+$$\left( F_{o} - F \right)d\text{ }v = {\dot{W}}_{out} + {\dot{Q}}_{short}$$
+
+or
 
 $$\left( F_{o} - F \right)d\text{ }v = FV + a_{H}V.$$
 
@@ -7495,7 +8219,9 @@ $$C^{\Phi}\lambda \neq \delta_{\mathcal{C}}\Phi$$
 
 as a primitive identity. When frictional work is irreversibly thermalized under specified thermodynamic conditions, Part II may map
 
-$$a_{H}V$$onto entropy production through
+$$a_{H}V$$
+
+onto entropy production through
 
 $${\dot{S}}_{gen} = \frac{a_{H}V}{T}.$$
 
@@ -7505,11 +8231,17 @@ That is a thermodynamic realization of the background relation. It is not the de
 
 At maximum isometric force,
 
-$$F = F_{o}.$$Then
+$$F = F_{o}.$$
 
-$$\mathcal{P =}F_{o}d,$$and
+Then
 
-$$\mathcal{R =}F_{o}d.$$Therefore,
+$$\mathcal{P =}F_{o}d,$$
+
+and
+
+$$\mathcal{R =}F_{o}d.$$
+
+Therefore,
 
 $$\mathcal{A} = 0.$$
 
@@ -7527,9 +8259,13 @@ But zero velocity is not what defines stall. The muscle can remain chemically ac
 
 For
 
-$$0 < F < F_{o},$$retention is
+$$0 < F < F_{o},$$
 
-$$\mathcal{R =}Fd,$$and available asymmetry is
+retention is
+
+$$\mathcal{R =}Fd,$$
+
+and available asymmetry is
 
 $$\mathcal{A =}\left( F_{o} - F \right)d.$$
 
@@ -7583,9 +8319,13 @@ $$C^{out} \neq 0.$$
 
 The local protein-state turbine is therefore readable mechanically at the enclosing boundary. In muscle,
 
-$$C^{out} \rightarrow F$$and
+$$C^{out} \rightarrow F$$
 
-$$\lambda_{n + 1}r_{n + 1} \rightarrow V.$$Thus,
+and
+
+$$\lambda_{n + 1}r_{n + 1} \rightarrow V.$$
+
+Thus,
 
 $$C^{out}\lambda_{n + 1}r_{n + 1} \rightarrow FV.$$
 
@@ -7669,7 +8409,9 @@ The theory can therefore compare adjacent boundary reads within one functioning 
 
 The relevant ensemble relation is not merely an average over molecular trajectories. It is the local state landscape entering
 
-$$A_{n}r_{n} = C_{n + 1}\lambda_{n + 1}r_{n + 1}.$$In muscle this becomes
+$$A_{n}r_{n} = C_{n + 1}\lambda_{n + 1}r_{n + 1}.$$
+
+In muscle this becomes
 
 $$(F_{o} - F)b_{H} = (F + a_{H})V$$
 

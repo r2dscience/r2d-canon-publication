@@ -19,6 +19,8 @@ source_format: authoritative_markdown
 indexable: false
 ---
 
+> [Read Part III on GitHub with all equations](https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii)
+
 > **Authoritative Markdown Canon.** This file is the authoritative scientific source for this Part beginning with Canon revision 2026-09-25. Mathematical notation was normalized from the equation-preserving Word/OMML source into LaTeX. The September 14, 2026 integrated publication remains the archival publication baseline; explicitly listed semantic amendments define the current Markdown Canon revision.
 
 Recursively Realized Distinguishability (R²D)
@@ -230,7 +232,9 @@ The word *side* should also be interpreted carefully. A turbine does not contain
 
 In count-weighted form, the adjacent-boundary relation can be written schematically as
 
-$$\Delta A_{n,a\mathcal{,C}}N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) = C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$Equivalently,
+$$\Delta A_{n,a\mathcal{,C}}N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) = C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$
+
+Equivalently,
 
 $$\Delta A_{n,a\mathcal{,C}} = C_{n + 1}\lambda_{n + 1}\rho_{n + 1 \mid n,a}$$
 
@@ -248,9 +252,13 @@ $$C_{n + 1}^{out},$$
 
 acts in the local retention relation:
 
-$$\boxed{R_{n} = C_{n + 1}^{out}\lambda_{n}.}$$Thus, the local asymmetry is
+$$\boxed{R_{n} = C_{n + 1}^{out}\lambda_{n}.}$$
 
-$$\boxed{A_{n} = P_{n} - C_{n + 1}^{out}\lambda_{n}.}$$The background-associated component,
+Thus, the local asymmetry is
+
+$$\boxed{A_{n} = P_{n} - C_{n + 1}^{out}\lambda_{n}.}$$
+
+The background-associated component,
 
 $$C_{n + 1}^{\Phi},$$
 
@@ -264,7 +272,9 @@ Part II relied heavily on the idea of joint readability. That phrase must not be
 
 By construction, subordinate event identity is replaced when the count boundary changes. Joint readability means something more precise. A common experimental or physical comparison domain can separately access physical reads belonging to adjacent recursive boundaries. Thus, an observer may count
 
-$$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n} \right)$$and
+$$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n} \right)$$
+
+and
 
 $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$
 
@@ -385,7 +395,9 @@ $$L_{\tau} = - \ln\eta \geq 0$$
 
 and relates nonreciprocity to background production through
 
-$$\delta_{\mathcal{C}}\Phi = L_{\tau}.$$Neither horizon requires
+$$\delta_{\mathcal{C}}\Phi = L_{\tau}.$$
+
+Neither horizon requires
 
 $$L_{\tau} > 0.$$
 
@@ -429,7 +441,9 @@ Once the admissible occupancy domain is specified, normalization produces famili
 
 Thus, the remainder of Part III will be built from two primitive structures:
 
-$$\text{across~boundaries:~recurrence~ordering}$$and
+$$\text{across~boundaries:~recurrence~ordering}$$
+
+and
 
 $$\text{within~boundaries:~occupancy~ordering}$$
 
@@ -493,7 +507,7 @@ $$\mathcal{C}_{n,1},\mathcal{C}_{n,2},\ldots,\mathcal{C}_{n,d}.$$
 
 Schematically,
 
-$$\chi_{n + 1} \Rightarrow \left\{ \mathcal{C}_{n,1},\mathcal{C}_{n,2},\ldots,\mathcal{C}_{n,d} \right\}$$
+$$\chi_{n + 1} \Rightarrow \left\lbrace\mathcal{C}_{n,1},\mathcal{C}_{n,2},\ldots,\mathcal{C}_{n,d} \right\rbrace$$
 
 The notation does not imply that all subordinate closures are identical or occur in a simple temporal sequence. Some may occur repeatedly. Some may belong to different peer boundaries. Some may be realized in parallel. The essential property is only that the enclosing occurrence has a **degenerate subordinate realization**.
 
@@ -896,7 +910,9 @@ $$\ln\frac{c_{a}}{c_{b}} = P - R.$$
 
 Define the local asymmetry
 
-$$A = P - R.$$Then
+$$A = P - R.$$
+
+Then
 
 $$\frac{c_{a}}{c_{b}} = e^{A}$$
 
@@ -924,13 +940,15 @@ The familiar statistical distributions arise most transparently when one isolate
 
 Consider one boundary-defined occupancy class that can be either
 
-$$m = 0$$or
+$$m = 0$$
+
+or
 
 $$m = 1.$$
 
 These are the only admissible occupancies:
 
-$$m \in \left\{ 0,1 \right\}$$
+$$m \in \left\lbrace0,1 \right\rbrace$$
 
 Let the occupancy asymmetry for adding one realized count be
 
@@ -942,9 +960,13 @@ $$c_{0} \propto 1$$
 
 and
 
-$$c_{1} \propto e^{A}.$$Define
+$$c_{1} \propto e^{A}.$$
 
-$$q = e^{A}.$$Then
+Define
+
+$$q = e^{A}.$$
+
+Then
 
 $$c_{0}:c_{1} = 1:q.$$
 
@@ -954,11 +976,17 @@ $$Z_{F} = 1 + q.$$
 
 The normalized occupancy of the occupied state is therefore
 
-$${\overline{m}}_{F} = \frac{q}{1 + q}.$$Substituting
+$${\overline{m}}_{F} = \frac{q}{1 + q}.$$
 
-$$q = e^{A}$$gives
+Substituting
 
-$${\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.$$The $+ 1$ has a very simple origin. There are exactly two admissible occupancy states: $0 \text{and} 1.$
+$$q = e^{A}$$
+
+gives
+
+$${\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.$$
+
+The $+ 1$ has a very simple origin. There are exactly two admissible occupancy states: $0 \text{and} 1.$
 
 ### 3.5 The Fermi—Dirac Form
 
@@ -1030,7 +1058,7 @@ It begins with:
 
 $$\text{binary~distinguishability} \rightarrow \text{binary~occupancy~statistics}\text{.}$$
 
-Part IV can then ask why quantum projection represents particular instances of that count structure as spin-$\frac{1}{2}$, antisymmetric exchange, and fermionic identity. The primitive count law itself requires none of them.
+Part IV can then ask why quantum projection represents particular instances of that count structure as $\text{spin-}\frac{1}{2}$, antisymmetric exchange, and fermionic identity. The primitive count law itself requires none of them.
 
 ### 3.8 Repeatable Occupancy
 
@@ -1040,17 +1068,25 @@ $$m = 0,1,2,3,\ldots$$
 
 with no finite upper occupancy imposed by that state definition. Thus,
 
-$$m \in \left\{ 0,1,2,\ldots \right\}.$$
+$$m \in \left\lbrace0,1,2,\ldots \right\rbrace.$$
 
 Suppose each additional occupancy contributes the same logarithmic asymmetry $A$. Then
 
-$$\frac{c_{m + 1}}{c_{m}} = e^{A}.$$Again define
+$$\frac{c_{m + 1}}{c_{m}} = e^{A}.$$
 
-$$q = e^{A}.$$Then
+Again define
 
-$$c_{m} \propto q^{m}.$$For normalization,
+$$q = e^{A}.$$
 
-$$q < 1,$$or equivalently,
+Then
+
+$$c_{m} \propto q^{m}.$$
+
+For normalization,
+
+$$q < 1,$$
+
+or equivalently,
 
 $$A < 0.$$
 
@@ -1070,11 +1106,17 @@ $${\overline{m}}_{B} = \frac{\sum_{m = 0}^{\infty}mq^{m}}{\sum_{m = 0}^{\infty}q
 
 Using
 
-$$\sum_{m = 0}^{\infty}mq^{m} = \frac{q}{(1 - q)^{2}},$$gives
+$$\sum_{m = 0}^{\infty}mq^{m} = \frac{q}{(1 - q)^{2}},$$
 
-$${\overline{m}}_{B} = \frac{q}{1 - q}.$$Since
+gives
 
-$$q = e^{A},$$we obtain
+$${\overline{m}}_{B} = \frac{q}{1 - q}.$$
+
+Since
+
+$$q = e^{A},$$
+
+we obtain
 
 $${\overline{m}}_{B} = \frac{1}{e^{- A} - 1}.$$
 
@@ -1088,7 +1130,9 @@ The denominator records the difference between a binary count domain and an inde
 
 Apply the same thermal calibration,
 
-$$A = - \frac{\epsilon - \mu}{k_{B}T}.$$Then
+$$A = - \frac{\epsilon - \mu}{k_{B}T}.$$
+
+Then
 
 $${\overline{m}}_{B} = \frac{1}{e^{\frac{(\epsilon - \mu)}{\left( k_{B}T \right)}} - 1}.$$
 
@@ -1108,11 +1152,17 @@ The boson interpretation comes later.
 
 The two distributions can now be placed beside one another. For binary occupancy,
 
-$$m = 0,1,$$and
+$$m = 0,1,$$
 
-$${\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.$$For repeatable occupancy,
+and
 
-$$m = 0,1,2,\ldots,$$and
+$${\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.$$
+
+For repeatable occupancy,
+
+$$m = 0,1,2,\ldots,$$
+
+and
 
 $${\overline{m}}_{B} = \frac{1}{e^{- A} - 1}.$$
 
@@ -1146,13 +1196,21 @@ $$e^{- A} \gg 1.$$
 
 Then the $\pm 1$ terms in the denominators become negligible:
 
-$$\frac{1}{e^{- A} + 1} \approx e^{A}$$and
+$$\frac{1}{e^{- A} + 1} \approx e^{A}$$
 
-$$\frac{1}{e^{- A} - 1} \approx e^{A}.$$Thus,
+and
 
-$$\overline{m} \approx e^{A}.$$Under thermal calibration,
+$$\frac{1}{e^{- A} - 1} \approx e^{A}.$$
 
-$$A = - \frac{\epsilon - \mu}{k_{B}T},$$so
+Thus,
+
+$$\overline{m} \approx e^{A}.$$
+
+Under thermal calibration,
+
+$$A = - \frac{\epsilon - \mu}{k_{B}T},$$
+
+so
 
 $$\overline{m} \approx e^{- \frac{(\epsilon - \mu)}{\left( k_{B}T \right)}}.$$
 
@@ -1190,7 +1248,9 @@ $$A = P - R.$$
 
 Thus:
 
-$$\text{asymmetry} \rightarrow \text{occupancy} \rightarrow \text{probability~normalization}\text{.}$$Not:
+$$\text{asymmetry} \rightarrow \text{occupancy} \rightarrow \text{probability~normalization}\text{.}$$
+
+Not:
 
 $$\text{probability} \rightarrow \text{physical~direction}\text{.}$$
 
@@ -1260,7 +1320,7 @@ Part IV can then ask why quantum projection packages particular binary count arc
 
 The same reasoning applies to exclusion. If the boundary defines
 
-$$m \in \left\{ 0,1 \right\},$$
+$$m \in \left\lbrace0,1 \right\rbrace,$$
 
 then occupancy
 
@@ -1352,14 +1412,19 @@ $$e^{A}.$$
 
 The admissible occupancy domain then determines the normalized statistical form. For binary occupancy,
 
-$${m \in \left\{ 0,1 \right\},
-}{{\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.}$$
+$$\begin{gathered}
+{m \in \left\lbrace0,1 \right\rbrace,}\\
+{{\overline{m}}_{F} = \frac{1}{e^{- A} + 1}.}
+\end{gathered}$$
 
 For repeatable occupancy,
 
-$${m \in \left\{ 0,1,2,\ldots \right\},
-}{{\overline{m}}_{B} = \frac{1}{e^{- A} - 1}.
-}$$In the sparse limit,
+$$\begin{gathered}
+{m \in \left\lbrace0,1,2,\ldots \right\rbrace,}\\
+{{\overline{m}}_{B} = \frac{1}{e^{- A} - 1}.}
+\end{gathered}$$
+
+In the sparse limit,
 
 $$\overline{m} \approx e^{A}.$$
 
@@ -1389,7 +1454,9 @@ $$m = 0,1,2,\ldots,$$
 
 then repeated occupancy preserves the same state identity. Thus:
 
-$$\text{exclusion} \leftrightarrow \text{binary~admissibility}\text{.}$$while
+$$\text{exclusion} \leftrightarrow \text{binary~admissibility}\text{.}$$
+
+while
 
 $$\text{repeatability} \leftrightarrow \text{unbounded~occupancy~admissibility}\text{.}$$
 
@@ -1417,7 +1484,9 @@ The preceding chapters established two structures required for the quantum side 
 
 Chapter 3 showed that R²D occupancy statistics also precede quantum mechanics. Repeatable occupancy,
 
-$$m = 0,1,2,\ldots,$$gives
+$$m = 0,1,2,\ldots,$$
+
+gives
 
 $$\overline{m} = \frac{1}{e^{- A} - 1}.$$
 
@@ -1455,7 +1524,7 @@ Blackbody radiation provides the additional empirical relation
 
 $$\mathcal{E}_{f} = hf$$
 
-where $f$is physical radiation frequency. The symbol $f$ is used deliberately. R²D already uses
+where $f$ is physical radiation frequency. The symbol $f$ is used deliberately. R²D already uses
 
 $$\nu$$
 
@@ -1493,9 +1562,13 @@ The primitive occupancy relation from Chapter 3 can therefore be applied directl
 
 For repeatable occupancy,
 
-$$\overline{m} = \frac{1}{e^{- A} - 1}.$$Substituting
+$$\overline{m} = \frac{1}{e^{- A} - 1}.$$
 
-$$A_{f} = - \frac{hf}{k_{B}T}$$gives
+Substituting
+
+$$A_{f} = - \frac{hf}{k_{B}T}$$
+
+gives
 
 $${\overline{m}}_{f} = \frac{1}{e^{\frac{hf}{\left( k_{B}T \right)}} - 1}.$$
 
@@ -1509,15 +1582,21 @@ Blackbody radiation therefore does not generate the Bose count law. It reveals i
 
 Rewrite the exponent by defining
 
-$$f_{T} = \frac{k_{B}T}{h}.$$Then
+$$f_{T} = \frac{k_{B}T}{h}.$$
 
-$$\frac{hf}{k_{B}T} = \frac{f}{f_{T}},$$and the occupancy becomes
+Then
+
+$$\frac{hf}{k_{B}T} = \frac{f}{f_{T}},$$
+
+and the occupancy becomes
 
 $${\overline{m}}_{f} = \frac{1}{e^{\frac{f}{f_{T}}} - 1}.$$
 
 This form is particularly important for R²D. The blackbody does not weight recurrence according to absolute frequency alone. It weights recurrence relative to a thermal frequency scale. Thus,
 
-$$f = \text{subordinate~recurrence~rea}\text{d.}$$while
+$$f = \text{subordinate~recurrence~rea}\text{d.}$$
+
+while
 
 $$f_{T} = \text{enclosing~thermal~recurrence~scale}\text{.}$$
 
@@ -1585,9 +1664,13 @@ $$g(f) = \frac{8\pi f^{2}}{c^{3}}.$$
 
 Multiplying the density of physical recurrence classes by their mean energetic read gives
 
-$$u\left( f,T \right) = g(f){\overline{\mathcal{E}}}_{f}.$$Therefore,
+$$u\left( f,T \right) = g(f){\overline{\mathcal{E}}}_{f}.$$
 
-$$u\left( f,T \right) = \frac{8\pi f^{2}}{c^{3}}\frac{hf}{e^{hf/\left( k_{B}T \right)} - 1},$$or
+Therefore,
+
+$$u\left( f,T \right) = \frac{8\pi f^{2}}{c^{3}}\frac{hf}{e^{hf/\left( k_{B}T \right)} - 1},$$
+
+or
 
 $$u\left( f,T \right) = \frac{8\pi hf^{3}}{c^{3}}\frac{1}{e^{\frac{hf}{\left( k_{B}T \right)}} - 1}.$$
 
@@ -1621,13 +1704,21 @@ is supplied. That is already substantial. But it is not yet a primitive R²D der
 
 Consider the low-frequency regime
 
-$$hf \ll k_{B}T,$$or
+$$hf \ll k_{B}T,$$
 
-$$f \ll f_{T}.$$Then
+or
 
-$$e^{hf/\left( k_{B}T \right)} - 1 \approx \frac{hf}{k_{B}T}.$$Therefore,
+$$f \ll f_{T}.$$
 
-$${\overline{\mathcal{E}}}_{f} \approx k_{B}T.$$Thus,
+Then
+
+$$e^{hf/\left( k_{B}T \right)} - 1 \approx \frac{hf}{k_{B}T}.$$
+
+Therefore,
+
+$${\overline{\mathcal{E}}}_{f} \approx k_{B}T.$$
+
+Thus,
 
 $$\boxed{{\overline{\mathcal{E}}}_{f} \rightarrow k_{B}T}$$
 
@@ -1651,11 +1742,17 @@ $$hf \gg k_{B}T,$$
 
 or
 
-$$f \gg f_{T}.$$Then
+$$f \gg f_{T}.$$
 
-$$e^{hf/\left( k_{B}T \right)} - 1 \approx e^{hf/\left( k_{B}T \right)}.$$Therefore,
+Then
 
-$${\overline{m}}_{f} \approx e^{- hf/\left( k_{B}T \right)}$$and
+$$e^{hf/\left( k_{B}T \right)} - 1 \approx e^{hf/\left( k_{B}T \right)}.$$
+
+Therefore,
+
+$${\overline{m}}_{f} \approx e^{- hf/\left( k_{B}T \right)}$$
+
+and
 
 $${\overline{\mathcal{E}}}_{f} \approx hf\text{ }e^{- \frac{hf}{\left( k_{B}T \right)}}.$$
 
@@ -1665,7 +1762,9 @@ The high-frequency recurrence remains physically readable. Its occupancy within 
 
 The classical Rayleigh--Jeans law gives
 
-$$u_{RJ}\left( f,T \right) = \frac{8\pi f^{2}}{c^{3}}k_{B}T.$$If extended indefinitely,
+$$u_{RJ}\left( f,T \right) = \frac{8\pi f^{2}}{c^{3}}k_{B}T.$$
+
+If extended indefinitely,
 
 $$u_{RJ} \propto f^{2},$$
 
@@ -1703,7 +1802,9 @@ At landscape collapse, the enclosing count domain ceases to be recursively reali
 
 The Part III horizon architecture can now be applied directly. At the quantum horizon,
 
-$$\mathcal{R}(\rho) = 1.$$Recurrence remains readable. Blackbody radiation makes this explicit through physical frequency
+$$\mathcal{R}(\rho) = 1.$$
+
+Recurrence remains readable. Blackbody radiation makes this explicit through physical frequency
 
 $$f.$$
 
@@ -1725,7 +1826,9 @@ This distinction will become even more important for atomic closure. A frequency
 
 The repeatable count derivation also clarifies the status of the photon. The blackbody occupancy factor follows from
 
-$$m = 0,1,2,\ldots$$and
+$$m = 0,1,2,\ldots$$
+
+and
 
 $$A_{f} = - \frac{hf}{k_{B}T}.$$
 
@@ -1863,7 +1966,9 @@ The current achievement is not a complete replacement for quantum electrodynamic
 
 R²D repeatable occupancy produces the Bose--Einstein count form before quantum particle ontology is introduced. Blackbody radiation supplies the physical recurrence mapping
 
-$$A_{f} = - \frac{hf}{k_{B}T}.$$Therefore,
+$$A_{f} = - \frac{hf}{k_{B}T}.$$
+
+Therefore,
 
 $${\overline{m}}_{f} = \frac{1}{e^{\frac{hf}{\left( k_{B}T \right)}} - 1}.$$
 
@@ -1909,11 +2014,17 @@ The second relation belongs to the projection problem.
 
 Chapter 2 established the recursive clock. Chapter 3 established repeatable occupancy. This chapter combines them physically. Blackbody radiation provides a recurrence frequency
 
-$$f,$$an enclosing thermal scale
+$$f,$$
 
-$$k_{B}T,$$and the empirical conversion
+an enclosing thermal scale
 
-$$hf.$$The resulting asymmetry,
+$$k_{B}T,$$
+
+and the empirical conversion
+
+$$hf.$$
+
+The resulting asymmetry,
 
 $$A_{f} = - \frac{hf}{k_{B}T},$$
 
@@ -1939,7 +2050,9 @@ The next chapter therefore asks what an *orbit* means when recurrence survives a
 
 Chapter 4 used blackbody radiation to provide the first physical read of the quantum horizon. Two structures were already present before the blackbody was introduced. Across boundaries, the recurrence ratio compares completed counts. Within boundaries, admissible count architecture determines occupancy statistics. The blackbody joined these structures physically through the recurrence scale
 
-$$f$$and repeatable occupancy
+$$f$$
+
+and repeatable occupancy
 
 $$m = 0,1,2,\ldots.$$
 
@@ -1977,7 +2090,9 @@ Thus, atomic statehood is boundary relative. Subordinate electronic occurrences 
 
 Suppose atomic state $i$ is realized. At the subordinate boundary, many distinct occurrences may participate in that realization. At the atomic boundary, those subordinate event identities are no longer separately readable as the same distinctions. They are recursively replaced by the atomic classification
 
-$$i.$$Thus,
+$$i.$$
+
+Thus,
 
 $$\text{subordinate~realization} \mapsto \text{atomic~state~identity}\text{.}$$
 
@@ -1993,7 +2108,9 @@ moves continuously through a sequence of intermediate positions, and eventually 
 
 R²D does not require that picture as primitive. The more basic empirical fact is that the atomic relation is bound and recurrent. Thus:
 
-$$\text{atomic~orbit} \neq \text{primitive~continuously~traversed~path}\text{.}$$Instead:
+$$\text{atomic~orbit} \neq \text{primitive~continuously~traversed~path}\text{.}$$
+
+Instead:
 
 $$\text{atomic~orbit} = \text{bound~recurrent~closure}\text{.}$$
 
@@ -2011,15 +2128,21 @@ The persistent state is a stable enclosing classification. Subordinate realizati
 
 Let
 
-$$i$$and
+$$i$$
+
+and
 
 $$j$$
 
 denote distinguishable atomic states. R²D treats these as different boundary-defined closure classes. Write them schematically as
 
-$$\mathcal{C}_{A,i}$$and
+$$\mathcal{C}_{A,i}$$
 
-$$\mathcal{C}_{A,j}.$$Then an atomic transition is
+and
+
+$$\mathcal{C}_{A,j}.$$
+
+Then an atomic transition is
 
 $$\mathcal{C}_{A,i} \rightarrow \mathcal{C}_{A,j}.$$
 
@@ -2037,7 +2160,9 @@ $$i \text{and} j.$$
 
 Within that restricted count domain, the realized system occupies one alternative or the other. Thus, the local distinction is binary even though the complete atomic state architecture is not. Likewise, a particular occupation class may admit
 
-$$m = 0$$or
+$$m = 0$$
+
+or
 
 $$m = 1$$
 
@@ -2073,7 +2198,7 @@ $$e^{- A} + 1$$
 
 cannot by itself define what is uniquely quantum. The statistical form follows from
 
-$$m \in \left\{ 0,1 \right\}.$$
+$$m \in \left\lbrace0,1 \right\rbrace.$$
 
 The quantum character must therefore enter through some other aspect of the physical read.
 
@@ -2097,7 +2222,7 @@ The count law comes before that representation.
 
 The same logic applies to exclusion. If one atomic occupancy class is defined by
 
-$$m \in \left\{ 0,1 \right\},$$
+$$m \in \left\lbrace0,1 \right\rbrace,$$
 
 then
 
@@ -2113,15 +2238,21 @@ at the primitive count level. The richer conventional quantum explanation of exc
 
 Binary occupancy alone is not what makes the atom a quantum-horizon system. The crucial second relation is spectroscopy. For two atomic states,
 
-$$i$$and
+$$i$$
 
-$$j,$$the conventional energetic distinction is
+and
+
+$$j,$$
+
+the conventional energetic distinction is
 
 $$\Delta E_{ij} = E_{j} - E_{i}.$$
 
 The corresponding emitted or absorbed radiation has frequency
 
-$$f_{ij}$$satisfying
+$$f_{ij}$$
+
+satisfying
 
 $$\mid \Delta E_{ij} \mid = hf_{ij}.$$
 
@@ -2209,9 +2340,13 @@ $$\Delta E_{ij} = hf_{ij},$$
 
 gives
 
-$$\boxed{- \frac{hf_{ij}}{k_{B}T}.}$$Define, as in Chapter 4,
+$$\boxed{- \frac{hf_{ij}}{k_{B}T}.}$$
 
-$$f_{T} = \frac{k_{B}T}{h}.$$Then
+Define, as in Chapter 4,
+
+$$f_{T} = \frac{k_{B}T}{h}.$$
+
+Then
 
 $$- \frac{hf_{ij}}{k_{B}T} = - \frac{f_{ij}}{f_{T}}$$
 
@@ -2221,7 +2356,9 @@ Thus, the atomic spectral distinction is naturally compared with the enclosing t
 
 If the two atomic states have different native multiplicities,
 
-$$W_{j} \neq W_{i},$$then
+$$W_{j} \neq W_{i},$$
+
+then
 
 $$\Delta S_{ij} = \ln\frac{W_{j}}{W_{i}}.$$
 
@@ -2291,7 +2428,9 @@ $$\mathcal{C}_{A,i} \rightarrow \mathcal{C}_{A,j}$$
 
 does not require the electron to pass continuously through every geometrically interpolated orbit between $i$ and $j$. The primitive occurrence is the distinguishable change of closure class. The radiative read is
 
-$$f_{ij}.$$Thus:
+$$f_{ij}.$$
+
+Thus:
 
 $$\text{atomic~state~transition} \neq \text{continuous~journey~between~classical~orbits}$$
 
@@ -2301,13 +2440,17 @@ The familiar difficulty of asking where the electron "was" between states theref
 
 Atomic spectra consist of reproducible discrete spectral distinctions. R²D interprets this first as evidence that the atomic boundary contains distinguishable closure classes. Schematically,
 
-$$\mathcal{C}_{A,1},\mathcal{C}_{A,2},\mathcal{C}_{A,3},\ldots$$with transitions
+$$\mathcal{C}_{A,1},\mathcal{C}_{A,2},\mathcal{C}_{A,3},\ldots$$
+
+with transitions
 
 $$\mathcal{C}_{A,i} \rightarrow \mathcal{C}_{A,j}.$$
 
 Each readable transition can acquire a frequency
 
-$$f_{ij}.$$Thus:
+$$f_{ij}.$$
+
+Thus:
 
 $$\text{discrete~spectrum} \rightarrow \text{discrete~readable~differences~among~closure~classes}$$
 
@@ -2359,9 +2502,10 @@ The observed spectral frequencies supply the physical calibration.
 
 Again:
 
-$${\boxed{\text{R2D~gives~the~recurrence~architecture;}}
-}{\boxed{\text{atomic~spectroscopy~gives~its~physical~read}.}
-}$$
+$$\begin{gathered}
+{\boxed{\text{R2D~gives~the~recurrence~architecture;}}}\\
+{\boxed{\text{atomic~spectroscopy~gives~its~physical~read}.}}
+\end{gathered}$$
 
 ### 5.28 Electron Orbit and Planetary Orbit Will Form an Important Pair
 
@@ -2403,11 +2547,12 @@ A transition between closure classes has a physical spectral-frequency read.
 
 Thus the atom contains the required structures:
 
-$${\boxed{\text{boundary-defined~states},}
-}{\boxed{\text{occupancy},}
-}{\boxed{\text{asymmetry},}
-}{\boxed{\text{recurrence},}
-}$$
+$$\begin{gathered}
+{\boxed{\text{boundary-defined~states},}}\\
+{\boxed{\text{occupancy},}}\\
+{\boxed{\text{asymmetry},}}\\
+{\boxed{\text{recurrence},}}
+\end{gathered}$$
 
 and
 
@@ -2519,7 +2664,7 @@ $$B_{M}.$$
 
 Schematically,
 
-$$B_{M} \supset \left\{ B_{Q},B_{D},\ldots \right\}.$$
+$$B_{M} \supset \left\lbrace B_{Q},B_{D},\ldots \right\rbrace.$$
 
 A realization at $B_{M}$ contains compatible peer realizations of the quantum system, detector, and whatever additional surroundings are required by the measurement relation. Write a formal joint realization as
 
@@ -2545,7 +2690,7 @@ $$\chi_{M}$$
 
 defines which quantum and detector realizations are jointly compatible with it. Thus:
 
-$$\chi_{M} \Rightarrow \left\{ q_{a},\mathcal{C}_{D},\ldots \right\}.$$
+$$\chi_{M} \Rightarrow \left\lbrace q_{a},\mathcal{C}_{D},\ldots \right\rbrace.$$
 
 The local quantum realization and detector closure are necessary realizers of the enclosing measurement occurrence. They do not independently assemble it from below. After completion, the detector realization can be reclassified upward as part of the measurement outcome:
 
@@ -2579,7 +2724,9 @@ This distinction belongs to the detector boundary. It is not the same distinctio
 
 Thus:
 
-$$\text{measurement} \neq \text{recovery~of~unreadable~subordinate~geometry}\text{.}$$Instead:
+$$\text{measurement} \neq \text{recovery~of~unreadable~subordinate~geometry}\text{.}$$
+
+Instead:
 
 $$\text{quantum~recurrence} \rightarrow \text{new~detector-scale~distinguishability}$$
 
@@ -2589,13 +2736,17 @@ as a physical read across the enclosing measurement relation. The arrow here rep
 
 Chapter 3 already gives the primitive statistics of a binary detector. Suppose the detector can occupy either
 
-$$D_{0}$$or
+$$D_{0}$$
+
+or
 
 $$D_{1}.$$
 
 Their realized occupancies are
 
-$$c_{D_{0}}$$and
+$$c_{D_{0}}$$
+
+and
 
 $$c_{D_{1}}.$$
 
@@ -2629,7 +2780,9 @@ $$\Delta P_{D \mid q_{a}} = \ln\frac{K_{M \mid q_{a},D_{1}}}{K_{M \mid q_{a},D_{
 
 Productive detector retention is
 
-$$R_{D} = C_{M}^{out}\lambda_{D}.$$Thus, the detector asymmetry under the measurement relation is
+$$R_{D} = C_{M}^{out}\lambda_{D}.$$
+
+Thus, the detector asymmetry under the measurement relation is
 
 $$A_{D \mid q_{a}} = \Delta P_{D \mid q_{a}} - R_{D}.$$
 
@@ -2663,8 +2816,10 @@ $$D_{0}$$
 
 or a different detector state altogether. Schematically,
 
-$${q_{a} \leftrightarrow D_{1},
-}{q_{b} \leftrightarrow D_{2}.}$$
+$$\begin{gathered}
+{q_{a} \leftrightarrow D_{1},}\\
+{q_{b} \leftrightarrow D_{2}.}
+\end{gathered}$$
 
 These arrows describe compatibility within $B_{M}$, not primitive causal impacts between independently existing objects. A detector is therefore a thermal turbine engineered so that selected quantum recurrence classes become different detector asymmetries. That is measurement before quantum measurement operators are introduced.
 
@@ -2771,8 +2926,10 @@ $$D_{1}$$
 
 becomes realized. Thus, the physical threshold is not merely an arbitrary number chosen by an engineer after the fact. At its deepest level, it marks whether the larger boundary possesses a distinguishable state transition. Schematically:
 
-$${\text{insufficient~recursive~realization} \rightarrow D_{0}
-}{\text{sufficient~recursive~realization} \rightarrow D_{1}}$$
+$$\begin{gathered}
+{\text{insufficient~recursive~realization} \rightarrow D_{0}}\\
+{\text{sufficient~recursive~realization} \rightarrow D_{1}}
+\end{gathered}$$
 
 The particular numerical threshold is device dependent. The existence of a boundary threshold follows from recursive realization.
 
@@ -2796,9 +2953,11 @@ At each bridge, a new count domain is realized. Therefore, amplification is recu
 
 Each stage in that process can itself be a thermal turbine. A local closure becomes consequential as an enclosing occurrence. That occurrence participates in another local closure. The process repeats. Schematically:
 
-$${\mathcal{C}_{D_{1}} \mapsto \chi_{D_{2}},
-}{\mathcal{C}_{D_{2}} \mapsto \chi_{D_{3}},
-}\cdots$$
+$$\begin{gathered}
+{\mathcal{C}_{D_{1}} \mapsto \chi_{D_{2}},}\\
+{\mathcal{C}_{D_{2}} \mapsto \chi_{D_{3}},}\\
+\cdots
+\end{gathered}$$
 
 Thus, a practical measuring device is often a **cascade of recursively realized turbines**. The final macroscopic record is not the original quantum event enlarged without alteration. It is the terminal readable distinction of a sequence of recursive replacements. This explains why macroscopic measurement can be robust even when the detailed subordinate history is no longer recoverable.
 
@@ -2900,7 +3059,9 @@ The first defines the outcome. The second may make the outcome durable.
 
 The detector already possesses background before the measurement. Write it as
 
-$$\Phi_{D}.$$If the measurement cycle is nonreciprocal, it may additionally generate
+$$\Phi_{D}.$$
+
+If the measurement cycle is nonreciprocal, it may additionally generate
 
 $$\delta\Phi_{D}.$$
 
@@ -3192,11 +3353,17 @@ This is the first gravitational read required by Part III. At the atmospheric bo
 
 The barometric relation can be written
 
-$$n(z) = n(0)e^{- z/H},$$where
+$$n(z) = n(0)e^{- z/H},$$
 
-$$H = \frac{k_{B}T}{mg}.$$At one scale height,
+where
 
-$$mgH = k_{B}T.$$Therefore,
+$$H = \frac{k_{B}T}{mg}.$$
+
+At one scale height,
+
+$$mgH = k_{B}T.$$
+
+Therefore,
 
 $$\frac{mgH}{k_{B}T} = 1.$$
 
@@ -3671,7 +3838,9 @@ $$T_{orb}.$$
 
 Thus, the mean areal recurrence read is
 
-$${\dot{A}}_{orb} = \frac{\pi ab}{T_{orb}}.$$Or,
+$${\dot{A}}_{orb} = \frac{\pi ab}{T_{orb}}.$$
+
+Or,
 
 $${\dot{A}}_{orb} = \pi ab\text{ }f_{orb}.$$
 
@@ -3719,7 +3888,9 @@ $$T_{orb} \propto a^{\frac{3}{2}}.$$
 
 Since
 
-$$f_{orb} = \frac{1}{T_{orb}},$$we obtain
+$$f_{orb} = \frac{1}{T_{orb}},$$
+
+we obtain
 
 $$f_{orb} \propto a^{- \frac{3}{2}}.$$
 
@@ -3755,7 +3926,9 @@ $$T^{2} \propto a^{3}.$$
 
 R²D compares completed counts across discrete boundaries. Kepler III illustrates the **direction** expected under the conditions of §8.13. The precise mapping
 
-$$a \longleftrightarrow \lambda_{n}$$and
+$$a \longleftrightarrow \lambda_{n}$$
+
+and
 
 $$f_{orb} \longleftrightarrow f_{n}$$
 
@@ -3789,7 +3962,7 @@ count complete returns of the selected orbit in one recurrence-comparison domain
 
 $$N_{\chi_{G}}$$
 
-count the relevant enclosing occurrences at the next gravitational boundary in that same domain. For $N_{\mathcal{C}_{orb}}>0$ the recurrence ratio is
+count the relevant enclosing occurrences at the next gravitational boundary in that same domain. For $N_{\mathcal{C} _ {orb}}>0$ the recurrence ratio is
 
 $$\rho_{G \mid orb} = \frac{N_{\chi_{G}}}{N_{\mathcal{C}_{orb}}}.$$
 
@@ -3813,7 +3986,9 @@ Conventional mechanics supplies several descriptions of the relation organizing 
 
 Part III does not yet choose among them. Instead, it leaves the enclosing occurrence explicitly represented as
 
-$$\chi_{G}.$$Its recurrence is
+$$\chi_{G}.$$
+
+Its recurrence is
 
 $$N_{\chi_{G}},$$
 
@@ -3897,9 +4072,12 @@ while the larger thermal recurrence relation is no longer directly visible. Thus
 
 At the planetary level:
 
-$${\mathcal{R}\left( \lambda_{orb} \right) = 1
-}{\mathcal{R}\left( f_{orb} \right) = 1
-}$$while
+$$\begin{gathered}
+{\mathcal{R}\left( \lambda_{orb} \right) = 1}\\
+{\mathcal{R}\left( f_{orb} \right) = 1}
+\end{gathered}$$
+
+while
 
 $$\mathcal{R}\left( \rho_{G \mid orb} \right) \rightarrow 0$$
 
@@ -4319,7 +4497,7 @@ In particular, it has not derived
 
 - why the physical read is area rather than another geometric coordinate;
 
-- why the conversion scale is $\mathcal{l}_{P}^{2}$;
+- why the conversion scale is $\mathcal{l} _ {P}^{2}$;
 
 - why the numerical factor is $1/4$.
 
@@ -4339,7 +4517,7 @@ is dimensionless. It therefore permits a physical area coordinate to be mapped o
 
 $$\mathcal{l}_{P}^{2} = \text{physical~area~calibration~of~the~horizon~count~read}\text{.}$$
 
-This does not establish that space itself is assembled from little squares of area $\mathcal{l}_{P}^{2}$. The conversion scale and a literal microscopic constituent are different claims.
+This does not establish that space itself is assembled from little squares of area $\mathcal{l} _ {P}^{2}$. The conversion scale and a literal microscopic constituent are different claims.
 
 ### 9.19 Horizon Entropy Is Not Background
 
@@ -4389,7 +4567,7 @@ From
 
 $$S_{H} = \frac{\mathcal{A}_{H}}{4\mathcal{l}_{P}^{2}},$$
 
-one can infer a horizon state count. But the statement that $\text{area~reads~multiplicity}$ does not logically require \$\text{information~is~physically~stored~on~the~surface}. \$
+one can infer a horizon state count. But the statement that $\text{area reads multiplicity}$ does not logically require $\text{information is physically stored on the surface}.$
 
 The R²D interpretation is more direct: the horizon surface is the readable physical coordinate of an enclosing count relation whose subordinate realization is no longer jointly resolved.
 
@@ -4409,7 +4587,7 @@ Part II introduced landscape collapse when a count domain ceases to be recursive
 
 Thus, the horizon count domain has not simply vanished. Therefore:
 
-$$black - hole horizon \neq landscape collapse.$$
+$$\text{black~-~hole~horizon} \neq \text{landscape~collapse}.$$
 
 The horizon is one-sided readability of a still-realized relation. Collapse is loss of the relation itself.
 
@@ -4520,7 +4698,7 @@ $$\rho_{H + 1 \mid H}$$
 
 is unreadable. Therefore:
 
-$$background recurrence readable \not\Rightarrow directed enclosing recurrence readable.$$
+$$\text{background~recurrence~readable} \not\Rightarrow \text{directed~enclosing~recurrence~readable}.$$
 
 This distinction allows background to span the two horizons without becoming a third directed horizon coordinate.
 
@@ -4538,9 +4716,13 @@ The physical conversion scale and its ontological interpretation remain separate
 
 Because
 
-$$S_{H} = \ln W_{H}$$and
+$$S_{H} = \ln W_{H}$$
 
-$$\delta\Phi_{H} = L_{\tau,H}$$play different roles,
+and
+
+$$\delta\Phi_{H} = L_{\tau,H}$$
+
+play different roles,
 
 $$S_{H} \neq \delta\Phi_{H}.$$
 
@@ -4580,7 +4762,7 @@ The thermodynamic regime occupies the middle of this architecture. There, enough
 
 Thus, thermodynamics provides a **readability window** through the recursive hierarchy. Schematically:
 
-$$Quantum horizon \leftarrow Thermodynamic readability window \rightarrow Gravitational horizon.$$
+$$\text{Quantum~horizon} \leftarrow \text{Thermodynamic~readability~window} \rightarrow \text{Gravitational~horizon}.$$
 
 The arrows indicate recursive direction, not causal flow. Toward the subordinate side, recurrence becomes increasingly dominant in the surviving read. Toward the enclosing side, distinguishability becomes increasingly dominant. Thermodynamics lies between them because both remain sufficiently accessible to compare.
 
@@ -4642,7 +4824,7 @@ Thus:
 | Frequency survives | Area survives |
 | Recurrence-dominant read | Distinguishability-dominant read |
 | Subordinate geometry unavailable | Enclosing recurrence unavailable |
-| $$hf/k_{B}T$$ | $$\mathcal{A}_{H}/\left( 4\mathcal{l}_{P}^{2} \right)$$ |
+| $hf/k_{B}T$ | $\mathcal{A} _ {H}/\left( 4\mathcal{l} _ {P}^{2} \right)$ |
 | Background persists | Background persists |
 
 This is not yet a mathematical duality. Part III has not derived one horizon equation from the other. The stronger claim would require additional work. What Part III has established is a structural symmetry of readability: one horizon retains recurrence; the other retains distinguishability.
@@ -4679,8 +4861,10 @@ This reverses a common intuition. One might begin by assuming that reality is co
 
 Limited readability follows naturally from recursive replacement. The surprising regime is thermodynamics, where enough adjacent-boundary structure remains available to permit comparison. Thus,
 
-$${\text{limited~recursive~readability~is~primitive}\text{;}
-}{\text{thermodynamic~joint~readability~is~exceptional}\text{.}}$$
+$$\begin{gathered}
+{\text{limited~recursive~readability~is~primitive}\text{;}}\\
+{\text{thermodynamic~joint~readability~is~exceptional}\text{.}}
+\end{gathered}$$
 
 This is why thermodynamics occupies the center of Part III. It is not simply the physics of intermediate-sized objects. It is the regime in which unusually much of the recursive architecture can be read at once.
 
@@ -4696,7 +4880,7 @@ $$f_{n + 1}^{\Phi} = \rho_{n + 1 \mid n}^{\Phi}f_{n}^{\Phi} < f_{n}^{\Phi}.$$
 
 Thus, the background hierarchy spans the readability window:
 
-$$fast subordinate background \rightarrow thermal background \rightarrow slow enclosing background.$$
+$$\text{fast~subordinate~background} \rightarrow \text{thermal~background} \rightarrow \text{slow~enclosing~background}.$$
 
 The horizons therefore occur relative to a background structure that remains physically consequential as both scale and frame. The scale tells the observer where a directed recurrence lies in the recursive clock. The frame supplies the boundary-relative zero from which directional motion is defined.
 
@@ -4726,7 +4910,7 @@ The two limiting systems share an accidental but suggestive word. Both are calle
 
 R²D does not claim that either term was coined because physicists had discovered recursive readability horizons. Yet the shared word acquires an unexpectedly useful interpretation. In both systems,
 
-$$black \sim absence of one direct recursive read.$$
+$$\text{black} \sim \text{absence~of~one~direct~recursive~read}.$$
 
 Blackness does not imply absence of physical realization. Something remains physically consequential. One side simply does not return a direct read to the observer.
 
@@ -4780,7 +4964,7 @@ For planetary closure:
 
 Thus:
 
-$$atomic orbit \leftrightarrow planetary orbit$$
+$$\text{atomic~orbit} \leftrightarrow \text{planetary~orbit}$$
 
 is not a return to the old idea of electrons as miniature planets. The important similarity is bound closure. The important difference is readability. The atom lies toward the recurrence-dominant side. The planet lies toward the distinguishability-dominant side.
 
@@ -4794,7 +4978,7 @@ The quantum and gravitational theories then represent that closure differently b
 
 The quantum branch contains a route back toward thermodynamic joint readability. A measuring device takes a recurrence-side quantum relation and makes it consequential as detector occupancy. Schematically:
 
-$$quantum recurrence \rightarrow detector asymmetry \rightarrow detector occupancy \rightarrow thermodynamic distinction.$$
+$$\text{quantum~recurrence} \rightarrow \text{detector~asymmetry} \rightarrow \text{detector~occupancy} \rightarrow \text{thermodynamic~distinction}.$$
 
 The missing subordinate geometry is not recovered. A new enclosing distinction is realized. Measurement therefore returns the surviving quantum read toward the thermodynamic window. It is a bridge from recurrence to distinguishability.
 
@@ -4806,11 +4990,11 @@ $$n(z) = n(0)e^{- mgz/\left( k_{B}T \right)}.$$
 
 Thus, the atmosphere makes gravitationally retained distinguishability readable together with a thermal background. The two return bridges are therefore:
 
-$$quantum recurrence \rightarrow detector \rightarrow thermodynamic distinction,$$
+$$\text{quantum~recurrence} \rightarrow \text{detector} \rightarrow \text{thermodynamic~distinction},$$
 
 and
 
-$$gravitational distinction \rightarrow atmospheric occupancy \rightarrow thermodynamic read.$$
+$$\text{gravitational~distinction} \rightarrow \text{atmospheric~occupancy} \rightarrow \text{thermodynamic~read}.$$
 
 They are not exact physical duals. But each converts a one-sided relation back into a regime where more of the recursive architecture becomes jointly accessible.
 
@@ -4821,7 +5005,7 @@ The complete structure of Part III should not be reduced to a single fast-to-slo
 $$\begin{matrix}
 & \text{R2D~physical~realization} & \\
 \text{within-boundary~occupancy} & & \text{across-boundary~recurrence} \\
-A,\text{\:\,}m & & \rho \\
+A,\quad m & & \rho \\
 \text{Fermi/Bose/Boltzmann~forms} & & \text{recursive~clock}
 \end{matrix}$$
 
@@ -4831,7 +5015,7 @@ Quantum and gravitational regimes arise from readability of this combined archit
 
 This distinction is now especially important. Binary occupancy gives the Fermi--Dirac mathematical form. But muscle contains binary occupancy. Therefore Fermi-like occupancy mathematics cannot by itself define what is quantum. Repeatable occupancy gives the Bose--Einstein form. But repeatability is likewise a count-domain property before it is assigned a bosonic ontology. Thus,
 
-$$occupancy statistics \neq quantum horizon.$$
+$$\text{occupancy~statistics} \neq \text{quantum~horizon}.$$
 
 The quantum horizon occurs when those count structures are physically realized in a regime where recurrence remains readable after subordinate distinguishability does not.
 
@@ -4853,11 +5037,11 @@ The gravitational horizon requires the combined condition:
 
 Thus:
 
-$$slow frequency alone \neq gravity.$$
+$$\text{slow~frequency~alone} \neq \text{gravity}.$$
 
 Likewise:
 
-$$high frequency alone \neq quantum.$$
+$$\text{high~frequency~alone} \neq \text{quantum}.$$
 
 The horizon is a **boundary-relative readability relation**, not a threshold on an absolute frequency meter.
 
@@ -4865,7 +5049,7 @@ The horizon is a **boundary-relative readability relation**, not a threshold on 
 
 Another distinction now applies equally to both horizons. At landscape collapse, an enclosing count domain ceases to be recursively realized. At a readability horizon, the relation remains realized but one side of it is unavailable to the observer. Thus:
 
-$$horizon \neq landscape collapse.$$
+$$\text{horizon} \neq \text{landscape~collapse}.$$
 
 The blackbody still contains high-frequency recurrence. The black-hole horizon still carries a thermodynamic state count. Something remains. The issue is readability.
 
@@ -4873,7 +5057,7 @@ The blackbody still contains high-frequency recurrence. The black-hole horizon s
 
 The horizons must also remain separate from the Second Law. Irreversibility concerns closure nonreciprocity and background production. A readability horizon concerns access to one side of recursive closure. Neither implies the other. Thus:
 
-$$horizon \neq irreversibility.$$
+$$\text{horizon} \neq \text{irreversibility}.$$
 
 A reciprocal idealized system can cross a readability horizon. An irreversible thermodynamic system can remain fully within the joint-readability window. The two axes are independent.
 
@@ -4917,7 +5101,7 @@ $$\text{horizon} = \text{one-sided~physical~read}$$
 
 whereas
 
-$$projection = mathematical reconstruction built from that surviving read.$$
+$$\text{projection} = \text{mathematical~reconstruction~built~from~that~surviving~read}.$$
 
 Part III stops at the first. Part IV begins with the second.
 
@@ -4973,9 +5157,9 @@ Background is a separate nondirectional realized count relation and may remain r
 Thus:
 
 $$\begin{array}{r}
-\text{quantum~horizon:}\mathcal{ \& R}(\rho) = 1, \mathcal{R}\left( \lambda_{sub} \right) = 0, \\
-\text{thermodynamic~window:}\mathcal{ \& R}(\rho) = 1, \mathcal{R}(\lambda) = 1, \\
-\text{gravitational~horizon:}\mathcal{ \& R}(\lambda) = 1, \mathcal{R}\left( \rho_{enc} \right) = 0.
+\text{quantum~horizon:}\quad\mathcal{R}(\rho) = 1, \mathcal{R}\left( \lambda_{sub} \right) = 0, \\
+\text{thermodynamic~window:}\quad\mathcal{R}(\rho) = 1, \mathcal{R}(\lambda) = 1, \\
+\text{gravitational~horizon:}\quad\mathcal{R}(\lambda) = 1, \mathcal{R}\left( \rho_{enc} \right) = 0.
 \end{array}$$
 
 The horizons describe one-sided readability of still-realized recursive relations. They do not by themselves imply landscape collapse, irreversibility, or projection.
@@ -4990,11 +5174,11 @@ A black hole retains a readable boundary and distinguishability while the enclos
 
 Therefore:
 
-$$blackness \sim absence of one direct recursive read$$
+$$\text{blackness} \sim \text{absence~of~one~direct~recursive~read}$$
 
 not
 
-$$absence of physical realization.$$
+$$\text{absence~of~physical~realization}.$$
 
 The blackbody has a black subordinate side. The black hole has a black enclosing side.
 
@@ -5002,7 +5186,7 @@ The blackbody has a black subordinate side. The black hole has a black enclosing
 
 The cycle comparison of §10.6 gives a fast subordinate direction and a slow enclosing direction. Thermodynamics occupies the region where enough of both remains accessible for joint physical comparison. Thus:
 
-$$thermodynamics = the readability window between the two recursive horizons.$$
+$$\text{thermodynamics} = \text{the~readability~window~between~the~two~recursive~horizons}.$$
 
 This is a stronger statement than saying thermodynamics occupies an intermediate scale. Its central property is not size. It is joint readability.
 
@@ -5016,7 +5200,7 @@ $$\text{blackbody} = \text{recurrence~without~jointly~readable~subordinate~disti
 
 and
 
-$$black hole = distinguishability without jointly readable enclosing recurrence.$$
+$$\text{black~hole} = \text{distinguishability~without~jointly~readable~enclosing~recurrence}.$$
 
 Background persists across both. The primitive architecture remains the same. What changes is what can be read. One question remains before Part III can close.
 
@@ -5052,11 +5236,11 @@ R²D cannot begin with that formulation. Physical time is already a physical rea
 
 The logical ordering is therefore:
 
-$$recurrence \rightarrow clock comparison \rightarrow physical time.$$
+$$\text{recurrence} \rightarrow \text{clock~comparison} \rightarrow \text{physical~time}.$$
 
 A physical time coordinate cannot simultaneously be assumed as the primitive container in which the recursive structure generating recurrence first began. Thus:
 
-$$origin \neq first instant of primitive time.$$
+$$\text{origin} \neq \text{first~instant~of~primitive~time}.$$
 
 R²D requires the origin problem to be reformulated.
 
@@ -5074,7 +5258,7 @@ The question can be asked in either direction. Toward subordinate closure, is th
 
 The gravitational horizon makes this distinction unavoidable. At that horizon, enclosing directed recurrence ceases to be readable from the observing boundary. But unreadability does not imply absence. Therefore:
 
-$$largest directly resolved closure \neq largest realized closure.$$
+$$\text{largest~directly~resolved~closure} \neq \text{largest~realized~closure}.$$
 
 The observer may simply have reached the limit beyond which enclosing recurrence is no longer accessible. There may still be larger boundaries. The gravitational horizon therefore cannot by itself define the origin or outer limit of the recursive hierarchy. Something else is required. Background provides the candidate.
 
@@ -5086,7 +5270,7 @@ $$\Phi_{n} = \ln b_{n}$$
 
 describes realized background count whose relevant subordinate directional classification is no longer readable there. This definition is important. Background does not require the observer to recover the directional recurrence from which it was recursively realized. It is already what remains after that directional classification has been lost. Therefore:
 
-$$directed enclosing recurrence unreadable \not\Rightarrow enclosing background unreadable.$$
+$$\text{directed~enclosing~recurrence~unreadable} \not\Rightarrow \text{enclosing~background~unreadable}.$$
 
 The largest physically readable relation may consequently be a background even when no complete enclosing closure can be observed. That changes what an observer should search for at cosmological scale.
 
@@ -5100,7 +5284,7 @@ Part III begins there. It does not need to begin by assigning that background to
 
 This is where the primitive R²D definition matters. Background is not defined as residue. It is not defined as leftover energy. It is not defined as a memory of a previous state. It is a presently realized count relation. Therefore:
 
-$$background \neq remnant$$
+$$\text{background} \neq \text{remnant}$$
 
 as a primitive identity.
 
@@ -5114,7 +5298,9 @@ Hypothesis --- Cosmic Background as Recursive Scale and Frame Reference
 
 The observed cosmic radiation background is a physical read of a large recursively realized background boundary. Let that boundary be
 
-$$B_{N}.$$Its background count is
+$$B_{N}.$$
+
+Its background count is
 
 $$\Phi_{N},$$
 
@@ -5196,7 +5382,7 @@ That is a physical thermal calibration suggested by the blackbody relation. The 
 
 A laboratory blackbody and the cosmic background are not the same object. Their boundaries differ. Their temperatures differ. Their recurrence scales differ. Their enclosing relations differ. Yet the same thermal count architecture may be physically readable in both. Thus:
 
-$$same count law \neq same boundary.$$
+$$\text{same~count~law} \neq \text{same~boundary}.$$
 
 This is already familiar from Chapter 3. A molecular switch and an atomic occupancy class can share the same binary law without sharing the same ontology. Likewise, a laboratory blackbody and a cosmic background can share a thermal spectral form without being the same physical realization. R²D seeks the common count relation beneath the different physical boundaries.
 
@@ -5204,7 +5390,7 @@ This is already familiar from Chapter 3. A molecular switch and an atomic occupa
 
 Suppose an observer belongs to a recursively realized hierarchy whose enclosing recurrence is slower than the observer can directly resolve. The observer cannot step outside that enclosing boundary and watch one complete closure. What remains locally available may be its background consequence. Thus, a sufficiently large recursively enclosing relation may appear from within primarily as
 
-$$persistent background.$$
+$$\text{persistent~background}.$$
 
 This provides a natural R²D interpretation of cosmic background. It may not be primarily a signal arriving from an already completed origin.
 
@@ -5228,7 +5414,7 @@ $$B_{N + 1},B_{N + 2},\ldots$$
 
 whose directed recurrence and perhaps even background are inaccessible from the observing domain. Therefore:
 
-$$largest readable background \neq largest existing background.$$
+$$\text{largest~readable~background} \neq \text{largest~existing~background}.$$
 
 The distinction prevents R²D from replacing one absolute cosmological boundary with another. Readability remains boundary relative even at the largest scales.
 
@@ -5238,7 +5424,7 @@ The same distinction can be stated differently. Observation can establish: This 
 
 This is simply the cosmological form of the Part III principle:
 
-$$unreadable \neq unrealized.$$
+$$\text{unreadable} \neq \text{unrealized}.$$
 
 The horizons already established this for directed closure. The origin problem extends it to background.
 
@@ -5268,7 +5454,7 @@ This distinction changes the meaning of cosmic age. Physical ages can be assigne
 
 But an age assigned to the entire recursive hierarchy is not thereby a primitive internally read quantity. If the largest enclosing boundary has not completed closure, there is no direct complete recurrence against which the age of that entire boundary can be normalized. Thus,
 
-$$useful cosmological time \neq primitive age of recursive reality.$$
+$$\text{useful~cosmological~time} \neq \text{primitive~age~of~recursive~reality}.$$
 
 The first can be constructed. The second would require a completed enclosing recurrence or an external reference that the theory does not primitively possess.
 
@@ -5280,7 +5466,9 @@ $$t.$$
 
 Mathematics can extrapolate that coordinate toward
 
-$$t = 0.$$But the statement
+$$t = 0.$$
+
+But the statement
 
 $$t = 0$$
 
@@ -5296,7 +5484,7 @@ $$\text{zero~of~a~projected~clock} \neq \text{primitive~ontological~origin}\text
 
 The same structural error has appeared repeatedly. In the classical blackbody problem, a thermal read valid in one regime is extrapolated indefinitely toward high recurrence. In the muscle ultraviolet thought experiment, a mechanical relation is extrapolated after the distinction supporting the enclosing landscape becomes unreadable. In cosmology, a temporal coordinate defined from present physical reads can likewise be extrapolated toward earlier and earlier conditions. The common form is:
 
-$$extend a physical coordinate across scale + assume the count boundary never changes.$$
+$$\text{extend~a~physical~coordinate~across~scale} + \text{assume~the~count~boundary~never~changes}.$$
 
 R²D requires that second assumption to be demonstrated rather than hidden. The origin problem is therefore another test of boundary discipline.
 
@@ -5304,8 +5492,10 @@ R²D requires that second assumption to be demonstrated rather than hidden. The 
 
 The directly observable object in this chapter is the cosmic background. A Big Bang is different. It is a reconstructed history relating current observations to an earlier state of a cosmological model. That reconstruction may successfully organize many observations. Its success does not make the inferred temporal origin a primitive R²D count object. Thus, the Part III/Part IV division remains clear:
 
-$${\text{Part~III:} \text{What~large-scale~background~is~readable~now}\text{?}
-}{\text{Part~IV:} \text{What~temporal~and~spacetime~history~is~constructed~from~that~read}\text{?}}$$
+$$\begin{gathered}
+{\text{Part~III:} \text{What~large-scale~background~is~readable~now}\text{?}}\\
+{\text{Part~IV:} \text{What~temporal~and~spacetime~history~is~constructed~from~that~read}\text{?}}
+\end{gathered}$$
 
 The cosmic background belongs in Part III. The ontological status of the Big Bang belongs to projection.
 
@@ -5317,7 +5507,7 @@ $$\Phi_{N}$$
 
 is presently realized count, the theory does not require an earlier event to create its logical meaning. Thus, the causal form
 
-$$primordial event \rightarrow background$$
+$$\text{primordial~event} \rightarrow \text{background}$$
 
 is not built into R²D. The primitive relation is simply
 
@@ -5381,7 +5571,7 @@ A global cosmic trajectory is a stronger claim.
 
 The large-scale sequence developed in Part III can now be summarized. The atmosphere retains an explicit thermal reference. Planetary closure retains local recurrence and geometry after the larger thermal relation has become hidden. The black-hole horizon retains distinguishability after directed enclosing recurrence has become unreadable. The cosmic background asks what remains readable of the enclosing **background hierarchy** beyond that loss. Thus:
 
-$$Atmosphere \rightarrow Planetary closure \rightarrow Gravitational horizon \rightarrow Cosmic background.$$
+$$\text{Atmosphere} \rightarrow \text{Planetary~closure} \rightarrow \text{Gravitational~horizon} \rightarrow \text{Cosmic~background}.$$
 
 These arrows do not describe one physical object evolving into another. They describe successive questions about what remains readable toward enclosing recursive scale.
 
@@ -5395,7 +5585,7 @@ The cosmic background should not be called a third horizon. The two horizons con
 
 Background is different. The cosmic background instead asks whether a nondirectional recursively enclosing scale and frame reference remains accessible after directed recurrence has crossed the gravitational horizon. Thus:
 
-$$cosmic background \neq third readability horizon.$$
+$$\text{cosmic~background} \neq \text{third~readability~horizon}.$$
 
 It is a candidate read of the background hierarchy beyond the directed horizon. That distinction keeps the Part III architecture coherent.
 
@@ -5451,7 +5641,7 @@ $$B_{N + 1}$$
 
 exists. Therefore:
 
-$$largest readable \not\Rightarrow terminal$$
+$$\text{largest~readable} \not\Rightarrow \text{terminal}$$
 
 This is the cosmological extension of the general R²D distinction between unreadability and nonrealization.
 
@@ -5463,7 +5653,7 @@ If a largest enclosing boundary exists but has not completed one closure, then a
 
 Because background is defined as present realized count rather than historical residue,
 
-$$cosmic background \not\Rightarrow cosmic memory.$$
+$$\text{cosmic~background} \not\Rightarrow \text{cosmic~memory}.$$
 
 A relic interpretation is a historical inference. A scale-and-frame interpretation is a present boundary-relative read. Observation and further theory must distinguish between them.
 

@@ -40,7 +40,7 @@ The foundational replacement algebra distinguishes native identification, readab
 Choose an integer b ≥ 1. At each elementary reference boundary,
 
 $$
-\mathfrak M_1=\{o\}\sqcup\{a_1,\ldots,a_b\},
+\mathfrak M_1=\lbrace o\rbrace\sqcup\lbrace a_1,\ldots,a_b\rbrace,
 \qquad
 \sigma(o)=0,\quad \sigma(a_j)=1.
 $$
@@ -65,8 +65,7 @@ $$
 For each block, the permitted enclosing contexts consist of external left and right statuses l and z and a requested active count K. If a block has endpoints a and r and active count k, its response is
 
 $$
-g(a,k,r;l,z,K)
-=
+g(a,k,r;l,z,K) =
 \mathbf1[la=0]\mathbf1[rz=0]\mathbf1[k=K].
 $$
 
@@ -79,20 +78,18 @@ The active count is an enclosing classification retained in the interface. It is
 Let S_n be the supported readable labels of a size-n child boundary. The size-2n enclosing boundary specifies the peer domains S_n and S_n and the admitted relation
 
 $$
-\Gamma_{2n}
-=
-\left\{
+\Gamma_{2n} =
+\left\lbrace
 (s,t)\in\mathcal S_n\times\mathcal S_n:
 s_{\mathrm R}t_{\mathrm L}=0
-\right\}.
+\right\rbrace.
 $$
 
 Its native domain is
 
 $$
-\mathfrak M_{2n}
-=
-\{(B_{2n},s,t):(s,t)\in\Gamma_{2n}\}.
+\mathfrak M_{2n} =
+\lbrace(B_{2n},s,t):(s,t)\in\Gamma_{2n}\rbrace.
 $$
 
 Each admitted ordered child-label pair is one native realization. This is the specified recursive count rule.
@@ -100,8 +97,7 @@ Each admitted ordered child-label pair is one native realization. This is the sp
 A complete one-level comparison presentation is a pair of child native realizations whose exported labels satisfy Γ. Its identification is
 
 $$
-\rho_{2n}(\mu_L,\mu_R)
-=
+\rho_{2n}(\mu_L,\mu_R) =
 \bigl(B_{2n},\pi_n(\mu_L),\pi_n(\mu_R)\bigr).
 $$
 
@@ -109,8 +105,7 @@ The new readable classification is
 
 $$
 \boxed{
-\pi_{2n}\bigl(B_{2n},(a,i,v),(u,j,r)\bigr)
-=
+\pi_{2n}\bigl(B_{2n},(a,i,v),(u,j,r)\bigr) =
 (a,i+j,r).
 }
 $$
@@ -149,10 +144,10 @@ $$
 
 $$
 \boxed{
-W_{2n}(a,k,r)
-=
+W_{2n}(a,k,r) =
 \sum_{i+j=k}
-\ \sum_{\substack{u,v\in\{0,1\}\\uv=0}}
+\ \sum_{\substack{u,v\in\lbrace0,1\rbrace\\
+uv=0}}
 \epsilon_n(a,i,v)\epsilon_n(u,j,r).
 }
 $$
@@ -164,8 +159,7 @@ A separate comparison may resolve the elementary labels throughout an ordered bl
 Unique decomposition into left and right elementary sequences gives
 
 $$
-M_{2n}(a,k,r)
-=
+M_{2n}(a,k,r) =
 \sum_{i+j=k}\ \sum_{uv=0}
 M_n(a,i,v)M_n(u,j,r).
 $$
@@ -177,8 +171,7 @@ There is also a one-level comparison obtained by counting pairs of child native 
 The elementary comparison supplies another complete presentation of the parent native domain. For d in F_n, write Q_n(d) for its endpoint–occupancy triple. Then
 
 $$
-\rho_{2n}^{\mathrm{fine}}(d_Ld_R)
-=
+\rho_{2n}^{\mathrm{fine}}(d_Ld_R) =
 \bigl(B_{2n},Q_n(d_L),Q_n(d_R)\bigr).
 $$
 
@@ -198,8 +191,7 @@ Use the convention that a binomial coefficient is zero unless its upper and lowe
 
 $$
 \boxed{
-M_n(a,k,r)
-=
+M_n(a,k,r) =
 b^k\binom{n-k-1}{k-a-r}.
 }
 $$
@@ -319,10 +311,8 @@ For a balanced dyadic boundary N = 4m, summing Theorem 4's entries yields
 
 $$
 \boxed{
-P_N(t)
-=
-(1+t)(1+3t)U_m(t)^2
-+
+P_N(t) =
+(1+t)(1+3t)U_m(t)^2 +
 2t^2(1+t)U_m(t)U_{m-1}(t).
 }
 $$
@@ -366,8 +356,7 @@ P_8(t)=1+6t+14t^2+14t^3+5t^4,
 $$
 
 $$
-\sum_k\overline M_8(k)t^k
-=
+\sum_k\overline M_8(k)t^k =
 1+16t+84t^2+160t^3+80t^4.
 $$
 
@@ -409,18 +398,16 @@ The active indices counted here belong to the declared elementary comparison. Th
 Including every admitted status pattern at a fixed k gives
 
 $$
-S_{\mathrm{fine}}(n,k)
-=
+S_{\mathrm{fine}}(n,k) =
 k\ln b+\ln\binom{n-k+1}{k}.
 $$
 
 For consecutive admitted occupancies,
 
 $$
-S_{\mathrm{fine}}(n,k+1)-S_{\mathrm{fine}}(n,k)
-=
+S_{\mathrm{fine}}(n,k+1)-S_{\mathrm{fine}}(n,k) =
 \ln b+
-\ln\!\left(
+\ln \left(
 \frac{(n-2k+1)(n-2k)}
 {(k+1)(n-k+1)}
 \right).
@@ -440,8 +427,7 @@ For eight slots,
 
 $$
 \boxed{
-S_{\mathrm{native}}(8,k)
-=
+S_{\mathrm{native}}(8,k) =
 (0,\ln6,\ln14,\ln14,\ln5).
 }
 $$
@@ -463,8 +449,7 @@ The occupancy classes k = 2 and k = 3 have equal native multiplicity fourteen, y
 The same boundary-owned construction applies when the enclosing tests require additional distinctions. For each family below, let S_A and S_B be the supported child labels, Γ_J the specified admitted ordered label pairs, and m_J their merge classification. The parent maps are
 
 $$
-\rho_J(d_A,d_B)
-=
+\rho_J(d_A,d_B) =
 \bigl(B_J,Q_A(d_A),Q_B(d_B)\bigr),
 \qquad
 \pi_J(B_J,s,t)=m_J(s,t).
@@ -475,7 +460,7 @@ The presentations must cover the supported child labels. The compatibility rules
 $$
 W_J(q)=
 \left|
-\{(s,t)\in\Gamma_J:m_J(s,t)=q\}
+\lbrace(s,t)\in\Gamma_J:m_J(s,t)=q\rbrace
 \right|.
 $$
 
@@ -555,7 +540,7 @@ The admitted elementary column masks are
 
 $$
 \mathcal C_w=
-\{\alpha\in\{0,1\}^w:\alpha_i\alpha_{i+1}=0\}.
+\lbrace\alpha\in\lbrace0,1\rbrace^w:\alpha_i\alpha_{i+1}=0\rbrace.
 $$
 
 These masks are the elementary peer types of this extension. Neighboring columns are compatible when their bitwise intersection is zero. The enclosing contexts attach admitted exterior column masks and request the total active count.
@@ -625,7 +610,7 @@ The rank bounds the possible parity values, and adjacency can further restrict w
 Independent parity distinctions can occur even at fixed endpoints and active count. For ℓ components, consider
 
 $$
-0\,[100\text{ or }010]^\ell\,0.
+0\ [100\text{ or }010]^\ell\ 0.
 $$
 
 In gadget j, assign vector zero to the first position, basis vector e_j to the second, and zero to the third. Each pattern has inactive endpoints and ℓ active positions. Choosing 100 contributes zero and choosing 010 contributes e_j. Thus all 2^ℓ parity values occur and are separated by the enclosing parity requests. Inactive padding supplies a dyadic block length when required.

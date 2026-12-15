@@ -62,22 +62,23 @@ The third level cannot be silently inferred from the second. The purpose of this
 Let $U,V$ be two distinguishable junctions connected by three reciprocal channels $e_1,e_2,e_3$. Fix the conventional orientation $U\to V$ for the signed incidence matrix
 
 $$
-\boxed{D=\begin{pmatrix}1&1&1\\-1&-1&-1\end{pmatrix}.}
-\tag{154.1}
+\boxed{D=\begin{pmatrix}1&1&1\\
+-1&-1&-1\end{pmatrix}.}
+\qquad\text{(154.1)}
 $$
 
 For a completed return of the regional inventory, $D\mathbf z=0$; hence the integral closed-flow group is rank two. One basis is
 
 $$
 \boxed{u=(1,-1,0),\qquad v=(0,1,-1).}
-\tag{154.2}
+\qquad\text{(154.2)}
 $$
 
 The local junction-response inventory is a **separate count domain** from the net channel-throughput vector $\mathbf z$. Define
 
 $$
-\Omega_s^n=\{\mathbf n_s\in\{0,1,2\}^3:\ \mathbf1^{\mathsf T}\mathbf n_s=3\},\quad s\in\{U,V\}.
-\tag{154.3}
+\Omega_s^n=\lbrace\mathbf n_s\in\lbrace0,1,2\rbrace^3:\ \mathbf1^{\mathsf T}\mathbf n_s=3\rbrace,\quad s\in\lbrace U,V\rbrace.
+\qquad\text{(154.3)}
 $$
 
 Its seven records consist of $(1,1,1)$ and the six permutations of $(0,1,2)$. Let $C=(1,1,1)$.
@@ -87,23 +88,23 @@ Choose two jointly readable, integer-valued directional-momentum components. At 
 $$
 \mathbf p_1=(2,0),\quad\mathbf p_2=(0,2),\quad\mathbf p_3=(-2,-2),
 \qquad \sum_i\mathbf p_i=0,
-\tag{154.4}
+\qquad\text{(154.4)}
 $$
 
-and at $V$ specify $\mathbf p_{V,i}=-\mathbf p_i$. These are signed count-response valuations, not physical $\mathrm{kg\,m\,s^{-1}}$ units or phase-space coordinates.
+and at $V$ specify $\mathbf p_{V,i}=-\mathbf p_i$. These are signed count-response valuations, not physical $\mathrm{kg\ m\ s^{-1}}$ units or phase-space coordinates.
 
 Define a compensating junction-response register
 
 $$
 \boxed{\mathbf h_s(\mathbf n_s)=-\sum_i n_{s,i}\mathbf p_{s,i}.}
-\tag{154.5}
+\qquad\text{(154.5)}
 $$
 
 Every admitted local record then satisfies
 
 $$
 \sum_i n_{s,i}\mathbf p_{s,i}+\mathbf h_s=0.
-\tag{154.6}
+\qquad\text{(154.6)}
 $$
 
 Equation (154.6) is exact local count-momentum accounting. It does not assert that the individual port inventories $n_{U,i}$ and $n_{V,i}$ are particle populations conserved separately along each channel. They are endpoint response classifications; global material-throughput conservation is independently represented by (154.1).
@@ -116,7 +117,7 @@ $$
 \mathbf n_s' =\mathbf n_s-\mathbf e_i+\mathbf e_j,
 \qquad
 \boxed{\Delta\mathbf h_s=\mathbf p_{s,i}-\mathbf p_{s,j}.}
-\tag{154.7}
+\qquad\text{(154.7)}
 $$
 
 Both the total local inventory and the momentum balance (154.6) remain exact. From $C$, all six oriented turns are possible. Their directional responses at $U$ are
@@ -136,16 +137,16 @@ Define a *pointed, port-complete, three-turn return* to be a complete ordered co
 
 $$
 (i\to j,\ j\to k,\ k\to i),
-\qquad \{i,j,k\}=\{1,2,3\},
-\tag{154.8}
+\qquad \lbrace i,j,k\rbrace=\lbrace1,2,3\rbrace,
+\qquad\text{(154.8)}
 $$
 
 starting at $C$, with all intermediate records in $\Omega_s^n$. Every permutation $(i,j,k)\in S_3$ gives exactly one such comparison, and every comparison returns both $\mathbf n_s$ and $\mathbf h_s$ to their initial values. There are six **pointed** complete records, divided into two cyclic classes:
 
 $$
-\boxed{\mathcal C_+=(1\,2\,3),\qquad
-\mathcal C_-=(1\,3\,2).}
-\tag{154.9}
+\boxed{\mathcal C_+=(1\ 2\ 3),\qquad
+\mathcal C_-=(1\ 3\ 2).}
+\qquad\text{(154.9)}
 $$
 
 Each class has three choices of the distinguished starting turn. The count six refers to possible complete records, not realized event frequency or elapsed physical time.
@@ -158,7 +159,7 @@ Define the enlarged complete process owner $J^\ast$ by requiring, for synchroniz
 
 $$
 \boxed{\mathbf h_U(t)+\mathbf h_V(t)=0.}
-\tag{154.10}
+\qquad\text{(154.10)}
 $$
 
 This is a declared **whole-enclosing response condition**, stronger than requiring the combined response to vanish only at the final return. It is not a consequence of bare local conservation.
@@ -171,13 +172,13 @@ $$
 \mathbf h_U+\mathbf h_V=\sum_i(n_{V,i}-n_{U,i})\mathbf p_i.
 $$
 
-The map $\mathbf a\mapsto\sum_i a_i\mathbf p_i$ has kernel $\operatorname{span}(1,1,1)$ over $\mathbb R$, since $\mathbf p_1,\mathbf p_2$ are linearly independent and $\mathbf p_3=-\mathbf p_1-\mathbf p_2$. Both inventories sum to three; thus their difference also has zero component sum. Membership of that difference in the kernel forces it to vanish. The initial inventory is $C$ at both junctions, so equality at all adjacent comparisons forces each ordered inventory change—and therefore its pair $i\to j$—to be identical. Each of the six pointed local records has exactly one synchronized mate. $\square$
+The map $\mathbf a\mapsto\sum_i a_i\mathbf p_i$ has kernel $\mathrm{span}(1,1,1)$ over $\mathbb R$, since $\mathbf p_1,\mathbf p_2$ are linearly independent and $\mathbf p_3=-\mathbf p_1-\mathbf p_2$. Both inventories sum to three; thus their difference also has zero component sum. Membership of that difference in the kernel forces it to vanish. The initial inventory is $C$ at both junctions, so equality at all adjacent comparisons forces each ordered inventory change—and therefore its pair $i\to j$ —to be identical. Each of the six pointed local records has exactly one synchronized mate. $\square$
 
 The selected complete process domain has
 
 $$
 \boxed{|\Omega_{J^\ast}^{(3)}|=6.}
-\tag{154.11}
+\qquad\text{(154.11)}
 $$
 
 The result is a selection of **matching temporal turn permutations**. Whether those permutations are already two-dimensional attachment information is a separate question.
@@ -186,20 +187,20 @@ The result is a selection of **matching temporal turn permutations**. Whether th
 
 **Theorem 154.2 — Temporal mechanical records alone do not determine the two-cell attachment.** The data (154.1)–(154.11), considered strictly as inventory, momentum, and time-ordered complete process records, do not uniquely determine a two-dimensional cellular completion.
 
-**Proof.** Let $\mathcal D=\{e_i^+,e_i^-:i=1,2,3\}$ be the six directed channel ends and let $\alpha(e_i^+)=e_i^-$, $\alpha(e_i^-)=e_i^+$. The temporal records say which turn $i\to j$ follows which comparison position. They contain no predicate identifying that turn with *the next boundary corner on a specified side* of a junction.
+**Proof.** Let $\mathcal D=\lbrace e_i^+,e_i^-:i=1,2,3\rbrace$ be the six directed channel ends and let $\alpha(e_i^+)=e_i^-$, $\alpha(e_i^-)=e_i^+$. The temporal records say which turn $i\to j$ follows which comparison position. They contain no predicate identifying that turn with *the next boundary corner on a specified side* of a junction.
 
 One can therefore augment **the same** temporal owner with the cellular vertex rotations
 
 $$
 \sigma_A=(e_1^+\ e_2^+\ e_3^+)(e_1^-\ e_2^-\ e_3^-)
-\tag{154.12}
+\qquad\text{(154.12)}
 $$
 
 or
 
 $$
 \sigma_B=(e_1^+\ e_2^+\ e_3^+)(e_1^-\ e_3^-\ e_2^-).
-\tag{154.13}
+\qquad\text{(154.13)}
 $$
 
 Neither choice changes a single inventory, signed momentum value, temporal response, or admitted pointed sequence, **unless** an additional rule identifies temporal turn order with cellular corner order. Yet the orientable face permutations $\phi=\sigma\circ\alpha$ have respectively one and three orbits. Their closed orientable cellular completions have genera one and zero. Consequently the original records are insufficient. $\square$
@@ -209,9 +210,10 @@ There is an independent transverse-sidedness obstruction. A channel whose one re
 $$
 T^{(+)}=-I_2\quad(\det T^{(+)}=+1)
 \qquad\text{or}\qquad
-T^{(-)}=\begin{pmatrix}-1&0\\0&1\end{pmatrix}
+T^{(-)}=\begin{pmatrix}-1&0\\
+0&1\end{pmatrix}
 \quad(\det T^{(-)}=-1).
-\tag{154.14}
+\qquad\text{(154.14)}
 $$
 
 Both send $(2,0)$ to $(-2,0)$, but they act oppositely on an independent transverse count probe. A reciprocal longitudinal vector thus does not establish the sidedness of a channel's whole two-component response. General (possibly nonorientable) cellular embeddings require edge-sidedness information in addition to vertex rotations.
@@ -227,10 +229,10 @@ We now supply **the precise additional read**, defined without drawing a surface
 For each selected complete record, require that the independently read $\mathcal K_s(\omega)$ is functional and consists of one three-cycle $\rho_s(\omega)$ on the incident port ends; require also that this corner cycle agrees with that record's measured complete-turn class. The entire owner may admit the two globally reversed classes, but a *specified* record must decide which corner relation belongs to its comparison. This agreement is the **corner-fidelity condition**:
 
 $$
-\boxed{\mathcal K_s(\omega)=\operatorname{graph}(\rho_s(\omega)),\quad
+\boxed{\mathcal K_s(\omega)=\mathrm{graph}(\rho_s(\omega)),\quad
 \rho_s(\omega)^3=\mathrm{id},\quad
 \rho_s(\omega)\text{ has one three-element orbit}.}
-\tag{154.15}
+\qquad\text{(154.15)}
 $$
 
 A record that distinguishes only chronological succession has not passed this condition.
@@ -238,11 +240,11 @@ A record that distinguishes only chronological succession has not passed this co
 **Channel-side comparison.** At each reciprocal interface $e_i$, the complete owner can distinguish two independent test-response directions $\mathbf a_i,\mathbf b_i\in\mathbb Z^2$ (or directly distinguish two opposite side tags). The full paired response determines how the oriented pair is read at the other endpoint. In a shared count frame, define the relative parity
 
 $$
-\eta_i=\operatorname{sgn}\!\left[
-\det(\mathbf a_{V,i},\mathbf b_{V,i})\,
+\eta_i=\mathrm{sgn} \left[
+\det(\mathbf a_{V,i},\mathbf b_{V,i})\ 
 \det(\mathbf a_{U,i},\mathbf b_{U,i})
-\right]\in\{-1,+1\}.
-\tag{154.16}
+\right]\in\lbrace-1,+1\rbrace.
+\qquad\text{(154.16)}
 $$
 
 Nondegeneracy of the two response pairs is required. This parity is invariant under a **common** change of two-component count basis: each determinant receives the same multiplicative determinant factor. In the selected *untwisted reciprocal* read, the channel transport preserves the orientation of the two-component comparison ($\eta_i=+1$) while reversing the direction of the channel dart, so the two traversal-side labels are paired oppositely.
@@ -257,7 +259,7 @@ Call an enclosing owner *corner-and-side complete* when it fixes every $\mathcal
 
 $$
 \boxed{\sigma_{\omega}=\prod_s\rho_s(\omega),\qquad\phi_{\omega}=\sigma_{\omega}\circ\alpha.}
-\tag{154.17}
+\qquad\text{(154.17)}
 $$
 
 **Proof.** For any directed channel end $d$, a compatible boundary traversal must first cross its channel, reaching the reversed dart $\alpha(d)$. The independently supplied side-pairing condition then requires taking precisely the next same-side corner at the receiving junction. Corner fidelity makes this the unique dart $\sigma(\alpha(d))$. Thus **every** admissible oriented face-boundary successor must equal $\phi(d)$; there is no choice of face edges left to make.
@@ -286,14 +288,14 @@ and direct permutation composition yields
 
 $$
 \boxed{\phi_A=(e_1^+\ e_2^-\ e_3^+\ e_1^-\ e_2^+\ e_3^-).}
-\tag{154.18}
+\qquad\text{(154.18)}
 $$
 
 Therefore there is exactly one complete face boundary. The full oriented attachment word is calculated, rather than imposed,
 
 $$
 \boxed{w_A=e_1e_2^{-1}e_3e_1^{-1}e_2e_3^{-1}.}
-\tag{154.19}
+\qquad\text{(154.19)}
 $$
 
 For its connected cellular completion,
@@ -302,7 +304,7 @@ $$
 V=2,\qquad E=3,\qquad F=1,
 \qquad \chi=V-E+F=0,
 \qquad\boxed{g=1}.
-\tag{154.20}
+\qquad\text{(154.20)}
 $$
 
 The simultaneous inverse rotation produces the reversed complete boundary and the same genus.
@@ -319,7 +321,7 @@ $$
 (e_1^+\ e_3^-),\qquad
 (e_1^-\ e_2^+),\qquad
 (e_2^-\ e_3^+).
-\tag{154.21}
+\qquad\text{(154.21)}
 $$
 
 Thus $V=2,E=3,F=3$, so $\chi=2$ and $g=0$. The same conservation equations and graph-cycle rank two have yielded no surviving first homology after the three complete face relations are attached.
@@ -331,16 +333,16 @@ Thus $V=2,E=3,F=3$, so $\chi=2$ and $g=0$. The same conservation equations and g
 For the genus-one owner, the linear two-cell boundary is zero: each $e_i$ appears once in each direction in (154.19). Consequently
 
 $$
-H_1(X_{J^\sharp};\mathbb Z)=\ker D/\operatorname{im}\partial_2
+H_1(X_{J^\sharp};\mathbb Z)=\ker D/\mathrm{im}\ \partial_2
 \cong\mathbb Z^2.
-\tag{154.22}
+\qquad\text{(154.22)}
 $$
 
 A transparent check of the surface's intersection structure is obtained by collapsing one spanning-tree edge, for example $e_2$. The completed face word then becomes
 
 $$
 (e_1)(e_3)(e_1)^{-1}(e_3)^{-1}=[e_1,e_3].
-\tag{154.23}
+\qquad\text{(154.23)}
 $$
 
 Thus the two remaining loops have signed intersection number $\pm1$, with the sign fixed by the chosen global orientation. In the conserved-flow basis $u=e_1-e_2$ and $v=e_2-e_3$, the second loop is $-v$; therefore the same pairing is unimodular in $(u,v)$.
@@ -348,16 +350,17 @@ Thus the two remaining loops have signed intersection number $\pm1$, with the si
 Choosing the global sign convention $I(u,v)=+1$ gives
 
 $$
-\boxed{\mathbb J_1=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+\boxed{\mathbb J_1=\begin{pmatrix}0&1\\
+-1&0\end{pmatrix},\qquad
 \det\mathbb J_1=1.}
-\tag{154.24}
+\qquad\text{(154.24)}
 $$
 
 Global reversal sends $\mathbb J_1\mapsto-\mathbb J_1$, preserving alternation and nondegeneracy. For every $N\ge2$, reduction produces
 
 $$
 \left((\mathbb Z/N\mathbb Z)^2,\ I_N(x,y)=x^{\mathsf T}\mathbb J_1y\bmod N\right)
-\tag{154.25}
+\qquad\text{(154.25)}
 $$
 
 with a nondegenerate alternating form because its determinant is a unit modulo $N$.
@@ -371,8 +374,8 @@ An arbitrary simultaneous reversal of the corner conventions reverses both local
 A common invertible change $B$ of the two-component directional-count frame multiplies each local determinant by $\det B$; hence the relative junction comparison
 
 $$
-\operatorname{sgn}[\det(\mathbf p_{U,1},\mathbf p_{U,2})\det(\mathbf p_{V,1},\mathbf p_{V,2})]
-\tag{154.26}
+\mathrm{sgn}[\det(\mathbf p_{U,1},\mathbf p_{U,2})\det(\mathbf p_{V,1},\mathbf p_{V,2})]
+\qquad\text{(154.26)}
 $$
 
 is unchanged. In the reciprocal example its value is $+1$. This *relative momentum-ray parity* is useful, but it is not a replacement for the independently required corner-fidelity and side-transfer tests.
@@ -420,14 +423,14 @@ R²D's boundary-first counting can reconstruct a nondegenerate symplectic inters
 $$
 \boxed{
 \text{Complete junction-corner and side comparisons}
-\;\Longrightarrow\;
+\ \Longrightarrow\ 
 \phi=\sigma\alpha
-\;\Longrightarrow\;
+\ \Longrightarrow\ 
 \text{unique face attachment}
-\;\Longrightarrow\;
+\ \Longrightarrow\ 
 (H_1,I_J).
 }
-\tag{154.27}
+\qquad\text{(154.27)}
 $$
 
 For the explicit prefix-neutral reciprocal owner, the compatible face attachment is genus one and its integral intersection pairing is unimodular. Conservation and temporal turn records alone admit other attachments; that limitation is proved, not hidden. The mathematical bridge is complete **under a stated operational relation**, and its physical selection remains a clear test of enclosing distinguishability.

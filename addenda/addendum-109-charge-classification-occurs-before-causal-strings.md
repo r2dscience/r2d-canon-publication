@@ -49,10 +49,10 @@ In the weak-coupling worldvolume representation, let $\mathcal H$ be the relevan
 
 $$
 \mathcal H^{\mathrm{BPS}}_q
-=\bigl\{\psi\in\mathcal H:
+=\bigl\lbrace\psi\in\mathcal H:
 \widehat Q_F\psi=Q_F^{(q)}\psi,\quad
 \widehat P\psi=Q_H\psi,\quad
-\psi\text{ satisfies the specified BPS condition}\bigr\}.
+\psi\text{ satisfies the specified BPS condition}\bigr\rbrace.
 $$
 
 The supersymmetric worldvolume description takes the appropriate right-moving sector to its ground state and counts allowed left-moving excitations at momentum $P=Q_H$. The dimension
@@ -68,8 +68,8 @@ The paper uses the elliptic genus, a protected *weighted* count, to control the 
 The large-charge results are, in the conventions of the original calculation,
 
 $$
-\ln d_q\ \sim\
-2\pi\sqrt{Q_H\!\left(\frac{Q_F^2}{2}+1\right)},
+\ln d_q\ \sim\quad
+2\pi\sqrt{Q_H \left(\frac{Q_F^2}{2}+1\right)},
 \qquad
 S_{\mathrm{BH}}(q)
 =\frac{A_H(q)}{4G_5}
@@ -140,8 +140,8 @@ The original calculation supplies three linked reasons for comparing the BPS sec
 In R²D, if the area law is the calibrated read of the horizon multiplicity, these relations give the proposed *leading count correspondence*
 
 $$
-\ln |I_q| \sim\ \ln d_q\ \sim\
-S_H(q)=\ln W_H(q)\ \sim\
+\ln |I_q| \sim\ \ln d_q\ \sim\quad
+S_H(q)=\ln W_H(q)\ \sim\quad
 \frac{A_H(q)}{4G_5}.
 $$
 

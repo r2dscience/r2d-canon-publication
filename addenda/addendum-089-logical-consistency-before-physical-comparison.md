@@ -85,15 +85,15 @@ These distinctions matter:
 The enclosing multiplicity is
 
 $$
-W(N_A,N_B)=\frac{10!}{N_A!\,N_B!}.
+W(N_A,N_B)=\frac{10!}{N_A!\ N_B!}.
 $$
 
 Consequently,
 
 $$
-W(10,0)=\frac{10!}{10!\,0!}=1,
+W(10,0)=\frac{10!}{10!\ 0!}=1,
 \qquad
-W(9,1)=\frac{10!}{9!\,1!}=10.
+W(9,1)=\frac{10!}{9!\ 1!}=10.
 $$
 
 Both configurations are defined. Their native entropy coordinates are

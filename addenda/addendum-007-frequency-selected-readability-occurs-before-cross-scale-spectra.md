@@ -172,21 +172,21 @@ $B_{\mathrm{sys}}=B_{\mathrm{muscle}}$.
 
 A small oscillatory length perturbation may be written
 
-$$\delta L(t)=\Re\!\left[\delta L_0e^{i\omega_pt}\right].$$
+$$\delta L(t)=\Re \left[\delta L_0e^{i\omega_pt}\right].$$
 
 The corresponding force response is
 
-$$\delta F(t)=\Re\!\left[\delta F_0e^{i(\omega_pt+\phi)}\right].$$
+$$\delta F(t)=\Re \left[\delta F_0e^{i(\omega_pt+\phi)}\right].$$
 
 A complex mechanical response can then be defined schematically as
 
-$$K^*(\omega_p)=\frac{\delta F(\omega_p)}{\delta L(\omega_p)}.$$
+$$K^{\ast}(\omega_p)=\frac{\delta F(\omega_p)}{\delta L(\omega_p)}.$$
 
 The muscle has not changed into a different object because $\omega_p$ changed.
 
 Yet
 
-$$K^*(\omega_p)$$
+$$K^{\ast}(\omega_p)$$
 
 changes with frequency.
 
@@ -324,7 +324,7 @@ Its native dynamics therefore become directly consequential to the measured resp
 
 A change in the amplitude or phase of
 
-$$K^*(\omega_p)$$
+$$K^{\ast}(\omega_p)$$
 
 near some characteristic frequency indicates that the perturbation has entered a different dynamical
 regime.
@@ -559,7 +559,7 @@ The experiment reads the consequence of those completed closures.
 
 Thus:
 
-$$K^*(\omega_{\mathrm{low}})$$
+$$K^{\ast}(\omega_{\mathrm{low}})$$
 
 is not a complete record of every faster molecular event.
 

@@ -152,13 +152,12 @@ $$
 The joint compatible counts are
 
 $$
-C_{J,h}^{(d)}(x,r)
-=
+C_{J,h}^{(d)}(x,r) =
 \left|
-\left\{
+\left\lbrace
 \mu\in\mathfrak M_{J;h,d}:
 X(\pi_J(\mu))=x,E(\pi_J(\mu))=r
-\right\}
+\right\rbrace
 \right|.
 $$
 
@@ -189,7 +188,7 @@ This is a statement about distinguishable record labels.
 $$
 \boxed{
 E(j)=E(j')
-\ \Longrightarrow\
+\ \Longrightarrow\quad
 X(j)=X(j').
 }
 $$
@@ -199,7 +198,7 @@ $$
 In compatible-count notation, define
 
 $$
-\mathcal X(r)=\{x:C_{J,h}^{(d)}(x,r)>0\}.
+\mathcal X(r)=\lbrace x:C_{J,h}^{(d)}(x,r)>0\rbrace.
 $$
 
 Then exact recovery is equivalent to
@@ -229,15 +228,13 @@ A description cannot silently use a horizon label while claiming recovery from r
 Let the readable preparation labels be $x=0,1$, the radiation labels be $r=0,1$, and let $M\ge2$ be an integer. Consider two alternative enclosing compatibility specifications:
 
 $$
-C_{\mathrm{rec}}
-=
+C_{\mathrm{rec}} =
 M\begin{pmatrix}
 2&0\\
 0&2
 \end{pmatrix},
 \qquad
-C_{\mathrm{overlap}}
-=
+C_{\mathrm{overlap}} =
 M\begin{pmatrix}
 1&1\\
 1&1
@@ -273,13 +270,13 @@ For a prespecified allowed pair set $H\subseteq G^2$, the offset counts are
 
 $$
 m(q)=
-\left|\{(u,v)\in H:u+v=q\}\right|.
+\left|\lbrace(u,v)\in H:u+v=q\rbrace\right|.
 $$
 
 The neutral-pair choice
 
 $$
-H_{\mathrm{neutral}}=\{(u,-u):u\in G\}
+H_{\mathrm{neutral}}=\lbrace(u,-u):u\in G\rbrace
 $$
 
 gives
@@ -308,9 +305,8 @@ rather than requiring $q=0$.
 For $G=\mathbb Z_2$, the allowed triple set
 
 $$
-T_{\mathrm{split}}
-=
-\{(0,0,0),(0,1,1)\}
+T_{\mathrm{split}} =
+\lbrace(0,0,0),(0,1,1)\rbrace
 $$
 
 is neutral in every complete triple. Nevertheless, its two preparation–radiation offsets are $0$ and $1$, giving
@@ -322,9 +318,8 @@ $$
 For comparison,
 
 $$
-T_{\mathrm{neutral}}
-=
-\{(0,0,0),(1,1,0)\}
+T_{\mathrm{neutral}} =
+\lbrace(0,0,0),(1,1,0)\rbrace
 $$
 
 also contains two neutral complete triples, while both selected pair offsets vanish. It gives

@@ -1187,7 +1187,7 @@ Biology makes several neighboring replacements directly observable.
 
 Addendum 9
 
-$$(R,R)\longrightarrow\{(U,R),(R,U)\}.$$
+$$(R,R)\longrightarrow\lbrace(U,R),(R,U)\rbrace.$$
 
 The jointly readable biological regime lies between the quantum and gravitational readability horizons.
 

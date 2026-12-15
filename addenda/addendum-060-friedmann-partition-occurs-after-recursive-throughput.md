@@ -300,7 +300,8 @@ $$ T_\zeta=\frac{8\pi G}{3c^2}\epsilon-\frac{kc^2}{a^2}+\frac{\Lambda c^2}{3}$$
 
 Define
 
-$$\begin{aligned}F_\epsilon&=\frac{8\pi G}{3c^2}\epsilon,\\ F_k&=-\frac{kc^2}{a^2},\end{aligned}$$
+$$\begin{aligned}F_\epsilon&=\frac{8\pi G}{3c^2}\epsilon,\\
+ F_k&=-\frac{kc^2}{a^2},\end{aligned}$$
 
 and
 

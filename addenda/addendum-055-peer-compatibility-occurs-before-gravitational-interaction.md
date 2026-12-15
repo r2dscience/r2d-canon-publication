@@ -175,7 +175,7 @@ R²D begins one layer earlier.
 
 The peers are jointly constrained because they participate in one enclosing compatible realization:
 
-$$B_\zeta\longrightarrow\{B_{\zeta-1,1},B_{\zeta-1,2},\ldots\}_{\mathrm{compatible}}$$
+$$B_\zeta\longrightarrow\lbrace B_{\zeta-1,1},B_{\zeta-1,2},\ldots\rbrace_{\mathrm{compatible}}$$
 
 The pairwise gravitational interaction is therefore a candidate physical representation of an already-defined
 joint peer compatibility.
@@ -231,10 +231,7 @@ It specifies where such a derivation would have to occur.
 
 The central claim is therefore:
 
-\boxed{ \textbf{R²D does not begin gravity with masses interacting across pre-existing distances. It begins
-  with peer boundaries whose joint realizations are selected by an enclosing compatibility relation. Mass,
-  area, radius, and $g_{\mu\nu}$ are later physical coordinates through which that prior peer relation becomes
-> readable as gravitational interaction.} }
+> **R²D does not begin gravity with masses interacting across pre-existing distances. It begins with peer boundaries whose joint realizations are selected by an enclosing compatibility relation. Mass, area, radius, and $g_{\mu\nu}$ are later physical coordinates through which that prior peer relation becomes readable as gravitational interaction.**
 
 And hence:
 
@@ -248,7 +245,7 @@ $$B_\zeta$$
 
 the primitive subordinate content is
 
-$$B_{\zeta-1\mid\zeta}=\{B_{\zeta-1,\alpha}\}$$
+$$B_{\zeta-1\mid\zeta}=\lbrace B_{\zeta-1,\alpha}\rbrace$$
 
 The enclosing boundary defines which joint peer realizations are compatible.
 
@@ -341,7 +338,7 @@ Using
 
 <!-- source_pdf_page: 1896 -->
 
-$$m_\alpha=M_{\mathrm{cal}}\mu_\alpha.$$,
+$$m_\alpha=M_{\mathrm{cal}}\mu_\alpha.$$
 
 we obtain
 
@@ -597,7 +594,7 @@ $$\mu_{\zeta,r}$$
 
 the physical image might contain
 
-$$\Pi_G(\mu_{\zeta,r})=\{m_\alpha,\mathbf r_\alpha,\ldots\}_{\alpha=1}^{N_\zeta}$$
+$$\Pi_G(\mu_{\zeta,r})=\lbrace m_\alpha,\mathbf r_\alpha,\ldots\rbrace_{\alpha=1}^{N_\zeta}$$
 
 The peer labels persist as labels of the projected relation.
 
@@ -710,13 +707,13 @@ A physical solution consists of a source configuration and geometry satisfying t
 
 Thus one may define the admissible gravitational solution set
 
-$$\mathcal E_G=\left\{(T_{\mu\nu},g_{\mu\nu}):G_{\mu\nu}[g]=\frac{8\pi G}{c^4}T_{\mu\nu}\right\}$$
+$$\mathcal E_G=\left\lbrace(T_{\mu\nu},g_{\mu\nu}):G_{\mu\nu}[g]=\frac{8\pi G}{c^4}T_{\mu\nu}\right\rbrace$$
 
 ## 38. The R²D Projection Can Land in This Solution Set
 
 For a general-relativistic physical projection,
 
-$$\Pi_G (\Omega_\zeta ) ⊆ EG$$
+$$\Pi_G (\Omega_\zeta ) \subseteq  EG$$
 
 This means that compatible R²D peer realizations must project onto physically compatible source–
 geometry pairs.
@@ -1344,10 +1341,7 @@ It can be the physical representation of a relation already defined from above.
 
 The central statement is therefore:
 
-\boxed{ \textbf{R²D does not begin gravity with masses interacting across pre-existing distances. It begins
-  with peer boundaries whose joint realizations are selected by an enclosing compatibility relation. Mass,
- area, radius, and $g_{\mu\nu}$ are later physical coordinates through which that prior peer relation becomes
-> readable as gravitational interaction.} }
+> **R²D does not begin gravity with masses interacting across pre-existing distances. It begins with peer boundaries whose joint realizations are selected by an enclosing compatibility relation. Mass, area, radius, and $g_{\mu\nu}$ are later physical coordinates through which that prior peer relation becomes readable as gravitational interaction.**
 
 <!-- source_pdf_page: 1919 -->
 

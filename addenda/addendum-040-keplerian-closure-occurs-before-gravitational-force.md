@@ -304,7 +304,7 @@ $$d\theta,$$
 
 the relative radius vector sweeps area
 
-$$dA_K=\frac12r^2\,d\theta.$$
+$$dA_K=\frac12r^2\ d\theta.$$
 
 Therefore,
 
@@ -499,7 +499,7 @@ $$u=\frac1r,$$
 
 we obtain
 
-$$a_r=-\frac{J_K^2}{p\,r^2}.$$
+$$a_r=-\frac{J_K^2}{p\ r^2}.$$
 
 Define
 

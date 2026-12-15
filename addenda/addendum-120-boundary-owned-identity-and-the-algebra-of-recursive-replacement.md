@@ -47,7 +47,7 @@ $$
 Its tagged native domain, readable map, and native multiplicity are
 
 $$
-\mathfrak M_J=\{(B_J,\mathbf x):\mathbf x\in\Gamma_J\},
+\mathfrak M_J=\lbrace(B_J,\mathbf x):\mathbf x\in\Gamma_J\rbrace,
 \qquad
 \pi_J(B_J,\mathbf x)=c_J(\mathbf x),
 \qquad
@@ -120,11 +120,11 @@ $$
 \boxed{
 W_J(s)=
 \left|
-\left\{
+\left\lbrace
 \rho_J(d):
 d\in\mathcal D_J,\ 
 \pi_J(\rho_J(d))=s
-\right\}
+\right\rbrace
 \right|.
 }
 $$
@@ -164,10 +164,10 @@ When D_L itself is a declared domain of counted comparison realizations, its joi
 $$
 K_L(s,t,v)=
 \left|
-\{d\in D_L:
+\lbrace d\in D_L:
 \pi_-(a(d))=s,\ 
 \pi_+(b(d))=t,\ 
-u(d)=v\}
+u(d)=v\rbrace
 \right|.
 $$
 
@@ -184,8 +184,7 @@ $$
 On a complete tuple whose exports belong to Γ_J, the parent identification is
 
 $$
-\rho_J\bigl((d_a)_a\bigr)
-=
+\rho_J\bigl((d_a)_a\bigr) =
 \left(
 B_J,\bigl(\tau_{J,a}(\rho_a(d_a))\bigr)_a
 \right).
@@ -236,7 +235,7 @@ $$
 \bigl(g(\mu,c)\bigr)_{c\in C}
 \right),
 \qquad
-\gamma_J:\mathfrak M_J\to Q_J=\operatorname{im}\Phi_J,
+\gamma_J:\mathfrak M_J\to Q_J=\mathrm{im}\Phi_J,
 \qquad
 \gamma_J(\mu)=\Phi_J(\mu).
 $$
@@ -274,7 +273,7 @@ These weights count current native realizations. They exclude presentation dupli
 For a supplied finite count domain X, a surjection q to Y, and a nonnegative integer profile f, define aggregation by
 
 $$
-(q_*f)(y)=\sum_{x:q(x)=y}f(x).
+(q_{\ast}f)(y)=\sum_{x:q(x)=y}f(x).
 $$
 
 The domain identifies what the summands count. Taking X to be the native domain and f to be one gives native class weights. Taking X to be a presentation domain instead counts presentations unless its native identifications have already been accounted for.
@@ -283,7 +282,7 @@ The domain identifies what the summands count. Taking X to be the native domain 
 
 $$
 \boxed{
-q_*(f\,g_c)=(q_*f)\,\bar g_c.
+q_{\ast}(f\ g_c)=(q_{\ast}f)\ \bar g_c.
 }
 $$
 
@@ -292,10 +291,8 @@ The equality is pointwise on Y; products are ordinary multiplication.
 **Proof.** If g descends, then for every y and c,
 
 $$
-\sum_{x:q(x)=y}f(x)g(x,c)
-=
-\sum_{x:q(x)=y}f(x)\bar g(y,c)
-=
+\sum_{x:q(x)=y}f(x)g(x,c) =
+\sum_{x:q(x)=y}f(x)\bar g(y,c) =
 \left(\sum_{x:q(x)=y}f(x)\right)\bar g(y,c).
 $$
 
@@ -304,7 +301,7 @@ Conversely, choose f to be one at a single x and zero elsewhere. The identity re
 For Boolean existence, replace addition by OR and multiplication by AND. The same proof applies, including the single-label profile used for necessity. Equivalently, for nonnegative counts the support map satisfies
 
 $$
-\mathbf1\!\left[\sum_i n_i>0\right]
+\mathbf1 \left[\sum_i n_i>0\right]
 =\bigvee_i\mathbf1[n_i>0],
 \qquad
 \mathbf1[mn>0]
@@ -316,16 +313,14 @@ Existence and exact multiplicity are distinct reads. Existence does not determin
 **Theorem 4 — Composition of aggregation.** For surjections q from X to Y and p from Y to Z,
 
 $$
-p_*(q_*f)=(p\circ q)_*f.
+p_{\ast}(q_{\ast}f)=(p\circ q)_{\ast}f.
 $$
 
 **Proof.** Partition the direct fiber by its intermediate label:
 
 $$
-[p_*(q_*f)](z)
-=
-\sum_{y:p(y)=z}\sum_{x:q(x)=y}f(x)
-=
+[p_{\ast}(q_{\ast}f)] (z) =
+\sum_{y:p(y)=z}\sum_{x:q(x)=y}f(x) =
 \sum_{x:p(q(x))=z}f(x).
 $$
 
@@ -338,9 +333,8 @@ This identity reexpresses a specified count. A declaration of a new native domai
 Composition across overlapping comparisons requires the shared read to remain consistent. Let counted domains D₁ and D₂ have interface maps into the same set U. Their matching-pair domain is
 
 $$
-D_1\times_U D_2
-=
-\{(d_1,d_2):u_1(d_1)=u_2(d_2)\}.
+D_1\times_U D_2 =
+\lbrace(d_1,d_2):u_1(d_1)=u_2(d_2)\rbrace.
 $$
 
 Matching labels refer to a supplied enclosing correspondence. Additional joint constraints must be included in the admitted pair domain.
@@ -355,9 +349,9 @@ $$
 Let D₁ carry an outer read a and D₂ an outer read b, and suppose the native readable map satisfies π_L(λ(d₁,d₂)) = (a(d₁),b(d₂)). Define
 
 $$
-K_1(s,v)=|\{d_1:a(d_1)=s,\ u_1(d_1)=v\}|,
+K_1(s,v)=|\lbrace d_1:a(d_1)=s,\ u_1(d_1)=v\rbrace|,
 \qquad
-K_2(v,t)=|\{d_2:u_2(d_2)=v,\ b(d_2)=t\}|.
+K_2(v,t)=|\lbrace d_2:u_2(d_2)=v,\ b(d_2)=t\rbrace|.
 $$
 
 Then the native count for the joint read is
@@ -425,8 +419,7 @@ Two block descriptions have the same formal interface when these functions agree
 **Theorem 6 — Native hierarchy coherence.** For disjoint A and B, the operation
 
 $$
-\nu_{A,B}\bigl(\Psi_A(d_A),\Psi_B(d_B)\bigr)
-=
+\nu_{A,B}\bigl(\Psi_A(d_A),\Psi_B(d_B)\bigr) =
 \Psi_{A\cup B}(d_A,d_B)
 $$
 
@@ -435,10 +428,8 @@ is well-defined and associative on disjoint blocks. Every binary hierarchy forme
 **Proof.** Suppose representatives d_A and d′\_A have equal A-profiles, and d_B and d′\_B have equal B-profiles. For every remaining complement z,
 
 $$
-\widetilde\rho_J(d_A,d_B,z)
-=
-\widetilde\rho_J(d'_A,d_B,z)
-=
+\widetilde\rho_J(d_A,d_B,z) =
+\widetilde\rho_J(d'_A,d_B,z) =
 \widetilde\rho_J(d'_A,d'_B,z).
 $$
 
@@ -447,8 +438,7 @@ The first equality uses A-profile equality and the second B-profile equality. Th
 For three disjoint blocks, both parenthesizations identify the profile of the same combined comparison. Therefore
 
 $$
-\nu_{A\cup B,C}\bigl(\nu_{A,B}(u,v),w\bigr)
-=
+\nu_{A\cup B,C}\bigl(\nu_{A,B}(u,v),w\bigr) =
 \nu_{A,B\cup C}\bigl(u,\nu_{B,C}(v,w)\bigr).
 $$
 
@@ -459,8 +449,7 @@ An identically rejected partial profile can be discarded: it has no admitted con
 **Overlapping joins.** A sufficient interface for overlapping A and B retains their shared comparison read S = A ∩ B:
 
 $$
-\widehat\Psi_{A\mid S}(d_A)
-=
+\widehat\Psi_{A\mid S}(d_A) =
 \bigl(d_S,\Psi_A(d_A)\bigr).
 $$
 
@@ -523,9 +512,8 @@ A response-class representation of a fixed native boundary retains its native cl
 For a specified class map q and nonnegative profile f, let a = q\_\*f. Introduce B\_+ with one newly tagged native type per supported q-class and a declared readable map r:
 
 $$
-\mathfrak M_+
-=
-\{(B_+,y):a(y)>0\},
+\mathfrak M_+ =
+\lbrace(B_+,y):a(y)>0\rbrace,
 \qquad
 \pi_+(B_+,y)=r(y).
 $$
@@ -542,7 +530,7 @@ The new identification on positive-support presentations is
 
 $$
 \rho_+(x)=(B_+,q(x)),
-\qquad x\in X^+=\{x:f(x)>0\}.
+\qquad x\in X^+=\lbrace x:f(x)>0\rbrace.
 $$
 
 This is an explicit new-boundary rule: the supported q-labels are stipulated as identifiers of the new compatible joint peer realizations. Their correspondence with those peer realizations is part of the target boundary specification in Definition 1. If q instead represents an existing native domain, its existing class weights continue to count realizations at that boundary. Equality of responses supplies sufficiency for the declared read; the new native specification supplies the changed count identity.
@@ -552,9 +540,8 @@ Write η(n) = 1 when n is positive and η(0) = 0, with the result interpreted as
 **Theorem 8 — Support composition under unit replacement.** For finite class maps q and p and a nonnegative profile f,
 
 $$
-\eta\!\left(p_*\eta(q_*f)\right)
-=
-\eta\!\left((p\circ q)_*f\right).
+\eta \left(p_{\ast}\eta(q_{\ast}f)\right) =
+\eta \left((p\circ q)_{\ast}f\right).
 $$
 
 Here η acts pointwise.

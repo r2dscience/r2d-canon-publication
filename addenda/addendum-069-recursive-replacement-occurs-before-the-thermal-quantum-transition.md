@@ -188,11 +188,11 @@ This is a candidate physical calibration of adjacent native recurrences, not a p
 
 At approximately room temperature,
 
-$$\frac{k_BT}{hc}\approx208\,\mathrm{cm}^{-1}$$
+$$\frac{k_BT}{hc}\approx208\ \mathrm{cm}^{-1}$$
 
 Thus a spectroscopic feature near
 
-$$208\,\mathrm{cm}^{-1}$$
+$$208\ \mathrm{cm}^{-1}$$
 
 has
 
@@ -200,7 +200,7 @@ $$\chi\sim1$$
 
 whereas an amide-I recurrence near
 
-$$1650\,\mathrm{cm}^{-1}$$
+$$1650\ \mathrm{cm}^{-1}$$
 
 has approximately
 
@@ -558,7 +558,7 @@ That is exactly what a cross-scale spectroscopic test would have to establish.
 
 Near room temperature,
 
-$$\frac{k_BT}{hc}\approx208\,\mathrm{cm}^{-1}$$
+$$\frac{k_BT}{hc}\approx208\ \mathrm{cm}^{-1}$$
 
 This is the thermal energy scale expressed as spectroscopic wavenumber.
 
@@ -566,7 +566,7 @@ This is the thermal energy scale expressed as spectroscopic wavenumber.
 
 For a recurrence near the amide-I region,
 
-$$\tilde\nu_{\mathrm{amide}}\sim1650\,\mathrm{cm}^{-1}$$
+$$\tilde\nu_{\mathrm{amide}}\sim1650\ \mathrm{cm}^{-1}$$
 
 the corresponding ratio is approximately
 

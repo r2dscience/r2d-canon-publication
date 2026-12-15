@@ -46,7 +46,7 @@ $$
 \text{quantum: propagating frequency and }c,\\
 \text{gravitational: retained distinction and }mc^2.
 \end{cases}
-\tag{134.1}
+\qquad\text{(134.1)}
 $$
 
 A physical speed and a physical rest energy have different dimensions and describe different observable classes. Their common origin, if any, must therefore be a **compatibility relation plus distinct background-owned calibrations**, not a primitive equation setting $c=mc^2$. The mass $m$ must remain in the gravitational projection.
@@ -60,7 +60,7 @@ For a complete record $h$ under one enclosing owner $J$, use Addendum 131's orie
 $$
 N_{\mathrm{even}}(h)=N_+(h)+N_-(h),\qquad
 N_{\mathrm{odd}}(h)=N_+(h)-N_-(h).
-\tag{134.2}
+\qquad\text{(134.2)}
 $$
 
 Symmetric realized turbine recurrence can satisfy
@@ -69,14 +69,14 @@ $$
 N_+=N_->0,
 \qquad N_{\mathrm{even}}>0,
 \qquad N_{\mathrm{odd}}=0.
-\tag{134.3}
+\qquad\text{(134.3)}
 $$
 
 With a separately specified positive background recurrence reference $M(h)=N_J^\Phi(h)$, its complete-return count ratio is
 
 $$
 \chi_J(h)=\frac{N_{\mathrm{even}}(h)}{M(h)}.
-\tag{134.4}
+\qquad\text{(134.4)}
 $$
 
 This is a dimensionless comparison of *realized whole-return counts*. It is not static state multiplicity, realized scalar background $b_J$, a rate in seconds, a spectral frequency, an opposed Doppler-response product, or the energy of an imagined constituent. A complete enclosing relation can fix $\chi_J$ on specified realized support; orientation symmetry alone does not select its value.
@@ -102,14 +102,14 @@ T_+T_-=T_0^2,
 \qquad
 f_+f_-=f_0^2
 \quad\text{for } f_i=k_BT_i/h.
-\tag{134.5}
+\qquad\text{(134.5)}
 $$
 
 Equivalently, in terms of the *physical* directional frequency read of a specified ideal pair,
 
 $$
 f_+=f_0e^{\xi},\qquad f_-=f_0e^{-\xi}.
-\tag{134.6}
+\qquad\text{(134.6)}
 $$
 
 Hence $f_0=\sqrt{f_+f_-}$ remains fixed under reciprocal axial Doppler rereading. This law uses the already established relativistic physical Doppler transformation; it does **not** derive that transformation or $c$ from R²D counts. Off-axis pairs do not generically obey the same exact axial product.
@@ -122,7 +122,7 @@ $$
 \underbrace{Z_+Z_-}_{\text{positive reference-coordinate product}},
 \qquad
 \underbrace{f_+f_-}_{\text{physical Doppler frequency product}}.
-\tag{134.7}
+\qquad\text{(134.7)}
 $$
 
 Addendum 35's positive reference coordinates and Addendum 133's observed frequency coordinates may have compatible reciprocal representations. But an identification between them is a physical-map question, not an equality of native count types.
@@ -135,7 +135,7 @@ Separately, let the enclosing owner classify two opposed **response coordinates*
 
 $$
 u_+,\nu_-\in\mathbb N_0.
-\tag{134.8}$$
+\qquad\text{(134.8)}$$
 
 The $\nu_\pm$ here are **not** the $N_\pm$ completed turbine counts: they are labels of an additional directional response *classification*. A physical frequency read has not yet been assigned. Each admitted response pair is attached to one complete enclosing record and its valid subordinate realizations. The owner also admits orientation exchange $\sigma(\nu_+,\nu_-)=(\nu_-,\nu_+)$.
 
@@ -161,7 +161,7 @@ The nonconstant native quantity $P$ factors through both selected horizon reads 
 $$
 P=P_Q\circ q_Q=P_G\circ q_G,
 \qquad P_G(\mu)=4\mu^2.
-\tag{134.9}
+\qquad\text{(134.9)}
 $$
 
 This is a valid *existence construction* in the sense of Addendum 132's fiber-factorization test. Its common invariant was selected by the proposed complete pairing and mass read, not forced by symmetry or by the two horizons alone. The gravitational observer can, if the chosen rule is already known, infer $P$ from $\mu$ without recovering the hidden response decomposition. Mathematical inference and direct frequency observation must not be conflated.
@@ -172,11 +172,11 @@ The finite candidate suggests a more exact question than whether “two dimensio
 
 **Theorem 1 (unique homogeneous quadratic null-axis form).** Let $Q(x,y)$ be a real homogeneous quadratic polynomial satisfying
 
-$$Q(x,0)=0,\qquad Q(0,y)=0\quad\text{for all }x,y.\tag{134.10}$$
+$$Q(x,0)=0,\qquad Q(0,y)=0\quad\text{for all }x,y.\qquad\text{(134.10)}$$
 
 Then for some constant $\kappa$,
 
-$$\boxed{Q(x,y)=\kappa xy.}\tag{134.11}$$
+$$\boxed{Q(x,y)=\kappa xy.}\qquad\text{(134.11)}$$
 
 It is automatically invariant under exchange $x\leftrightarrow y$; if it is positive for all positive paired coordinates, then $\kappa>0$.
 
@@ -194,7 +194,7 @@ $$
 \mathcal E_+=hf_+,\quad \mathcal E_-=hf_-,\qquad
 p_+=\frac{\mathcal E_+}{c_\Phi},\quad
 p_-=-\frac{\mathcal E_-}{c_\Phi}.
-\tag{134.12}
+\qquad\text{(134.12)}
 $$
 
 Here $c_\Phi$ denotes the independently established propagation-speed calibration of the selected physical background. These are **energies and momenta of physical modes**, not primitive energies of complete count records, and not a claim that persistent microstate identities travel from emitter to detector.
@@ -204,14 +204,14 @@ The physical enclosing system has
 $$
 E=\mathcal E_++\mathcal E_-,\qquad
 p=\frac{\mathcal E_+-\mathcal E_-}{c_\Phi}.
-\tag{134.13}
+\qquad\text{(134.13)}
 $$
 
 **Theorem 2 (two-mode invariant mass, conditional on the established physical maps).** With the preceding energy–momentum calibration,
 
 $$
 \boxed{E^2-c_\Phi^2p^2=4\mathcal E_+\mathcal E_-=4h^2f_+f_-.}
-\tag{134.14}
+\qquad\text{(134.14)}
 $$
 
 **Proof.** Subtract the squares of the sum and the difference in (134.13): $(x+y)^2-(x-y)^2=4xy$. $\square$
@@ -220,7 +220,7 @@ If the specified enclosing invariant mass is $M$ in the usual physical sense, th
 
 $$
 \boxed{M^2c_\Phi^4=4h^2f_+f_-.}
-\tag{134.15}
+\qquad\text{(134.15)}
 $$
 
 This is a direct **conditional physical realization of the quadratic paired product**. Each individual one-sided massless mode has the null invariant $E^2-c_\Phi^2p^2=0$; the compatible pair can have a nonzero total invariant mass. The mass is assigned to the whole enclosing radiative system, not to either massless component. Addendum 36, Sections 32–35, already develops this result in its boundary-owned mechanical representation. This addendum does not claim it as a newly discovered relativistic identity.
@@ -231,7 +231,7 @@ $$
 E_0=2hf_0,\qquad
 M=\frac{2hf_0}{c_\Phi^2},\qquad
 \boxed{E_0=Mc_\Phi^2.}
-\tag{134.16}
+\qquad\text{(134.16)}
 $$
 
 The gravitational-style “one retained mass-bearing read” is now the invariant mass of the **enclosing system**; it is not a single massless wave mode reinterpreted as a massive particle.
@@ -240,21 +240,21 @@ The gravitational-style “one retained mass-bearing read” is now the invarian
 
 Under the physical reciprocal axial Doppler relation
 
-$$f_+=f_0e^\xi,\qquad f_-=f_0e^{-\xi},\tag{134.17}$$
+$$f_+=f_0e^\xi,\qquad f_-=f_0e^{-\xi},\qquad\text{(134.17)}$$
 
 we obtain
 
 $$
 E=2hf_0\cosh\xi,\qquad
 pc_\Phi=2hf_0\sinh\xi,
-\tag{134.18}
+\qquad\text{(134.18)}
 $$
 
 so
 
 $$
 E^2-c_\Phi^2p^2=4h^2f_0^2=M^2c_\Phi^4.
-\tag{134.19}
+\qquad\text{(134.19)}
 $$
 
 One observer resolves unequal directional frequencies and nonzero total momentum. In the enclosing zero-momentum frame, the same system has equal opposed frequencies and nonzero rest energy. The *directional decomposition* changes; the invariant mass-bearing relationship does not. Doppler frequency $f_\pm$ is an observer's read of wave modes. It is not $N_\pm$ in Addendum 131.
@@ -284,7 +284,7 @@ Let a dimensionless complete compatibility organization $\mathcal L$ admit more 
 $$
 (\ell_\Phi,f_\Phi,m_\Phi,\varepsilon_\Phi),\qquad
 (\ell_\Psi,f_\Psi,m_\Psi,\varepsilon_\Psi).
-\tag{134.20}
+\qquad\text{(134.20)}
 $$
 
 A faithful frequency projection may read a given ratio as $f_B^\Phi=\chi f_\Phi$ in one background and $f_B^\Psi=\chi f_\Psi$ in another; the dimensionless count classification can survive although its measured Hertz value changes. A gravitationally readable mass classification $\mu$ can likewise have physical reads $m^\Phi=m_\Phi\mu$ and $m^\Psi=m_\Psi\mu$ where the corresponding mass mapping is justified. Neither $\chi$ nor $\mu$ is itself a physical unit.
@@ -322,7 +322,7 @@ The basic test is:
 
 $$
 \boxed{\text{Does an enclosing symmetric recurrence relation select a one-sided-null, two-sided-positive paired norm?}}
-\tag{134.21}
+\qquad\text{(134.21)}
 $$
 
 If it does, the physical two-mode derivation supplies a concrete route to testing the distinction between a linear propagation read and a quadratic mass-energy read. If it does not, the Doppler analogy remains a consistent physical interpretation rather than a new theorem of primitive R²D.
@@ -348,7 +348,7 @@ $$
 \end{cases}
 \end{gathered}
 }
-\tag{134.22}
+\qquad\text{(134.22)}
 $$
 
 The **unproved first arrow** is the central research problem. This addendum preserves the new Doppler–two-horizon hypothesis without mistaking a successful physical representation for a count-level proof.

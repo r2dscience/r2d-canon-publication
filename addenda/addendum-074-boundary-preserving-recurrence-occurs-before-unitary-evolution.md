@@ -36,7 +36,7 @@ Addendum 72 derived complex phase from boundary-native recurrent closure.
 
 Addendum 73 then connected normalized detector realization to the Born measure:
 
-$$ \mu_\psi(P)=\operatorname{Tr}(\rho_\psi P), $$
+$$ \mu_\psi(P)=\mathrm{Tr}(\rho_\psi P), $$
 
 and, for a pure state and rank-one detector alternative,
 
@@ -873,7 +873,7 @@ Addendum 73
 
 Normalized detector realization acquires the Born measure:
 
-$$\mu_\psi(P)=\operatorname{Tr}(\rho P)$$
+$$\mu_\psi(P)=\mathrm{Tr}(\rho P)$$
 
 For pure rank-one alternatives:
 

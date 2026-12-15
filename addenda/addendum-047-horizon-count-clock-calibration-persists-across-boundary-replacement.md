@@ -87,7 +87,7 @@ $$S_N=\frac13S_{\mathrm{dS}},$$
 
 while
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 Neither physical coordinate is invariant.
 
@@ -259,7 +259,7 @@ $$S_{\mathrm{dS}}=\frac{3\pi}{\Lambda\ell_P^2}.$$
 
 And therefore,
 
-$$W_{\mathrm{dS}}=\exp\!\left(\frac{3\pi}{\Lambda\ell_P^2}\right).$$
+$$W_{\mathrm{dS}}=\exp \left(\frac{3\pi}{\Lambda\ell_P^2}\right).$$
 
 ## 6. The de Sitter Horizon Has a Thermal Phase-Clock Read
 
@@ -359,7 +359,7 @@ $$\omega_{\mathrm{dS}}=\frac{c}{2\pi}\sqrt{\frac\Lambda3}.$$
 
 Therefore,
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 <!-- source_pdf_page: 1622 -->
 
@@ -381,7 +381,7 @@ $$S_N=\frac13S_{\mathrm{dS}},$$
 
 while
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 Thus neither horizon multiplicity nor horizon phase frequency is individually invariant.
 
@@ -391,7 +391,7 @@ Square the frequency relation:
 
 $$\omega_N^2=3\omega_{\mathrm{dS}}^2.$$
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 Multiply by
 
@@ -528,7 +528,7 @@ It is a relation among boundary-calibrated quantities.
 
 Likewise,
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 Frequency changes.
 
@@ -650,7 +650,7 @@ $$r^2\times r^{-2}.$$
 
 No circumferential entropy coordinate is introduced.
 
-## 27. Nor Is This a Primitive $\lambda$–$\tau$ Relation
+## 27. Nor Is This a Primitive $\lambda\text{–}\tau$ Relation
 
 The equation
 
@@ -1099,7 +1099,7 @@ Derived Exact Comparison
 
 $$S_N=\frac13S_{\mathrm{dS}},$$
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}},$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}},$$
 
 and therefore
 
@@ -1211,7 +1211,7 @@ $$S_N=\frac13S_{\mathrm{dS}}.$$
 
 The Nariai physical clock changes oppositely:
 
-$$\omega_N=\sqrt3\,\omega_{\mathrm{dS}}.$$
+$$\omega_N=\sqrt3\ \omega_{\mathrm{dS}}.$$
 
 Consequently,
 

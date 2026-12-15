@@ -774,7 +774,7 @@ $$A_\zeta$$
 
 Thus:
 
-$$\Omega_\star\Rightarrow\{\Theta_{\star\mid\zeta},C_\star\}\Rightarrow\{P_\zeta,R_\zeta\}\Rightarrow A_\zeta$$
+$$\Omega_\star\Rightarrow\lbrace\Theta_{\star\mid\zeta},C_\star\rbrace\Rightarrow\lbrace P_\zeta,R_\zeta\rbrace\Rightarrow A_\zeta$$
 
 ## 35. Case I — The Observable Cosmological Boundary Is Nonterminal
 
@@ -1198,7 +1198,7 @@ addendum.
 
 The relation
 
-$$dℓ\zeta = L_\zeta (t)d\lambda_\zeta$$
+$$d\ell \zeta = L_\zeta (t)d\lambda_\zeta$$
 
 can still serve as the spatial representation of cosmological distinguishability.
 
@@ -1234,7 +1234,7 @@ They are not primitive R²D variables.
 
 The theory must eventually demonstrate that a primitive cosmological count relation,
 
-$$A_\zeta=P_\zeta-R_\zeta.$$,
+$$A_\zeta=P_\zeta-R_\zeta.$$
 
 <!-- source_pdf_page: 1848 -->
 
@@ -1551,7 +1551,7 @@ Terminal nonclosure is the causal terminus of the current R²D hierarchy.
 
 Its consequence is expressed downward through boundary-specific compatibility and constraint:
 
-$$\Omega_\star\Rightarrow\{\Theta_{\star\mid\zeta},C_\star\}\Rightarrow\{P_\zeta,R_\zeta\}\Rightarrow A_\zeta$$
+$$\Omega_\star\Rightarrow\lbrace\Theta_{\star\mid\zeta},C_\star\rbrace\Rightarrow\lbrace P_\zeta,R_\zeta\rbrace\Rightarrow A_\zeta$$
 
 Only after this causal count relation has been realized may it be given a physical property read.
 
@@ -1597,9 +1597,7 @@ It is:
 
 The central statement is therefore:
 
-     \boxed{ \textbf{R²D cosmology begins with a boundary asymmetry that contains neither mass nor
-   $G$. Mass and $G$ enter only when the resulting top-down count relation is projected into the
-> bottom-up spatial language of gravitational physics.} }
+> **R²D cosmology begins with a boundary asymmetry that contains neither mass nor $G$. Mass and $G$ enter only when the resulting top-down count relation is projected into the bottom-up spatial language of gravitational physics.**
 
 More fundamentally:
 

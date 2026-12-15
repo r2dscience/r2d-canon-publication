@@ -107,7 +107,7 @@ coordinate is assigned.
 
 Its one-dimensional complex unitary representations are
 
-$$ \chi_m(j)=\exp\!\left(i\frac{2\pi mj}{K_n}\right), $$
+$$ \chi_m(j)=\exp \left(i\frac{2\pi mj}{K_n}\right), $$
 
 with m defined modulo Kn .
 
@@ -214,7 +214,7 @@ multiplicity or occupancy.
 
 It then proposes the stronger mapping
 
-$$\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 which implies
 
@@ -238,7 +238,7 @@ does not yet.
 
 The mapping
 
-$$\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 must therefore remain a candidate bridge until R2D establishes why quantum amplitude magnitude is the
 square root of the relevant realized count rather than the count itself, multiplicity, occurrence count, or
@@ -264,7 +264,7 @@ One further result follows immediately from the cyclic representation.
 
 The characters of $C_{K_n}$ are orthogonal:
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Thus ordered closure gives not only complex phase but a natural set of orthogonal phase classes.
 
@@ -274,7 +274,7 @@ $$ g(j)=\sum_m\widetilde g_m\chi_m(j)$$
 
 with
 
-$$\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^*(j)$$
+$$\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^{\ast}(j)$$
 
 The coefficients
 
@@ -549,7 +549,7 @@ $$ z(\phi)=e^{i\phi}$$
 
 ## 29. The Continuous Phase Representation Is U (1)
 
-$$ U(1)=\{e^{i\phi}:\phi\in\mathbb R\}$$
+$$ U(1)=\lbrace e^{i\phi}:\phi\in\mathbb R\rbrace$$
 
 This is the continuously parameterized representation of cyclic closure.
 
@@ -729,7 +729,7 @@ $$\chi_{m'}(j)$$
 
 Their normalized overlap over one complete closure is
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 <!-- source_pdf_page: 2399 -->
 
@@ -753,11 +753,11 @@ Their sum vanishes.
 
 Thus:
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=0$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=0$$
 
 ## 53. Therefore
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 The closure characters form an orthogonal basis on the cyclic count domain.
 
@@ -790,7 +790,7 @@ $$ g(j)=\sum_m\widetilde g_m\chi_m(j)$$
 
 ## 57. The Coefficients Are
 
-$$\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^*(j)$$
+$$\widetilde g_m=\frac1{K_n}\sum_jg(j)\chi_m^{\ast}(j)$$
 
 These coefficients are naturally complex.
 
@@ -841,7 +841,7 @@ The latter remains open.
 
 The current candidate is
 
-$$\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 This gives
 
@@ -961,7 +961,7 @@ It does not yet establish the complete physical inner product.
 
 Quantum states use
 
-$$\|\psi\|^2=\langle\psi|\psi\rangle=\sum_i|\psi_i|^2$$
+$$\Vert\psi\Vert^2=\langle\psi|\psi\rangle=\sum_i|\psi_i|^2$$
 
 Why this quadratic form is the preserved physical count measure must be derived.
 
@@ -1138,7 +1138,7 @@ can preserve the same physical closure relations.
 
 ## 96. Principle — Closure Characters Are Naturally Orthogonal
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Orthogonal complex phase classes therefore arise before a general Hilbert-space postulate.
 
@@ -1161,7 +1161,7 @@ $$ A$$
 
 ## 99. Principle —            c Is a Candidate Mapping, Not Yet a Primitive Result
 
-$$\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 <!-- source_pdf_page: 2410 -->
 
@@ -1211,7 +1211,7 @@ $$\chi_m(j)=e^{i2\pi mj/K_n}$$
 
 New Orthogonality Result
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Continuous Physical Phase Representation
 
@@ -1231,7 +1231,7 @@ $$\phi(x,t)=\mathbf k\cdot\mathbf x-\omega t+\phi_0$$
 
 Candidate Amplitude Mapping
 
-$$\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 Not Yet Established
 
@@ -1390,7 +1390,7 @@ Ordered cyclic closure supplies another important structure.
 
 Its complex characters are orthogonal:
 
-$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1{K_n}\sum_{j=0}^{K_n-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Thus complex orthogonal phase coordinates arise directly from recurrent closure.
 

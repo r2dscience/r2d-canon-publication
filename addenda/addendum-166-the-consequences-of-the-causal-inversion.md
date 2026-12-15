@@ -76,7 +76,7 @@ $$
 F_{B,i}=\pi_B^{-1}(i),
 \qquad
 W_{B,i}=|F_{B,i}|.
-\tag{166.1}
+\qquad\text{(166.1)}
 $$
 
 The multiplicity $W_{B,i}$ counts possible compatible realizations. It is not an occurrence count, a probability, or a collection of simultaneously occupied subordinate states.
@@ -84,10 +84,9 @@ The multiplicity $W_{B,i}$ counts possible compatible realizations. It is not an
 Given a formal admissible transition domain $T_B$, the corresponding native transition class is
 
 $$
-T_{B,i\to j}
-=
+T_{B,i\to j} =
 T_B\cap(F_{B,i}\times F_{B,j}).
-\tag{166.2}
+\qquad\text{(166.2)}
 $$
 
 A change in subordinate realization need not constitute a native transition. Whether it does is determined by $\pi_B$.
@@ -98,18 +97,16 @@ For recursively related boundaries $B_n$ and $B_{n+1}$, use the compatible exten
 
 $$
 \Theta_{n+1\mid n,i}=W_{n,i}K_{n+1\mid n,i}.
-\tag{166.3}
+\qquad\text{(166.3)}
 $$
 
 For two admissible local alternatives $i$ and $j$ with positive counts,
 
 $$
-\ln\frac{\Theta_{n+1\mid n,j}}{\Theta_{n+1\mid n,i}}
-=
-\ln\frac{W_{n,j}}{W_{n,i}}
-+
+\ln\frac{\Theta_{n+1\mid n,j}}{\Theta_{n+1\mid n,i}} =
+\ln\frac{W_{n,j}}{W_{n,i}} +
 \ln\frac{K_{n+1\mid n,j}}{K_{n+1\mid n,i}}.
-\tag{166.4}
+\qquad\text{(166.4)}
 $$
 
 The first term reads the native multiplicity relationship. The second reads compatible extension at the enclosing boundary. The complete directional possibility relationship is not in general determined by the first term.
@@ -139,7 +136,7 @@ The ratio for the alternatives $i=5$ and $i=6$ is
 $$
 \frac{\Theta_J(6)}{\Theta_J(5)}
 =\frac56\frac{J-5}{96-J}.
-\tag{166.5}
+\qquad\text{(166.5)}
 $$
 
 Thus
@@ -171,7 +168,7 @@ Let $D_B$ be a readable result at $B$, and let $x$ be a quantity in a representa
 
 $$
 \mathcal F_B(x;\eta)=D_B,
-\tag{166.6}
+\qquad\text{(166.6)}
 $$
 
 where $\eta$ denotes whatever classifications, constraints, calibration information and other premises are required by the representation.
@@ -238,7 +235,7 @@ $$
 \bar m_{\mathrm{binary}}=\frac{z}{1+z},
 \qquad
 \bar m_{\mathrm{repeatable}}=\frac{z}{1-z}.
-\tag{166.7}
+\qquad\text{(166.7)}
 $$
 
 These are the Fermi–Dirac and Bose–Einstein occupancy forms after the relevant physical calibration of $z$. The convergent generating sum is mathematical notation for allowed occupancy classes, not a physical realization of an infinite background.
@@ -276,7 +273,7 @@ Stochastic thermodynamics assigns entropy-production quantities to appropriately
 $$
 \Sigma[\gamma]=\ln\frac{\mathbb P_F[\gamma]}
 {\mathbb P_R[\widetilde\gamma]}.
-\tag{166.8}
+\qquad\text{(166.8)}
 $$
 
 The forward and reverse path measures require a specified state read, appropriate reverse experiment and physical reservoir accounting. This is a meaningful representation of process irreversibility [3].
@@ -311,7 +308,7 @@ $$
 &\quad\longrightarrow\text{search for the protagonist and its mechanism}\\
 &\quad\longrightarrow\text{refinement of its representation}.
 \end{aligned}
-\tag{166.9}
+\qquad\text{(166.9)}
 $$
 
 If the last refinement continues to reproduce observations, confidence in the calculation is justified. Confidence in the original causal assignment may increase as well, even if the new observation remains equally compatible with the enclosing interpretation.
@@ -390,7 +387,7 @@ M_{\mathrm{dyn}}(r)=\frac{G_n}{G_{n-1}}M_b(r),
 \qquad
 M_{\mathrm{DM}}^{\mathrm{app}}(r)=
 \left(\frac{G_n}{G_{n-1}}-1\right)M_b(r).
-\tag{166.10}
+\qquad\text{(166.10)}
 $$
 
 This equivalence is exact within the stated simple physical mapping. The measured gravitational discrepancy is not denied. Neither is the possibility of independently discoverable matter.

@@ -53,7 +53,7 @@ Call $B_{n+1}$ the *top* and $B_n$ the *bottom* for this comparison.
 
 These terms refer to recursive enclosure, not necessarily to spatial height or size.
 
-**Index convention.** When a theorem examines the macrostates and compatibility fibers of one operative boundary, it denotes that boundary generically by $B_n$. For the top–bottom pair just specified, that statement applies to the top after the index shift $n\mapsto n+1$. When the argument explicitly compares the two boundaries—as in Theorem 5 and the recurrence-weighted R²D law—$B_n$ denotes the local peer boundary and $B_{n+1}$ its enclosing boundary. These index shifts do not identify the state identities or count domains of adjacent boundaries.
+**Index convention.** When a theorem examines the macrostates and compatibility fibers of one operative boundary, it denotes that boundary generically by $B_n$. For the top–bottom pair just specified, that statement applies to the top after the index shift $n\mapsto n+1$. When the argument explicitly compares the two boundaries—as in Theorem 5 and the recurrence-weighted R²D law— $B_n$ denotes the local peer boundary and $B_{n+1}$ its enclosing boundary. These index shifts do not identify the state identities or count domains of adjacent boundaries.
 
 The central argument consists of three mathematical results.
 
@@ -403,8 +403,7 @@ be the number of compatible enclosing realizations associated with local macrost
 Define compatible extension multiplicity:
 
 $$
-K_{n+1\mid n,i}
-=
+K_{n+1\mid n,i} =
 \frac{\Theta_{n+1\mid n,i}}{W_{n,i}}.
 $$
 
@@ -417,16 +416,14 @@ $$
 For a local transition $i\rightarrow k$,
 
 $$
-\Delta S
-=
+\Delta S =
 \ln\frac{W_{n,k}}{W_{n,i}},
 $$
 
 and
 
 $$
-\Delta P
-=
+\Delta P =
 \ln\frac{K_{n+1\mid n,k}}{K_{n+1\mid n,i}}.
 $$
 
@@ -434,8 +431,7 @@ Therefore,
 
 $$
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln
 \frac{\Theta_{n+1\mid n,k}}
 {\Theta_{n+1\mid n,i}}.
@@ -462,8 +458,7 @@ For one selected ten-switch peer,
 
 $$
 \boxed{
-\Theta_{n+1\mid n,i}^{(J)}
-=
+\Theta_{n+1\mid n,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 $$
@@ -498,8 +493,7 @@ Therefore,
 
 $$
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{275}{216}>0.
 }
 $$
@@ -517,8 +511,7 @@ For another enclosing state, $J=40$, the corresponding complete ratio is
 $$
 \boxed{
 \frac{\Theta_{n+1\mid n,6}^{(40)}}
-{\Theta_{n+1\mid n,5}^{(40)}}
-=
+{\Theta_{n+1\mid n,5}^{(40)}} =
 \frac{175}{336}<1.
 }
 $$
@@ -610,8 +603,7 @@ Separately, for a completed representative local closure $\mathcal C_{n,a}$ and 
 $$
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
@@ -892,8 +884,7 @@ In the R²D recursive construction, this multiplicity is equivalently
 
 $$
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_{\sum_{a=1}^{10}i_a=J}
 \prod_{a=1}^{10}\binom{10}{i_a}.
 }
@@ -963,8 +954,7 @@ The resulting stationary count ratio is
 
 $$
 \boxed{
-\frac{p_6}{p_5}
-=
+\frac{p_6}{p_5} =
 \frac{275}{216}.
 }
 $$
@@ -973,8 +963,7 @@ This is exactly the ratio obtained from enclosing-compatible multiplicity:
 
 $$
 \frac{\Theta_{n+1\mid n,6}^{(60)}}
-{\Theta_{n+1\mid n,5}^{(60)}}
-=
+{\Theta_{n+1\mid n,5}^{(60)}} =
 \frac{275}{216}.
 $$
 
@@ -992,8 +981,7 @@ Thus,
 
 $$
 \boxed{
-\text{Subordinate exchange}
-=
+\text{Subordinate exchange} =
 \text{local realization within enclosing compatibility},
 }
 $$
@@ -1001,8 +989,7 @@ $$
 not
 
 $$
-\text{subordinate exchange}
-=
+\text{subordinate exchange} =
 \text{creation of enclosing multiplicity}.
 $$
 

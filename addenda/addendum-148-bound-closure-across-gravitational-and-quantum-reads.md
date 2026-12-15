@@ -34,7 +34,7 @@ Recursively Realized Distinguishability (R²D) defines physical states through e
 
 This addendum constructs one finite dimensionless count architecture consistent with both gravitational and quantum bound-state organization.
 
-An enclosing boundary admits two bounded ordinal count classifications, $a,b\in\{0,\ldots,N\}$, with complete square compatibility. Their joint domain contains $(N+1)^2$ distinct native realizations. Recursive shell classification by $\ell=\max(a,b)$ gives exactly $2\ell+1$ distinguishable oriented classes per shell. The oriented difference $m=a-b$ and remaining count capacity $r=N-\ell$ establish a bijection with the integer triples
+An enclosing boundary admits two bounded ordinal count classifications, $a,b\in\lbrace0,\ldots,N\rbrace$, with complete square compatibility. Their joint domain contains $(N+1)^2$ distinct native realizations. Recursive shell classification by $\ell=\max(a,b)$ gives exactly $2\ell+1$ distinguishable oriented classes per shell. The oriented difference $m=a-b$ and remaining count capacity $r=N-\ell$ establish a bijection with the integer triples
 
 $$
 r+\ell=N,\qquad -\ell\le m\le\ell.
@@ -74,7 +74,7 @@ $$
 \longrightarrow
 \text{physical calibration}.
 }
-\tag{148.1}
+\qquad\text{(148.1)}
 $$
 
 The gravitational and quantum physical systems instantiate different enclosing owners. The claim is that they can instantiate the same abstract count architecture, not that one physical boundary literally contains the other or that their physical objects are identical.
@@ -90,7 +90,7 @@ $$
 Let the enclosing boundary $J_N$ distinguish two subordinate ordinal classifications
 
 $$
-a,b\in\{0,1,\ldots,N\}.
+a,b\in\lbrace0,1,\ldots,N\rbrace.
 $$
 
 The symbols $a$ and $b$ label distinguishable count classes. They do not denote physical particles, radii, actions, or independent causal agents.
@@ -99,11 +99,10 @@ Specify the complete enclosing compatibility relation
 
 $$
 \boxed{
-\mathfrak M_{J_N}
-=
-\{(a,b):0\le a,b\le N\}.
+\mathfrak M_{J_N} =
+\lbrace(a,b):0\le a,b\le N\rbrace.
 }
-\tag{148.2}
+\qquad\text{(148.2)}
 $$
 
 For this construction, every admitted ordered pair is one distinct native realization at $J_N$. The native-identification rule distinguishes different pairs; no additional presentation copies are counted.
@@ -114,7 +113,7 @@ $$
 \boxed{
 |\mathfrak M_{J_N}|=(N+1)^2.
 }
-\tag{148.3}
+\qquad\text{(148.3)}
 $$
 
 The complete square relation is an explicit choice of enclosing compatibility. It does not follow merely from the existence of two binary or ordinal classifications.
@@ -129,15 +128,14 @@ $$
 \boxed{
 \ell(a,b)=\max(a,b).
 }
-\tag{148.4}
+\qquad\text{(148.4)}
 $$
 
-For each $\ell\in\{0,\ldots,N\}$, let
+For each $\ell\in\lbrace0,\ldots,N\rbrace$, let
 
 $$
-\mathcal S_\ell
-=
-\{(a,b)\in\mathfrak M_{J_N}:\max(a,b)=\ell\}.
+\mathcal S_\ell =
+\lbrace(a,b)\in\mathfrak M_{J_N}:\max(a,b)=\ell\rbrace.
 $$
 
 **Theorem 148.1 — Square-shell counting.** The number of distinct native realizations in shell $\ell$ is
@@ -146,7 +144,7 @@ $$
 \boxed{
 |\mathcal S_\ell|=2\ell+1.
 }
-\tag{148.5}
+\qquad\text{(148.5)}
 $$
 
 **Proof.**
@@ -178,10 +176,8 @@ $$
 The difference counts precisely those pairs for which $\max(a,b)=\ell$:
 
 $$
-|\mathcal S_\ell|
-=
-(\ell+1)^2-\ell^2
-=
+|\mathcal S_\ell| =
+(\ell+1)^2-\ell^2 =
 2\ell+1.
 $$
 
@@ -191,13 +187,11 @@ The complete domain is partitioned into these shells. Hence
 
 $$
 \boxed{
-|\mathfrak M_{J_N}|
-=
-\sum_{\ell=0}^{N}(2\ell+1)
-=
+|\mathfrak M_{J_N}| =
+\sum_{\ell=0}^{N}(2\ell+1) =
 (N+1)^2.
 }
-\tag{148.6}
+\qquad\text{(148.6)}
 $$
 
 The odd-numbered shell multiplicities are exact consequences of the specified enclosing square compatibility.
@@ -224,7 +218,7 @@ $$
 \boxed{
 \Delta W_N=2N+1.
 }
-\tag{148.7}
+\qquad\text{(148.7)}
 $$
 
 This is a recursive *capacity-comparison identity*. It does not assert that individual formal microstates remain physically identical when the native count boundary changes. In R²D, exact comparisons across distinct native owners must preserve the specified enclosing compatibility and identification rules.
@@ -239,7 +233,7 @@ $$
 \boxed{
 m=a-b
 }
-\tag{148.8}
+\qquad\text{(148.8)}
 $$
 
 and the unused enclosing count capacity
@@ -248,7 +242,7 @@ $$
 \boxed{
 r=N-\ell.
 }
-\tag{148.9}
+\qquad\text{(148.9)}
 $$
 
 Because
@@ -277,7 +271,7 @@ $$
 \boxed{
 (a,b)\longmapsto(r,\ell,m)
 }
-\tag{148.10}
+\qquad\text{(148.10)}
 $$
 
 is a bijection between $\mathfrak M_{J_N}$ and the integer domain
@@ -285,15 +279,15 @@ is a bijection between $\mathfrak M_{J_N}$ and the integer domain
 $$
 \boxed{
 \mathcal T_N=
-\left\{
+\left\lbrace
 (r,\ell,m):
 \begin{array}{l}
 r,\ell\ge0,\quad r+\ell=N,\\
 m\in\mathbb Z,\quad-\ell\le m\le\ell
 \end{array}
-\right\}.
+\right\rbrace.
 }
-\tag{148.11}
+\qquad\text{(148.11)}
 $$
 
 **Proof.**
@@ -324,7 +318,7 @@ Set
 
 $$
 \boxed{n=N+1.}
-\tag{148.12}
+\qquad\text{(148.12)}
 $$
 
 Then
@@ -335,19 +329,18 @@ r=n-\ell-1,\qquad
 \ell=0,\ldots,n-1,\qquad
 m=-\ell,\ldots,\ell.
 }
-\tag{148.13}
+\qquad\text{(148.13)}
 $$
 
 The total number of triples is
 
 $$
 \boxed{
-|\mathcal T_N|
-=
+|\mathcal T_N| =
 \sum_{\ell=0}^{n-1}(2\ell+1)
 =n^2.
 }
-\tag{148.14}
+\qquad\text{(148.14)}
 $$
 
 This is the principal combinatorial result.
@@ -388,7 +381,7 @@ $$
 \boxed{
 (r,\ell,m)\overset{\iota}{\longmapsto}(r,\ell,-m).
 }
-\tag{148.15}
+\qquad\text{(148.15)}
 $$
 
 Each shell has one orientation-even central class $m=0$, together with $\ell$ opposed orientation pairs:
@@ -463,7 +456,7 @@ $$
 \boxed{
 W_{J_N}(n)=n^2.
 }
-\tag{148.16}
+\qquad\text{(148.16)}
 $$
 
 Alternatively, specify a finer read
@@ -507,7 +500,7 @@ $$
 \boxed{
 j\longmapsto j+1\pmod M.
 }
-\tag{148.17}
+\qquad\text{(148.17)}
 $$
 
 After $M$ advances,
@@ -540,7 +533,7 @@ $$
 \boxed{
 u_r(j)-u_\alpha(j)=0\pmod M.
 }
-\tag{148.18}
+\qquad\text{(148.18)}
 $$
 
 Both return after one common completed recurrence.
@@ -559,7 +552,7 @@ $$
 \boxed{
 A_J(j)=j,\qquad j=0,\ldots,M.
 }
-\tag{148.19}
+\qquad\text{(148.19)}
 $$
 
 Then
@@ -576,7 +569,7 @@ $$
 \boxed{
 \text{State closure does not require accumulated count to vanish.}
 }
-\tag{148.20}
+\qquad\text{(148.20)}
 $$
 
 This is consistent with Part I's distinction between local state return, enclosing recurrence, and accumulated realized count.
@@ -589,11 +582,10 @@ The same native recurrence group admits complex character representations
 
 $$
 \boxed{
-\chi_m(j)
-=
+\chi_m(j) =
 \exp\left(\frac{2\pi i mj}{M}\right).
 }
-\tag{148.21}
+\qquad\text{(148.21)}
 $$
 
 These satisfy
@@ -608,7 +600,7 @@ $$
 \boxed{
 \chi_m(j+M)=\chi_m(j).
 }
-\tag{148.22}
+\qquad\text{(148.22)}
 $$
 
 The parameter $m$ is the oriented count classification of Theorem 148.2.
@@ -661,7 +653,7 @@ $$
 \boxed{
 t_j=\frac{j}{M}T_G.
 }
-\tag{148.23}
+\qquad\text{(148.23)}
 $$
 
 Let the physical orbital read be an ellipse with semimajor axis $a_G>0$, eccentricity $0\le e<1$, and semiminor axis
@@ -676,7 +668,7 @@ $$
 \boxed{
 E_j-e\sin E_j=\frac{2\pi j}{M}.
 }
-\tag{148.24}
+\qquad\text{(148.24)}
 $$
 
 The corresponding physical relative-position read is
@@ -692,8 +684,7 @@ $$
 The swept area about the focus from the initial comparison through $E_j$ is
 
 $$
-\mathcal A_K(E_j)
-=
+\mathcal A_K(E_j) =
 \frac{a_Gb_G}{2}(E_j-e\sin E_j).
 $$
 
@@ -701,19 +692,17 @@ Substituting Equation (148.24) gives
 
 $$
 \boxed{
-\mathcal A_K(j)
-=
+\mathcal A_K(j) =
 \pi a_Gb_G\frac{j}{M}.
 }
-\tag{148.25}
+\qquad\text{(148.25)}
 $$
 
 Consequently,
 
 $$
 \frac{\mathcal A_K(j+1)-\mathcal A_K(j)}
-{t_{j+1}-t_j}
-=
+{t_{j+1}-t_j} =
 \frac{\pi a_Gb_G}{T_G}.
 $$
 
@@ -721,11 +710,10 @@ Therefore,
 
 $$
 \boxed{
-\frac{d\mathcal A_K}{dt}
-=
+\frac{d\mathcal A_K}{dt} =
 \frac{\pi a_Gb_G}{T_G}
 }
-\tag{148.26}
+\qquad\text{(148.26)}
 $$
 
 in the continuous Keplerian representation.
@@ -788,7 +776,7 @@ r=n-\ell-1,\qquad
 \ell=0,\ldots,n-1,\qquad
 m=-\ell,\ldots,\ell.
 }
-\tag{148.27}
+\qquad\text{(148.27)}
 $$
 
 For the ideal nonrelativistic hydrogenic atom, the physical mapping is
@@ -799,7 +787,7 @@ r\longmapsto n_r,\qquad
 \ell\longmapsto l,\qquad
 m\longmapsto m_l,
 }
-\tag{148.28}
+\qquad\text{(148.28)}
 $$
 
 where $n_r$ denotes the radial-node count, $l$ the orbital angular-momentum label, and $m_l$ its oriented component label.
@@ -808,12 +796,11 @@ The complete count is
 
 $$
 \boxed{
-W_n^{\mathrm{orb}}
-=
+W_n^{\mathrm{orb}} =
 \sum_{l=0}^{n-1}(2l+1)
 =n^2.
 }
-\tag{148.29}
+\qquad\text{(148.29)}
 $$
 
 This matches the number of orbital eigenstates associated with one principal quantum number in the ideal nonrelativistic Coulomb problem, excluding spin.
@@ -839,8 +826,7 @@ The finite native characters in Equation (148.21) provide a dimensionless predec
 The physical hydrogenic orbital may be represented as
 
 $$
-\psi_{nlm}(\mathbf x)
-=
+\psi_{nlm}(\mathbf x) =
 R_{nl}(r_{\mathrm{phys}})Y_l^m(\theta,\varphi).
 $$
 
@@ -893,30 +879,26 @@ For readable alternatives $i\rightarrow k$, Part I therefore retains its canonic
 
 $$
 \boxed{
-\Delta P_{i\rightarrow k}
-=
+\Delta P_{i\rightarrow k} =
 \ln
 \frac{\Theta_{L\mid k}/W_k}
 {\Theta_{L\mid i}/W_i}.
 }
-\tag{148.30}
+\qquad\text{(148.30)}
 $$
 
 Productive retention is
 
 $$
-\Delta R_{i\rightarrow k}
-=
+\Delta R_{i\rightarrow k} =
 C_L^{out}\lambda_{i\rightarrow k},
 $$
 
 with
 
 $$
-\Delta A_{i\rightarrow k}
-=
-\Delta P_{i\rightarrow k}
--
+\Delta A_{i\rightarrow k} =
+\Delta P_{i\rightarrow k} -
 \Delta R_{i\rightarrow k}.
 $$
 
@@ -926,7 +908,7 @@ $$
 \boxed{
 \Delta S_{\mathcal C}=0,
 }
-\tag{148.31}
+\qquad\text{(148.31)}
 $$
 
 because the native multiplicity ratio returns to its original value.
@@ -949,11 +931,10 @@ Part I's recurrence-weighted law remains
 
 $$
 \boxed{
-\Delta A_{\mathcal C}N_{\mathcal C}
-=
+\Delta A_{\mathcal C}N_{\mathcal C} =
 C_L\lambda_LN_{\chi_L}.
 }
-\tag{148.32}
+\qquad\text{(148.32)}
 $$
 
 If the left side vanishes and $C_L\lambda_L>0$, the corresponding positively constrained directed enclosing transition has $N_{\chi_L}=0$.
@@ -988,7 +969,7 @@ q_O(h)=q_O(h')
 \Longrightarrow
 I_L(h)=I_L(h').
 }
-\tag{148.33}
+\qquad\text{(148.33)}
 $$
 
 This is the existing factorization criterion of Addenda 120 and 139.
@@ -1079,12 +1060,18 @@ For one explicitly specified enclosing square-count domain,
 $$
 \boxed{
 \begin{gathered}
-\mathfrak M_{J_N}=\{0,\ldots,N\}^2\\[4pt]
-\Downarrow\\[4pt]
-\ell=\max(a,b),\quad m=a-b,\quad r=N-\ell\\[4pt]
-\Downarrow\\[4pt]
-|\mathcal S_\ell|=2\ell+1\\[4pt]
-\Downarrow\\[4pt]
+\mathfrak M_{J_N}=\lbrace0,\ldots,N\rbrace^2\\
+[4pt]
+\Downarrow\\
+[4pt]
+\ell=\max(a,b),\quad m=a-b,\quad r=N-\ell\\
+[4pt]
+\Downarrow\\
+[4pt]
+|\mathcal S_\ell|=2\ell+1\\
+[4pt]
+\Downarrow\\
+[4pt]
 |\mathfrak M_{J_N}|=(N+1)^2=n^2.
 \end{gathered}
 }

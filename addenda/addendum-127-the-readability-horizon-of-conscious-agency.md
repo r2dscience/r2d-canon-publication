@@ -59,7 +59,7 @@ For a finite test, let $E$ be a declared set of environmental comparison alterna
 
 $$
 \boxed{\Gamma_B\subseteq E\times A\times O.}
-\tag{127.1}
+\qquad\text{(127.1)}
 $$
 
 A tuple $(e,a,o)$ asserts that outcome $o$ is admitted with environmental alternative $e$ and local action $a$ in this **one complete enclosing comparison**. It does not claim that each label is an independent primitive physical object or that each tuple is automatically one native R²D microstate. Native identification must be supplied separately for any $W_B$ or $\Theta$ claim.
@@ -69,14 +69,14 @@ Let $G\subseteq O$ be the outcomes that the controller is required to sustain. T
 For $e\in E$ and $a\in A$, define the complete possible outcome set
 
 $$
-\Gamma_B(e,a)=\{o\in O:(e,a,o)\in\Gamma_B\}.
+\Gamma_B(e,a)=\lbrace o\in O:(e,a,o)\in\Gamma_B\rbrace.
 $$
 
 The actions that **guarantee** the declared goal under alternative $e$ are
 
 $$
-\boxed{F_B(e)=\{a\in A:\Gamma_B(e,a)\ne\varnothing\ \text{and}\ \Gamma_B(e,a)\subseteq G\}.}
-\tag{127.2}
+\boxed{F_B(e)=\lbrace a\in A:\Gamma_B(e,a)\ne\varnothing\ \text{and}\ \Gamma_B(e,a)\subseteq G\rbrace.}
+\qquad\text{(127.2)}
 $$
 
 The nonemptiness requirement excludes a vacuously safe action that has no physically admitted realization. Requiring all admitted outcomes to lie in $G$ distinguishes *guaranteed goal compatibility* from the weaker statement that at least one safe outcome is possible. The robust requirement is the declared goal of this example, not a universal definition of what controllers should want.
@@ -85,7 +85,7 @@ A conscious controller's effective read includes such things as current sensing,
 
 $$
 \boxed{r_A:E\longrightarrow Z_A.}
-\tag{127.3}
+\qquad\text{(127.3)}
 $$
 
 This is a comparison map recording what the controller can distinguish **for this decision**. It is not an omniscient measurement of $E$, a new primitive R²D map, or a claim that every environment label is physically readable at the controller boundary. A world model may also make mistakes about which outcomes belong to $\Gamma_B(e,a)$; that modeling error is a further issue beyond the readability question treated first.
@@ -104,7 +104,7 @@ Call $f$ **universally goal-compatible** when $f(r_A(e))\in F_B(e)$ for every $e
 
 $$
 \boxed{\forall z\in r_A(E),\qquad \bigcap_{e\in r_A^{-1}(z)}F_B(e)\ne\varnothing.}
-\tag{127.4}
+\qquad\text{(127.4)}
 $$
 
 **Proof.** If a goal-compatible rule $f$ exists, then for each observation $z$, the one action $f(z)$ belongs to $F_B(e)$ for every $e$ read as $z$. It therefore belongs to their intersection. Conversely, if every displayed intersection is nonempty, choose one action from each intersection and assign it to that observation label. The resulting rule belongs to $F_B(e)$ for every admitted $e$. Its values outside $r_A(E)$ do not affect the comparison. $\square$
@@ -115,10 +115,10 @@ The theorem is a finite compatibility identity. It does not make $f$ the cause o
 
 ## 127.4. The smallest failure: two possibilities and one unreadable difference
 
-Take two environmental alternatives $E=\{e_1,e_2\}$ and two actions $A=\{\text{Brake},\text{Proceed}\}$. Specify the enclosing goal-compatible actions as
+Take two environmental alternatives $E=\lbrace e_1,e_2\rbrace$ and two actions $A=\lbrace\text{Brake},\text{Proceed}\rbrace$. Specify the enclosing goal-compatible actions as
 
 $$
-F_B(e_1)=\{\text{Brake}\},\qquad F_B(e_2)=\{\text{Proceed}\}.
+F_B(e_1)=\lbrace\text{Brake}\rbrace,\qquad F_B(e_2)=\lbrace\text{Proceed}\rbrace.
 $$
 
 Suppose the controller reads both alternatives as the same observation:
@@ -163,19 +163,19 @@ The corollary does not introduce an objective of finding the smallest or “coar
 
 There is a second finite lesson closely related to Addendum 122: checking compatible alternatives only in pairs may miss a conflict belonging to the complete enclosing relation.
 
-Let the action set be $A=\{a,b,c\}$, with three environmental alternatives having
+Let the action set be $A=\lbrace a,b,c\rbrace$, with three environmental alternatives having
 
 $$
-F_B(e_1)=\{a,b\},\quad
-F_B(e_2)=\{b,c\},\quad
-F_B(e_3)=\{a,c\}.
+F_B(e_1)=\lbrace a,b\rbrace,\quad
+F_B(e_2)=\lbrace b,c\rbrace,\quad
+F_B(e_3)=\lbrace a,c\rbrace.
 $$
 
 Every pair of viable-action sets has a nonempty intersection, yet
 
 $$
 \boxed{F_B(e_1)\cap F_B(e_2)\cap F_B(e_3)=\varnothing.}
-\tag{127.5}
+\qquad\text{(127.5)}
 $$
 
 If all three alternatives share one observation, no universal goal-compatible action exists. The problem cannot be detected by checking only whether each pair is locally reconcilable. The complete joint compatibility must be preserved.
@@ -190,7 +190,7 @@ Suppose $r_0:E\to Z_0$ is a current-sensor-only read and $r_1:E\to Z_1$ is a phy
 
 $$
 \boxed{r_0=q\circ r_1.}
-\tag{127.6}
+\qquad\text{(127.6)}
 $$
 
 This describes two *fixed comparison maps*, not a rule that a consciousness system must optimize its representation.
@@ -301,7 +301,7 @@ A conscious agent can exercise local control even where the enclosing implicatio
 | Same two alternatives, distinct operative reads | Goal-compatible policy can exist |
 | Arbitrarily many alternatives sharing Brake | Decision coherence survives, independently of branch count |
 | $q$ alternatives with pairwise disjoint nonempty viable-action sets, fewer than $q$ read labels | Guaranteed coherence failure |
-| Three sets $\{a,b\},\{b,c\},\{a,c\}$ under one read | Every pair intersects; full intersection empty |
+| Three sets $\lbrace a,b\rbrace,\lbrace b,c\rbrace,\lbrace a,c\rbrace$ under one read | Every pair intersects; full intersection empty |
 | Read refinement $r_0=q\circ r_1$ | Existing viable policy lifts to refined read |
 | Change the enclosing native identity rule | Branch count may change; model labels cannot be counted as native automatically |
 | Compare Part III readability and decision coherence | Distinct target relations; no new quantum/gravitational horizon asserted |

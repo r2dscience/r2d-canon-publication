@@ -172,7 +172,7 @@ They do not establish the primitive causal direction between those reads.
 
 Define the physical Friedmann branch variable
 
-$$\sigma_\zeta=\operatorname{sgn}H.$$
+$$\sigma_\zeta=\mathrm{sgn}\ H.$$
 
 away from a turning point.
 
@@ -197,7 +197,7 @@ asymmetry.
 
 But the theory must not simply assert
 
-$$\sigma_\zeta=\operatorname{sgn}A_\zeta$$
+$$\sigma_\zeta=\mathrm{sgn}\ A_\zeta$$
 
 The physical projection can preserve or reverse orientation.
 
@@ -209,13 +209,13 @@ denote the orientation of the macrostate-to-area map for a transition,
 
 <!-- source_pdf_page: 1952 -->
 
-$$s_A=\operatorname{sgn}\left(\frac{\Delta A_\zeta}{\lambda_{\zeta,i\to k}}\right)$$
+$$s_A=\mathrm{sgn}\left(\frac{\Delta A_\zeta}{\lambda_{\zeta,i\to k}}\right)$$
 
 Then, if structural response follows the sustained sign of the R²D asymmetry, the area projection is
 monotonic, and the physical clock preserves the realized transition ordering, the candidate branch relation
 is
 
-$$\sigma_\zeta\sim s_A\,\operatorname{sgn}A_\zeta$$
+$$\sigma_\zeta\sim s_A\ \mathrm{sgn}\ A_\zeta$$
 
 This is a conditional bridge to be derived, not an established identity.
 
@@ -485,7 +485,7 @@ $$H = 0$$
 
 define
 
-$$\sigma_\zeta=\operatorname{sgn}H.$$
+$$\sigma_\zeta=\mathrm{sgn}\ H.$$
 
 Then
 
@@ -611,7 +611,7 @@ The physical map must be checked.
 
 For a monotonic transition define
 
-$$s_A=\operatorname{sgn}\left(\frac{A_{\zeta,k}-A_{\zeta,i}}{\lambda_{\zeta,i\to k}}\right)$$
+$$s_A=\mathrm{sgn}\left(\frac{A_{\zeta,k}-A_{\zeta,i}}{\lambda_{\zeta,i\to k}}\right)$$
 
 Then
 
@@ -650,7 +650,7 @@ If:
 
 then one expects schematically
 
-$$\sigma_\zeta\sim s_A\,\operatorname{sgn}A_\zeta$$
+$$\sigma_\zeta\sim s_A\ \mathrm{sgn}\ A_\zeta$$
 
 This is a bridge hypothesis.
 
@@ -959,7 +959,7 @@ Therefore it fixes the allowed squared physical rate but not its sign.
 
 The branch variable
 
-$$\sigma_\zeta=\operatorname{sgn}H.$$
+$$\sigma_\zeta=\mathrm{sgn}\ H.$$
 
 is additional directional information.
 
@@ -1040,7 +1040,7 @@ Not Established Here
 
 This addendum does not establish:
 
-- $\sigma_\zeta=\operatorname{sgn}A_\zeta$;
+- $\sigma_\zeta=\mathrm{sgn}\ A_\zeta$;
 - $A_\zeta=H$;
 - $A_\zeta=H^2$;
 - $P_\zeta=\epsilon$;

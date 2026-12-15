@@ -32,8 +32,7 @@ $$
 The logarithmic count of an alternative therefore separates into a common total magnitude and a relative coordinate. Comparing two alternatives eliminates the common magnitude:
 
 $$
-\ln\frac{p_k}{p_i}
-=
+\ln\frac{p_k}{p_i} =
 \ln\frac{q_k}{q_i}.
 $$
 
@@ -162,8 +161,7 @@ This is the fundamental normalization–magnitude identity.
 A logarithmic count separates into two components:
 
 $$
-\underbrace{\ln Z}_{\text{total log magnitude}}
-+
+\underbrace{\ln Z}_{\text{total log magnitude}} +
 \underbrace{\ln p_i}_{\text{relative log weight}}.
 $$
 
@@ -174,8 +172,7 @@ The second distinguishes one alternative from another.
 For two alternatives,
 
 $$
-s_k-s_i
-=
+s_k-s_i =
 \ln p_k-\ln p_i.
 $$
 
@@ -183,8 +180,7 @@ Therefore,
 
 $$
 \boxed{
-\ln\frac{q_k}{q_i}
-=
+\ln\frac{q_k}{q_i} =
 \ln\frac{p_k}{p_i}.
 }
 $$
@@ -224,10 +220,8 @@ $$
 Their logarithmic odds are also identical:
 
 $$
-\ln\frac{q_2}{q_1}
-=
-\ln\frac{q'_2}{q'_1}
-=
+\ln\frac{q_2}{q_1} =
+\ln\frac{q'_2}{q'_1} =
 \ln3.
 $$
 
@@ -286,16 +280,14 @@ $$
 Under equal weighting of the formal microstates, the normalized macrostate possibility measure is
 
 $$
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n}.
 $$
 
 The Shannon entropy of this distribution is
 
 $$
-H(p)
-=
+H(p) =
 -\sum_i p_{n,i}^{(W)}
 \ln p_{n,i}^{(W)}.
 $$
@@ -303,8 +295,7 @@ $$
 Substituting the normalized multiplicity,
 
 $$
-H(p)
-=
+H(p) =
 -\sum_i p_{n,i}^{(W)}
 \left(
 \ln W_{n,i}-\ln\Theta_n
@@ -320,10 +311,8 @@ $$
 we obtain
 
 $$
-H(p)
-=
-\ln\Theta_n
--
+H(p) =
+\ln\Theta_n -
 \sum_i p_{n,i}^{(W)}S_{n,i}.
 $$
 
@@ -331,10 +320,8 @@ Therefore,
 
 $$
 \boxed{
-\ln\Theta_n
-=
-H(p)
-+
+\ln\Theta_n =
+H(p) +
 \sum_i p_{n,i}^{(W)}S_{n,i}.
 }
 $$
@@ -446,16 +433,14 @@ be the number of enclosing formal microstates compatible with local alternative 
 Define the mean compatible enclosing extension factor
 
 $$
-K_{n+1|n,i}^{(J)}
-=
+K_{n+1|n,i}^{(J)} =
 \frac{\Theta_{n+1|n,i}^{(J)}}{W_{n,i}},
 $$
 
 and the possibility coordinate
 
 $$
-P_{n,i}^{(J)}
-=
+P_{n,i}^{(J)} =
 \ln K_{n+1|n,i}^{(J)}.
 $$
 
@@ -463,8 +448,7 @@ Then
 
 $$
 \boxed{
-\Theta_{n+1|n,i}^{(J)}
-=
+\Theta_{n+1|n,i}^{(J)} =
 W_{n,i}e^{P_{n,i}^{(J)}}.
 }
 $$
@@ -475,8 +459,7 @@ Under that condition, Part I's multiplicity reconstruction theorem gives
 
 $$
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_i W_{n,i}e^{P_{n,i}^{(J)}}.
 }
 $$
@@ -501,8 +484,7 @@ Then
 
 $$
 \boxed{
-S_{n+1,J}
-=
+S_{n+1,J} =
 \ln
 \left[
 \sum_i e^{S_{n,i}+P_{n,i}^{(J)}}
@@ -534,8 +516,7 @@ For the same exhaustive, disjoint compatibility partition, define
 
 $$
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{\Theta_{n+1|n,i}^{(J)}}{W_{n+1,J}}.
 }
 $$
@@ -547,8 +528,7 @@ It is defined mathematically relative to the selected subordinate classification
 Substituting the compatible-count relation gives
 
 $$
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}e^{P_{n,i}^{(J)}}}
 {W_{n+1,J}}.
 $$
@@ -557,12 +537,9 @@ Taking the logarithm,
 
 $$
 \boxed{
-\ln p_{n,i}^{(J)}
-=
-S_{n,i}
-+
-P_{n,i}^{(J)}
--
+\ln p_{n,i}^{(J)} =
+S_{n,i} +
+P_{n,i}^{(J)} -
 S_{n+1,J}.
 }
 $$
@@ -596,10 +573,8 @@ Subtracting their logarithmic normalized weights eliminates the common enclosing
 $$
 \boxed{
 \ln
-\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\Delta S_{n,i\rightarrow k}
-+
+\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\Delta S_{n,i\rightarrow k} +
 \Delta P_{n,i\rightarrow k}^{(J)}.
 }
 $$
@@ -619,18 +594,15 @@ The normalization–magnitude relationship can be extended using the entropy dec
 Because
 
 $$
-\ln\Theta_{n+1|n,i}^{(J)}
-=
+\ln\Theta_{n+1|n,i}^{(J)} =
 S_{n,i}+P_{n,i}^{(J)},
 $$
 
 the Shannon entropy of the conditional possibility distribution satisfies
 
 $$
-H[p^{(J)}]
-=
-S_{n+1,J}
--
+H[p^{(J)}] =
+S_{n+1,J} -
 \sum_i p_{n,i}^{(J)}
 \left(S_{n,i}+P_{n,i}^{(J)}\right).
 $$
@@ -639,10 +611,8 @@ Therefore,
 
 $$
 \boxed{
-S_{n+1,J}
-=
-H[p^{(J)}]
-+
+S_{n+1,J} =
+H[p^{(J)}] +
 \sum_i p_{n,i}^{(J)}
 \left(S_{n,i}+P_{n,i}^{(J)}\right).
 }
@@ -672,8 +642,7 @@ We can now ask whether the native local probability distribution survives enclos
 Define the native normalized possible-count weights
 
 $$
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n},
 $$
 
@@ -686,8 +655,7 @@ $$
 The enclosing-compatible weights are
 
 $$
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K_i^{(J)}}
 {\sum_jW_{n,j}K_j^{(J)}}.
 $$
@@ -696,8 +664,7 @@ Substituting the native normalized weights,
 
 $$
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{
 p_{n,i}^{(W)}K_i^{(J)}
 }{
@@ -716,8 +683,7 @@ Then
 
 $$
 \boxed{
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 p_{n,i}^{(W)}
 \quad\text{for every }i
 }
@@ -737,18 +703,15 @@ $$
 If every extension factor equals $K$,
 
 $$
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K}{\sum_jW_{n,j}K}.
 $$
 
 The common factor cancels:
 
 $$
-p_{n,i}^{(J)}
-=
-\frac{W_{n,i}}{\Theta_n}
-=
+p_{n,i}^{(J)} =
+\frac{W_{n,i}}{\Theta_n} =
 p_{n,i}^{(W)}.
 $$
 
@@ -757,16 +720,14 @@ Conversely, suppose the normalized weights agree for every positive-weight alter
 Then
 
 $$
-\frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}}
-=
+\frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}} =
 \frac{W_{n,i}}{\Theta_n}.
 $$
 
 Canceling $W_{n,i}>0$ gives
 
 $$
-K_i^{(J)}
-=
+K_i^{(J)} =
 \frac{\sum_jW_{n,j}K_j^{(J)}}{\Theta_n},
 $$
 
@@ -782,10 +743,8 @@ For two alternatives,
 
 $$
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\ln\frac{p_{n,k}^{(W)}}{p_{n,i}^{(W)}}
-+
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\ln\frac{p_{n,k}^{(W)}}{p_{n,i}^{(W)}} +
 \ln\frac{K_k^{(J)}}{K_i^{(J)}}.
 }
 $$
@@ -794,10 +753,8 @@ Hence,
 
 $$
 \boxed{
-\text{enclosing log odds}
-=
-\text{native log odds}
-+
+\text{enclosing log odds} =
+\text{native log odds} +
 \text{enclosing possibility difference}.
 }
 $$
@@ -837,18 +794,15 @@ $$
 the native multiplicity ratio is
 
 $$
-\frac{W_6}{W_5}
-=
-\frac{210}{252}
-=
+\frac{W_6}{W_5} =
+\frac{210}{252} =
 \frac56.
 $$
 
 Therefore, the native logarithmic odds are
 
 $$
-\Delta S_{5\rightarrow6}
-=
+\Delta S_{5\rightarrow6} =
 \ln\frac56
 \approx-0.1823.
 $$
@@ -864,24 +818,21 @@ across ten equivalent ten-coin landscapes.
 The enclosing-compatible extension factor is
 
 $$
-K_i^{(60)}
-=
+K_i^{(60)} =
 \binom{90}{60-i}.
 $$
 
 Thus,
 
 $$
-\frac{K_6^{(60)}}{K_5^{(60)}}
-=
+\frac{K_6^{(60)}}{K_5^{(60)}} =
 \frac{55}{36}.
 $$
 
 The enclosing possibility difference is
 
 $$
-\Delta P_{5\rightarrow6}^{(60)}
-=
+\Delta P_{5\rightarrow6}^{(60)} =
 \ln\frac{55}{36}
 \approx0.4238.
 $$
@@ -890,12 +841,9 @@ The enclosing-compatible logarithmic odds become
 
 $$
 \boxed{
-\ln\frac{p_6^{(60)}}{p_5^{(60)}}
-=
-\ln\frac56
-+
-\ln\frac{55}{36}
-=
+\ln\frac{p_6^{(60)}}{p_5^{(60)}} =
+\ln\frac56 +
+\ln\frac{55}{36} =
 \ln\frac{275}{216}.
 }
 $$
@@ -922,8 +870,7 @@ This is the exact directional reversal developed in Part I, now expressed as a t
 The corresponding normalized weights over only the two alternatives 5 and 6 are
 
 $$
-p(6\mid\{5,6\},J=60)
-=
+p(6\mid\lbrace5,6\rbrace,J=60) =
 \frac{275}{275+216}
 \approx0.560.
 $$
@@ -931,8 +878,7 @@ $$
 For comparison, the native normalized weight over those same two alternatives is
 
 $$
-p_n(6\mid\{5,6\})
-=
+p_n(6\mid\lbrace5,6\rbrace) =
 \frac{210}{252+210}
 \approx0.455.
 $$
@@ -977,8 +923,7 @@ The chemical potential is
 
 $$
 \boxed{
-\mu_j
-=
+\mu_j =
 \mu_j^\circ+RT\ln a_j.
 }
 $$
@@ -986,16 +931,14 @@ $$
 For an ideal mixture,
 
 $$
-\mu_j-\mu_j^\circ
-=
+\mu_j-\mu_j^\circ =
 RT\ln x_j.
 $$
 
 For a nonideal mixture,
 
 $$
-\mu_j-\mu_j^\circ
-=
+\mu_j-\mu_j^\circ =
 RT\ln x_j+RT\ln\gamma_j.
 $$
 
@@ -1011,8 +954,7 @@ Then
 
 $$
 \boxed{
-\ln Q_r
-=
+\ln Q_r =
 \sum_j\nu_j\ln a_j.
 }
 $$
@@ -1020,8 +962,7 @@ $$
 The familiar Gibbs relationship is
 
 $$
-\Delta_rG
-=
+\Delta_rG =
 \Delta_rG^\circ+RT\ln Q_r.
 $$
 
@@ -1029,8 +970,7 @@ Part II develops the R²D thermodynamic correspondence
 
 $$
 \boxed{
-\Delta P-\Delta P^\circ
-=
+\Delta P-\Delta P^\circ =
 -\ln Q_r.
 }
 $$
@@ -1086,16 +1026,14 @@ Therefore, **absolute logarithmic multiplicity is not a universally conserved nu
 The native normalized possible-count distribution is
 
 $$
-p_{n,i}^{(W)}
-=
+p_{n,i}^{(W)} =
 \frac{W_{n,i}}{\Theta_n}.
 $$
 
 The enclosing-compatible distribution is
 
 $$
-p_{n,i}^{(J)}
-=
+p_{n,i}^{(J)} =
 \frac{W_{n,i}K_i^{(J)}}{\sum_jW_{n,j}K_j^{(J)}}.
 $$
 
@@ -1114,8 +1052,7 @@ $$
 The enclosing-compatible logarithmic odds are
 
 $$
-\ln\frac{W_{n,k}}{W_{n,i}}
-+
+\ln\frac{W_{n,k}}{W_{n,i}} +
 \ln\frac{K_k^{(J)}}{K_i^{(J)}}.
 $$
 
@@ -1139,8 +1076,7 @@ What remains is the exact relationship
 
 $$
 \boxed{
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_iW_{n,i}e^{P_{n,i}^{(J)}}.
 }
 $$
@@ -1149,8 +1085,7 @@ Together with
 
 $$
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
 \Delta S+\Delta P.
 }
 $$
@@ -1191,8 +1126,7 @@ Likewise, the recurrence-weighted R²D law
 
 $$
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1})
 $$
@@ -1293,8 +1227,7 @@ It is reconstructed through enclosing compatibility:
 
 $$
 \boxed{
-S_{n+1,J}
-=
+S_{n+1,J} =
 \ln\sum_i e^{S_{n,i}+P_{n,i}^{(J)}}.
 }
 $$
@@ -1303,10 +1236,8 @@ The corresponding normalized directional relation is
 
 $$
 \boxed{
-\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}}
-=
-\Delta S_{n,i\rightarrow k}
-+
+\ln\frac{p_{n,k}^{(J)}}{p_{n,i}^{(J)}} =
+\Delta S_{n,i\rightarrow k} +
 \Delta P_{n,i\rightarrow k}^{(J)}.
 }
 $$

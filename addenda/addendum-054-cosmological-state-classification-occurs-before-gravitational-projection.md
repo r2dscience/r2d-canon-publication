@@ -72,7 +72,7 @@ Let its immediately subordinate peers be
 
 $$N$$
 
-$$B_{\zeta-1\mid\zeta}=\{B_{\zeta-1,\alpha}\}_{\alpha=1}^{N_\zeta}.$$
+$$B_{\zeta-1\mid\zeta}=\lbrace B_{\zeta-1,\alpha}\rbrace_{\alpha=1}^{N_\zeta}.$$
 
 These peer boundaries are the primitive content of the cosmological count relation.
 
@@ -311,7 +311,7 @@ It counts the realizations of the subordinate peer boundaries contained within t
 
 Let
 
-$$B_{\zeta-1\mid\zeta}=\{B_{\zeta-1,1},B_{\zeta-1,2},\ldots,B_{\zeta-1,N_\zeta}\}$$
+$$B_{\zeta-1\mid\zeta}=\lbrace B_{\zeta-1,1},B_{\zeta-1,2},\ldots,B_{\zeta-1,N_\zeta}\rbrace$$
 
 These peer boundaries are the immediate subordinate constituents of the cosmological count relation.
 
@@ -393,7 +393,7 @@ The statement
 
 <!-- source_pdf_page: 1864 -->
 
-$$xr \in Ω \zeta$$
+$$xr \in \Omega  \zeta$$
 
 means that the peer realization can participate in the enclosing cosmological relation.
 
@@ -919,7 +919,7 @@ It cannot simply insert G into the primitive peer-count equations.
 
 Schematically, one may eventually establish
 
-$$B_{\zeta-1,\alpha}    ⟶    {m_\alpha , E_\alpha , r_\alpha , \ldots}$$
+$$B_{\zeta-1,\alpha}    \longrightarrow     {m_\alpha , E_\alpha , r_\alpha , \ldots}$$
 
 This is a projection map.
 
@@ -1159,7 +1159,7 @@ $$A = P - R$$
 
 At every nonprimitive boundary, the immediate subordinate content is a set of peer count boundaries:
 
-$$B_{n-1\mid n}=\{B_{n-1,\alpha}\}$$
+$$B_{n-1\mid n}=\lbrace B_{n-1,\alpha}\rbrace$$
 
 The enclosing boundary counts their compatible joint realizations.
 
@@ -1369,7 +1369,7 @@ $$B_\zeta$$
 
 the primitive subordinate content is the peer set
 
-$$B_{\zeta-1\mid\zeta}=\{B_{\zeta-1,\alpha}\}_{\alpha=1}^{N_\zeta}.$$
+$$B_{\zeta-1\mid\zeta}=\lbrace B_{\zeta-1,\alpha}\rbrace_{\alpha=1}^{N_\zeta}.$$
 
 Each peer possesses its own possible realization domain.
 

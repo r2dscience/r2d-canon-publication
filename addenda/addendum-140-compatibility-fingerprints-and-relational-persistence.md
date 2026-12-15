@@ -57,14 +57,14 @@ Use the single enclosing owner $J$ of Addendum 137. Let $X$, $T$, and $Q$ be thr
 
 $$
 h:X\times T\longrightarrow Q.
-\tag{140.1}
+\qquad\text{(140.1)}
 $$
 
 For each $t\in T$, define the stage classification
 
 $$
 p_t(x)=h(x,t).
-\tag{140.2}
+\qquad\text{(140.2)}
 $$
 
 The owner admits precisely the records satisfying two *prior native completeness requirements*:
@@ -76,7 +76,7 @@ Write this complete admitted **possible** domain as $H_J=\mathcal C_J^{\mathrm{m
 
 $$
 \boxed{|H_J|=576.}
-\tag{140.3}
+\qquad\text{(140.3)}
 $$
 
 These premises do not specify traveling incidence, a physical stage duration, an identified object passing between addresses, or any realized occurrence. Part I permits the owner to declare such native compatibility; Part I does **not** require complete matching for every boundary.
@@ -85,11 +85,11 @@ A presentation label repeated at different addresses or stages denotes the same 
 
 ## 140.3. Enclosing extension counts as relational data
 
-For distinct stages $t,u$, the complete record determines a two-stage restriction $b_{tu}(h)=h|_{X\times\{t,u\}}$ and a response-class comparison permutation
+For distinct stages $t,u$, the complete record determines a two-stage restriction $b_{tu}(h)=h|_{X\times\lbrace t,u\rbrace}$ and a response-class comparison permutation
 
 $$
 g_{ut}=p_u\circ p_t^{-1}:Q\to Q.
-\tag{140.4}
+\qquad\text{(140.4)}
 $$
 
 Because each address cannot repeat a response class at two distinct stages, $g_{ut}$ is fixed-point-free. On four response labels, every fixed-point-free permutation is either a four-cycle or a product of two disjoint transpositions.
@@ -98,8 +98,8 @@ Let the **complete enclosing extension count** of the two-stage restriction be
 
 $$
 E_{tu}(h)=\Theta_J\big(b_{tu}(h)\big)
-=\left|\left\{h'\in H_J:h'|_{X\times\{t,u\}}=b_{tu}(h)\right\}\right|.
-\tag{140.5}
+=\left|\left\lbrace h'\in H_J:h'|_{X\times\lbrace t,u\rbrace}=b_{tu}(h)\right\rbrace\right|.
+\qquad\text{(140.5)}
 $$
 
 By the extension trichotomy of Addendum 137,
@@ -109,7 +109,7 @@ $$
 2,&g_{ut}\text{ is a four-cycle},\\
 4,&g_{ut}\text{ is two disjoint transpositions}.
 \end{cases}}
-\tag{140.6}
+\qquad\text{(140.6)}
 $$
 
 These are raw **possible compatible-extension counts**, not observed return counts or probabilities. For a receiving boundary that distinguishes the individual two-stage record with native local multiplicity $W_{B,b}=1$, the corresponding across-boundary logarithmic possibility values are $\ln2$ and $\ln4$. Without that specified local multiplicity, $E_{tu}$ must not be renamed the canonical possibility coordinate $P$.
@@ -119,15 +119,15 @@ These are raw **possible compatible-extension counts**, not observed return coun
 There are six unordered pairs of distinct stages. Define the multiset of their extension counts
 
 $$
-\boxed{\mathcal F_J(h)=\left\{\!\left\{E_{tu}(h):\{t,u\}\subset T,\ t\ne u\right\}\!\right\}.}
-\tag{140.7}
+\boxed{\mathcal F_J(h)=\left\lbrace \left\lbrace E_{tu}(h):\lbrace t,u\rbrace\subset T,\ t\ne u\right\rbrace \right\rbrace.}
+\qquad\text{(140.7)}
 $$
 
 The fingerprint retains the *complete collection of pair-extension multiplicities*, but not the identity of the stage pair attached to each number. Define also the derived scalar
 
 $$
-\boxed{I_J(h)=\#\big\{\{t,u\}:E_{tu}(h)=2\big\}.}
-\tag{140.8}
+\boxed{I_J(h)=\mathrm{card}\big\lbrace\lbrace t,u\rbrace:E_{tu}(h)=2\big\rbrace.}
+\qquad\text{(140.8)}
 $$
 
 Neither $\mathcal F_J$ nor $I_J$ is declared to be a velocity, recurrence frequency, physical coherence, or mass class. Their values are computed only after $H_J$ and its compatible extension counts have been specified. They are properties of the *complete possible record in its enclosing domain*.
@@ -138,17 +138,17 @@ Neither $\mathcal F_J$ nor $I_J$ is declared to be a velocity, recurrence freque
 
 $$
 \boxed{\begin{aligned}
-\mathcal F_A&=\{\!\{4,4,4,4,4,4\}\!\},& I_J&=0,\\
-\mathcal F_B&=\{\!\{2,2,2,2,4,4\}\!\},& I_J&=4.
+\mathcal F_A&=\lbrace \lbrace4,4,4,4,4,4\rbrace \rbrace,& I_J&=0,\\
+\mathcal F_B&=\lbrace \lbrace2,2,2,2,4,4\rbrace \rbrace,& I_J&=4.
 \end{aligned}}
-\tag{140.9}
+\qquad\text{(140.9)}
 $$
 
 Their exact possible complete-record counts are
 
 $$
 \boxed{|H_A|=144,\qquad |H_B|=432,\qquad H_J=H_A\sqcup H_B.}
-\tag{140.10}
+\qquad\text{(140.10)}
 $$
 
 **Proof.** Fix an initial stage bijection $p_0$, with $4!=24$ choices. Relabel response coordinates temporarily so that $p_0$ is the identity. Every other stage permutation must be a derangement relative to $p_0$. There are six four-cycles and three double transpositions.
@@ -187,7 +187,7 @@ The two $E=4$ pairs in the mixed class form one of the three perfect matchings o
 $$
 \boxed{|q_{\mathrm{pair}}(H_J)|=4,\qquad
 |q_{\mathrm{pair}}^{-1}(s)|=144\text{ for every reached signature }s.}
-\tag{140.11}
+\qquad\text{(140.11)}
 $$
 
 Forgetting which of those three labeled pairings occurred merges the three mixed signatures into one class of 432. This is a loss of *presentation-specific relational distinction*, not a conversion of 432 possible earlier records into one original microstate.
@@ -197,8 +197,8 @@ Forgetting which of those three labeled pairings occurred merges the three mixed
 For each stage $t\in T$, define its **stage-anchored enclosing compatibility profile** to be the multiset of its three complete extension counts to the other stages:
 
 $$
-\boxed{A_t(h)=\left\{\!\left\{E_{tu}(h):u\in T,\ u\ne t\right\}\!\right\}.}
-\tag{140.12}
+\boxed{A_t(h)=\left\lbrace \left\lbrace E_{tu}(h):u\in T,\ u\ne t\right\rbrace \right\rbrace.}
+\qquad\text{(140.12)}
 $$
 
 This is *not* an instantaneous snapshot $p_t$. It is a complete-context response profile anchored at $t$; its definition interrogates the enclosing relation connecting $t$ to the other stages.
@@ -207,15 +207,15 @@ This is *not* an instantaneous snapshot $p_t$. It is a complete-context response
 
 $$
 \boxed{A_t(h)=\begin{cases}
-\{\!\{4,4,4\}\!\},&h\in H_A,\\
-\{\!\{2,2,4\}\!\},&h\in H_B.
+\lbrace \lbrace4,4,4\rbrace \rbrace,&h\in H_A,\\
+\lbrace \lbrace2,2,4\rbrace \rbrace,&h\in H_B.
 \end{cases}}
-\tag{140.13}
+\qquad\text{(140.13)}
 $$
 
 Therefore the same nonconstant enclosing classification $I_J$ is determined by **each** of the four stage-anchored complete-context reads, although no one subordinate response identity is followed across stages.
 
-**Proof.** In $H_A$, all six pair extension counts are four, so every anchor reports three fours. In $H_B$, the two four-valued pairs form a perfect matching of the four stages. Every stage touches exactly one of those pairs and two other pairs with extension count two. Each anchor therefore reports $\{\!\{2,2,4\}\!\}$. The two profiles distinguish $H_A$ from $H_B$ and thus determine $I_J$. $\square$
+**Proof.** In $H_A$, all six pair extension counts are four, so every anchor reports three fours. In $H_B$, the two four-valued pairs form a perfect matching of the four stages. Every stage touches exactly one of those pairs and two other pairs with extension count two. Each anchor therefore reports $\lbrace \lbrace2,2,4\rbrace \rbrace$. The two profiles distinguish $H_A$ from $H_B$ and thus determine $I_J$. $\square$
 
 The result is a specific **persistence of relational readability** over multiple anchored comparisons. It does not assert a time-ordered continuing object, a persistent directional displacement, or the physical realization of any one complete record.
 
@@ -226,7 +226,7 @@ Let one common enclosing comparison domain be $D_L=H_J$. Consider two candidate 
 $$
 q_B(h)=q_{\mathrm{pair}}(h),\qquad
 q_{B'}(h)=A_{t_0}(h)
-\tag{140.14}
+\qquad\text{(140.14)}
 $$
 
 for an independently selected anchor $t_0$. Their reached read sets have four and two labels, respectively. The original domain need not be the native microstate domain of either receiver; those native domains and their multiplicities are defined by the corresponding boundaries.
@@ -235,7 +235,7 @@ for an independently selected anchor $t_0$. Their reached read sets have four an
 
 $$
 \boxed{I_J=I_B\circ q_B=I_{B'}\circ q_{B'}.}
-\tag{140.15}
+\qquad\text{(140.15)}
 $$
 
 The most informative classification readable independently from both $q_B$ and $q_{B'}$ is exactly the two-class partition $H_A\sqcup H_B$.
@@ -256,17 +256,17 @@ This distinction is essential. Theorem 2 does not create a persistent relation b
 
 ## 140.10. Theorem 5 — Recursive carry does not force fingerprint preservation
 
-Now introduce a different permissible receiving read $q_*:H_J\to\{R\}$ that identifies all 576 possible complete records as one label. This is a deliberately less-discriminating abstract native classification, not a claim that every physical replacement behaves this way.
+Now introduce a different permissible receiving read $q_{\ast}:H_J\to\lbrace R\rbrace$ that identifies all 576 possible complete records as one label. This is a deliberately less-discriminating abstract native classification, not a claim that every physical replacement behaves this way.
 
 **Theorem 5 (no universal preservation).** The primitive definitions of boundary-relative compatibility and recursive reclassification alone do not require the fingerprint $I_J$ to survive every receiving read.
 
-**Proof.** For $h\in H_A$ and $h'\in H_B$, one has $q_*(h)=q_*(h')=R$ but $I_J(h)=0\ne4=I_J(h')$. Therefore $I_J$ is not constant on the $q_*$ fiber and cannot factor through $q_*$. Nevertheless the original domain's total possible count can still be retained as the fiber weight $|q_*^{-1}(R)|=576$. Exact aggregation of that old count does not reconstruct the lost distinction or assign the new boundary's own native multiplicity. $\square$
+**Proof.** For $h\in H_A$ and $h'\in H_B$, one has $q_{\ast}(h)=q_{\ast}(h')=R$ but $I_J(h)=0\ne4=I_J(h')$. Therefore $I_J$ is not constant on the $q_{\ast}$ fiber and cannot factor through $q_{\ast}$. Nevertheless the original domain's total possible count can still be retained as the fiber weight $|q_{\ast}^{-1}(R)|=576$. Exact aggregation of that old count does not reconstruct the lost distinction or assign the new boundary's own native multiplicity. $\square$
 
 More generally, for a specified read $q:H_J\to Y$, the necessary and sufficient condition for this fingerprint to remain readable is
 
 $$
 \boxed{q(h)=q(h')\ \Longrightarrow\ I_J(h)=I_J(h').}
-\tag{140.16}
+\qquad\text{(140.16)}
 $$
 
 This is a specialization of the established factorization theorem, not a new universal requirement imposed on $q$ by Part I.
@@ -279,7 +279,7 @@ All numbers above count **admitted possible complete records** or their compatib
 
 $$
 |H_A|=144,\qquad |H_B|=432
-\tag{140.17}
+\qquad\text{(140.17)}
 $$
 
 is not a probability assignment $1/4$ versus $3/4$, a measured fraction of time, or a recurrence-rate prediction.
@@ -334,7 +334,7 @@ $$
 \Downarrow\quad\text{(specified fiber-respecting native reads)}\\
 \text{persistent relational readability without subordinate identity}.
 \end{gathered}}
-\tag{140.18}
+\qquad\text{(140.18)}
 $$
 
 The condition on the final arrow is substantive. Recursive carry changes count meaning; it does **not** require every later boundary to preserve the fingerprint. The remaining foundational question is therefore exact:

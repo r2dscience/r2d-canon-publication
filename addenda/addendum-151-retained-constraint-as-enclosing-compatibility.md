@@ -46,14 +46,14 @@ $$
 P_{M}(q)=\ln\frac{\Theta_{J\mid M,q}}{W_M(q)},\qquad
 \Delta R=C_J^{out}\lambda,\qquad
 \Delta A=\Delta P-\Delta R.
-\tag{151.1}
+\qquad\text{(151.1)}
 $$
 
 Part I's occupancy relation is
 
 $$
 \boxed{\Delta G_{0\to1}=\Delta\tau_{0\to1}+\Delta P_{0\to1}-\Delta R_{0\to1}.}
-\tag{151.2}
+\qquad\text{(151.2)}
 $$
 
 Its proportional state-occurrence condition, when appropriate, gives $\Delta\tau\approx\Delta S$; it does not identify state occurrences with structural occupancy. Addenda 125 and 131 separately distinguish state occurrences, opposed-leg occurrences, and whole-closure recurrence. The task is to construct a complete enclosing preparation in which a selected $R$ has a possible physical meaning while all these count distinctions remain explicit.
@@ -62,11 +62,11 @@ The work below extends Addendum 150 rather than revising its native mathematics.
 
 ## 151.2. The unchanged thirty-five-record owner
 
-Let $q\in\{0,1\}$ classify one selected molecule and $b_i\in\{0,1\}$ label six distinguishable reservoir sites. The original owner $J$ admits
+Let $q\in\lbrace0,1\rbrace$ classify one selected molecule and $b_i\in\lbrace0,1\rbrace$ label six distinguishable reservoir sites. The original owner $J$ admits
 
 $$
-\mathcal H_J=\left\{(q,b_1,\ldots,b_6):q+\sum_{i=1}^{6}b_i=3\right\}.
-\tag{151.3}
+\mathcal H_J=\left\lbrace(q,b_1,\ldots,b_6):q+\sum_{i=1}^{6}b_i=3\right\rbrace.
+\qquad\text{(151.3)}
 $$
 
 Because $W_M(0)=W_M(1)=1$, its enclosing extension counts and possibility coordinates are
@@ -76,21 +76,21 @@ $$
 \Theta_{J\mid M,0}&=\binom63=20,&P_M^J(0)&=\ln20,\\
 \Theta_{J\mid M,1}&=\binom62=15,&P_M^J(1)&=\ln15.
 \end{aligned}
-\tag{151.4}
+\qquad\text{(151.4)}
 $$
 
 Write
 
 $$
 \boxed{d=\ln\frac43>0,\qquad\Delta P_M^J=\ln\frac{15}{20}=-d.}
-\tag{151.5}
+\qquad\text{(151.5)}
 $$
 
 In Addendum 150's selected productive-retention comparison,
 
 $$
 C_J^{out}=d,\qquad\lambda_{0\to1}=+1,\qquad\lambda_{1\to0}=-1.
-\tag{151.6}
+\qquad\text{(151.6)}
 $$
 
 Hence $\Delta R^J_{0\to1}=d$ and $\Delta A^J_{0\to1}=-2d$. Both increments reverse sign on the return leg; the complete local cycle has $\Delta_{\mathcal C}P=\Delta_{\mathcal C}R=\Delta A_{\mathcal C}=0$.
@@ -99,7 +99,7 @@ Under the selected state-occurrence realization $\nu_1/\nu_0=1$, Equation (151.2
 
 $$
 \boxed{\frac{c_1}{c_0}=\exp(-2d)=\frac9{16}.}
-\tag{151.7}
+\qquad\text{(151.7)}
 $$
 
 This is an occupancy read **conditional on the specified realization**. The native $20:15$ partition remains a count of possible enclosing records, not a measured population.
@@ -110,17 +110,17 @@ Introduce one larger owner $L$. Let the auxiliary compatibility label $a$ have $
 
 $$
 \boxed{a_0=4,\qquad a_1=3.}
-\tag{151.8}
+\qquad\text{(151.8)}
 $$
 
 Define the complete enlarged native domain, including its projection $\pi_{L\to J}$, by
 
 $$
 \boxed{\begin{aligned}
-\mathcal H_L&=\{(h,a):h\in\mathcal H_J,\ 1\le a\le a_{q(h)}\},\\
+\mathcal H_L&=\lbrace(h,a):h\in\mathcal H_J,\ 1\le a\le a_{q(h)}\rbrace,\\
 \pi_{L\to J}(h,a)&=h.
 \end{aligned}}
-\tag{151.9}
+\qquad\text{(151.9)}
 $$
 
 The distinct auxiliary labels are genuine distinguishable possibilities of $L$ by explicit declaration; they are not multiple coordinate descriptions of one native record. Nothing has been added to the molecule's intrinsic two-state multiplicity or removed from the original $J$-native domain.
@@ -133,7 +133,7 @@ $$
 |H_{L,1}|&=15(3)=45,\\
 |\mathcal H_L|&=125.
 \end{aligned}}
-\tag{151.10}
+\qquad\text{(151.10)}
 $$
 
 **Proof.** Each original $q=0$ record has exactly four distinct $L$-extensions, and each original $q=1$ record exactly three. Add the disjoint conditional fibers. $\square$
@@ -142,7 +142,7 @@ The ratio of the two enlarged possible classes is
 
 $$
 \boxed{\frac{|H_{L,1}|}{|H_{L,0}|}=\frac{45}{80}=\frac9{16}.}
-\tag{151.11}
+\qquad\text{(151.11)}
 $$
 
 This remains a **possible-count ratio** until a particular realization rule is selected.
@@ -153,7 +153,7 @@ Calculate canonical molecular possibility relative to the new complete owner:
 
 $$
 \boxed{P_M^L(0)=\ln80,\qquad P_M^L(1)=\ln45,\qquad\Delta P_M^L=-2d.}
-\tag{151.12}
+\qquad\text{(151.12)}
 $$
 
 Also, the new extension factor per original $J$-native record is
@@ -161,7 +161,7 @@ Also, the new extension factor per original $J$-native record is
 $$
 K_{L\mid J}(q)=a_q,\qquad
 \Delta\ln K_{L\mid J}=\ln\frac34=-d.
-\tag{151.13}
+\qquad\text{(151.13)}
 $$
 
 Thus the same $4:3$ auxiliary constraint can be described in two *boundary-indexed* ways:
@@ -169,7 +169,7 @@ Thus the same $4:3$ auxiliary constraint can be described in two *boundary-index
 $$
 \boxed{\underbrace{\Delta P_M^J-\Delta R_M^J}_{-d-d=-2d}
 =\underbrace{\Delta P_M^L-\Delta R_M^L}_{-2d-0=-2d}.}
-\tag{151.14}
+\qquad\text{(151.14)}
 $$
 
 Equation (151.14) is an **explicit matching of two selected occupancy-read descriptions**. On the left, retain the selected inner comparison $\Delta R_M^J=d$. On the right, choose the enlarged comparison to carry no *further* productive-retention bias, $\Delta R_M^L=0$, because its auxiliary $3/4$ factor is already present in $\Theta_{L\mid M,q}$. It is not a universal identity asserting that canonical retention always converts into possibility under enlargement.
@@ -192,14 +192,14 @@ new undirected edges. Hence
 
 $$
 \boxed{|E_L|=60(12)=720.}
-\tag{151.15}
+\qquad\text{(151.15)}
 $$
 
 Every enlarged $q=0$ record has $3a_1=9$ neighboring $q=1$ records. Every enlarged $q=1$ record has $4a_0=16$ neighbors. The same edges are double-counted consistently:
 
 $$
 \boxed{80(9)=45(16)=720.}
-\tag{151.16}
+\qquad\text{(151.16)}
 $$
 
 **Theorem 151.3 — Reciprocal graph lifting.** The lifted graph contains 125 vertices, 720 undirected edges, 720 possible incidence records in each orientation, and is connected. Every possible directed exchange has a uniquely defined inverse exchange.
@@ -216,14 +216,14 @@ Choose one such complete admitted circuit as a **realization witness**. The owne
 
 $$
 \boxed{\nu_{0\to1}^{leg}=\nu_{1\to0}^{leg}=720.}
-\tag{151.17}
+\qquad\text{(151.17)}
 $$
 
 Its molecular class alternates at every arc, so it admits 720 nonoverlapping local two-leg returns $0\to1\to0$ when the circuit is indexed from a $q=0$ vertex:
 
 $$
 \boxed{N_{\mathcal C_M}=720>0.}
-\tag{151.18}
+\qquad\text{(151.18)}
 $$
 
 These are returns of the **molecular classification**; a two-leg return need not recover the same six-site reservoir record or auxiliary label. The *full* complete native comparison returns only after the circuit closes. There is no requirement that a persistent subordinate microstate travel between them.
@@ -234,7 +234,7 @@ $$
 \eta=\frac{720}{720}=1,
 \qquad
 \delta_{\mathcal C_M}\Phi_L=\ln\frac{720}{720}=0.
-\tag{151.19}
+\qquad\text{(151.19)}
 $$
 
 Positive reciprocal local cycling is consistent with zero background *increment*. It is not the same as positive recurrence of the corresponding positively constrained directed enclosing-transition class in Part I's recurrence-weighted law. If $\Delta A_{\mathcal C_M}=0$ and that specific enclosing transition has $C_L\lambda_L>0$, its $N_{\chi_L}$ is zero. The completed local returns and the corresponding constrained enclosing-transition recurrence are different count identities.
@@ -245,7 +245,7 @@ Every $q=0$ complete record has nine outgoing arcs and is visited nine times by 
 
 $$
 \boxed{\nu_{M,0}=80(9)=720,\qquad\nu_{M,1}=45(16)=720.}
-\tag{151.20}
+\qquad\text{(151.20)}
 $$
 
 This agrees exactly with proportional realization of the *molecule's* native landscape $W_M(0)=W_M(1)=1$ in the chosen event-count comparison. It must not be conflated with a uniformly weighted sample of the **125 complete states**, whose two class counts have ratio $45/80$.
@@ -254,7 +254,7 @@ To obtain the structural **residence** read, assign to each event visit the encl
 
 $$
 \boxed{t_0=16\tau_\Phi,\qquad t_1=9\tau_\Phi.}
-\tag{151.21}
+\qquad\text{(151.21)}
 $$
 
 Here one $\tau_\Phi$ is a selected calibrated background-reference interval, not an R²D state-occurrence count or a primitive second. The integers 16 and 9 are a compatible physical recurrence specification, not forced by the unordered 125 native possibilities. The realized residence totals are
@@ -265,7 +265,7 @@ T_0&=720(16\tau_\Phi)=11520\tau_\Phi,\\
 T_1&=720(9\tau_\Phi)=6480\tau_\Phi,\\
 T_{tot}&=18000\tau_\Phi.
 \end{aligned}
-\tag{151.22}
+\qquad\text{(151.22)}
 $$
 
 Consequently the downstream residence-based occupancy read is
@@ -273,7 +273,7 @@ Consequently the downstream residence-based occupancy read is
 $$
 \boxed{\frac{c_1}{c_0}=\frac{T_1}{T_0}=\frac9{16},\qquad
 (p_0,p_1)=\left(\frac{16}{25},\frac9{25}\right).}
-\tag{151.23}
+\qquad\text{(151.23)}
 $$
 
 Each *individual* complete $q=0$ record has total residence $9(16\tau_\Phi)=144\tau_\Phi$; each complete $q=1$ record has $16(9\tau_\Phi)=144\tau_\Phi$. Thus the complete-record residence is equal even though the molecule's event occurrence counts and structural residence readings have different class ratios.
@@ -282,7 +282,7 @@ With one native background-reference recurrence per $\tau_\Phi$, the selected di
 
 $$
 \boxed{\chi_{M|\Phi}=\frac{N_{\mathcal C_M}}{N_L^\Phi}=\frac{720}{18000}=\frac1{25},\qquad f_{\mathcal C_M}=\frac1{25\tau_\Phi}.}
-\tag{151.24}
+\qquad\text{(151.24)}
 $$
 
 This calculation explicitly specifies $N_L^\Phi=18000$ for the selected complete comparison. Neither this reference count nor its physical duration can be inferred from the possible edge count 720 alone. The molecular closure frequency is not automatically a molecular spectral frequency $\epsilon/h$.
@@ -293,14 +293,14 @@ There is an alternative, familiar physical representation of the same complete c
 
 $$
 \pi_L(h,a)=\frac1{125}.
-\tag{151.25}
+\qquad\text{(151.25)}
 $$
 
 The outgoing rates from a complete state are
 
 $$
 \boxed{k_0^{exit}=9\gamma,\qquad k_1^{exit}=16\gamma.}
-\tag{151.26}
+\qquad\text{(151.26)}
 $$
 
 The stationary molecular populations are
@@ -308,7 +308,7 @@ The stationary molecular populations are
 $$
 \boxed{p_0=\frac{80}{125}=\frac{16}{25},\qquad
 p_1=\frac{45}{125}=\frac9{25}.}
-\tag{151.27}
+\qquad\text{(151.27)}
 $$
 
 The positive gross fluxes, obtained from these stationary weights and exit rates, are
@@ -317,7 +317,7 @@ $$
 \boxed{J_{0\to1}=\frac{80}{125}(9\gamma)
 =\frac{144}{25}\gamma
 =\frac{45}{125}(16\gamma)=J_{1\to0}.}
-\tag{151.28}
+\qquad\text{(151.28)}
 $$
 
 Thus $J_{net}=0$ while $J_{gross}>0$. Summing over the auxiliary labels connected to *one original exchange edge* gives effective projected rate contributions in ratio
@@ -325,7 +325,7 @@ Thus $J_{net}=0$ while $J_{gross}>0$. Summing over the auxiliary labels connecte
 $$
 \boxed{k_{J,0\to1}=a_1\gamma=3\gamma,\qquad
 k_{J,1\to0}=a_0\gamma=4\gamma.}
-\tag{151.29}
+\qquad\text{(151.29)}
 $$
 
 These projected rates depend on the specified auxiliary conditional fiber and uniform-rate calibration. They have not been appended as independent primitive molecular rate parameters.
@@ -334,14 +334,14 @@ The mean holding times of this kinetic read are $1/(9\gamma)$ for $q=0$ complete
 
 $$
 \tau_\Phi=\frac1{144\gamma}
-\tag{151.30}
+\qquad\text{(151.30)}
 $$
 
 makes them $16\tau_\Phi$ and $9\tau_\Phi$, respectively. The gross transition flux per unit physical time and the finite Euler-circuit recurrence per unit calibrated comparison time agree:
 
 $$
 \frac{144}{25}\gamma=\frac1{25\tau_\Phi}.
-\tag{151.31}
+\qquad\text{(151.31)}
 $$
 
 This equality is a constructive calibration between two **selected** physical realizations. It does not equate possible edges with actual rates or assert that the uniform-rate projection is the unique physical dynamics.
@@ -352,14 +352,14 @@ The original six-site reservoir has possible multiplicities $W_B(3)=20$ and $W_B
 
 $$
 S_B(3)-S_B(2)=d.
-\tag{151.32}
+\qquad\text{(151.32)}
 $$
 
 Give each local excitation distinction a common physical energy calibration $\epsilon>0$. For the finite reservoir interval, one may define the thermal conjugate read
 
 $$
-\boxed{\frac{\epsilon}{k_BT_*}=d.}
-\tag{151.33}
+\boxed{\frac{\epsilon}{k_BT_{\ast}}=d.}
+\qquad\text{(151.33)}
 $$
 
 This defines a selected finite-difference temperature scale for the six-site reservoir. It need not equal the temperature inferred from a different finite subsystem or from the *entire* auxiliary-enlarged comparison.
@@ -367,11 +367,11 @@ This defines a selected finite-difference temperature scale for the six-site res
 Under a thermal preparation at temperature $T$, a multiplicity factor $a_1/a_0=3/4$ has the standard configurational free-energy-difference read
 
 $$
-\boxed{\Delta F_{aux}(T)=-k_BT\ln\frac{a_1}{a_0}=k_BT\,d.}
-\tag{151.34}
+\boxed{\Delta F_{aux}(T)=-k_BT\ln\frac{a_1}{a_0}=k_BT\ d.}
+\qquad\text{(151.34)}
 $$
 
-When $T=T_*$, this becomes $\Delta F_{aux}(T_*)=\epsilon$. The equality of magnitudes does **not** make the configurational penalty an additional intrinsic excitation energy: it results from combining a dimensionless entropy contrast with the selected thermal calibration.
+When $T=T_{\ast}$, this becomes $\Delta F_{aux}(T_{\ast})=\epsilon$. The equality of magnitudes does **not** make the configurational penalty an additional intrinsic excitation energy: it results from combining a dimensionless entropy contrast with the selected thermal calibration.
 
 Indeed, if all auxiliary configurations carry the same energy, their $q$-dependent multiplicities change thermodynamic *accessibility* but do not change the microscopic energy assigned to the molecule. The added factor is an entropic free-energy bias. It is not by itself heat lost, dissipated energy, or an additional work-producing occurrence.
 
@@ -379,10 +379,10 @@ A crucial accounting distinction follows. The original six-site reservoir contra
 
 $$
 \ln\frac{80}{45}=2d.
-\tag{151.35}
+\qquad\text{(151.35)}
 $$
 
-The latter is the full finite compatible-population contrast for the larger owner. One must not use $T_*$ as though it had been independently shown to be the derivative-defined temperature of that different complete finite reservoir. The two boundaries define different thermodynamic reads.
+The latter is the full finite compatible-population contrast for the larger owner. One must not use $T_{\ast}$ as though it had been independently shown to be the derivative-defined temperature of that different complete finite reservoir. The two boundaries define different thermodynamic reads.
 
 ## 151.10. Quantum spectral read: two distinguishable physical cases
 
@@ -394,21 +394,21 @@ E_M(q)&=E_{M,0}+q\epsilon,\\
 E_B(b)&=E_{B,0}+\epsilon\sum_i b_i,\\
 E_{aux}(a)&=E_{aux,0}\quad\text{for all admitted }a.
 \end{aligned}
-\tag{151.36}
+\qquad\text{(151.36)}
 $$
 
 Then every admissible complete state has the same total energy,
 
 $$
 \boxed{E_L=E_{M,0}+E_{B,0}+E_{aux,0}+3\epsilon.}
-\tag{151.37}
+\qquad\text{(151.37)}
 $$
 
 The molecular intrinsic transition gap remains $\epsilon$, with quantum spectral calibration
 
 $$
 \boxed{f_Q=\frac{\epsilon}{h}.}
-\tag{151.38}
+\qquad\text{(151.38)}
 $$
 
 The auxiliary $4:3$ compatibility can change occupancy and effective exchange recurrence without moving that intrinsic spectral line, provided the chosen spectroscopy resolves the same allowed molecular transition and the auxiliary states introduce no separate energy shifts. Line intensities or selection rules can still depend on the preparation.
@@ -418,10 +418,10 @@ The auxiliary $4:3$ compatibility can change occupancy and effective exchange re
 $$
 \epsilon_{eff}=\epsilon+\delta,
 \qquad f_{eff}=\frac{\epsilon+\delta}{h}.
-\tag{151.39}
+\qquad\text{(151.39)}
 $$
 
-At a specified thermal calibration, one may choose $\delta=k_BT\,d$, but such a choice is a *separate physical coupling*. If the molecule gains $\epsilon+\delta$ while the six-site reservoir loses only $\epsilon$, the additional $\delta$ must be accounted for by the enclosing preparation, work, or another exchange channel. Case B is not the same constant-energy physical realization as Case A.
+At a specified thermal calibration, one may choose $\delta=k_BT\ d$, but such a choice is a *separate physical coupling*. If the molecule gains $\epsilon+\delta$ while the six-site reservoir loses only $\epsilon$, the additional $\delta$ must be accounted for by the enclosing preparation, work, or another exchange channel. Case B is not the same constant-energy physical realization as Case A.
 
 The experimentally distinguishable possibilities are thus: a changed occupancy ratio with unchanged intrinsic line position, or a changed occupancy ratio accompanied by an independently justified spectral shift.
 
@@ -431,14 +431,14 @@ For Case A, let the molecule's selected physical mass-energy coupling have the c
 
 $$
 \boxed{\Delta m_M=\frac{\epsilon}{c_\Phi^2}.}
-\tag{151.40}
+\qquad\text{(151.40)}
 $$
 
 The reservoir loses $\epsilon$ when the molecule gains it, so under the specified additive energy accounting $\Delta E_B=-\epsilon$. The auxiliary states remain energetically degenerate. Consequently,
 
 $$
 \boxed{\Delta E_L=0,\qquad\Delta M_L=0}
-\tag{151.41}
+\qquad\text{(151.41)}
 $$
 
 for the invariant mass of the complete isolated system in this selected idealization, with no further changing interaction, field, or binding-energy terms.
@@ -454,9 +454,9 @@ For Case B, the added energetic shift $\delta$ must also appear in the complete 
 The $35\to125$ example is part of an exact family. Let the inner owner have $N$ binary reservoir labels and fixed total excitation classification $K$:
 
 $$
-\mathcal H_{N,K}=\{(q,b):q+\sum_{i=1}^{N}b_i=K\},
+\mathcal H_{N,K}=\lbrace(q,b):q+\sum_{i=1}^{N}b_i=K\rbrace,
 \qquad1\le K\le N.
-\tag{151.42}
+\qquad\text{(151.42)}
 $$
 
 Let the larger owner provide $a_0,a_1\in\mathbb N_{>0}$ distinguishable auxiliary extensions for $q=0,1$. Then
@@ -467,15 +467,15 @@ H_0^L&=a_0\binom NK,\\
 H_1^L&=a_1\binom N{K-1},\\
 \frac{H_1^L}{H_0^L}&=\frac{K}{N-K+1}\frac{a_1}{a_0}.
 \end{aligned}}
-\tag{151.43}
+\qquad\text{(151.43)}
 $$
 
 The enlarged reciprocal exchange graph has
 
 $$
-\boxed{|E_L|=\binom NK K\,a_0a_1
+\boxed{|E_L|=\binom NK K\ a_0a_1
 =\binom N{K-1}(N-K+1)a_0a_1.}
-\tag{151.44}
+\qquad\text{(151.44)}
 $$
 
 Its degrees are $K a_1$ on the $q=0$ class and $(N-K+1)a_0$ on the $q=1$ class. Under a symmetric equal-rate-per-edge physical mapping, its complete-state equilibrium is uniform and the projected molecular ratio is the class-size ratio in (151.43).
@@ -484,14 +484,14 @@ The canonical possibility difference changes between owners by
 
 $$
 \boxed{\Delta P_M^L-\Delta P_M^J=\ln\frac{a_1}{a_0}.}
-\tag{151.45}
+\qquad\text{(151.45)}
 $$
 
 When $a_0\ge a_1$, the selected inner-owner productive retention
 
 $$
 \boxed{\Delta R_M^J=\ln\frac{a_0}{a_1}}
-\tag{151.46}
+\qquad\text{(151.46)}
 $$
 
 can reproduce the enlarged possibility effect in the local occupancy comparison **provided that** the enlarged read has no further retained bias and that the same state-occurrence relation is used. These are explicit matching conditions, not a universal identity of entropy and canonical constraint.

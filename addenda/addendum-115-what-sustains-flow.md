@@ -77,7 +77,7 @@ Let $B_J$ be an enclosing boundary containing the water system, its mechanical r
 For a minimal directional classification, let
 
 $$
-\mathcal M_W=\{M_-,M_0,M_+\}.
+\mathcal M_W=\lbrace M_-,M_0,M_+\rbrace.
 $$
 
 Here:
@@ -114,7 +114,7 @@ $$
 W_r=|\pi_W^{-1}(M_r)|
 $$
 
-be the native multiplicity of water macrostate $M_r$, for $r\in\{-,0,+\}$.
+be the native multiplicity of water macrostate $M_r$, for $r\in\lbrace-,0,+\rbrace$.
 
 Its logarithmic entropy is
 
@@ -163,8 +163,7 @@ $$
 the directional possibility difference is
 
 $$
-\Delta P_{0\rightarrow+}
-=
+\Delta P_{0\rightarrow+} =
 \ln\left(
 \frac{\Theta_{J|+}/W_+}
 {\Theta_{J|0}/W_0}
@@ -174,8 +173,7 @@ $$
 The corresponding native multiplicity difference is
 
 $$
-\Delta S_{0\rightarrow+}
-=
+\Delta S_{0\rightarrow+} =
 \ln\frac{W_+}{W_0}.
 $$
 
@@ -183,10 +181,8 @@ Therefore,
 
 $$
 \boxed{
-\Delta S_{0\rightarrow+}
-+
-\Delta P_{0\rightarrow+}
-=
+\Delta S_{0\rightarrow+} +
+\Delta P_{0\rightarrow+} =
 \ln\frac{\Theta_{J|+}}{\Theta_{J|0}}.
 }
 $$
@@ -200,20 +196,16 @@ Let $c_r$ be the realized occupancy count of macrostate $M_r$ in the specified r
 The canonical occupancy-realization relation is
 
 $$
-\Delta G_{0\rightarrow+}
-=
-\Delta\tau_{0\rightarrow+}
-+
+\Delta G_{0\rightarrow+} =
+\Delta\tau_{0\rightarrow+} +
 \Delta A_{0\rightarrow+},
 $$
 
 with
 
 $$
-\Delta A_{0\rightarrow+}
-=
-\Delta P_{0\rightarrow+}
--
+\Delta A_{0\rightarrow+} =
+\Delta P_{0\rightarrow+} -
 \Delta R_{0\rightarrow+}.
 $$
 
@@ -234,18 +226,17 @@ $$
 \frac{\Theta_{J|+}}{\Theta_{J|0}}
 e^{-\Delta R_{0\rightarrow+}}.
 }
-\tag{115.1}
+\qquad\text{(115.1)}
 $$
 
 The positively directed macrostate has greater occupancy support than the nondirectional macrostate when
 
 $$
 \boxed{
-\ln\frac{\Theta_{J|+}}{\Theta_{J|0}}
->
+\ln\frac{\Theta_{J|+}}{\Theta_{J|0}} >
 \Delta R_{0\rightarrow+}.
 }
-\tag{115.2}
+\qquad\text{(115.2)}
 $$
 
 A uniquely favored positive directional mode must also be favored over the negative alternative.
@@ -265,15 +256,15 @@ $$
 Classify the possible joint realizations as
 
 $$
-M_+=\{(+,+)\},
+M_+=\lbrace(+,+)\rbrace,
 $$
 
 $$
-M_0=\{(+,-),(-,+)\},
+M_0=\lbrace(+,-),(-,+)\rbrace,
 $$
 
 $$
-M_-=\{(-,-)\}.
+M_-=\lbrace(-,-)\rbrace.
 $$
 
 Their native multiplicities are
@@ -289,8 +280,7 @@ Now hold that entire native classification fixed.
 Under one neutral enclosing compatibility relation, let
 
 $$
-(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-})
-=
+(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-}) =
 (2,4,2).
 $$
 
@@ -299,8 +289,7 @@ The nondirectional state has the largest compatible multiplicity.
 Under a second enclosing condition, let
 
 $$
-(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-})
-=
+(\Theta_{J|+},\Theta_{J|0},\Theta_{J|-}) =
 (5,4,2).
 $$
 
@@ -377,7 +366,7 @@ J_{+,z}
 \longrightarrow
 J_{+,z+1}.
 }
-\tag{115.3}
+\qquad\text{(115.3)}
 $$
 
 The water classification remains positively directed:
@@ -417,7 +406,7 @@ $$
 \boxed{
 z_f-z_i=N_{\chi_+}.
 }
-\tag{115.4}
+\qquad\text{(115.4)}
 $$
 
 **Proof.**
@@ -445,11 +434,10 @@ then
 
 $$
 \boxed{
-z_f-z_i
-=
+z_f-z_i =
 N_{\chi_+}-N_{\chi_-}.
 }
-\tag{115.5}
+\qquad\text{(115.5)}
 $$
 
 Hence positive net throughput requires
@@ -479,7 +467,7 @@ $$
 \mathcal C_a:
 i\xrightarrow{H}k\xrightarrow{L}i.
 }
-\tag{115.6}
+\qquad\text{(115.6)}
 $$
 
 The local structural state returns.
@@ -487,16 +475,14 @@ The local structural state returns.
 Its native multiplicity difference is
 
 $$
-\Delta S_{i\rightarrow k}
-=
+\Delta S_{i\rightarrow k} =
 \ln\frac{W_k}{W_i},
 $$
 
 and the return difference is
 
 $$
-\Delta S_{k\rightarrow i}
-=
+\Delta S_{k\rightarrow i} =
 \ln\frac{W_i}{W_k}.
 $$
 
@@ -506,7 +492,7 @@ $$
 \boxed{
 \Delta S_{\mathcal C_a}=0.
 }
-\tag{115.7}
+\qquad\text{(115.7)}
 $$
 
 This result is exact.
@@ -525,14 +511,13 @@ The possibility accumulated around the complete local return is
 
 $$
 \boxed{
-\Delta P_{\mathcal C_a}
-=
+\Delta P_{\mathcal C_a} =
 \ln\left(
 \frac{K_k^HK_i^L}
 {K_i^HK_k^L}
 \right).
 }
-\tag{115.8}
+\qquad\text{(115.8)}
 $$
 
 It vanishes only when
@@ -546,8 +531,7 @@ Thus a completed local return does not generally imply an enclosing possibility 
 The productive retention accumulated around the same closure is
 
 $$
-\Delta R_{\mathcal C_a}
-=
+\Delta R_{\mathcal C_a} =
 \lambda_{i\rightarrow k}
 \left(
 C_J^{out,H}-C_J^{out,L}
@@ -560,13 +544,11 @@ The remaining closure asymmetry is
 
 $$
 \boxed{
-\Delta A_{\mathcal C_a}
-=
-\Delta P_{\mathcal C_a}
--
+\Delta A_{\mathcal C_a} =
+\Delta P_{\mathcal C_a} -
 \Delta R_{\mathcal C_a}.
 }
-\tag{115.9}
+\qquad\text{(115.9)}
 $$
 
 The complete local realization can therefore satisfy
@@ -577,7 +559,7 @@ $$
 \qquad
 \Delta A_{\mathcal C_a}\neq0.
 }
-\tag{115.10}
+\qquad\text{(115.10)}
 $$
 
 ### Proposition 115.2 — Local Multiplicity Closure Does Not Imply Enclosing Recurrence Symmetry
@@ -608,16 +590,15 @@ For a selected positive output occurrence $\chi_+$, define the complete joint co
 
 $$
 \boxed{
-\mathfrak D_{J,\chi_+}
-=
-\left\{
+\mathfrak D_{J,\chi_+} =
+\left\lbrace
 (\mathcal C_a)_{a\in I},
 \gamma_{\mathrm{ref}},
 \gamma_\Phi:
 \text{the complete record is jointly compatible with }\chi_+
-\right\}.
+\right\rbrace.
 }
-\tag{115.11}
+\qquad\text{(115.11)}
 $$
 
 Here:
@@ -637,7 +618,7 @@ $$
 (\mathcal C_a,\gamma_{\mathrm{ref}},\gamma_\Phi)
 \in\mathfrak D_{J,\chi_+}.
 }
-\tag{115.12}
+\qquad\text{(115.12)}
 $$
 
 A completed subordinate closure can then be read from the enclosing boundary as belonging to that occurrence:
@@ -690,11 +671,10 @@ The canonical R²D law is
 
 $$
 \boxed{
-\Delta A_{\mathcal C_a}N_{\mathcal C_a}
-=
+\Delta A_{\mathcal C_a}N_{\mathcal C_a} =
 C_J\lambda_JN_{\chi_+}.
 }
-\tag{115.13}
+\qquad\text{(115.13)}
 $$
 
 The constraint is the complete enclosing constraint,
@@ -709,12 +689,11 @@ For nonzero enclosing constrained distinguishability,
 
 $$
 \boxed{
-\frac{N_{\chi_+}}{N_{\mathcal C_a}}
-=
+\frac{N_{\chi_+}}{N_{\mathcal C_a}} =
 \frac{\Delta A_{\mathcal C_a}}
 {C_J\lambda_J}.
 }
-\tag{115.14}
+\qquad\text{(115.14)}
 $$
 
 The left side compares completed occurrences at two boundaries.
@@ -755,11 +734,10 @@ The Second Law separately relates those opposed-leg counts to nondirectional bac
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}.
 }
-\tag{115.15}
+\qquad\text{(115.15)}
 $$
 
 This relationship does not establish that every complete closure produces background or that the background-associated constraint is numerically identical to the background increment.
@@ -784,10 +762,8 @@ Specify the following mean compatible extension counts:
 The closure possibility is
 
 $$
-\Delta P_{\mathcal C}
-=
-\ln\frac{2(1)}{1(1)}
-=
+\Delta P_{\mathcal C} =
+\ln\frac{2(1)}{1(1)} =
 \ln2.
 $$
 
@@ -814,9 +790,8 @@ $$
 The R²D law then gives
 
 $$
-\ln2\,N_{\mathcal C}
-=
-\ln2\,N_{\chi_+},
+\ln2\ N_{\mathcal C} =
+\ln2\ N_{\chi_+},
 $$
 
 so
@@ -913,7 +888,7 @@ R²D Part IV locates velocity within a background-relative physical representati
 
 The dimensionless primitive architecture does not contain meters per second.
 
-Let a selected enclosing flow-output occurrence acquire a physical volume calibration $v_*$.
+Let a selected enclosing flow-output occurrence acquire a physical volume calibration $v_{\ast}$.
 
 Let a common completed comparison domain acquire physical duration $\Delta t$ through a separately established clock.
 
@@ -921,12 +896,11 @@ Where the positive and negative output occurrences carry equal and opposite cali
 
 $$
 \boxed{
-Q
-=
-v_*
+Q =
+v_{\ast}
 \frac{N_{\chi_+}-N_{\chi_-}}{\Delta t}.
 }
-\tag{115.16}
+\qquad\text{(115.16)}
 $$
 
 If an appropriate physical section has area $\mathcal A$, a bulk velocity read may then be
@@ -935,7 +909,7 @@ $$
 \boxed{
 \bar u=\frac{Q}{\mathcal A}.
 }
-\tag{115.17}
+\qquad\text{(115.17)}
 $$
 
 These are downstream physical calibrations.

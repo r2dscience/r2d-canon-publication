@@ -53,7 +53,7 @@ Fix a receiving boundary $B$ and an enclosing owner $J$. At $B$, a readable clas
 
 $$
 W_{B,k}=|\pi_B^{-1}(k)|.
-\tag{135.1}
+\qquad\text{(135.1)}
 $$
 
 The enclosing owner counts compatible extensions $\Theta_{J\mid B,k}$. The canon's *possibility* coordinate is specifically the across-boundary logarithmic ratio
@@ -61,7 +61,7 @@ The enclosing owner counts compatible extensions $\Theta_{J\mid B,k}$. The canon
 $$
 K_{J\mid B,k}=\frac{\Theta_{J\mid B,k}}{W_{B,k}},
 \qquad P_{B,k}=\ln K_{J\mid B,k},
-\tag{135.2}
+\qquad\text{(135.2)}
 $$
 
 where the specified counts are positive. **Possible pattern counts are not automatically identical to $P_{B,k}$.** They must be assigned to their proper native or enclosing count domain before the ratio (135.2) is formed.
@@ -78,21 +78,21 @@ At each $s=(j,n)\in X\times T$, suppose the enclosing owner admits two response 
 
 $$
 \delta_s=b_s-a_s\pmod m.
-\tag{135.3}
+\qquad\text{(135.3)}
 $$
 
 If a common *presentation reference* $g_s\in Q$ changes both coordinates by $a_s\mapsto a_s+g_s$ and $b_s\mapsto b_s+g_s$, then $\delta_s$ is unchanged. Accordingly, the presentation-pair quotient by these diagonal reference changes is naturally identified with
 
 $$
 \mathcal P=Q^{X\times T}.
-\tag{135.4}
+\qquad\text{(135.4)}
 $$
 
 This is a set of candidate **complete relative-response patterns**, of cardinality
 
 $$
 \boxed{|\mathcal P|=m^{L^2}.}
-\tag{135.5}
+\qquad\text{(135.5)}
 $$
 
 The cyclic structure and the choice of two coupled response coordinates are **additional explicitly declared mathematical structures**. Part I allows a boundary to distinguish such relations; it does not require all boundaries to be cyclic or paired in this manner.
@@ -105,14 +105,14 @@ The enclosing boundary specifies the complete admissible pattern set
 
 $$
 \boxed{\mathcal C_J\subseteq\mathcal P.}
-\tag{135.6}
+\qquad\text{(135.6)}
 $$
 
 For a pattern property $\mathcal K\subseteq\mathcal P$, define the number of admitted *readable pattern classes*
 
 $$
 W_J^{\mathrm{pat}}(\mathcal K)=|\mathcal C_J\cap\mathcal K|.
-\tag{135.7}
+\qquad\text{(135.7)}
 $$
 
 If a given $\delta\in\mathcal C_J$ has an enclosingly admitted set $E_\delta$ of **distinct finer possible realizations**, the total compatible finer count is instead
@@ -120,7 +120,7 @@ If a given $\delta\in\mathcal C_J$ has an enclosingly admitted set $E_\delta$ of
 $$
 W_J^{\mathrm{fine}}(\mathcal K)
 =\sum_{\delta\in\mathcal C_J\cap\mathcal K}|E_\delta|.
-\tag{135.8}
+\qquad\text{(135.8)}
 $$
 
 These counts answer different questions. They coincide only under suitable one-to-one native identification; uniform fibers of size $r$ yield $W_J^{\mathrm{fine}}=rW_J^{\mathrm{pat}}$, but uniformity is not assumed. Neither count determines physically realized occurrences. Every use of (135.7) or (135.8) must state the selected count boundary.
@@ -132,18 +132,18 @@ We may also attach an independently specified *possible complete turbine signatu
 Define the following subsets of $\mathcal P$:
 
 $$
-\mathcal S=\{\delta:\delta(j,n)=F(j)\text{ for some }F:X\to Q\},
-\tag{135.9}
+\mathcal S=\lbrace\delta:\delta(j,n)=F(j)\text{ for some }F:X\to Q\rbrace,
+\qquad\text{(135.9)}
 $$
 
 $$
-\mathcal W_+=\{\delta:\delta(j,n)=F(j-n)\text{ for some }F:X\to Q\},
-\tag{135.10}
+\mathcal W_+=\lbrace\delta:\delta(j,n)=F(j-n)\text{ for some }F:X\to Q\rbrace,
+\qquad\text{(135.10)}
 $$
 
 $$
-\mathcal W_-=\{\delta:\delta(j,n)=F(j+n)\text{ for some }F:X\to Q\}.
-\tag{135.11}
+\mathcal W_-=\lbrace\delta:\delta(j,n)=F(j+n)\text{ for some }F:X\to Q\rbrace.
+\qquad\text{(135.11)}
 $$
 
 $\mathcal S$ is **stage-stationary incidence**. $\mathcal W_\pm$ are **diagonal-translation incidence** classes. These names specify relations among complete patterns only. The labels $\pm$ denote two mathematically opposed address orientations, not the forward and reverse *whole-cycle* counts $N_\pm$ of Addendum 131.
@@ -152,12 +152,12 @@ A physical theory might later read a member of $\mathcal W_\pm$ as a traveling p
 
 ## 135.6. Theorem 1 — Exact characterization of translating incidence
 
-**Theorem 1.** A complete pattern $\delta\in\mathcal P$ belongs to $\mathcal W_\sigma$, $\sigma\in\{+1,-1\}$, if and only if
+**Theorem 1.** A complete pattern $\delta\in\mathcal P$ belongs to $\mathcal W_\sigma$, $\sigma\in\lbrace+1,-1\rbrace$, if and only if
 
 $$
 \boxed{\delta(j+\sigma,n+1)=\delta(j,n)}
 \quad\text{for all }j,n\in\mathbb Z_L.
-\tag{135.12}
+\qquad\text{(135.12)}
 $$
 
 **Proof.** If $\delta(j,n)=F(j-\sigma n)$, substitute $(j+\sigma,n+1)$ to obtain the same argument of $F$. Conversely, assume (135.12). Repeatedly follow the diagonal comparison $(j,n)\mapsto(j+\sigma,n+1)$ until reaching the reference stage $0$. Constancy along each diagonal gives $\delta(j,n)=\delta(j-\sigma n,0)$. Defining $F(x)=\delta(x,0)$ supplies the required representation. $\square$
@@ -170,14 +170,14 @@ This is a **classification theorem**, not an equation of motion. It characterize
 
 $$
 |\mathcal S|=|\mathcal W_+|=|\mathcal W_-|=m^L,
-\tag{135.13}
+\qquad\text{(135.13)}
 $$
 
 and
 
 $$
 \boxed{|\mathcal W_+\cap\mathcal W_-|=m^{\gcd(L,2)}.}
-\tag{135.14}
+\qquad\text{(135.14)}
 $$
 
 Consequently,
@@ -185,7 +185,7 @@ Consequently,
 $$
 \boxed{|\mathcal W_+\cup\mathcal W_-|
 =2m^L-m^{\gcd(L,2)}.}
-\tag{135.15}
+\qquad\text{(135.15)}
 $$
 
 **Proof.** Each class in (135.9)–(135.11) is specified uniquely by one free cyclic profile $F:X\to Q$, giving $m^L$ choices. A pattern in both traveling-incidence classes is unchanged under both diagonal shifts. Their composition implies invariance under a two-address shift; hence its profile satisfies $F(x)=F(x+2)$. The translation $x\mapsto x+2$ has $\gcd(L,2)$ orbits on $\mathbb Z_L$, allowing $m^{\gcd(L,2)}$ profiles. Inclusion–exclusion yields (135.15). $\square$
@@ -194,18 +194,18 @@ For $L=m=4$,
 
 $$
 \boxed{|\mathcal P|=4^{16}=4{,}294{,}967{,}296,}
-\tag{135.16}
+\qquad\text{(135.16)}
 $$
 
 $$
 |\mathcal W_+|=|\mathcal W_-|=256,
 \qquad |\mathcal W_+\cap\mathcal W_-|=16,
-\tag{135.17}
+\qquad\text{(135.17)}
 $$
 
 $$
 \boxed{|\mathcal W_+\cup\mathcal W_-|=496.}
-\tag{135.18}
+\qquad\text{(135.18)}
 $$
 
 The sixteen overlapping patterns are not sixteen extra patterns to count twice: they possess a two-address repeating profile and satisfy *both* opposed diagonal incidence conditions. Four of them are fully constant. If an enclosing owner distinguishes orientation as an additional *tag*, the tagged candidate pairs may be counted separately, but the untagged native pattern classification contains 496, not 512, distinct members.
@@ -214,7 +214,7 @@ Stage-stationary patterns number $|\mathcal S|=256$, and
 
 $$
 |\mathcal S\cap(\mathcal W_+\cup\mathcal W_-)|=m=4.
-\tag{135.19}
+\qquad\text{(135.19)}
 $$
 
 The class of nonconstant diagonal-translation patterns therefore has 492 members, while 252 nonconstant stationary patterns lie outside it. These are **possible pattern counts in the declared pattern domain**, not realized frequencies or physical wave populations.
@@ -227,7 +227,7 @@ $$
 \delta_T(j,n)=j-n\pmod4,
 \qquad
 \delta_X(j,n)=j\mathbin{\mathrm{XOR}}n,
-\tag{135.20}
+\qquad\text{(135.20)}
 $$
 
 where XOR operates on the two-bit labels of $0,1,2,3$. Their row tables (one row per comparison stage $n$, one column per address $j$) are
@@ -247,7 +247,7 @@ $$
 2&3&0&1\\
 3&2&1&0
 \end{pmatrix}.
-\tag{135.21}
+\qquad\text{(135.21)}
 $$
 
 **Theorem 3.** These patterns have identical response-value histograms in every spatial row and in every address column, but $\delta_T\in\mathcal W_+$ whereas $\delta_X\notin\mathcal W_+\cup\mathcal W_-$.
@@ -262,7 +262,7 @@ Let spatial orientation reversal act on patterns by
 
 $$
 (\mathsf R\delta)(j,n)=\delta(-j,n).
-\tag{135.22}
+\qquad\text{(135.22)}
 $$
 
 Then $\mathsf R$ interchanges $\mathcal W_+$ and $\mathcal W_-$, while preserving $\mathcal S$. Stage rotation, cyclic reference offsets, and reversal of cyclic response labels also preserve the respective *families*.
@@ -275,7 +275,7 @@ $$
 \mathcal C_{J_1}=\mathcal S,
 \qquad
 \mathcal C_{J_2}=\mathcal W_+\cup\mathcal W_-.
-\tag{135.23}
+\qquad\text{(135.23)}
 $$
 
 Both are nonempty, invariant under spatial orientation reversal and recurrence-stage rotation, and may be equipped with the same symmetric candidate complete-turbine signatures and subordinate possible-realization fibers. $J_1$ admits nonconstant stationary patterns, and $J_2$ admits nonconstant translating patterns. Neither choice violates the count definitions or symmetry. Therefore those common premises cannot logically select just one of the two compatibility domains. $\square$
@@ -290,14 +290,14 @@ Let $\mathcal K\subseteq\mathcal P$ be an independently specified receiving-boun
 
 $$
 \boxed{\mathcal C_J\cap\mathcal K\cap\mathcal N=\varnothing,}
-\tag{135.24}
+\qquad\text{(135.24)}
 $$
 
 or equivalently
 
 $$
 \boxed{W_J^{\mathrm{pat}}(\mathcal K\cap\mathcal N)=0.}
-\tag{135.25}
+\qquad\text{(135.25)}
 $$
 
 **Proof.** By definition (135.7), the cardinality is zero exactly when its underlying admitted pattern subset is empty. $\square$
@@ -312,7 +312,7 @@ Let $\mathcal H_J$ be a set of complete possible enclosing records with a readab
 
 $$
 q:\mathcal H_J\longrightarrow\mathcal D,
-\tag{135.26}
+\qquad\text{(135.26)}
 $$
 
 where $\mathcal D$ is a receiving-boundary pattern domain. Subordinate beat or presentation details may differ among records in one $q$-fiber.
@@ -321,7 +321,7 @@ where $\mathcal D$ is a receiving-boundary pattern domain. Subordinate beat or p
 
 $$
 q(h)=q(h')\Longrightarrow I(h)=I(h').
-\tag{135.27}
+\qquad\text{(135.27)}
 $$
 
 **Proof.** If $I=\overline I\circ q$, equal reads must have equal values. Conversely, fiber constancy permits $\overline I(q(h)):=I(h)$ independently of the representative. $\square$
@@ -340,7 +340,7 @@ $$
 \mathcal C_J\cap\mathcal W_+
 \longleftrightarrow
 \mathcal C_J\cap\mathcal W_-.
-\tag{135.28}
+\qquad\text{(135.28)}
 $$
 
 Hence
@@ -348,7 +348,7 @@ Hence
 $$
 \boxed{|\mathcal C_J\cap\mathcal W_+|
 =|\mathcal C_J\cap\mathcal W_-|.}
-\tag{135.29}
+\qquad\text{(135.29)}
 $$
 
 This is an equality of **possible supported pattern counts**. It does not imply equal realized propagation orientations. Furthermore, patterns in $\mathcal W_+\cap\mathcal W_-$ belong to both sets; if the desired classes must be exclusive, their orientation tags or shared-pattern equivalences must be handled explicitly. The actual physical recurrence counts $N_\pm$ of a realized turbine are separate again.
@@ -414,7 +414,7 @@ $$
 \Downarrow\quad\text{(independent physical mapping)}\\
 \text{thermodynamic, quantum, or gravitational physical reads}.
 \end{gathered}}
-\tag{135.30}
+\qquad\text{(135.30)}
 $$
 
 This addendum supplies an explicit finite beginning to the missing unitless layer between the primitive count architecture and the physical readability horizons. It is an author-approved extension, not a change to Part I's axioms.

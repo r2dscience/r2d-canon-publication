@@ -44,14 +44,14 @@ Fix a local turbine boundary $B$ and an enclosing owner $J$. For a realized comp
 $$
 N_{\mathrm{even}}(h)=N_+(h)+N_-(h),\qquad
 N_{\mathrm{odd}}(h)=N_+(h)-N_-(h).
-\tag{133.1}
+\qquad\text{(133.1)}
 $$
 
 A reciprocal turbine can have $N_+=N_->0$: realized completion continues while net oriented output vanishes. For an independently specified enclosing background-reference recurrence count $M(h)=N_J^\Phi(h)>0$, define
 
 $$
 \chi_J(h)=\frac{N_{\mathrm{even}}(h)}{M(h)}.
-\tag{133.2}
+\qquad\text{(133.2)}
 $$
 
 Constancy of $\chi_J$ follows from a sufficiently specified complete enclosing recurrence relation, not from orientation symmetry alone. Nor does the ratio independently assign seconds or physical distance.
@@ -77,14 +77,14 @@ Let $F_+,F_->0$ be two positive directional read coordinates of one **specified*
 $$
 F_0=\sqrt{F_+F_-},\qquad
 \xi=\frac12\ln\frac{F_+}{F_-}.
-\tag{133.3}
+\qquad\text{(133.3)}
 $$
 
 Then identically
 
 $$
 F_+=F_0e^\xi,\qquad F_-=F_0e^{-\xi}.
-\tag{133.4}
+\qquad\text{(133.4)}
 $$
 
 **Lemma 1 (unique even–odd decomposition).** For positive $F_\pm$, the geometric mean $F_0$ and logarithmic ratio $\xi$ uniquely specify the pair. Under orientation exchange $F_+\leftrightarrow F_-$, $F_0$ is even and $\xi$ is odd. If a reference reread acts by $F_+\mapsto e^\eta F_+$ and $F_-\mapsto e^{-\eta}F_-$, it preserves $F_+F_-=F_0^2$ and shifts $\xi\mapsto\xi+\eta$.
@@ -99,7 +99,7 @@ Consider an ideal isotropic blackbody radiation field with rest-frame temperatur
 
 $$
 T(\theta)=T_0\frac{\sqrt{1-\beta^2}}{1-\beta\cos\theta}.
-\tag{133.5}
+\qquad\text{(133.5)}
 $$
 
 At the two axial directions,
@@ -107,17 +107,17 @@ At the two axial directions,
 $$
 T_+=T_0\sqrt{\frac{1+\beta}{1-\beta}},\qquad
 T_-=T_0\sqrt{\frac{1-\beta}{1+\beta}}.
-\tag{133.6}
+\qquad\text{(133.6)}
 $$
 
 Therefore,
 
 $$
 \boxed{T_+T_-=T_0^2.}
-\tag{133.7}
+\qquad\text{(133.7)}
 $$
 
-Writing $\xi=\operatorname{artanh}\beta$ gives $T_\pm=T_0e^{\pm\xi}$. For the *thermal energetic frequency equivalents*
+Writing $\xi=\mathrm{artanh}\ \beta$ gives $T_\pm=T_0e^{\pm\xi}$. For the *thermal energetic frequency equivalents*
 
 $$
 f_\pm=\frac{k_BT_\pm}{h},\qquad f_0=\frac{k_BT_0}{h},
@@ -127,14 +127,14 @@ we likewise have
 
 $$
 \boxed{f_+f_-=f_0^2.}
-\tag{133.8}
+\qquad\text{(133.8)}
 $$
 
 Let $F=(f_++f_-)/2$ and $D=(f_+-f_-)/2$. The same relation becomes
 
 $$
 \boxed{F^2-D^2=f_0^2.}
-\tag{133.9}
+\qquad\text{(133.9)}
 $$
 
 **Theorem 1 (axial thermodynamic Doppler reciprocity).** For a Lorentz-boosted, initially isotropic ideal blackbody, the product of the opposite axial thermal frequency-equivalent readings is equal to the square of the rest-frame thermal frequency equivalent.
@@ -157,21 +157,21 @@ Let $\mathcal H_J(E,A)$ be a specified enclosing-owned domain of compatible comp
 
 $$
 S(E,A)=\ln W_J(E,A).
-\tag{133.10}
+\qquad\text{(133.10)}
 $$
 
 This is a thermodynamic *possible-count* entropy at its chosen boundary, not the scalar realized background $\Phi_J$. Assume its smooth macroscopic thermodynamic representation has the standard conjugate reads, at fixed other independent variables,
 
 $$
 S_E=\frac{1}{k_BT},\qquad S_V=\frac{p}{k_BT}.
-\tag{133.11}
+\qquad\text{(133.11)}
 $$
 
 Let the associated three-dimensional physical geometry be self-similar, with fixed shape factor $\kappa>0$:
 
 $$
 V=\kappa A^{3/2}.
-\tag{133.12}
+\qquad\text{(133.12)}
 $$
 
 This is a physical projection *after* specifying the area, not a primitive R²D radius or area-count axiom. Assume no independent shape, particle-number, composition, or external-field variable changes along the comparison.
@@ -181,21 +181,21 @@ This is a physical projection *after* specifying the area, not a primitive R²D 
 $$
 A\mapsto s^2 A,\qquad E\mapsto s^{-z}E,
 \qquad s>0,
-\tag{133.13}
+\qquad\text{(133.13)}
 $$
 
 for a fixed exponent $z>0$ and the same thermodynamic comparison class. Under the differentiability assumptions above,
 
 $$
 \boxed{3pV=zE.}
-\tag{133.14}
+\qquad\text{(133.14)}
 $$
 
 Locally the entropy has the form
 
 $$
-\boxed{S(E,A)=F\!\left(\frac{EA^{z/2}}{\Gamma_z}\right),}
-\tag{133.15}
+\boxed{S(E,A)=F \left(\frac{EA^{z/2}}{\Gamma_z}\right),}
+\qquad\text{(133.15)}
 $$
 
 where $\Gamma_z$ is a fixed calibration with dimensions energy times length to power $z$, and $F$ is a differentiable function.
@@ -216,7 +216,7 @@ For $z=1$,
 
 $$
 \boxed{2AS_A-ES_E=0\quad\Longleftrightarrow\quad 3pV=E.}
-\tag{133.16}
+\qquad\text{(133.16)}
 $$
 
 Let $x=E\sqrt A/\Gamma_1$ and $S=F(x)$. From the energy derivative,
@@ -229,14 +229,14 @@ so
 
 $$
 \boxed{k_BT\sqrt A=\frac{\Gamma_1}{F'(x)}.}
-\tag{133.17}
+\qquad\text{(133.17)}
 $$
 
 At fixed $x$ (equivalently at fixed entropy where $F$ is locally one-to-one), and for $f_T=k_BT/h$,
 
 $$
 \boxed{Af_T^2=\left(\frac{\Gamma_1}{hF'(x)}\right)^2=\mathrm{constant}.}
-\tag{133.18}
+\qquad\text{(133.18)}
 $$
 
 The square root of physical area enters only after area is supplied. No microscopic speed, photon, or trajectory has been used to prove this *conditional scaling identity*. For general $z$, the analogous fixed-class relation is $A^z f_T^2=\mathrm{constant}$; the particular quadratic area–frequency expression $Af_T^2$ selects $z=1$.
@@ -250,21 +250,21 @@ As an independently established physical result, equilibrium blackbody radiation
 $$
 E=aVT^4,\qquad p=\frac{E}{3V},\qquad
 S=\frac{4aVT^3}{3k_B},
-\tag{133.19}
+\qquad\text{(133.19)}
 $$
 
 where $a$ is the physical radiation constant and $S$ here is dimensionless. Eliminating $T$ yields
 
 $$
 S(E,V)=\frac{4a^{1/4}}{3k_B}E^{3/4}V^{1/4}.
-\tag{133.20}
+\qquad\text{(133.20)}
 $$
 
 Substituting (133.12),
 
 $$
 \boxed{S(E,A)=\frac{4(a\kappa)^{1/4}}{3k_B}(E\sqrt A)^{3/4}.}
-\tag{133.21}
+\qquad\text{(133.21)}
 $$
 
 Thus the familiar radiation equation of state is a physical example of the precise weighted homogeneity demanded by (133.16). An isentropic family of self-similar radiation enclosures obeys $T\sqrt A=\mathrm{constant}$ and $Af_T^2=\mathrm{constant}$.
@@ -275,17 +275,17 @@ Thus the familiar radiation equation of state is a physical example of the preci
 
 A classical monatomic ideal gas with thermal internal energy $E$ has $pV=2E/3$. Its entropy, at fixed particle number and composition, contains the scale-covariant combination $EV^{2/3}\propto EA$. Therefore it realizes $z=2$, despite admitting isotropic equilibrium and no preferred directional throughput.
 
-An exact finite count construction shows the logical independence without relying on molecules. Fix any $z>0$, $p_*>0$, $K\in\mathbb N$, and a positive calibration $\Gamma_z$. For each declared pair $(E,A)$ define
+An exact finite count construction shows the logical independence without relying on molecules. Fix any $z>0$, $p_{\ast}>0$, $K\in\mathbb N$, and a positive calibration $\Gamma_z$. For each declared pair $(E,A)$ define
 
 $$
 x_z(E,A)=\frac{EA^{z/2}}{\Gamma_z},\qquad
-W_z(E,A)=2^{1+\lfloor K x_z(E,A)^{p_*}\rfloor}.
-\tag{133.22}
+W_z(E,A)=2^{1+\lfloor K x_z(E,A)^{p_{\ast}}\rfloor}.
+\qquad\text{(133.22)}
 $$
 
 Take $W_z(E,A)$ complete compatible records in reversal-paired classes. Give each complete record the same balanced completed turbine counts, for example $N_+=N_-=2$, and the independently specified reference recurrence $M=12$. Every complete record then has $N_{\mathrm{odd}}=0$ and $\chi_J=4/12=1/3$. Since $x_z(E/s^z,s^2A)=x_z(E,A)$, the domain cardinality and the reversal pairing are unchanged under the corresponding comparison for **every** selected $z$.
 
-This is an explicit *logical countermodel*: the identical recurrence symmetry and recurrence ratio can coexist with a $z=1$ or $z=2$ area–energy compatibility class. It is not a proposed physical equation of state. The exact finite entropy $\ln W_z$ is stepwise; where a smooth thermodynamic approximation is warranted, it approaches $K\ln2\,x_z^{p_*}$ up to a bounded additive count correction. Thermodynamic derivatives are taken only after that smooth macroscopic mapping, not on the literal step function.
+This is an explicit *logical countermodel*: the identical recurrence symmetry and recurrence ratio can coexist with a $z=1$ or $z=2$ area–energy compatibility class. It is not a proposed physical equation of state. The exact finite entropy $\ln W_z$ is stepwise; where a smooth thermodynamic approximation is warranted, it approaches $K\ln2\ x_z^{p_{\ast}}$ up to a bounded additive count correction. Thermodynamic derivatives are taken only after that smooth macroscopic mapping, not on the literal step function.
 
 Therefore orientation-even turbine recurrence, even supplemented by a complete fixed $\chi_J$, cannot alone force $3pV=E$. The **spatial–recurrence compatibility law selecting the exponent** remains to be derived.
 
@@ -300,14 +300,14 @@ Together, for $s>0$,
 
 $$
 A'=s^2A,\qquad f_+'=s^{-1}e^\xi f_+,\qquad f_-'=s^{-1}e^{-\xi}f_-.
-\tag{133.23}
+\qquad\text{(133.23)}
 $$
 
 **Theorem 3 (conditional area–Doppler invariance).** Under the joint map (133.23),
 
 $$
 \boxed{\mathcal I=A f_+f_-=Af_0^2}
-\tag{133.24}
+\qquad\text{(133.24)}
 $$
 
 is unchanged.
@@ -344,7 +344,7 @@ These requirements do not imply that every thermal turbine has the radiation equ
 **Established mathematics under explicit assumptions:**
 
 - Positive opposed readings admit a unique geometric-mean/log-ratio decomposition; reciprocal rereads preserve the product.
-- A self-similar $3$D thermodynamic compatibility invariant under $(E,A)\mapsto(s^{-z}E,s^2A)$ obeys $3pV=zE$ in its smooth thermodynamic projection.
+- A self-similar $3\mathrm{D}$ thermodynamic compatibility invariant under $(E,A)\mapsto(s^{-z}E,s^2A)$ obeys $3pV=zE$ in its smooth thermodynamic projection.
 - The $z=1$ class gives $Af_T^2=\mathrm{constant}$ along fixed-entropy comparison classes.
 - A joint $z=1$ calibration comparison and reciprocal axial reread preserve $Af_+f_-$.
 - Exact symmetric finite record relations do not uniquely select $z=1$.
@@ -352,7 +352,7 @@ These requirements do not imply that every thermal turbine has the radiation equ
 **Physical results imported as tests, not R²D derivations:**
 
 - Ideal boosted-blackbody Doppler temperatures obey $T_+T_-=T_0^2$ only for opposite axial directions.
-- Equilibrium radiation satisfies $p=E/(3V)$ and realizes $S\propto(E\sqrt A)^{3/4}$ for self-similar $3$D enclosures.
+- Equilibrium radiation satisfies $p=E/(3V)$ and realizes $S\propto(E\sqrt A)^{3/4}$ for self-similar $3\mathrm{D}$ enclosures.
 - A monatomic ideal gas instead has $pV=2E/3$ under the specified thermal-energy read.
 
 **Not established:** exact physical realization of Addendum 35's positive count coordinates as CMB spectral temperatures; a unique native selection of $z=1$; equality of the thermal frequency equivalent and the native background clock; a numerical calibration of $Af^2$ without importing electromagnetic $c$; identification of the CMB with primitive $b_J$; or the quantum–gravitational universality of $c$.
@@ -368,7 +368,8 @@ $$
 \begin{gathered}
 \text{Enclosing symmetric compatibility}\\
 \Downarrow\quad\text{(full recurrence relation required)}\\
-\text{Positive reciprocal turbine recurrence}\\[2pt]
+\text{Positive reciprocal turbine recurrence}\\
+[2pt]
 \text{and a separately specified }z=1\text{ area–energy compatibility}\\
 \Downarrow\\
 3pV=E,\qquad Af_T^2=\mathrm{constant}\\
@@ -377,7 +378,7 @@ Af_+f_-=Af_0^2.
 \end{gathered}}
 $$
 
-The unproved arrow is the *selection of $z=1$ by enclosing native compatibility*. That is now the exact thermodynamic target for the universal-$c$ program. Quantum and gravitational extension should follow only after this count-level selection and its physical calibrations have been independently audited.
+The unproved arrow is the *selection of* $z=1$ *by enclosing native compatibility*. That is now the exact thermodynamic target for the $\text{universal-}c$ program. Quantum and gravitational extension should follow only after this count-level selection and its physical calibrations have been independently audited.
 
 ## References
 

@@ -45,7 +45,7 @@ A measurement is first a boundary-realization event.
 
 A detector boundary BM defines a set of mutually exclusive readable macrostates
 
-$$\{i\}$$
+$$\lbrace i\rbrace$$
 
 Across repeated equivalent realizations, those detector states acquire realized occupancy counts
 
@@ -81,7 +81,7 @@ $$ \chi_m(j)=e^{i2\pi mj/K} $$
 
 are orthogonal:
 
-$$\frac1K\sum_{j=0}^{K-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1K\sum_{j=0}^{K-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Thus closure gives a natural complex inner-product representation before probability is assigned.
 
@@ -100,7 +100,7 @@ $$ \mu_{i\vee j}=\mu_i+\mu_j. $$
 When a complete detector classification is represented quantum mechanically by mutually orthogonal
 projectors
 
-$$\{P_i\}$$
+$$\lbrace P_i\rbrace$$
 
 with
 
@@ -150,7 +150,7 @@ those needed for the standard measure theorem underlying the Born rule.
 For complex Hilbert dimension at least three, a normalized nonnegative additive measure on orthogonal
 projectors must have the form
 
-$$ \mu_\rho(P)=\operatorname{Tr}(\rho P), $$
+$$ \mu_\rho(P)=\mathrm{Tr}(\rho P), $$
 
 where
 
@@ -175,7 +175,7 @@ $$ P_i=|i\rangle\langle i|. $$
 
 Then
 
-$$\mu_i=\operatorname{Tr}(|\psi\rangle\langle\psi|\,|i\rangle\langle i|)$$
+$$\mu_i=\mathrm{Tr}(|\psi\rangle\langle\psi|\ |i\rangle\langle i|)$$
 
 so
 
@@ -234,11 +234,11 @@ $$\phi_i$$
 
 the normalized quantum coordinate becomes
 
-$$\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}$$
 
 An unnormalized count-coordinate can equivalently be written
 
-$$\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 The square root of occupancy is therefore not inserted in order to manufacture the Born rule.
 
@@ -274,7 +274,7 @@ relative-phase structure.
 
 The realized detector measure is then
 
-$$\mu_i=\operatorname{Tr}(\rho_\psi P_i)$$
+$$\mu_i=\mathrm{Tr}(\rho_\psi P_i)$$
 
 The square in the Born rule is therefore not merely an empirical numerical trick.
 
@@ -340,7 +340,7 @@ the Born rule does not primitively convert a mysterious complex amplitude into p
 A measurement boundary first produces mutually exclusive realized occupancy counts. Normalization gives
 an additive boundary measure. When boundary-native recurrence is represented in a complex inner-
  product state space and detector alternatives are represented by orthogonal classifications, a normalized
- classification-independent additive measure has the quantum form $\mu_\rho(P)=\operatorname{Tr}(\rho P)$. For a pure state and rank-one
+ classification-independent additive measure has the quantum form $\mu_\rho(P)=\mathrm{Tr}(\rho P)$. For a pure state and rank-one
  detector outcome this becomes $\mu_i=|\langle i|\psi\rangle|^2$. The square-root occupancy amplitude therefore follows from the
 > Born measure rather than being assumed to produce it.
 
@@ -360,7 +360,7 @@ be a realized measurement boundary.
 
 The detector defines readable macrostates
 
-$$\mathcal M_M=\{i\}$$
+$$\mathcal M_M=\lbrace i\rbrace$$
 
 ## 2. The Detector Does Not Recover the Replaced Subordinate Path
 
@@ -451,7 +451,7 @@ $$\chi_m(j)=e^{i2\pi mj/K}$$
 
 ## 14. These Classes Are Orthogonal
 
-$$\frac1K\sum_{j=0}^{K-1}\chi_m^*(j)\chi_{m'}(j)=\delta_{mm'}$$
+$$\frac1K\sum_{j=0}^{K-1}\chi_m^{\ast}(j)\chi_{m'}(j)=\delta_{mm'}$$
 
 Thus complex orthogonality arises naturally from closure.
 
@@ -459,13 +459,13 @@ Thus complex orthogonality arises naturally from closure.
 
 Let
 
-$$\mathcal H_K=\{g:C_K\to\mathbb C\}$$
+$$\mathcal H_K=\lbrace g:C_K\to\mathbb C\rbrace$$
 
 Define
 
 <!-- source_pdf_page: 2426 -->
 
-$$\langle g,h\rangle=\frac1K\sum_jg^*(j)h(j)$$
+$$\langle g,h\rangle=\frac1K\sum_jg^{\ast}(j)h(j)$$
 
 ## 16. This Is Mathematically a Finite Complex Hilbert Space
 
@@ -475,7 +475,7 @@ It is whether physical quantum state representation inherits this closure struct
 
 ## 17. The Closure Characters Form an Orthonormal Basis
 
-$$\{\chi_m\}$$
+$$\lbrace\chi_m\rbrace$$
 
 Therefore any closure function admits
 
@@ -507,7 +507,7 @@ That is the physical bridge addressed here.
 
 Let outcome i correspond to
 
-$$\{P_i\}$$
+$$\lbrace P_i\rbrace$$
 
 For mutually exclusive outcomes,
 
@@ -598,7 +598,7 @@ $$ P_iP_j=0\Rightarrow\mu(P_i+P_j)=\mu(P_i)+\mu(P_j)$$
 
 The standard measure theorem then requires
 
-$$\mu_\rho(P)=\operatorname{Tr}(\rho P)$$
+$$\mu_\rho(P)=\mathrm{Tr}(\rho P)$$
 
 for a positive trace-one operator ρ.
 
@@ -608,7 +608,7 @@ $$\rho\ge0$$
 
 and
 
-$$\operatorname{Tr}\rho=1$$
+$$\mathrm{Tr}\ \rho=1$$
 
 ## 35. The Density Operator Is Not Introduced as Primitive Matter
 
@@ -637,7 +637,7 @@ $$ P_i=|i\rangle\langle i|$$
 
 ## 39. Substitute These Into the Measure
 
-$$\mu_i=\operatorname{Tr}(|\psi\rangle\langle\psi|\,|i\rangle\langle i|)$$
+$$\mu_i=\mathrm{Tr}(|\psi\rangle\langle\psi|\ |i\rangle\langle i|)$$
 
 ## 40. Therefore
 
@@ -669,7 +669,7 @@ Probability does not precede occurrence.
 
 One might begin by assuming
 
-$$\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 and then observe that
 
@@ -705,11 +705,11 @@ $$\phi_i$$
 
 Therefore:
 
-$$\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}$$
 
 ## 48. The Unnormalized Count Coordinate Is
 
-$$\widetilde\psi_i=\sqrt{c_i}\,e^{i\phi_i}$$
+$$\widetilde\psi_i=\sqrt{c_i}\ e^{i\phi_i}$$
 
 Then:
 
@@ -799,7 +799,7 @@ $$\psi=\psi_a+\psi_b$$
 
 Then:
 
-$$|\psi|^2=|\psi_a|^2+|\psi_b|^2+2\operatorname{Re}(\psi_a^*\psi_b)$$
+$$|\psi|^2=|\psi_a|^2+|\psi_b|^2+2\mathrm{Re}(\psi_a^{\ast}\psi_b)$$
 
 ## 58. Writing
 
@@ -1009,7 +1009,7 @@ alternatives complete the classification.
 
 Under the stated complex-state-space assumptions,
 
-$$\mu_\rho(P)=\operatorname{Tr}(\rho P)$$
+$$\mu_\rho(P)=\mathrm{Tr}(\rho P)$$
 
 ## 89. Principle — The Born Rule Is the Pure-State Rank-One Limit
 
@@ -1029,7 +1029,7 @@ The square root is not assumed before the Born measure.
 
 ## 91. Principle — Phase and Magnitude Have Different Primitive Sources
 
-$$\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}$$
 
 Here:
 
@@ -1160,7 +1160,7 @@ The detector creates mutually exclusive readable macrostates:
 
 $$\downarrow$$
 
-$$\{i\}$$
+$$\lbrace i\rbrace$$
 
 Repeated realization produces occupancy counts:
 
@@ -1190,7 +1190,7 @@ Classification consistency then gives the quantum measure:
 
 $$\downarrow$$
 
-$$\mu_\rho(P)=\operatorname{Tr}(\rho P)$$
+$$\mu_\rho(P)=\mathrm{Tr}(\rho P)$$
 
 For a pure state:
 
@@ -1218,7 +1218,7 @@ $$\downarrow$$
 
 ci iϕi
 
-$$\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}$$
 
 Thus:
 
@@ -1281,7 +1281,7 @@ The primitive count law then becomes an additive measure over orthogonal project
 If the same physical detector alternative carries the same normalized realization measure regardless of
 which other alternatives complete the classification, the measure has the quantum form
 
-$$\mu_\rho(P)=\operatorname{Tr}(\rho P)$$
+$$\mu_\rho(P)=\mathrm{Tr}(\rho P)$$
 
 For a pure state and a rank-one detector outcome,
 
@@ -1300,7 +1300,7 @@ $$ e^{i\phi_i}$$
 
 so the quantum coordinate becomes
 
-$$\psi_i=\sqrt{\frac{c_i}{C}}\,e^{i\phi_i}$$
+$$\psi_i=\sqrt{\frac{c_i}{C}}\ e^{i\phi_i}$$
 
 The square root is no longer guessed.
 
@@ -1365,7 +1365,7 @@ The central statement is therefore:
 boundary first produces realized occupancy. Normalization gives an additive count measure. Closure
 supplies the complex phase geometry in which quantum alternatives are represented. When that
  normalized count measure is required to remain additive and classification-consistent across orthogonal
-detector alternatives, it acquires the quantum form $\mu_\rho(P)=\operatorname{Tr}(\rho P)$. The familiar rule $\mu_i=|\langle i|\psi\rangle|^2$ follows, and the
+detector alternatives, it acquires the quantum form $\mu_\rho(P)=\mathrm{Tr}(\rho P)$. The familiar rule $\mu_i=|\langle i|\psi\rangle|^2$ follows, and the
 > square-root occupancy amplitude follows afterward.
 
 And hence:

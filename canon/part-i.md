@@ -22,6 +22,8 @@ semantic_amendments:
 review_status: "authoritative"
 ---
 
+> [Read Part I on GitHub with all equations](https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-i)
+
 > **Authoritative Markdown Canon.** This file is the authoritative scientific source for R²D Part I beginning with Canon revision 2026-09-25. Mathematical notation was normalized from the equation-preserving Word/OMML source into LaTeX. The September 14, 2026 publication is the archival baseline; explicitly listed semantic amendments define the current Canon revision.
 
 ## Contents
@@ -186,7 +188,7 @@ Statehood is therefore boundary relative. A state does not first exist independe
 
 **Multiplicity** is possible count. It is the number of compatible joint realizations classified as a distinguishable macrostate. **Occurrence** is realized count. It counts realized instances within the specified count domain. **Occupancy** is realized structure. It records how occurrence is distributed among the available macrostates.
 
-A formal microstate at boundary $B_{n}$is one compatible joint realization of the peer subordinate boundaries. A macrostate is the boundary-defined classification of such microstates. Multiplicity therefore belongs to the classification structure itself. This distinction is central. A realized transition can change occurrence or occupancy. It does not thereby change the multiplicity of the macrostate being occupied.
+A formal microstate at boundary $B_{n}$ is one compatible joint realization of the peer subordinate boundaries. A macrostate is the boundary-defined classification of such microstates. Multiplicity therefore belongs to the classification structure itself. This distinction is central. A realized transition can change occurrence or occupancy. It does not thereby change the multiplicity of the macrostate being occupied.
 
 R²D uses **possibility**, $P$, in a more specific across-boundary sense. Possibility does not mean local multiplicity itself. It is the logarithmic measure of how the realizations associated with a local state extend compatibly into the enclosing boundary. Thus: **multiplicity describes how many local realizations belong to a state;** **possibility describes how those local realizations participate in enclosing realizations.**
 
@@ -214,7 +216,7 @@ Kadanoff's block-spin construction provides a particularly close precedent (23).
 
 Physicists have also drawn broader conclusions from these developments. Anderson argued that knowledge of microscopic laws does not by itself make the behavior of increasingly complex levels a trivial construction from below; new organizing principles become relevant as scale and organization change (26). Laughlin and Pines similarly emphasized the importance of emergent organizing principles in many-body physics and questioned the assumption that a fundamental microscopic equation is, by itself, the scientifically complete explanation of higher-level organization (27). The conceptual consequences of renormalization for reduction, scale dependence, and the relations among physical descriptions have likewise been examined explicitly by Cao and Schweber (28).
 
-R²D belongs to this intellectual lineage, but it makes a different and more primitive claim. Renormalization and effective theories ordinarily begin with a microscopic state description and determine how its effective representation changes with scale. R²D instead asks what makes a state a microstate or a macrostate in the first place. Its answer is boundary-relative: a formal microstate at $B_{n}$is one compatible joint realization of the immediately subordinate boundaries, while a macrostate is the classification of those realizations defined and readable at $B_{n}$. Changing the count boundary therefore changes not merely the resolution or effective parameters of a persistent state description, but the count domain relative to which state identity itself is defined.
+R²D belongs to this intellectual lineage, but it makes a different and more primitive claim. Renormalization and effective theories ordinarily begin with a microscopic state description and determine how its effective representation changes with scale. R²D instead asks what makes a state a microstate or a macrostate in the first place. Its answer is boundary-relative: a formal microstate at $B_{n}$ is one compatible joint realization of the immediately subordinate boundaries, while a macrostate is the classification of those realizations defined and readable at $B_{n}$. Changing the count boundary therefore changes not merely the resolution or effective parameters of a persistent state description, but the count domain relative to which state identity itself is defined.
 
 For this reason, **recursive replacement should not be identified with renormalization-group coarse graining**, even though the renormalization group provides an important mathematical precedent for it. R²D does not claim that a subordinate state is simply neglected, averaged, or integrated out while retaining an absolute microscopic identity beneath the new description. Its claim is that microstate and macrostate are themselves boundary-indexed categories. A transition readable as a macrostate transition at one boundary has microstate meaning relative to the next; a completed subordinate realization may remain consequential after the boundary changes without remaining the same readable state, source, or path.
 
@@ -413,7 +415,7 @@ If neither is true, the primitive statistical architecture does not need to be r
 
 At every nonprimitive boundary $B_{n}$, states are defined from compatible joint realizations of peer subordinate boundaries. Let the peer boundaries immediately subordinate to $B_{n}$ be
 
-$$\left\{ B_{n - 1,a} \right\}_{a \in I_{n - 1}}.$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a \in I_{n - 1}}.$$
 
 For each peer boundary $a$, let
 
@@ -451,7 +453,7 @@ $$\pi_{n}\left( \mu_{n} \right) = i$$
 
 means that formal microstate $\mu_{n}$ is read from $B_{n}$ as macrostate $i$. Thus, a macrostate is not an object assembled from independently persistent subordinate states. It is a boundary-defined classification of compatible joint peer realizations. For macrostate $i$, the complete formal microstate fiber is
 
-$$\pi_{n}^{-1}(i) = \left\{ \mu_{n} \in \mathfrak{M}_{n}:\pi_{n}\left( \mu_{n} \right) = i \right\}.$$
+$$\pi_{n}^{-1}(i) = \left\lbrace\mu_{n} \in \mathfrak{M}_{n}:\pi_{n}\left( \mu_{n} \right) = i \right\rbrace.$$
 
 Its cardinality defines the native multiplicity:
 
@@ -469,7 +471,7 @@ i & = \text{the~readable~classification~of~that~realization~at~}B_{n}, \\
 W_{n,i} & = \text{the~number~of~compatible~realizations~classified~as~}i.
 \end{aligned}$$
 
-This state structure is boundary relative. A formal microstate at $B_{n}$does not remain the same formal microstate at $B_{n + 1}$ because the enclosing boundary defines a different realization domain and a different classification map. Thus, changing the count boundary changes the identity of what is being counted.
+This state structure is boundary relative. A formal microstate at $B_{n}$ does not remain the same formal microstate at $B_{n + 1}$ because the enclosing boundary defines a different realization domain and a different classification map. Thus, changing the count boundary changes the identity of what is being counted.
 
 #### 3.2.1 Possible Count, Occurrence, and Occupancy
 
@@ -591,7 +593,7 @@ assigns compatible formal microstates to readable macrostates. Three distinct co
 
 $$W_{n,i} = \text{possible~count},$$
 
-$$\nu_{n,i} = occurrence count,$$
+$$\nu_{n,i} = \text{occurrence~count},$$
 
 and
 
@@ -617,7 +619,7 @@ $$W_{n,i} = \left| \pi_{n}^{-1}(i) \right|.$$
 
 Thus $W_{n,i}$ counts the number of compatible joint peer realizations that boundary $B_{n}$ classifies as macrostate $i$. Multiplicity is mathematically defined prior to any particular realization. The collection
 
-$$\mathcal{W}_{n} = \left\{ W_{n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$\mathcal{W}_{n} = \left\lbrace W_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 is the **native multiplicity landscape** at $B_{n}$. Its logarithmic coordinate is
 
@@ -625,7 +627,7 @@ $$S_{n,i} = \ln W_{n,i}.$$
 
 The collection
 
-$$\mathcal{S}_{n} = \left\{ S_{n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$\mathcal{S}_{n} = \left\lbrace S_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 is the corresponding **native entropic landscape**. In Part I,
 
@@ -687,7 +689,7 @@ $$G_{n,i} = \ln c_{n,i}.$$
 
 The occupancy landscape is therefore
 
-$$\mathcal{G}_{n} = \left\{ G_{n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$\mathcal{G}_{n} = \left\lbrace G_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 over macrostates having positive occupancy. For a readable transition
 
@@ -713,19 +715,19 @@ in general. Nor should occupancy be described as "realized multiplicity." More p
 
 Where the occupancy landscape has a unique maximum, define the structural macrostate as
 
-$$i_{n}^{*} = {*{\arg\,\max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
+$$i_{n}^{\ast } = {\ast {\arg\ \max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
 
 Because the logarithm is monotonic,
 
-$$i_{n}^{*} = {*{\arg\,\max}}_{i \in \mathcal{M}_{n}}G_{n,i}.$$
+$$i_{n}^{\ast } = {\ast {\arg\ \max}}_{i \in \mathcal{M}_{n}}G_{n,i}.$$
 
 A change
 
-$$i_{n}^{*} \rightarrow k_{n}^{*}$$
+$$i_{n}^{\ast } \rightarrow k_{n}^{\ast }$$
 
 is a **structural macrostate transition**.
 
-This transition describes a change in the realized occupancy mode. It does not identify one particular microstate transition or one peer-source trajectory. At a mode-exchange threshold between $i_{n}^{*}$ and $k_{n}^{*}$,
+This transition describes a change in the realized occupancy mode. It does not identify one particular microstate transition or one peer-source trajectory. At a mode-exchange threshold between $i_{n}^{\ast }$ and $k_{n}^{\ast }$,
 
 $$c_{n,i} = c_{n,k},$$
 
@@ -863,7 +865,7 @@ $$\Delta A_{n,i \rightarrow k} = 0.$$
 
 This distinction is essential. The native multiplicity landscape
 
-$$\mathcal{W}_{n} = \left\{ W_{n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$\mathcal{W}_{n} = \left\lbrace W_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 defines the relative possible-count structure. Postulate 1 states that occurrence count realizes this native structure proportionally:
 
@@ -930,7 +932,7 @@ Around a completed asymmetric closure, however, the two opposed legs may realize
 
 $$\eta_{n,\mathcal{C}} \neq 1.$$
 
-These are not contradictory statements. They describe different relations. The first compares **occurrence among macrostates within one realization relation**. The second compares **directional occurrence efficiency between opposed legs of a completed closure**. Thus, proportional occurrence realization need not equal reciprocal closure realization$.$
+These are not contradictory statements. They describe different relations. The first compares **occurrence among macrostates within one realization relation**. The second compares **directional occurrence efficiency between opposed legs of a completed closure**. Thus, proportional occurrence realization need not equal reciprocal closure realization.
 
 With the three count types now separated, the remaining question is what makes one realized occupancy structurally favored over another. Native multiplicity alone does not supply that direction. The directional relation comes from the compatible multiplicity of the enclosing count domain.
 
@@ -952,7 +954,7 @@ $$S_{n,i} = \ln W_{n,i}.$$
 
 The total boundary multiplicity of the boundary-defined count domain is
 
-$\Theta_{n} = \sum_{i \in \mathcal{M}_{n}}W_{n,i}$.
+$\Theta_{n} = \sum_{i \in \mathcal{M} _ {n}}W_{n,i}$.
 
 The corresponding total boundary entropy is
 
@@ -964,7 +966,7 @@ Changing the boundary changes the count domain. The elements counted by $\Theta_
 
 Consider macrostate $i$ for a specified boundary $B_{n}$ on scale $n$. The enclosing boundary $B_{n + 1}$ defines which of its possible realizations are compatible with realization of *i*. Let
 
-$$\mathcal{E}_{n + 1 \mid n,i} = \left\{ \mu_{n + 1} \in \mathcal{U}_{n + 1}:\mu_{n + 1} \sim i_{n} \right\}$$
+$$\mathcal{E}_{n + 1 \mid n,i} = \left\lbrace\mu_{n + 1} \in \mathcal{U}_{n + 1}:\mu_{n + 1} \sim i_{n} \right\rbrace$$
 
 denote that compatibility class. Its multiplicity is
 
@@ -980,13 +982,13 @@ Thus, $W_{n,i}$ counts the possibilities available to state $i$ within its local
 
 Consider local macrostate
 
-$i \in \mathcal{M}_{n}$.
+$i \in \mathcal{M} _ {n}$.
 
 Its local multiplicity is
 
 $$W_{n,i}.$$
 
-The enclosing boundary $B_{n + 1}$​ defines the multiplicity of enclosing realizations compatible with the possible subordinate realizations classified as $i$:
+The enclosing boundary $B_{n + 1}$ defines the multiplicity of enclosing realizations compatible with the possible subordinate realizations classified as $i$:
 
 $$\Theta_{n + 1 \mid n,i}.$$
 
@@ -1010,7 +1012,7 @@ $$P_{n,i} = S_{n + 1 \mid n,i}^{comp} - S_{n,i}.$$
 
 Possibility is therefore an across-boundary difference in logarithmic possible count. More specifically, it measures the multiplicity of enclosing realizations available per local possibility classified as $i$.
 
-The absolute value of $P_{n,i}$​ does not by itself define a directional bias within the local landscape. If every local macrostate has the same compatible enclosing extension multiplicity,
+The absolute value of $P_{n,i}$ does not by itself define a directional bias within the local landscape. If every local macrostate has the same compatible enclosing extension multiplicity,
 
 $$K_{n + 1 \mid n,i} = K_{n + 1 \mid n,k} = K,$$
 
@@ -1124,27 +1126,27 @@ $$\Delta G_{n,i \rightarrow k} \approx \Delta S_{n,i \rightarrow k} + \Delta A_{
 
 This is not yet the Gibbs free energy equation. The quantity $G$ is not free energy. The quantity $S$ is not thermodynamic entropy. The quantity $A$ is not enthalpy. Temperature, energy, and matter have not yet been defined.
 
-At the **mode-exchange threshold** between candidate structural macrostates $G_{n,i^{*}}$ and $G_{n,k^{*}}$,
+At the **mode-exchange threshold** between candidate structural macrostates $G_{n,i^{\ast }}$ and $G_{n,k^{\ast }}$,
 
-$$\Delta G_{n,i^{*} \rightarrow k^{*}} \approx 0.$$
+$$\Delta G_{n,i^{\ast } \rightarrow k^{\ast }} \approx 0.$$
 
 Therefore,
 
-$\Delta S_{n,i^{*} \rightarrow k^{*}} \approx - \Delta A_{n,i^{*} \rightarrow k^{*}}$.
+$\Delta S_{n,i^{\ast } \rightarrow k^{\ast }} \approx - \Delta A_{n,i^{\ast } \rightarrow k^{\ast }}$.
 
 Equivalently,
 
-$\frac{W_{n,k^{*}}}{W_{n,i^{*}}} \approx e^{- \Delta A_{n,i^{*} \rightarrow k^{*}}}$.
+$\frac{W_{n,k^{\ast }}}{W_{n,i^{\ast }}} \approx e^{- \Delta A_{n,i^{\ast } \rightarrow k^{\ast }}}$.
 
 The mapped within-scale asymmetry therefore determines where occupancy becomes equally supported between competing macrostates within the fixed native multiplicity landscape.
 
 For a finite binary multiplicity,
 
-$\frac{W_{n,k^{*}}}{W_{n,i^{*}}} = \frac{N_{i^{*}}!\, N_{k^{*}}!}{\left( N_{i^{*}} - 1 \right)!\,\left( N_{k^{*}} + 1 \right)!} = \frac{N_{i^{*}}}{N_{k^{*}} + 1}$.
+$\frac{W_{n,k^{\ast }}}{W_{n,i^{\ast }}} = \frac{N_{i^{\ast }}!\  N_{k^{\ast }}!}{\left( N_{i^{\ast }} - 1 \right)!\ \left( N_{k^{\ast }} + 1 \right)!} = \frac{N_{i^{\ast }}}{N_{k^{\ast }} + 1}$.
 
 For large occupancy,
 
-$\frac{N_{i^{*}}}{N_{k^{*}} + 1} \approx \frac{N_{i^{*}}}{N_{k^{*}}}$.
+$\frac{N_{i^{\ast }}}{N_{k^{\ast }} + 1} \approx \frac{N_{i^{\ast }}}{N_{k^{\ast }}}$.
 
 The primitive multiplicity relation therefore becomes, approximately,
 
@@ -1208,7 +1210,7 @@ The local occupancy ratio is not fundamentally caused by independently acting lo
 
 The local possibility relations also recover the total multiplicity of the enclosing boundary. From
 
-P$_{n,i} = \ln\left( \frac{\Theta_{n + 1 \mid n,i}}{W_{n,i}} \right),$
+$P_{n,i} = \ln\left( \frac{\Theta_{n + 1 \mid n,i}}{W_{n,i}} \right),$
 
 it follows that
 
@@ -1662,11 +1664,11 @@ therefore describes relative occurrence structure among states. Likewise, $\nu_{
 
 Neither quantity specifies how frequently the complete closure itself recurs relative to an enclosing occurrence.
 
-To define that relation, choose a finite **recurrence-comparison domain** $\mathcal{D}_{R}$ in which completed recurrences at adjacent boundaries are jointly counted. Let
+To define that relation, choose a finite **recurrence-comparison domain** $\mathcal{D} _ {R}$ in which completed recurrences at adjacent boundaries are jointly counted. Let
 
 $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$
 
-be the number of completed recurrences of representative peer closure $\mathcal{C}_{n,a}$, and let
+be the number of completed recurrences of representative peer closure $\mathcal{C} _ {n,a}$, and let
 
 $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$
 
@@ -1688,7 +1690,7 @@ The ratio asks:
 
 The denominator counts completions at peer $a$. Even when every peer is equivalent, counting completions across all peers answers a different question.
 
-No physical time interval is assumed. $\mathcal{D}_{R}$ is a count domain. If the comparison domain is enlarged while the same stationary recurrence relation is preserved, numerator and denominator scale together and $\rho_{n + 1 \mid n,a}$ is unchanged.
+No physical time interval is assumed. $\mathcal{D} _ {R}$ is a count domain. If the comparison domain is enlarged while the same stationary recurrence relation is preserved, numerator and denominator scale together and $\rho_{n + 1 \mid n,a}$ is unchanged.
 
 The logarithmic recurrence scaling is
 
@@ -1702,7 +1704,7 @@ $$\rho_{n + 1 \mid n,a} = 0,$$
 
 means that the local closure can recur while the corresponding enclosing transition does not recur within the comparison domain. This is permitted. In particular, it is distinct from $\Delta\tau = 0$, which only states equality of relative state or leg occurrence counts.
 
-The recurrence ratio is the count relation later available for a physical rate mapping. Part I does not yet identify $\mathcal{D}_{R}$ with elapsed time and does not assign units of inverse time to $\rho$.
+The recurrence ratio is the count relation later available for a physical rate mapping. Part I does not yet identify $\mathcal{D} _ {R}$ with elapsed time and does not assign units of inverse time to $\rho$.
 
 ### 3.8 Recursive Carry
 
@@ -1724,7 +1726,7 @@ $$\chi_{n + 1}^{(r)}$$
 
 denote one realized occurrence associated with that transition. The peer subordinate boundaries are
 
-$$\left\{ B_{n,a} \right\}_{a \in I_{n}}.$$
+$$\left\lbrace B_{n,a} \right\rbrace_{a \in I_{n}}.$$
 
 At each peer boundary, the enclosing occurrence may be locally readable through a completed closure
 
@@ -1732,7 +1734,7 @@ $$\mathcal{C}_{n,a}.$$
 
 The enclosing occurrence defines the set of jointly compatible peer closures:
 
-$$\mathfrak{D}_{n + 1,\chi} = \left\{ \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\}.$$
+$$\mathfrak{D}_{n + 1,\chi} = \left\lbrace\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\rbrace.$$
 
 Therefore,
 
@@ -1740,7 +1742,7 @@ $$\chi_{n + 1}^{(r)} \Longrightarrow \left( \mathcal{C}_{n,a} \right)_{a \in I_{
 
 This is the causal realization relation. The enclosing occurrence defines which combinations of peer closures are compatible with its realization. The peer closures do not independently combine to generate that occurrence. Thus, the whole defines its compatible local realizations.
 
-One member of $\mathfrak{D}_{n + 1,\chi}$ specifies one compatible joint realization. If a peer completes several closures, its entry can record the entire succession. The joint realization retains whatever order or simultaneity the enclosing comparison distinguishes. Counting the members of $\mathfrak{D}_{n + 1,\chi}$ tells us how many joint realizations are possible. To count completed closures we must know which realization occurred and what it contained.
+One member of $\mathfrak{D} _ {n + 1,\chi}$ specifies one compatible joint realization. If a peer completes several closures, its entry can record the entire succession. The joint realization retains whatever order or simultaneity the enclosing comparison distinguishes. Counting the members of $\mathfrak{D} _ {n + 1,\chi}$ tells us how many joint realizations are possible. To count completed closures we must know which realization occurred and what it contained.
 
 The subordinate peer structures remain necessary. They determine how the enclosing occurrence is locally realized. They do not determine why that enclosing occurrence exists or why one enclosing direction is favored. The causal distinction is therefore
 
@@ -1760,7 +1762,7 @@ The local states, peer-source identity, and internal path are readable relative 
 
 R²D denotes this reclassification by
 
-$\mathcal{C}_{n,a}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}$.
+$\mathcal{C} _ {n,a}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}$.
 
 This arrow is not causal. It does not mean
 
@@ -1942,13 +1944,13 @@ and its net closure asymmetry is
 
 $$\Delta A_{n,a,\mathcal{C}} = \Delta P_{n,a,\mathcal{C}} - \Delta R_{n,a,\mathcal{C}}.$$
 
-Within a fixed representative closure relation and recurrence-comparison domain $\mathcal{D}_{R}$, let
+Within a fixed representative closure relation and recurrence-comparison domain $\mathcal{D} _ {R}$, let
 
 $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$
 
 count completed local recurrences. The recurrence-weighted local asymmetry is therefore
 
-$$\Delta A_{n,a,\mathcal{C}}\, N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right).$$
+$$\Delta A_{n,a,\mathcal{C}}\  N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right).$$
 
 This is not energy, power, or elapsed time. It is a dimensionless count relation: closure asymmetry per local recurrence multiplied by the number of local recurrences in the comparison domain.
 
@@ -1978,7 +1980,7 @@ $$C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right).$$
 
 R²D postulates equality of these two boundary-specific recurrence-weighted readings:
 
-$$\boxed{\Delta A_{n,a,\mathcal{C}}\, N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) = C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right).}$$
+$$\boxed{\Delta A_{n,a,\mathcal{C}}\  N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) = C_{n + 1}\lambda_{n + 1}N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right).}$$
 
 Using the adjacent recurrence ratio
 
@@ -2488,7 +2490,7 @@ $$\chi_{n + 1}^{(r)} \Longrightarrow \mathcal{C}_{n,a}$$
 
 and
 
-$\mathcal{C}_{n,a}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}$.
+$\mathcal{C} _ {n,a}\overset{\kappa_{n}}{\mapsto}\chi_{n + 1}^{(r)}$.
 
 Thus, intermediate boundaries repeatedly realize the recursive sequence:
 
@@ -2604,19 +2606,19 @@ Both originate in enclosing organization.
 
 Consider peer boundaries
 
-$$\left\{ B_{n,a} \right\}_{a \in I_{n}}$$
+$$\left\lbrace B_{n,a} \right\rbrace_{a \in I_{n}}$$
 
 contained by $B_{n}$. Let one enclosing occurrence be associated with the readable transition
 
 $$\chi_{n + 1}:j \rightarrow k.$$
 
-Boundary $B_{n + 1}$defines the compatible joint peer closures through which that occurrence can be locally realized:
+Boundary $B_{n + 1}$ defines the compatible joint peer closures through which that occurrence can be locally realized:
 
-$$\mathfrak{D}_{n + 1,\chi} = \left\{ \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\}.$$
+$$\mathfrak{D}_{n + 1,\chi} = \left\lbrace\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\rbrace.$$
 
 Thus,
 
-$\chi_{n + 1}^{(r)} \Longrightarrow \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}} \in \mathfrak{D}_{n + 1,\chi}$.
+$\chi_{n + 1}^{(r)} \Longrightarrow \left( \mathcal{C} _ {n,a} \right) _ {a \in I_{n}} \in \mathfrak{D} _ {n + 1,\chi}$.
 
 The peer closures do not independently generate their correlation. Nor must they directly act on one another. Their correlation arises because the same enclosing occurrence defines which combinations of peer realizations are compatible with it.
 
@@ -2703,7 +2705,7 @@ Determinism is the within-scale consequence of that compatibility. Coherence is 
 R²D therefore distinguishes three relations:
 
 $$\begin{aligned}
-\text{causal~organization:}\quad\quad & \chi_{n + 1}^{(r)} \Longrightarrow \left\{ \mathcal{C}_{n,a} \right\}_{compatible}, \\
+\text{causal~organization:}\quad\quad & \chi_{n + 1}^{(r)} \Longrightarrow \left\lbrace\mathcal{C}_{n,a} \right\rbrace_{compatible}, \\
 \text{deterministic~reading:}\quad\quad & \mathcal{C}_{n,a} \leftrightarrow \mathcal{C}_{n,b}, \\
 \text{coherent~reading:}\quad\quad & \mathcal{R}_{n}\overset{\kappa_{n}}{\mapsto}\mathcal{R}_{n + 1}.
 \end{aligned}$$
@@ -2773,7 +2775,7 @@ Observation does not reveal an unchanged microscopic object while preserving its
 
 #### 5.1.1 Readability in the Subordinate Direction
 
-Suppose two formal microstates at $B_{n}$differ through a transition at peer $a$:
+Suppose two formal microstates at $B_{n}$ differ through a transition at peer $a$:
 
 $$\mu_{n} \rightarrow \mu_{n}'.$$
 
@@ -3025,7 +3027,9 @@ $$\mathcal{C}_{n,a}.$$
 
 At $B_{n + 1}$, the same recursively organized realization is readable as an enclosing occurrence,
 
-$$\chi_{n + 1}.$$The causal relation remains
+$$\chi_{n + 1}.$$
+
+The causal relation remains
 
 $$\chi_{n + 1} \Rightarrow \mathcal{C}_{n,a},$$
 
@@ -3455,9 +3459,9 @@ defines a count domain.
 
 Relative to $B_{n}$, there may be multiple peer subordinate boundaries
 
-$$\left\{ B_{n - 1,a} \right\}_{a \in I_{n - 1}}.$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a \in I_{n - 1}}.$$
 
-Boundary $B_{n}$determines:
+Boundary $B_{n}$ determines:
 
 - which joint realizations of its peer subordinate boundaries are compatible;
 
@@ -3499,7 +3503,7 @@ a readable macrostate transition at $B_{n}$ is
 
 $$\chi_{n,i \rightarrow k}:i \rightarrow k.$$
 
-The transition is readable at $B_{n}$ because the distinction between $i$and $k$ is readable there
+The transition is readable at $B_{n}$ because the distinction between $i$ and $k$ is readable there
 
 **Definition 4 --- Peer Subordinate Realization Domain**
 
@@ -3555,7 +3559,7 @@ A microstate transition is therefore formally definable at $B_{n}$ without being
 
 **Definition 7 --- Macrostate Classification**
 
-Boundary $B_{n}$defines the classification map
+Boundary $B_{n}$ defines the classification map
 
 $$\pi_{n}:\mathfrak{M}_{n} \rightarrow \mathcal{M}_{n}.$$
 
@@ -3633,11 +3637,11 @@ This is distinct from the entropy $S_{n,i}$ of one macrostate and from the trans
 
 The native multiplicity landscape at $B_{n}$ is
 
-$$\mathcal{W}_{n} = \left\{ W_{n,i} \right\}_{i \in \mathcal{M}_{n}}.$$
+$$\mathcal{W}_{n} = \left\lbrace W_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}.$$
 
 The corresponding entropic landscape is
 
-$$\mathcal{S}_{n} = \left\{ S_{n,i} \right\}_{i \in \mathcal{M}_{n}}.$$
+$$\mathcal{S}_{n} = \left\lbrace S_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}.$$
 
 These landscapes define possible-count structure.
 
@@ -3701,17 +3705,17 @@ $$\Delta G_{n,i \rightarrow k} = G_{n,k} - G_{n,i} = \ln\left( \frac{c_{n,k}}{c_
 
 The structural macrostate at $B_{n}$ is the macrostate of maximum occupancy:
 
-$$i_{n}^{*} = {*{\arg\,\max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
+$$i_{n}^{\ast } = {\ast {\arg\ \max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
 
 Because the logarithm is monotonic,
 
-$$i_{n}^{*} = {*{\arg\,\max}}_{i \in \mathcal{M}_{n}}G_{n,i}.$$
+$$i_{n}^{\ast } = {\ast {\arg\ \max}}_{i \in \mathcal{M}_{n}}G_{n,i}.$$
 
 **Definition 17 --- Structural Macrostate Transition**
 
 A structural macrostate transition is a readable change in occupancy mode:
 
-$$i_{n}^{*} \rightarrow k_{n}^{*}.$$
+$$i_{n}^{\ast } \rightarrow k_{n}^{\ast }.$$
 
 It is the net structural change in the occupancy landscape.
 
@@ -3721,7 +3725,7 @@ It does not identify one particular microstate transition or peer-source traject
 
 **Definition 18 --- Enclosing Compatibility Fiber**
 
-Consider a specified local boundary $B_{n}$contained within $B_{n + 1}$.
+Consider a specified local boundary $B_{n}$ contained within $B_{n + 1}$.
 
 Let
 
@@ -3735,7 +3739,7 @@ $$i \in \mathcal{M}_{n},$$
 
 define the enclosing compatibility fiber
 
-$$\mathcal{E}_{n + 1 \mid n,i} = \left\{ \mu_{n + 1} \in \mathfrak{M}_{n + 1}:\mu_{n + 1}\text{~}\text{is~compatible~with~local~classification}\text{~}i \right\}.$$
+$$\mathcal{E}_{n + 1 \mid n,i} = \left\lbrace\mu_{n + 1} \in \mathfrak{M}_{n + 1}:\mu_{n + 1}\text{~}\text{is~compatible~with~local~classification}\text{~}i \right\rbrace.$$
 
 Its multiplicity is
 
@@ -3957,7 +3961,7 @@ The **net closure asymmetry** is then
 
 $${\Delta A}_{n,a,\mathcal{C}} = \Delta P_{n,a,\mathcal{C}} - {\Delta R}_{n,a,\mathcal{C}}.$$
 
-Thus, ${\Delta A}_{n,a,\mathcal{C}}$ measures the enclosing-defined directional asymmetry that remains after possibility and retention have been accumulated around the completed local closure.
+Thus, ${\Delta A} _ {n,a,\mathcal{C}}$ measures the enclosing-defined directional asymmetry that remains after possibility and retention have been accumulated around the completed local closure.
 
 Complete retention around the closure satisfies
 
@@ -3971,11 +3975,11 @@ A completed local return does **not** require this condition. The native multipl
 
 **Definition 30 --- Closure Recurrence Count**
 
-Let $\mathcal{D}_{R}$ be a finite recurrence-comparison domain. For completed closure $\mathcal{C}_{n,a}$, define
+Let $\mathcal{D} _ {R}$ be a finite recurrence-comparison domain. For completed closure $\mathcal{C} _ {n,a}$, define
 
 $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$
 
-as the number of completed recurrences of that closure within $\mathcal{D}_{R}$.
+as the number of completed recurrences of that closure within $\mathcal{D} _ {R}$.
 
 This is a whole-closure recurrence count. It is distinct from the state occurrence counts $\nu_{n,i}$ and from the opposed-leg occurrence counts $\nu_{n,a,H}$ and $\nu_{n,a,L}$.
 
@@ -4037,7 +4041,7 @@ $$\chi_{n + 1}^{(r)}.$$
 
 Let the peer boundaries at scale $n$ be
 
-$$\{ B_{n,a}\}_{a \in I_{n}}.$$
+$$\lbrace B_{n,a}\rbrace_{a \in I_{n}}.$$
 
 The enclosing occurrence defines the compatible joint peer-closure set
 
@@ -4049,11 +4053,11 @@ $$\chi_{n + 1}^{(r)} \Rightarrow \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}} 
 
 The enclosing occurrence defines the compatible peer closures through which it is locally realized. The peer closures do not combine causally to generate the enclosing occurrence.
 
-Within the same recurrence-comparison domain $\mathcal{D}_{R}$ used in Definition 30, define
+Within the same recurrence-comparison domain $\mathcal{D} _ {R}$ used in Definition 30, define
 
 $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$
 
-as the number of completed recurrences of the enclosing transition class. For a representative peer closure with $N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right) > 0$, the adjacent recurrence ratio is
+as the number of completed recurrences of the enclosing transition class. For a representative peer closure with $N_{\mathcal{D} _ {R}}\left( \mathcal{C} _ {n,a} \right) > 0$, the adjacent recurrence ratio is
 
 $$\boxed{\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)}.}$$
 
@@ -4091,7 +4095,7 @@ $$\Phi_{n} = P_{n}$$
 
 is assumed.
 
-Background is boundary-relative. Two quantities that are separately background at peer boundaries $B_{n,a}$and $B_{n,b}$ may define a distinguishable relation from $B_{n + 1}$:
+Background is boundary-relative. Two quantities that are separately background at peer boundaries $B_{n,a}$ and $B_{n,b}$ may define a distinguishable relation from $B_{n + 1}$:
 
 $$\Delta\Phi_{n + 1 \mid n,a:b} = \Phi_{n,a} - \Phi_{n,b}.$$
 
@@ -4113,7 +4117,7 @@ The logarithmic background increment is
 
 δΦₙ = ln(bₙ⁺/bₙ⁻).
 
-For an increment associated specifically with representative closure $\mathcal{C}_{n + 1}$ and read at $B_{n + 1}$, write
+For an increment associated specifically with representative closure $\mathcal{C} _ {n + 1}$ and read at $B_{n + 1}$, write
 
 $$\delta_{\mathcal{C}}\Phi_{n + 1}.$$
 
@@ -4284,7 +4288,7 @@ $$B_{n},$$
 
 the possible joint realizations of the immediately subordinate peer boundaries
 
-$$\left\{ B_{n - 1,a} \right\}_{a \in I_{n - 1}}$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a \in I_{n - 1}}$$
 
 belong to realization domains
 
@@ -4364,7 +4368,7 @@ Relative to $B_{n}$, the corresponding change is a microstate transition:
 
 $$\text{macrostate~transition~at~}B_{n - 1,a} = \text{microstate~transition~relative~to~}B_{n}.$$
 
-$B_{n}$may define the microstate transition class while being unable to identify which peer supplied a particular realization.
+$B_{n}$ may define the microstate transition class while being unable to identify which peer supplied a particular realization.
 
 **Therefore, a microstate transition is formally definable but not individually readable from the boundary relative to which it is a microstate transition.**
 
@@ -4376,7 +4380,7 @@ Compatibility is defined by the boundary of the whole.
 
 At $B_{n}$, the boundary defines which joint realizations of its peer subordinate boundaries
 
-$$\left\{ B_{n - 1,a} \right\}_{a \in I_{n - 1}}$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a \in I_{n - 1}}$$
 
 belong to the formal microstate space
 
@@ -4390,7 +4394,7 @@ Consequently,
 
 $$\pi_{n}^{-1}(i)$$
 
-is not a collection assembled independently by the subordinate peers. It is the set of joint peer realizations that $B_{n}$defines as compatible with macrostate $i$.
+is not a collection assembled independently by the subordinate peers. It is the set of joint peer realizations that $B_{n}$ defines as compatible with macrostate $i$.
 
 **Axiom 4 --- Recursive Replacement**
 
@@ -4428,7 +4432,7 @@ What is preserved across the boundary is a recursively organized count relation,
 
 Compatible possibilities compose jointly. For peer subordinate realization domains
 
-$$\left\{ \mathfrak{X}_{n - 1,a} \right\}_{a \in I_{n - 1}},$$
+$$\left\lbrace\mathfrak{X}_{n - 1,a} \right\rbrace_{a \in I_{n - 1}},$$
 
 the unrestricted joint possibility space is the Cartesian product
 
@@ -4587,7 +4591,7 @@ $$\begin{aligned}
 \text{Theorem~2:}\quad\quad & \Theta_{n} = \sum_{i}W_{n,i}.
 \end{aligned}$$
 
-The compact principle: compatible joint possibilities multiply while mutually exclusive alternatives add$.$ The two halves have different and explicit logical status: **multiplication is the composition axiom; addition is derived from classification into disjoint fibers.**
+The compact principle: compatible joint possibilities multiply while mutually exclusive alternatives add. The two halves have different and explicit logical status: **multiplication is the composition axiom; addition is derived from classification into disjoint fibers.**
 
 **Theorem 3 --- Boundary-State Nonidentity**
 
@@ -4731,7 +4735,7 @@ Therefore, enclosing multiplicity supplies possibility while unequal enclosing c
 
 If the compatibility fibers
 
-$$\left\{ \mathcal{E}_{n + 1 \mid n,i} \right\}_{i \in \mathcal{M}_{n}}$$
+$$\left\lbrace\mathcal{E}_{n + 1 \mid n,i} \right\rbrace_{i \in \mathcal{M}_{n}}$$
 
 form a disjoint partition of the enclosing possibility domain, then
 
@@ -4978,7 +4982,7 @@ $$\Delta G_{n,i \rightarrow k} = \Delta\tau_{n,i \rightarrow k} + \Delta P_{n,i 
 
 For a fixed occurrence relation,
 
-$$\Delta\tau_{n,i \rightarrow k} = constant,$$
+$$\Delta\tau_{n,i \rightarrow k} = \text{constant},$$
 
 a change in enclosing-defined local asymmetry produces the corresponding change in relative occupancy:
 
@@ -5050,7 +5054,7 @@ Its net closure asymmetry is
 
 $$\Delta A_{n,a,\mathcal{C}} = \Delta P_{n,a,\mathcal{C}} - \Delta R_{n,a,\mathcal{C}}.$$
 
-Within a common recurrence-comparison domain $\mathcal{D}_{R}$, define
+Within a common recurrence-comparison domain $\mathcal{D} _ {R}$, define
 
 $$\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)}.$$
 
@@ -5199,7 +5203,7 @@ It is not defined as
 
 $${\Delta P}_{\omega} - {\Delta R}_{\omega},$$
 
-because that would require a presently realized $\mathcal{C}_{\omega}$.
+because that would require a presently realized $\mathcal{C} _ {\omega}$.
 
 Thus,
 
@@ -5552,47 +5556,47 @@ For this construction, $B_{n - 1}$ is taken as the primitive subordinate coin bo
 
 At one peer boundary $B_{n - 1,a}$,
 
-$$\mathcal{M}_{n - 1,a} = \left\{ H,T \right\}.$$
+$$\mathcal{M}_{n - 1,a} = \left\lbrace H,T \right\rbrace.$$
 
 No nontrivial entropic landscape is assigned beneath the individual coin.
 
 Now let $B_{n}$ contain ten peer coin boundaries:
 
-$$\left\{ B_{n - 1,a} \right\}_{a = 1}^{10}.$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a = 1}^{10}.$$
 
 One joint realization of those peers is
 
-$$\mu_{n} = \left( x_{n - 1,1},x_{n - 1,2},\ldots,x_{n - 1,10} \right),\quad\quad x_{n - 1,a} \in \left\{ H,T \right\}.$$
+$$\mu_{n} = \left( x_{n - 1,1},x_{n - 1,2},\ldots,x_{n - 1,10} \right),\quad\quad x_{n - 1,a} \in \left\lbrace H,T \right\rbrace.$$
 
 The unrestricted formal microstate domain is therefore:
 
-$$\mathfrak{M}_{n} = \left\{ H,T \right\}^{10}.$$
+$$\mathfrak{M}_{n} = \left\lbrace H,T \right\rbrace^{10}.$$
 
-Boundary $B_{n}$does not retain the ten binary state spaces as ten separate readable macrostate systems. It defines a new whole-system classification. Let
+Boundary $B_{n}$ does not retain the ten binary state spaces as ten separate readable macrostate systems. It defines a new whole-system classification. Let
 
 $$i = N_{T}$$
 
 be the total number of tails in the joint realization. Then
 
-$$i \in \left\{ 0,1,\ldots,10 \right\}.$$
+$$i \in \left\lbrace0,1,\ldots,10 \right\rbrace.$$
 
-The readable macrostate set at $B_{n}$is
+The readable macrostate set at $B_{n}$ is
 
-$$\mathcal{M}_{n} = \left\{ 0,1,\ldots,10 \right\}.$$
+$$\mathcal{M}_{n} = \left\lbrace0,1,\ldots,10 \right\rbrace.$$
 
 Thus, ten two-state peer boundaries have not become twenty macrostates. They have been replaced by one eleven-state landscape.
 
-$$10 \times \left\{ H,T \right\} \neq \mathcal{M}_{n}.$$
+$$10 \times \left\lbrace H,T \right\rbrace\neq \mathcal{M}_{n}.$$
 
 Rather,
 
-$$\left\{ B_{n - 1,a} \right\}_{a = 1}^{10} \longrightarrow \mathcal{M}_{n} = \left\{ 0,\ldots,10 \right\}.$$
+$$\left\lbrace B_{n - 1,a} \right\rbrace_{a = 1}^{10} \longrightarrow \mathcal{M}_{n} = \left\lbrace0,\ldots,10 \right\rbrace.$$
 
 The eleven-state landscape belongs to $B_{n}$.
 
-### **B.2 Formal Microstates and the** $B_{n}$**Multiplicity Landscape**
+### **B.2 Formal Microstates and the** $B_{n}$ **Multiplicity Landscape**
 
-Boundary $B_{n}$classifies each formal microstate by
+Boundary $B_{n}$ classifies each formal microstate by
 
 $$\pi_{n}:\mathfrak{M}_{n} \rightarrow \mathcal{M}_{n}$$
 
@@ -5618,7 +5622,7 @@ $$S_{n,i} = \ln W_{n,i} = \ln\binom{10}{i}.$$
 
 The native multiplicity landscape is
 
-$$\mathcal{W}_{n} = \left\{ \binom{10}{i} \right\}_{i = 0}^{10}.$$
+$$\mathcal{W}_{n} = \left\lbrace\binom{10}{i} \right\rbrace_{i = 0}^{10}.$$
 
 The total multiplicity is
 
@@ -5696,7 +5700,7 @@ Resolving the subordinate transition changes the count boundary.
 
 It does not reveal the same transition at finer resolution while preserving the same state classification.
 
-### **B.5 Native Direction Within the** $B_{n}$**Landscape**
+### **B.5 Native Direction Within the** $B_{n}$ **Landscape**
 
 Consider the adjacent $B_{n}$ transition
 
@@ -5726,17 +5730,17 @@ Nothing about this result refers yet to an enclosing boundary.
 
 Now introduce ten equivalent peer $B_{n}$ boundaries:
 
-$$\left\{ B_{n,a} \right\}_{a = 1}^{10}.$$
+$$\left\lbrace B_{n,a} \right\rbrace_{a = 1}^{10}.$$
 
 Each peer has its own eleven-state landscape
 
-$$\mathcal{M}_{n,a} = \left\{ 0,\ldots,10 \right\},$$
+$$\mathcal{M}_{n,a} = \left\lbrace0,\ldots,10 \right\rbrace,$$
 
 with
 
 $$W_{n,a,i_{a}} = \binom{10}{i_{a}}.$$
 
-At this point the individual $H/T$ states at $B_{n - 1}$ have already been replaced as the readable state classification of each $B_{n}$ peer. The objects entering the next recursive composition are therefore **ten** $B_{n}$\*\* landscapes\*\*, not one hundred individually readable coins.
+At this point the individual $H/T$ states at $B_{n - 1}$ have already been replaced as the readable state classification of each $B_{n}$ peer. The objects entering the next recursive composition are therefore **ten** $B_{n}$ **landscapes**, not one hundred individually readable coins.
 
 Let the enclosing boundary classify a joint peer macrostate tuple
 
@@ -5748,11 +5752,11 @@ $$J = \sum_{a = 1}^{10}i_{a}.$$
 
 Then
 
-$$J \in \left\{ 0,1,\ldots,100 \right\},$$
+$$J \in \left\lbrace0,1,\ldots,100 \right\rbrace,$$
 
 and
 
-$$\mathcal{M}_{n + 1} = \left\{ 0,1,\ldots,100 \right\}.$$
+$$\mathcal{M}_{n + 1} = \left\lbrace0,1,\ldots,100 \right\rbrace.$$
 
 This is another replacement:
 
@@ -5806,7 +5810,7 @@ $$\Theta_{n + 1} = \prod_{a = 1}^{10}\Theta_{n,a} = \left( 2^{10} \right)^{10} =
 
 Again, $2^{100}$ is the result of recursively multiplying ten $B_{n}$ landscape multiplicities.
 
-### **B.8 A Representative** $\mathbf{B}_{\mathbf{n}}$ **Landscape Inside** $\mathbf{B}_{\mathbf{n + 1}}$
+### **B.8 A Representative** $\mathbf{B} _ {\mathbf{n}}$ **Landscape Inside** $\mathbf{B} _ {\mathbf{n + 1}}$
 
 Select one representative peer $g$ and let its local macrostate be $i$.
 
@@ -5842,7 +5846,7 @@ Again, the factor
 
 $$\binom{90}{J - i}$$
 
-is the closed-form count of the compatible compositions of **nine** $B_{n}$\*\* landscapes\*\*.
+is the closed-form count of the compatible compositions of **nine** $B_{n}$ **landscapes**.
 
 It should not be interpreted as $B_{n + 1}$ directly resolving ninety individual coins.
 
@@ -5916,7 +5920,7 @@ and consider the local transition
 
 $$5 \rightarrow 6.$$
 
-The native $B_{n}$landscape gives
+The native $B_{n}$ landscape gives
 
 $$\Delta S_{n,5 \rightarrow 6} = \ln\left( \frac{5}{6} \right) \approx - 0.1823.$$
 
@@ -5940,7 +5944,7 @@ Equivalently,
 
 $$\frac{\Theta_{n + 1 \mid n,6}^{(60)}}{\Theta_{n + 1 \mid n,5}^{(60)}} = \frac{275}{216} > 1.$$
 
-**Thus, native** $\mathbf{B}_{\mathbf{n}}$ **multiplicity favors 5 while enclosing-compatible multiplicity favors 6.**
+**Thus, native** $\mathbf{B} _ {\mathbf{n}}$ **multiplicity favors 5 while enclosing-compatible multiplicity favors 6.**
 
 Nothing about
 
@@ -6195,7 +6199,7 @@ $$L_{\tau,n,a,\mathcal{C}} = - \Delta\tau_{n,a,\mathcal{C}} = - \ln \eta_{n,a,\m
 
 This should not be confused with closure recurrence.
 
-Choose a finite recurrence-comparison domain $\mathcal{D}_{R}$. Define
+Choose a finite recurrence-comparison domain $\mathcal{D} _ {R}$. Define
 
 $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$
 
@@ -6309,11 +6313,11 @@ A new boundary replaces subordinate state spaces with a new classification.
 
 At $B_{n}$,
 
-$$\mathcal{M}_{n} = \left\{ 0,\ldots,10 \right\}.$$
+$$\mathcal{M}_{n} = \left\lbrace0,\ldots,10 \right\rbrace.$$
 
 At $B_{n + 1}$,
 
-$$\mathcal{M}_{n + 1} = \left\{ 0,\ldots,100 \right\}.$$
+$$\mathcal{M}_{n + 1} = \left\lbrace0,\ldots,100 \right\rbrace.$$
 
 The $B_{n + 1}$ landscape is recursively defined from ten $B_{n}$ landscapes:
 
@@ -6428,25 +6432,25 @@ review_status: "authoritative"
 
 | **Symbol** | **Meaning** |
 |:--------------------|:--------------------------------------------------|
-| $$n$$ | Generic recursive boundary level. |
-| $$B_{n}$$ | Count boundary at recursive level $n$. |
-| $$B_{n - 1,a}$$ | Peer boundary immediately subordinate to $B_{n}$. |
-| $$B_{n + 1}$$ | Boundary immediately enclosing $B_{n}$. |
-| $$a,b$$ | Generic peer indices at one recursive level. Either may be used to distinguish peers. |
-| $$I_{n}$$ | Index set of peer boundaries at recursive level $n$. |
-| $$i,j,k$$ | Readable macrostate labels within one boundary-defined count domain. |
-| $$N > n$$ | Generic larger boundary used for accumulated scaling relations. |
-| $$\alpha$$ | Index reserved for the smallest realized recursive boundary. |
-| $$\omega$$ | Index reserved for the largest presently realized recursive boundary. |
-| $$^{(r)}$$ | Optional label for one realized occurrence. The label $r$ is not a recursive boundary index. |
-| $$H,L$$ | Opposed oriented legs of a minimal two-leg closure. |
-| $$\Delta$$ | Oriented difference between states or accumulated oriented difference along a path. |
-| $$\delta_{\mathcal{C}}$$ | Increment associated with one specified realized closure. |
-| $$n + 1 \mid n$$ | Quantity defined or read at $B_{n + 1}$ conditional on a relation at $B_{n}$. |
-| $$^{tot}$$ | Total quantity within one boundary-defined count domain. |
-| $$^{comp}$$ | Quantity associated with compatible enclosing multiplicity. |
-| $$^{out}$$ | Productive or distinguishable-output component. |
-| $$^{\Phi}$$ | Background-associated or dissipative component. |
+| $n$ | Generic recursive boundary level. |
+| $B_{n}$ | Count boundary at recursive level $n$. |
+| $B_{n - 1,a}$ | Peer boundary immediately subordinate to $B_{n}$. |
+| $B_{n + 1}$ | Boundary immediately enclosing $B_{n}$. |
+| $a,b$ | Generic peer indices at one recursive level. Either may be used to distinguish peers. |
+| $I_{n}$ | Index set of peer boundaries at recursive level $n$. |
+| $i,j,k$ | Readable macrostate labels within one boundary-defined count domain. |
+| $N > n$ | Generic larger boundary used for accumulated scaling relations. |
+| $\alpha$ | Index reserved for the smallest realized recursive boundary. |
+| $\omega$ | Index reserved for the largest presently realized recursive boundary. |
+| $^{(r)}$ | Optional label for one realized occurrence. The label $r$ is not a recursive boundary index. |
+| $H,L$ | Opposed oriented legs of a minimal two-leg closure. |
+| $\Delta$ | Oriented difference between states or accumulated oriented difference along a path. |
+| $\delta_{\mathcal{C}}$ | Increment associated with one specified realized closure. |
+| $n + 1 \mid n$ | Quantity defined or read at $B_{n + 1}$ conditional on a relation at $B_{n}$. |
+| $^{tot}$ | Total quantity within one boundary-defined count domain. |
+| $^{comp}$ | Quantity associated with compatible enclosing multiplicity. |
+| $^{out}$ | Productive or distinguishable-output component. |
+| $^{\Phi}$ | Background-associated or dissipative component. |
 
 **Peer-index convention**
 
@@ -6470,21 +6474,21 @@ No averaging over peers is implied.
 
 | **Symbol** | **Meaning** |
 |:---------------------------|:-------------------------------------------|
-| $$B_{n}$$ | Count boundary defining the count domain at recursive level $n$. |
-| $$\mathfrak{X}_{n - 1,a}$$ | Possible realization domain of subordinate peer $B_{n - 1,a}$. |
-| $$\prod_{a \in I_{n - 1}}\mathfrak{X}_{n - 1,a}$$ Unr | estricted joint peer-realization space subordinate to $B_{n}$. |
-| $$\mathfrak{M}_{n}$$ | Formal microstate domain at $B_{n}$: the compatible subset of joint peer realizations. |
-| $$\mu_{n}$$ | One formal microstate at $B_{n}$. |
-| $$\mathcal{M}_{n}$$ | Set of readable macrostates at $B_{n}$. |
-| $$i \in \mathcal{M}_{n}$$ | One readable macrostate at $B_{n}$. |
-| $$\pi_{n}$$ | Macrostate classification map defined by $B_{n}$. |
-| $$\mu_{n} \sim_{n}\mu_{n}'$$ | Macrostate equivalence of two formal microstates at $B_{n}$. |
-| $$\pi_{n}^{-1}(i)$$ F | iber of compatible formal microstates classified as macrostate $i$. |
-| $$\chi_{n,i \rightarrow k}$$ | Readable macrostate transition $i \rightarrow k$ at $B_{n}$. |
-| $$\mu_{n} \rightarrow \mu_{n}'$$ | Microstate transition relative to $B_{n}$. |
-| $$\mathcal{R}_{n}$$ | Finite readable macrostate path returning to its initial macrostate. |
-| $$\mathcal{C}_{n}$$ | Closure: a local return compatible with an enclosing occurrence. |
-| $$\mathcal{C}_{n,a}$$ | Closure at specified peer $a$. |
+| $B_{n}$ | Count boundary defining the count domain at recursive level $n$. |
+| $\mathfrak{X} _ {n - 1,a}$ | Possible realization domain of subordinate peer $B_{n - 1,a}$. |
+| $\prod_{a \in I_{n - 1}}\mathfrak{X} _ {n - 1,a}$ Unr | estricted joint peer-realization space subordinate to $B_{n}$. |
+| $\mathfrak{M} _ {n}$ | Formal microstate domain at $B_{n}$: the compatible subset of joint peer realizations. |
+| $\mu_{n}$ | One formal microstate at $B_{n}$. |
+| $\mathcal{M} _ {n}$ | Set of readable macrostates at $B_{n}$. |
+| $i \in \mathcal{M} _ {n}$ | One readable macrostate at $B_{n}$. |
+| $\pi_{n}$ | Macrostate classification map defined by $B_{n}$. |
+| $\mu_{n} \sim_{n}\mu_{n}'$ | Macrostate equivalence of two formal microstates at $B_{n}$. |
+| $\pi_{n}^{-1}(i)$ F | iber of compatible formal microstates classified as macrostate $i$. |
+| $\chi_{n,i \rightarrow k}$ | Readable macrostate transition $i \rightarrow k$ at $B_{n}$. |
+| $\mu_{n} \rightarrow \mu_{n}'$ | Microstate transition relative to $B_{n}$. |
+| $\mathcal{R} _ {n}$ | Finite readable macrostate path returning to its initial macrostate. |
+| $\mathcal{C} _ {n}$ | Closure: a local return compatible with an enclosing occurrence. |
+| $\mathcal{C} _ {n,a}$ | Closure at specified peer $a$. |
 
 The formal microstate domain is
 
@@ -6512,13 +6516,13 @@ A microstate transition is therefore formally definable relative to $B_{n}$ with
 
 | **Symbol** | **Meaning** |
 |:---------------------|:-------------------------------------------------|
-| $$W_{n,i}$$ | Native multiplicity of macrostate $i$: number of compatible formal microstates classified as$i$. |
-| $$S_{n,i}$$ | Dimensionless logarithmic possible-count coordinate of macrostate $i$. |
-| $$\Delta S_{n,i \rightarrow k}$$ | Native logarithmic multiplicity difference across readable transition $i \rightarrow k.$ |
-| $$\Theta_{n}$$ | Total possible multiplicity of boundary $B_{n}$. |
-| $$S_{n}^{tot}$$ | Logarithm of total boundary multiplicity. |
-| $$\mathcal{W}_{n}$$ | Native multiplicity landscape at $B_{n}$. |
-| $$\mathcal{S}_{n}$$ | Native entropic landscape at $B_{n}$. |
+| $W_{n,i}$ | Native multiplicity of macrostate $i$: number of compatible formal microstates classified as $i$. |
+| $S_{n,i}$ | Dimensionless logarithmic possible-count coordinate of macrostate $i$. |
+| $\Delta S_{n,i \rightarrow k}$ | Native logarithmic multiplicity difference across readable transition $i \rightarrow k.$ |
+| $\Theta_{n}$ | Total possible multiplicity of boundary $B_{n}$. |
+| $S_{n}^{tot}$ | Logarithm of total boundary multiplicity. |
+| $\mathcal{W} _ {n}$ | Native multiplicity landscape at $B_{n}$. |
+| $\mathcal{S} _ {n}$ | Native entropic landscape at $B_{n}$. |
 
 Multiplicity is
 
@@ -6546,7 +6550,7 @@ $$S_{n}^{tot} = \ln \Theta_{n}.$$
 
 The native landscapes are
 
-$$\mathcal{W}_{n} = \left\{ W_{n,i} \right\}_{i \in \mathcal{M}_{n}},\quad\quad\mathcal{S}_{n} = \left\{ S_{n,i} \right\}_{i \in \mathcal{M}_{n}}.$$
+$$\mathcal{W}_{n} = \left\lbrace W_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}},\quad\quad\mathcal{S}_{n} = \left\lbrace S_{n,i} \right\rbrace_{i \in \mathcal{M}_{n}}.$$
 
 For unrestricted compatible composition,
 
@@ -6564,18 +6568,18 @@ $$\text{compatible~joint~possibilities~multiply;}\quad\quad\text{mutually~exclus
 
 | **Symbol** | **Meaning** |
 |:--------------------|:--------------------------------------------------|
-| $$\mathcal{E}_{n + 1 \mid n,a,i}$$ | Enclosing compatibility fiber: enclosing formal microstates compatible with peer $a$ being locally classified as $i$. |
-| $$\Theta_{n + 1 \mid n,a,i}$$ | Multiplicity of the enclosing compatibility fiber. |
-| $$K_{n + 1 \mid n,a,i}$$ | Mean compatible enclosing extension multiplicity per local possibility. |
-| $$P_{n,a,i}$$ | Logarithmic compatible enclosing extension associated with local macrostate $i$. |
-| $$\Delta P_{n,a,i \rightarrow k}$$ | Directional possibility difference between local alternatives $i$ and $k$. |
-| $$S_{n + 1 \mid n,a,i}^{comp}$$ | Compatible enclosing entropy conditioned on the local classification $i$. |
+| $\mathcal{E} _ {n + 1 \mid n,a,i}$ | Enclosing compatibility fiber: enclosing formal microstates compatible with peer $a$ being locally classified as $i$. |
+| $\Theta_{n + 1 \mid n,a,i}$ | Multiplicity of the enclosing compatibility fiber. |
+| $K_{n + 1 \mid n,a,i}$ | Mean compatible enclosing extension multiplicity per local possibility. |
+| $P_{n,a,i}$ | Logarithmic compatible enclosing extension associated with local macrostate $i$. |
+| $\Delta P_{n,a,i \rightarrow k}$ | Directional possibility difference between local alternatives $i$ and $k$. |
+| $S_{n + 1 \mid n,a,i}^{comp}$ | Compatible enclosing entropy conditioned on the local classification $i$. |
 
 When the peer is already clear, the index $a$ may be suppressed.
 
 The enclosing compatibility fiber is
 
-$$\mathcal{E}_{n + 1 \mid n,a,i} = \left\{ \mu_{n + 1} \in \mathfrak{M}_{n + 1}:\mu_{n + 1}\text{~is~compatible~with~peer~}a\text{~locally~classified~as~}i \right\}.$$
+$$\mathcal{E}_{n + 1 \mid n,a,i} = \left\lbrace\mu_{n + 1} \in \mathfrak{M}_{n + 1}:\mu_{n + 1}\text{~is~compatible~with~peer~}a\text{~locally~classified~as~}i \right\rbrace.$$
 
 Its multiplicity is
 
@@ -6617,14 +6621,14 @@ $$\text{enclosing~multiplicity~supplies~possibility;}\quad\quad\text{unequal~enc
 
 | **Symbol** | **Meaning** |
 |:--------------------|:--------------------------------------------------|
-| $$\mu_{n}^{(r)}$$ | One realized formal microstate at $B_{n}$. |
-| $$\nu_{n,i}$$ | Number of realized microstate occurrences classified as macrostate $i$ within a specified finite realization domain. |
-| $$\tau_{n,i}$$ | Logarithmic occurrence coordinate associated with macrostate $i$. |
-| $$\Delta\tau_{n,i \rightarrow k}$$ | Occurrence-coordinate difference between macrostates $i$ and $k$. |
-| $$c_{n,i}$$ | Realized occupancy of macrostate $i$. |
-| $$G_{n,i}$$ | Logarithmic occupancy coordinate. |
-| $$\Delta G_{n,i \rightarrow k}$$ | Logarithmic occupancy difference across transition $i \rightarrow k$. |
-| $$i_{n}^{*}$$ | Structural macrostate: macrostate of maximum occupancy. |
+| $\mu_{n}^{(r)}$ | One realized formal microstate at $B_{n}$. |
+| $\nu_{n,i}$ | Number of realized microstate occurrences classified as macrostate $i$ within a specified finite realization domain. |
+| $\tau_{n,i}$ | Logarithmic occurrence coordinate associated with macrostate $i$. |
+| $\Delta\tau_{n,i \rightarrow k}$ | Occurrence-coordinate difference between macrostates $i$ and $k$. |
+| $c_{n,i}$ | Realized occupancy of macrostate $i$. |
+| $G_{n,i}$ | Logarithmic occupancy coordinate. |
+| $\Delta G_{n,i \rightarrow k}$ | Logarithmic occupancy difference across transition $i \rightarrow k$. |
+| $i_{n}^{\ast }$ | Structural macrostate: macrostate of maximum occupancy. |
 
 One realized microstate is
 
@@ -6654,7 +6658,7 @@ $$\Delta G_{n,i \rightarrow k} = G_{n,k} - G_{n,i} = \ln\left( \frac{c_{n,k}}{c_
 
 The structural macrostate is
 
-$$i_{n}^{*} = {*{arg\, max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
+$$i_{n}^{\ast } = {\ast {arg\  max}}_{i \in \mathcal{M}_{n}}c_{n,i}.$$
 
 The three primary count types are
 
@@ -6674,12 +6678,12 @@ These are distinct count types.
 
 | **Symbol** | **Meaning** |
 |:-------------------|:---------------------------------------------------|
-| $$\lambda_{n,i \rightarrow k}$$ | Oriented readable distinguishability interval between macrostates $i$ and $k$. |
-| $$C_{n + 1}$$ | Total enclosing constraint on the enclosing occurrence; decomposed into productive and background-associated components. Only the productive component enters local retention. |
-| $$\Delta R_{n,i \rightarrow k}$$ | Retention across the readable transition, defined by the productive component of enclosing constraint. |
-| $$\Delta A_{n,i \rightarrow k}$$ | Net local asymmetry across the transition. |
-| $$C_{n + 1}^{out}$$ | Productive/output component of enclosing constraint; defines local retention and remains readable as productive enclosing output. |
-| $$C_{n + 1}^{\Phi}$$ | Background-associated or dissipative component of enclosing constraint; contributes to the total enclosing read but not to local retention. |
+| $\lambda_{n,i \rightarrow k}$ | Oriented readable distinguishability interval between macrostates $i$ and $k$. |
+| $C_{n + 1}$ | Total enclosing constraint on the enclosing occurrence; decomposed into productive and background-associated components. Only the productive component enters local retention. |
+| $\Delta R_{n,i \rightarrow k}$ | Retention across the readable transition, defined by the productive component of enclosing constraint. |
+| $\Delta A_{n,i \rightarrow k}$ | Net local asymmetry across the transition. |
+| $C_{n + 1}^{out}$ | Productive/output component of enclosing constraint; defines local retention and remains readable as productive enclosing output. |
+| $C_{n + 1}^{\Phi}$ | Background-associated or dissipative component of enclosing constraint; contributes to the total enclosing read but not to local retention. |
 
 Distinguishability is oriented:
 
@@ -6717,22 +6721,22 @@ $$C_{n + 1} = C_{n + 1}^{out} + C_{n + 1}^{\Phi}.$$
 
 | **Symbol** | **Meaning** |
 |:---------------------------|:-------------------------------------------|
-| $$\mathcal{R}_{n}$$ | Finite readable macrostate return at $B_{n}$. |
-| $$\mathcal{C}_{n,a}$$ | Closure at peer $a$: a local return compatible with an enclosing occurrence. |
-| $$\Delta S_{n,a,\mathcal{C}}$$ | Net native logarithmic multiplicity difference around the closure. |
-| $$\Delta P_{n,a,\mathcal{C}}$$ | Accumulated directional possibility around the closure. |
-| $$\Delta R_{n,a,\mathcal{C}}$$ | Accumulated retention around the closure. |
-| $$\Delta A_{n,a,\mathcal{C}}$$ | Net enclosing-defined asymmetry remaining around the closure. |
-| $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$ | Number of completed local closure recurrences in recurrence-comparison domain $\mathcal{D}_{R}$. |
-| $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$ | Number of completed enclosing transition recurrences in the same comparison domain. |
-| $$\rho_{n + 1 \mid n,a}$$ | Enclosing recurrence count divided by representative local closure recurrence count. |
-| $$\nu_{n,a,H}$$ | Number of completed realizations of oriented closure leg $H$. |
-| $$\nu_{n,a,L}$$ | Number of completed realizations of opposed closure leg $L$. |
-| $$\eta_{n,a,\mathcal{C}}$$ | Directional occurrence-count efficiency of the completed closure. |
-| $$\Delta\tau_{n,a,\mathcal{C}}$$ | Logarithmic opposed-leg occurrence difference, $\ln\eta_{n,a,\mathcal{C}}$. |
-| $$L_{\tau,n,a,\mathcal{C}}$$ | Logarithmic nonreciprocity of the opposed leg-realization counts. |
-| $$\epsilon_{H},\epsilon_{L}$$ | Finite-count realization factors for the opposed closure legs. |
-| $$N_{i},N_{k}$$ | Finite positive counts entering the finite-count directional-efficiency construction. |
+| $\mathcal{R} _ {n}$ | Finite readable macrostate return at $B_{n}$. |
+| $\mathcal{C} _ {n,a}$ | Closure at peer $a$: a local return compatible with an enclosing occurrence. |
+| $\Delta S_{n,a,\mathcal{C}}$ | Net native logarithmic multiplicity difference around the closure. |
+| $\Delta P_{n,a,\mathcal{C}}$ | Accumulated directional possibility around the closure. |
+| $\Delta R_{n,a,\mathcal{C}}$ | Accumulated retention around the closure. |
+| $\Delta A_{n,a,\mathcal{C}}$ | Net enclosing-defined asymmetry remaining around the closure. |
+| $N_{\mathcal{D} _ {R}}\left( \mathcal{C} _ {n,a} \right)$ | Number of completed local closure recurrences in recurrence-comparison domain $\mathcal{D} _ {R}$. |
+| $N_{\mathcal{D} _ {R}}\left( \chi_{n + 1} \right)$ | Number of completed enclosing transition recurrences in the same comparison domain. |
+| $\rho_{n + 1 \mid n,a}$ | Enclosing recurrence count divided by representative local closure recurrence count. |
+| $\nu_{n,a,H}$ | Number of completed realizations of oriented closure leg $H$. |
+| $\nu_{n,a,L}$ | Number of completed realizations of opposed closure leg $L$. |
+| $\eta_{n,a,\mathcal{C}}$ | Directional occurrence-count efficiency of the completed closure. |
+| $\Delta\tau_{n,a,\mathcal{C}}$ | Logarithmic opposed-leg occurrence difference, $\ln\eta_{n,a,\mathcal{C}}$. |
+| $L_{\tau,n,a,\mathcal{C}}$ | Logarithmic nonreciprocity of the opposed leg-realization counts. |
+| $\epsilon_{H},\epsilon_{L}$ | Finite-count realization factors for the opposed closure legs. |
+| $N_{i},N_{k}$ | Finite positive counts entering the finite-count directional-efficiency construction. |
 
 Closure possibility is
 
@@ -6760,7 +6764,7 @@ $$\Delta S_{n,a,\mathcal{C}} = 0.$$
 
 **Closure recurrence**
 
-Within a common recurrence-comparison domain $\mathcal{D}_{R}$,
+Within a common recurrence-comparison domain $\mathcal{D} _ {R}$,
 
 $$\rho_{n + 1 \mid n,a} = \frac{N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)}{N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)}.$$
 
@@ -6808,15 +6812,15 @@ $$\eta_{n,a,\mathcal{C}} = \epsilon_{H}\epsilon_{L}.$$
 
 | **Symbol** | **Meaning** |
 |:------------------------|:----------------------------------------------|
-| $$\chi_{n + 1}$$ | Readable enclosing macrostate transition at $B_{n + 1}$. |
-| $$\chi_{n + 1}^{(r)}$$ | One realized occurrence associated with the enclosing transition. |
-| $$\mathfrak{D}_{n + 1,\chi}$$ | Set of joint peer closures compatible with one enclosing occurrence. |
-| $$\mathcal{C}_{n,a}$$ | Closure at selected peer a compatible with the enclosing occurrence. |
-| $$\kappa_{n}$$ | Recursive reclassification under change from $B_{n}$ to $B_{n + 1}$. |
+| $\chi_{n + 1}$ | Readable enclosing macrostate transition at $B_{n + 1}$. |
+| $\chi_{n + 1}^{(r)}$ | One realized occurrence associated with the enclosing transition. |
+| $\mathfrak{D} _ {n + 1,\chi}$ | Set of joint peer closures compatible with one enclosing occurrence. |
+| $\mathcal{C} _ {n,a}$ | Closure at selected peer a compatible with the enclosing occurrence. |
+| $\kappa_{n}$ | Recursive reclassification under change from $B_{n}$ to $B_{n + 1}$. |
 
 The enclosing compatible-closure set is
 
-$$\mathfrak{D}_{n + 1,\chi} = \left\{ \left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\}.$$
+$$\mathfrak{D}_{n + 1,\chi} = \left\lbrace\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}:\left( \mathcal{C}_{n,a} \right)_{a \in I_{n}}\text{~}\text{is~jointly~compatible~with}\text{~}\chi_{n + 1}^{(r)} \right\rbrace.$$
 
 The causal realization relation is
 
@@ -6843,12 +6847,12 @@ Recursive carry is reclassification, not reverse causation.
 
 | **Symbol** | **Meaning** |
 |:------------------------|:----------------------------------------------|
-| $$b_{n}$$ | Realized nondirectional background count at $B_{n}$. |
-| $$\Phi_{n}$$ | Logarithmic background coordinate. |
+| $b_{n}$ | Realized nondirectional background count at $B_{n}$. |
+| $\Phi_{n}$ | Logarithmic background coordinate. |
 | b~n+1~^-^ | Enclosing background count before one specified realization relation. |
 | b~n+1~^+^ | Enclosing background count after one specified realization relation. |
-| $$\delta_{\mathcal{C}}\Phi_{n + 1}$$ | Enclosing background increment associated with closure $\mathcal{C}$. |
-| $$\Delta\Phi_{n + 1 \mid n,a:b}$$ | Enclosing comparison between background counts associated with peers $a$ and $b$. |
+| $\delta_{\mathcal{C}}\Phi_{n + 1}$ | Enclosing background increment associated with closure $\mathcal{C}$. |
+| $\Delta\Phi_{n + 1 \mid n,a:b}$ | Enclosing comparison between background counts associated with peers $a$ and $b$. |
 
 Background is
 
@@ -6876,11 +6880,11 @@ This relation equates boundary-specific logarithmic count readings. It does not 
 
 | **Symbol** | **Meaning** |
 |:----------------------------|:------------------------------------------|
-| $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right)$$ | Completed representative local closure recurrences in one recurrence-comparison domain. |
-| $$N_{\mathcal{D}_{R}}\left( \chi_{n + 1} \right)$$ | Completed enclosing transition recurrences in the same domain. |
-| $$\rho_{n + 1 \mid n,a}$$ | Adjacent recurrence ratio, enclosing recurrence divided by local closure recurrence. |
-| $$\Delta A_{n,a,\mathcal{C}}$$ | Net closure asymmetry per local closure recurrence. |
-| $$C_{n + 1}\lambda_{n + 1}$$ | Constrained distinguishability per enclosing recurrence. |
+| $N_{\mathcal{D} _ {R}}\left( \mathcal{C} _ {n,a} \right)$ | Completed representative local closure recurrences in one recurrence-comparison domain. |
+| $N_{\mathcal{D} _ {R}}\left( \chi_{n + 1} \right)$ | Completed enclosing transition recurrences in the same domain. |
+| $\rho_{n + 1 \mid n,a}$ | Adjacent recurrence ratio, enclosing recurrence divided by local closure recurrence. |
+| $\Delta A_{n,a,\mathcal{C}}$ | Net closure asymmetry per local closure recurrence. |
+| $C_{n + 1}\lambda_{n + 1}$ | Constrained distinguishability per enclosing recurrence. |
 
 The adjacent recurrence ratio is
 
@@ -6908,9 +6912,9 @@ No sum or average over peers is implied.
 
 | **Symbol** | **Meaning** |
 |:------------------------|:----------------------------------------------|
-| $$\Lambda_{N \mid n}$$ | Accumulated logarithmic distinguishability scaling from $B_{n}$ to $B_{N}$. |
-| $$\Gamma_{N \mid n}$$ | Accumulated logarithmic recurrence scaling from $B_{n}$ to $B_{N}$. |
-| $$H_{N \mid n}$$ | Accumulated count-geometry imbalance. |
+| $\Lambda_{N \mid n}$ | Accumulated logarithmic distinguishability scaling from $B_{n}$ to $B_{N}$. |
+| $\Gamma_{N \mid n}$ | Accumulated logarithmic recurrence scaling from $B_{n}$ to $B_{N}$. |
+| $H_{N \mid n}$ | Accumulated count-geometry imbalance. |
 
 Define
 
@@ -6930,9 +6934,9 @@ $$H_{N \mid n} = \ln\left\lbrack \frac{\left| \lambda_{N} \right|/\left| \lambda
 
 | **Regime** | **Condition** | **Meaning** |
 |:-----------------|:-----------------|:----------------------------------|
-| Distinguishability-dominant | $$H \rightarrow + \infty$$ | Distinguishability grows relative to recurrence. |
-| Recurrence-dominant | $$H \rightarrow - \infty$$ | Recurrence grows relative to distinguishability. |
-| Jointly readable closure | $$|H| < \infty$$ | Both relations may remain jointly readable when both remain resolved. |
+| Distinguishability-dominant | $H \rightarrow + \infty$ | Distinguishability grows relative to recurrence. |
+| Recurrence-dominant | $H \rightarrow - \infty$ | Recurrence grows relative to distinguishability. |
+| Jointly readable closure | $\lvert H\rvert < \infty$ | Both relations may remain jointly readable when both remain resolved. |
 
 A mathematical limit alone is not a readability horizon. A horizon additionally requires loss of resolution of one count relation while the other remains readable.
 
@@ -6940,11 +6944,11 @@ A mathematical limit alone is not a readability horizon. A horizon additionally 
 
 | **Symbol** | **Meaning** |
 |:-----------------------|:----------------------------------------------|
-| $$B_{\alpha}$$ | Smallest realized count boundary. |
-| $$B_{\omega}$$ | Largest presently realized count boundary. |
-| $$\mathcal{O}_{\omega}$$ | Presently open macrostate path at $B_{\omega}.$ |
-| $$\mathcal{C}_{\omega}$$ | Completed terminal closure; presently not realized under the terminal postulate. |
-| $$\Delta A_{\omega,\mathcal{O}}$$ | Unresolved directional asymmetry of the terminal open path. |
+| $B_{\alpha}$ | Smallest realized count boundary. |
+| $B_{\omega}$ | Largest presently realized count boundary. |
+| $\mathcal{O} _ {\omega}$ | Presently open macrostate path at $B_{\omega}.$ |
+| $\mathcal{C} _ {\omega}$ | Completed terminal closure; presently not realized under the terminal postulate. |
+| $\Delta A_{\omega,\mathcal{O}}$ | Unresolved directional asymmetry of the terminal open path. |
 
 The lower realized limit is
 
@@ -6982,17 +6986,17 @@ This table makes explicit **where each quantity is defined**.
 
 | **Count relation** | **State-defined quantity** | **Transition-defined quantity** | **Closure / across-boundary quantity** |
 |:----------------|:----------------|:----------------|:--------------------|
-| Native multiplicity | $$W_{n,i}, S_{n,i}$$ \$ | $\Delta S_{n,i \rightarrow k}$\$ \$ | $\Delta S_{n,a,\mathcal{C}} = 0$\$ |
-| Enclosing possibility | $$P_{n,a,i}$$ | $$\Delta P_{n,a,i \rightarrow k}$$ | $$\Delta P_{n,a,\mathcal{C}}$$ |
-| State occurrence | $$\nu_{n,i}, \tau_{n,i}$$ \$ | $\Delta\tau_{n,i \rightarrow k}$\$ - | -- |
-| Closure recurrence | --- | --- | $$N_{\mathcal{D}_{R}}\left( \mathcal{C}_{n,a} \right), \rho_{n + 1 \mid n,a}$$ |
-| Occupancy | $$c_{n,i}, G_{n,i}$$ \$ | $\Delta G_{n,i \rightarrow k}$\$ - | -- |
-| Distinguishability | --- | $$\lambda_{n,i \rightarrow k}$$ | $\lambda_{n + 1}$ when read enclosingly |
-| Retention | --- | $$\Delta R_{n,i \rightarrow k}$$ | $$\Delta R_{n,a,\mathcal{C}}$$ |
-| Asymmetry | --- | $$\Delta A_{n,i \rightarrow k}$$ | $$\Delta A_{n,a,\mathcal{C}}$$ |
-| Complete leg realization | --- | --- | $$\nu_{n,a,H}, \nu_{n,a,L}$$ |
-| Leg nonreciprocity | --- | --- | $$\eta_{n,a,\mathcal{C}}, \Delta\tau_{n,a,\mathcal{C}}, L_{\tau,n,a,\mathcal{C}}$$ |
-| Background | $$b_{n}, \Phi_{n}$$ \$ | \Delta\Phi\_{n + 1 \mid n,a:b}\$ when read enclosingly \$ | $\delta_{\mathcal{C}}\Phi_{n + 1}$\$ |
+| Native multiplicity | $W_{n,i}, S_{n,i}$ | $\Delta S_{n,i \rightarrow k}$ | $\Delta S_{n,a,\mathcal{C}} = 0$ |
+| Enclosing possibility | $P_{n,a,i}$ | $\Delta P_{n,a,i \rightarrow k}$ | $\Delta P_{n,a,\mathcal{C}}$ |
+| State occurrence | $\nu_{n,i}, \tau_{n,i}$ | $\Delta\tau_{n,i \rightarrow k}$ | --- |
+| Closure recurrence | --- | --- | $N_{\mathcal{D} _ {R}}\left( \mathcal{C} _ {n,a} \right), \rho_{n + 1 \mid n,a}$ |
+| Occupancy | $c_{n,i}, G_{n,i}$ | $\Delta G_{n,i \rightarrow k}$ | --- |
+| Distinguishability | --- | $\lambda_{n,i \rightarrow k}$ | $\lambda_{n + 1}$ when read enclosingly |
+| Retention | --- | $\Delta R_{n,i \rightarrow k}$ | $\Delta R_{n,a,\mathcal{C}}$ |
+| Asymmetry | --- | $\Delta A_{n,i \rightarrow k}$ | $\Delta A_{n,a,\mathcal{C}}$ |
+| Complete leg realization | --- | --- | $\nu_{n,a,H}, \nu_{n,a,L}$ |
+| Leg nonreciprocity | --- | --- | $\eta_{n,a,\mathcal{C}}, \Delta\tau_{n,a,\mathcal{C}}, L_{\tau,n,a,\mathcal{C}}$ |
+| Background | $b_{n}, \Phi_{n}$ | $\Delta\Phi_{n + 1 \mid n,a:b}$ when read enclosingly | $\delta_{\mathcal{C}}\Phi_{n + 1}$ |
 
 The most important distinctions are:
 

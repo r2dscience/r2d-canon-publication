@@ -21,6 +21,8 @@ source_format: authoritative_markdown
 indexable: false
 ---
 
+> [Read Part IV on GitHub with all equations](https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iv)
+
 > **Authoritative Markdown Canon.** This file is the authoritative scientific source for this Part beginning with Canon revision 2026-09-25. Mathematical notation was normalized from the equation-preserving Word/OMML source into LaTeX. The September 14, 2026 integrated publication remains the archival publication baseline; explicitly listed semantic amendments define the current Markdown Canon revision.
 
 ## Preface
@@ -53,7 +55,7 @@ That distinction inverted the usual mechanical picture. The component does not g
 
 The resulting architecture was:
 
-$$\text{primitive~recursive~count} \rightarrow \text{joint~thermodynamic~readability} \rightarrow \left\{ \begin{matrix}
+$$\text{primitive~recursive~count} \rightarrow \text{joint~thermodynamic~readability} \rightarrow \left\lbrace\begin{matrix}
 \text{recurrence-dominant~read}, \\
 \text{distinguishability-dominant~read}.
 \end{matrix} \right.$$
@@ -68,10 +70,13 @@ Part IV therefore does not attempt to replace successful physical theories. Nor 
 
 The R²D formalism and the physical theories are different mathematical languages. There is no admissible universal identification such as
 
-$${C \equiv F,
-}{\Phi \equiv g_{\mu\nu},
-}{A \equiv E,
-}$$or
+$$\begin{gathered}
+{C \equiv F,}\\
+{\Phi \equiv g_{\mu\nu},}\\
+{A \equiv E,}
+\end{gathered}$$
+
+or
 
 $$\chi \equiv a.$$
 
@@ -85,7 +90,7 @@ This change in question reorganizes the usual divisions of physics. Particles, f
 
 One result from Part I becomes especially important in Part IV. Recursive multiplicity is foundational, yet neither multiplicity nor entropy needs to appear explicitly in the R²D realization law. The enclosing relation defines which distinctions are possible and which can be realized together. The counts
 
-$$\left\{ W_{n,i} \right\}$$
+$$\left\lbrace W_{n,i} \right\rbrace$$
 
 give the number of compatible realizations in each class. Entropy,
 
@@ -131,7 +136,9 @@ This supplies a natural distinction between two kinds of physical coupling proje
 
 Part IV will examine mass as the first and charge as the second. Thus, the relevant contrast is not fundamentally
 
-$$m \text{versus} q.$$It is
+$$m \text{versus} q.$$
+
+It is
 
 $$\text{magnitude~retained} \text{versus} \text{magnitude~+~orientation~retained}$$
 
@@ -176,11 +183,11 @@ Applied acceleration then becomes a differential change of one local boundary re
 
 Once many peer boundaries are considered together, another projection appears. Let
 
-$$B_{n + 1} \supset \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \supset \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 By the Part I definition of a formal microstate, a state at $B_{n + 1}$ is a compatible joint realization of those peers. Therefore, the relation among the peers belongs first to the enclosing boundary. The peers do not independently construct their common relation from below. This gives the primitive architecture:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 When the enclosing relation is omitted, the observer sees only the correlated behavior of the peers. The omitted compatibility structure is then projected as a field or as pairwise interaction. Gravity and electromagnetism become parallel at this level. For gravity, an orientation-even local coupling is read as mass,
 
@@ -278,10 +285,13 @@ An accelerating charge is especially informative because the same local boundary
 
 The conventional quantitative laws remain decisive tests. Any successful physical mapping must reproduce such facts as:
 
-$${P = 0 \text{for~uniform~inertial~motion},
-}{P \propto q^{2},
-}{P \propto a^{2},
-}$$and
+$$\begin{gathered}
+{P = 0 \text{for~uniform~inertial~motion},}\\
+{P \propto q^{2},}\\
+{P \propto a^{2},}
+\end{gathered}$$
+
+and
 
 $$I \propto r^{- 2}.$$
 
@@ -315,7 +325,9 @@ $$\begin{aligned}
 
 These need not begin as three independent ontologies. They can be different physical coordinates of one recursively organized occurrence. Only after those physical reads have been established does it become useful to introduce the empirical quantum mappings
 
-$$E = \hslash\omega$$and
+$$E = \hslash\omega$$
+
+and
 
 $$p = \hslash k,$$
 
@@ -345,23 +357,25 @@ The gauge connection is indispensable to the physical representation. It is not 
 
 Part IV will therefore proceed in the order required by the R²D primitives rather than by the historical divisions of physics:
 
-$${\text{counting~structure}
-}{\downarrow
-}{\text{boundary~coupling}
-}{\downarrow
-}{\text{background~reference}
-}{\downarrow
-}{\text{shared~enclosing~relation}
-}{\downarrow
-}{\text{field~projection}
-}{\downarrow
-}{\text{areal~boundary}
-}{\downarrow
-}{\text{recursive~occurrence~and~radiatio}\text{n}
-}{\downarrow
-}{\text{wave,~phase,~and~particle~reads}
-}{\downarrow
-}{\text{gauge~invariance}.}$$
+$$\begin{gathered}
+{\text{counting~structure}}\\
+{\downarrow}\\
+{\text{boundary~coupling}}\\
+{\downarrow}\\
+{\text{background~reference}}\\
+{\downarrow}\\
+{\text{shared~enclosing~relation}}\\
+{\downarrow}\\
+{\text{field~projection}}\\
+{\downarrow}\\
+{\text{areal~boundary}}\\
+{\downarrow}\\
+{\text{recursive~occurrence~and~radiatio}\text{n}}\\
+{\downarrow}\\
+{\text{wave,~phase,~and~particle~reads}}\\
+{\downarrow}\\
+{\text{gauge~invariance}.}
+\end{gathered}$$
 
 The resulting physical descriptions remain different. Gravity is not electromagnetism. Mass is not charge. A photon is not a gauge potential. A metric is not multiplicity. A phase is not recurrence itself. The claim is not that these quantities are secretly synonyms. The claim is that their apparently different ontologies can be organized by one invariant recursive count architecture before those domain-specific physical coordinates are introduced. This is the purpose of Part IV.
 
@@ -403,7 +417,7 @@ Part I calls this the **hidden structure** of R²D: recursive multiplicity is no
 
 A physical coordinate can be assigned only after the boundary has distinguished what it measures. Consider the list
 
-$$\left\{ W_{n,i} \right\}.$$
+$$\left\lbrace W_{n,i} \right\rbrace.$$
 
 How much of the enclosing relationship can we recover from it? In Addendum 170, §170.2, two enclosing rules each admit 128 complete records. Every record admitted by one is excluded by the other.
 
@@ -493,7 +507,7 @@ that same realized change may instead occur only as a change between formal micr
 
 Part I therefore rejects the ordinary picture in which a single microscopic world remains fully defined and observers merely choose how much of it to resolve. Changing the boundary changes the count domain. A macrostate transition at one boundary acquires different state meaning at another, and a completed local closure need not survive as the same recognizable path at the enclosing boundary. Thus:
 
-$$recursive replacement \neq ordinary coarse graining.$$
+$$\text{recursive~replacement} \neq \text{ordinary~coarse~graining}.$$
 
 What disappears from one boundary has not necessarily ceased to exist relative to another. It has ceased to possess the same count identity.
 
@@ -543,7 +557,7 @@ The quantity $X$ can be entirely real. It can be measurable. It can participate 
 
 Projection means only that the physical coordinate is not assumed to be the primitive count structure from which its readability ultimately arises. Thus:
 
-$$projected \neq unreal.$$
+$$\text{projected} \neq \text{unreal}.$$
 
 The relevant distinction is between **boundary-relative physical reality** and **boundary-independent primitive ontology**.
 
@@ -571,13 +585,15 @@ The error occurs only when the readable remainder is promoted from a boundary-sp
 
 R²D reserves **epiphenomenological projection** for this stronger step. Suppose an enclosing relation organizes local realization:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 The enclosing relation may become unreadable or be deliberately omitted. Its local consequences remain. The observer now reconstructs causal explanation entirely from those readable consequences. Thus:
 
-$$\text{enclosing~organization} \rightarrow \text{local~realization}$$is replaced by
+$$\text{enclosing~organization} \rightarrow \text{local~realization}$$
 
-$$local realization \rightarrow local realization.$$
+is replaced by
+
+$$\text{local~realization} \rightarrow \text{local~realization}.$$
 
 The mathematical description may remain excellent. What changes is the assigned source of agency. Part I defines EP projection precisely as promotion of a readable consequence of recursive organization into the primitive cause of that organization. This causal reassignment commonly develops in stages.
 
@@ -595,7 +611,7 @@ Once independently primitive objects have been assumed, persistent correlation a
 
 Peer boundaries can remain correlated because the same enclosing boundary defines which joint realizations are compatible. Thus:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,a},B_{n,b} \right\}$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,a},B_{n,b} \right\rbrace$$
 
 can produce stable relations between
 
@@ -617,13 +633,19 @@ The third step follows almost inevitably. Once independently primitive objects a
 
 Part I therefore places object, interaction, and organizing structure into a natural sequence. Recursive organization becomes
 
-$$\text{recursive~organization}$$becomes
+$$\text{recursive~organization}$$
 
-$$\text{primitive~objec}\text{t}$$then
+becomes
 
-$$\text{object-object~interactio}\text{n}$$then
+$$\text{primitive~objec}\text{t}$$
 
-$$field or geometry organizing that interaction.$$
+then
+
+$$\text{object-object~interactio}\text{n}$$
+
+then
+
+$$\text{field~or~geometry~organizing~that~interaction}.$$
 
 Part IV will repeatedly encounter this sequence.
 
@@ -701,9 +723,11 @@ This distinction explains why projection is so difficult to detect empirically. 
 
 The law works. The correlation is genuine. Nothing in the measurement itself reveals whether the local objects generate the relation or jointly realize an enclosing one. Thus, two causal narratives can preserve the same measured relation:
 
-$$\text{enclosing~relation} \Rightarrow \text{peer~realizations}$$and
+$$\text{enclosing~relation} \Rightarrow \text{peer~realizations}$$
 
-$$peer A \rightarrow peer B$$
+and
+
+$$\text{peer~}A \rightarrow \text{peer~}B$$
 
 The empirical distinction therefore cannot be settled merely by showing that the second equation fits observations.
 
@@ -727,7 +751,7 @@ Is the surviving quantity represented as an object, interaction, field, geometry
 
 This produces the methodological sequence
 
-$$count structure \rightarrow readability \rightarrow physical projection.$$
+$$\text{count~structure} \rightarrow \text{readability} \rightarrow \text{physical~projection}.$$
 
 Only after those steps have been separated should the conventional physical law be introduced.
 
@@ -741,12 +765,15 @@ Projection is not permission to ignore quantitative physics. It is a claim about
 
 The distinction is important enough to state as a rule. Part IV will not use equations of the form
 
-$${P = \text{physical~field},
-}{C = \text{force},
-}{\Phi = \text{metric},
-}$$or
+$$\begin{gathered}
+{P = \text{physical~field},}\\
+{C = \text{force},}\\
+{\Phi = \text{metric},}
+\end{gathered}$$
 
-$$\chi = acceleration$$
+or
+
+$$\chi = \text{acceleration}$$
 
 unless an independently established physical mapping justifies that statement in a specified system.
 
@@ -776,7 +803,7 @@ Finally, Chapter 8 examines **gauge invariance** as a physical instance of prese
 
 The order is therefore:
 
-$$counting \rightarrow coupling \rightarrow reference \rightarrow field \rightarrow area \rightarrow radiation \rightarrow wave/particle \rightarrow gauge.$$
+$$\text{counting} \rightarrow \text{coupling} \rightarrow \text{reference} \rightarrow \text{field} \rightarrow \text{area} \rightarrow \text{radiation} \rightarrow \text{wave/particle} \rightarrow \text{gauge}.$$
 
 The sequence does not claim that one physical object literally transforms into the next. It is the order in which physical projection becomes intelligible from the underlying count architecture.
 
@@ -786,7 +813,7 @@ The sequence does not claim that one physical object literally transforms into t
 
 At boundary $B_{n}$, the enclosing count organization defines the readable classes and their compatible joint realizations. The multiplicities
 
-$$\left\{ W_{n,i} \right\}$$
+$$\left\lbrace W_{n,i} \right\rbrace$$
 
 count the realizations in each class, and
 
@@ -802,7 +829,7 @@ A domain-specific physical quantity is a readable coordinate assigned to a recur
 
 Thus:
 
-$$boundary - relative reality \not\Rightarrow boundary - independent primitiveness.$$
+$$\text{boundary~-~relative~reality} \not\Rightarrow \text{boundary~-~independent~primitiveness}.$$
 
 Projection is unavoidable whenever only part of the recursive relation remains physically readable.
 
@@ -830,7 +857,7 @@ Different physical coordinate descriptions may therefore represent the same recu
 
 A projected theory can preserve exact or extremely accurate correlations among readable quantities because those correlations are stable consequences of the omitted recursive organization. Therefore:
 
-$$predictive success \not\Rightarrow primitive ontology.$$
+$$\text{predictive~success} \not\Rightarrow \text{primitive~ontology}.$$
 
 The empirical success of a physical law determines the accuracy of its readable relation. It does not, by itself, determine the deepest causal assignment.
 
@@ -838,7 +865,7 @@ The empirical success of a physical law determines the accuracy of its readable 
 
 A particle, force, field, metric, potential, wavefunction, organism, or market can be a real boundary-specific physical or scientific object. R²D does not require these objects to be illusions. It requires only that their ontological status remain indexed to the boundary that defines them. Thus:
 
-$$projected object \neq illusory object.$$
+$$\text{projected~object} \neq \text{illusory~object}.$$
 
 The projection error begins only when local reality is promoted to boundary-independent primitive causality.
 
@@ -846,7 +873,9 @@ The projection error begins only when local reality is promoted to boundary-inde
 
 Part IV begins with a result that is easy to state but radical in consequence. The physical world does not have to be built from the physical coordinates through which we observe it. Before physical coordinates are introduced, R²D defines a boundary-indexed counting architecture. At boundary $B_{n}$,
 
-$$W_{n,i}$$defines possible count. Its logarithm
+$$W_{n,i}$$
+
+defines possible count. Its logarithm
 
 $$S_{n,i}$$
 
@@ -930,7 +959,7 @@ $$B_{n,a}\overset{\text{physical~projection}}{\rightarrow}\kappa_{a}.$$
 
 Different physical regimes can assign different units and different observable meanings to this coupling. The central proposal of this chapter is that mass and charge occupy the **same projection role**:
 
-$$local boundary \rightarrow boundary - specific coupling to an enclosing relation.$$
+$$\text{local~boundary} \rightarrow \text{boundary~-~specific~coupling~to~an~enclosing~relation}.$$
 
 Their difference is not that one is a coupling and the other is something else. Their difference is whether the projected coupling retains an orientation that exists in the underlying count structure.
 
@@ -938,7 +967,9 @@ Their difference is not that one is a coupling and the other is something else. 
 
 Orientation does not have to be introduced from electromagnetism. Part I already requires it. For a readable local transition
 
-$$i \rightarrow k,$$the distinguishable interval
+$$i \rightarrow k,$$
+
+the distinguishable interval
 
 $$\lambda_{n,a,i \rightarrow k}$$
 
@@ -958,17 +989,21 @@ Part I also defines retention as transition specific, so retention inherits the 
 
 Consider the minimal nontrivial readable state structure:
 
-$$\mathcal{M}_{n,a} = \left\{ i,k \right\}.$$
+$$\mathcal{M}_{n,a} = \left\lbrace i,k \right\rbrace.$$
 
 There are two readable alternatives and therefore two opposed transition orientations:
 
-$$i \rightarrow k$$and
+$$i \rightarrow k$$
+
+and
 
 $$k \rightarrow i.$$
 
 A completed two-state return can likewise be read in two opposed orientations. Denote them
 
-$$\mathcal{C}_{n,a}^{+}$$and
+$$\mathcal{C}_{n,a}^{+}$$
+
+and
 
 $$\mathcal{C}_{n,a}^{-}.$$
 
@@ -982,7 +1017,9 @@ It does not determine which one is directionally favored.
 
 This distinction is already established in Part I. The native multiplicity landscape defines the possible realizations of the local macrostates. It does not, by itself, determine which realization is directionally favored under an enclosing condition. For local states $i$ and $k$, possibility is determined by the multiplicity of compatible enclosing realizations. If the two states possess equal compatible enclosing extension,
 
-$$K_{n + 1 \mid n,i} = K_{n + 1 \mid n,k},$$then
+$$K_{n + 1 \mid n,i} = K_{n + 1 \mid n,k},$$
+
+then
 
 $$\Delta P_{n,i \rightarrow k} = 0.$$
 
@@ -990,7 +1027,9 @@ Therefore, even an enormous enclosing multiplicity produces no local direction i
 
 Direction requires unequal enclosing compatibility. Thus:
 
-$$\text{binaryity} \rightarrow \text{opposed~alternatives}\text{.}$$but
+$$\text{binaryity} \rightarrow \text{opposed~alternatives}\text{.}$$
+
+but
 
 $$\text{binaryity}\not\Rightarrow \text{preferred direction}.$$
 
@@ -1000,7 +1039,9 @@ The source of local directional realization lies outside the native binary lands
 
 For the local transition
 
-$$i \rightarrow k,$$directional possibility is
+$$i \rightarrow k,$$
+
+directional possibility is
 
 $$\Delta P_{n,a,i \rightarrow k}.$$
 
@@ -1024,7 +1065,7 @@ $$\text{local~binary~architecture} + \text{enclosing~asymmetry} \rightarrow \tex
 
 The importance of muscle now becomes broader than mechanics. A myosin switch is effectively binary over the relevant structural classification. The two-state landscape supplies the local alternatives. It does not independently supply the directional asymmetry under which those alternatives are realized. The enclosing biochemical and mechanical relation biases occupancy within that fixed native structure. Thus, muscle provides a directly readable example of the general sequence
 
-$$binary state architecture + enclosing asymmetry \rightarrow directional realization.$$
+$$\text{binary~state~architecture} + \text{enclosing~asymmetry} \rightarrow \text{directional~realization}.$$
 
 The switch realizes the direction. It does not generate the direction. This is exactly the architecture needed for a signed coupling.
 
@@ -1060,7 +1101,9 @@ $$B_{n + 1}.$$
 
 But Part I does not assume that the detailed local path remains recoverable there. Indeed, distinct subordinate closures can belong to the same enclosing occurrence class. Recursive carry can therefore preserve count meaning while eliminating the recoverable identity of the particular subordinate path. This means the two local orientations
 
-$$\mathcal{C}_{n,a}^{+}$$and
+$$\mathcal{C}_{n,a}^{+}$$
+
+and
 
 $$\mathcal{C}_{n,a}^{-}$$
 
@@ -1074,7 +1117,7 @@ $$\pi_{n + 1}\left( \mathcal{C}_{n,a}^{+} \right) = \pi_{n + 1}\left( \mathcal{C
 
 Then the enclosing boundary does not distinguish the two local orientations. The orientation has been recursively replaced. Its local sign no longer survives as an independent enclosing distinction. Only orientation-even information can remain readable. Schematically:
 
-$$\left\{ \mathcal{C}^{+},\mathcal{C}^{-} \right\} \rightarrow \left\lbrack \mathcal{C} \right\rbrack.$$
+$$\left\lbrace\mathcal{C}^{+},\mathcal{C}^{-} \right\rbrace\rightarrow \left\lbrack \mathcal{C} \right\rbrack.$$
 
 The two local possibilities now belong to one enclosing equivalence class. The sign has disappeared from the new readable state structure. This is a pure counting operation. Nothing physical has yet been called mass.
 
@@ -1086,7 +1129,7 @@ $$\pi_{n + 1}\left( \mathcal{C}_{n,a}^{+} \right) \neq \pi_{n + 1}\left( \mathca
 
 The enclosing boundary continues to classify the two orientation classes differently. The local path need not remain fully readable. But its orientation survives recursive replacement as a distinction. The receiving boundary therefore admits an orientation index
 
-$$\sigma_{a} \in \left\{ - ,1 + 1 \right\}.$$
+$$\sigma_{a} \in \left\lbrace- ,1 + 1 \right\rbrace.$$
 
 This is the critical count structure required for a signed physical coupling.
 
@@ -1096,7 +1139,9 @@ This is the critical count structure required for a signed physical coupling.
 
 Let
 
-$$\mathcal{C}_{n,a}^{+}$$and
+$$\mathcal{C}_{n,a}^{+}$$
+
+and
 
 $$\mathcal{C}_{n,a}^{-}$$
 
@@ -1110,7 +1155,9 @@ $$\pi_{n + 1}\left( \mathcal{C}_{n,a}^{+} \right) \neq \pi_{n + 1}\left( \mathca
 
 The resulting enclosing orientation class is denoted
 
-$$\sigma_{a} = \pm 1.$$If instead
+$$\sigma_{a} = \pm 1.$$
+
+If instead
 
 $$\pi_{n + 1}\left( \mathcal{C}_{n,a}^{+} \right) = \pi_{n + 1}\left( \mathcal{C}_{n,a}^{-} \right),$$
 
@@ -1122,11 +1169,15 @@ This definition contains no electromagnetism. It is a consequence of boundary-re
 
 A physical boundary coupling can now be written in its most general signed form as
 
-$$\kappa_{a} = \sigma_{a} \mid \kappa_{a} \mid$$where
+$$\kappa_{a} = \sigma_{a} \mid \kappa_{a} \mid$$
 
-$$\mid \kappa_{a} \mid \geq 0$$is the coupling magnitude and
+where
 
-$$\sigma_{a} \in \left\{ - ,1 + 1 \right\}$$
+$$\mid \kappa_{a} \mid \geq 0$$
+
+is the coupling magnitude and
+
+$$\sigma_{a} \in \left\lbrace- ,1 + 1 \right\rbrace$$
 
 is a retained orientation class. If orientation has been quotiented out, only
 
@@ -1153,7 +1204,9 @@ $$\sigma_{a} \mid \kappa_{a} \mid \overset{\text{electromagnetic~read}}{\rightar
 
 Therefore:
 
-$$m_{a} = \text{orientation-even~boundary~coupling~read}\text{.}$$whereas
+$$m_{a} = \text{orientation-even~boundary~coupling~read}\text{.}$$
+
+whereas
 
 $$q_{a} = \text{orientation-retaining~boundary~coupling~read}\text{.}$$
 
@@ -1181,9 +1234,13 @@ What differs is not the mass. What differs is the enclosing relation in which th
 
 Charge differs because its coupling preserves a signed class:
 
-$$q_{a} = \sigma_{a} \mid q_{a} \mid .$$Thus the two charge orientations are
+$$q_{a} = \sigma_{a} \mid q_{a} \mid .$$
 
-$$q_{a} > 0$$and
+Thus the two charge orientations are
+
+$$q_{a} > 0$$
+
+and
 
 $$q_{a} < 0.$$
 
@@ -1197,13 +1254,15 @@ No physical relation should depend upon that global relabeling. This is already 
 
 Take two peer boundaries
 
-$$B_{n,a}$$and
+$$B_{n,a}$$
+
+and
 
 $$B_{n,b}$$
 
 with retained orientation classes
 
-$$\sigma_{a},\sigma_{b} \in \left\{ - ,1 + 1 \right\}.$$
+$$\sigma_{a},\sigma_{b} \in \left\lbrace- ,1 + 1 \right\rbrace.$$
 
 Define their relative orientation by
 
@@ -1219,8 +1278,10 @@ $$\Sigma_{ab} = - 1$$
 
 when they oppose. Now reverse the labels globally:
 
-$${\sigma_{a} \rightarrow - \sigma_{a},
-}{\sigma_{b} \rightarrow - \sigma_{b}.}$$
+$$\begin{gathered}
+{\sigma_{a} \rightarrow - \sigma_{a},}\\
+{\sigma_{b} \rightarrow - \sigma_{b}.}
+\end{gathered}$$
 
 Their relative orientation remains
 
@@ -1236,12 +1297,16 @@ This is the natural binary relational quantity. The absolute sign convention is 
 
 Write the physical charge reads as
 
-$${q_{a} = \sigma_{a} \mid q_{a} \mid ,
-}{q_{b} = \sigma_{b} \mid q_{b} \mid .}$$
+$$\begin{gathered}
+{q_{a} = \sigma_{a} \mid q_{a} \mid ,}\\
+{q_{b} = \sigma_{b} \mid q_{b} \mid .}
+\end{gathered}$$
 
 Then
 
-$$q_{a}q_{b} = \sigma_{a}\sigma_{b} \mid q_{a} \mid \mid q_{b} \mid .$$Hence:
+$$q_{a}q_{b} = \sigma_{a}\sigma_{b} \mid q_{a} \mid \mid q_{b} \mid .$$
+
+Hence:
 
 $$q_{a}q_{b} = \Sigma_{ab} \mid q_{a} \mid \mid q_{b} \mid .$$
 
@@ -1289,7 +1354,7 @@ $$\sigma_{a}$$
 
 describes which retained orientation class the boundary occupies. Thus:
 
-$$q_{a} = \underset{\text{coupling~magnitude}}{\overset{\mid q_{a} \mid}{︸}}\text{\:\,}\underset{\text{retained~orientation}}{\overset{\sigma_{a}}{︸}}.$$
+$$q_{a} = \underbrace{\mid q_{a} \mid}_{\text{coupling~magnitude}}\quad \underbrace{\sigma_{a}}_{\text{retained~orientation}}.$$
 
 The two should not be explained by the same mechanism. The counting derivation developed here addresses the second. It does not yet determine the observed magnitude of elementary charge.
 
@@ -1321,17 +1386,19 @@ These are genuine physical burdens. They should not be hidden behind the structu
 
 The orientation formulation does, however, immediately clarify neutrality. For an enclosing boundary containing charged peers,
 
-$$\left\{ B_{n,\alpha} \right\},$$
+$$\left\lbrace B_{n,\alpha} \right\rbrace,$$
 
 the physical electromagnetic coupling read can sum to
 
-$$Q = \sum_{\alpha}q_{\alpha}.$$If
+$$Q = \sum_{\alpha}q_{\alpha}.$$
+
+If
 
 $$Q = 0,$$
 
 the enclosing classification has no net readable orientation-weighted coupling. The subordinate orientations have not ceased to exist at their own boundaries. They have cancelled in the enclosing read. Thus:
 
-$$electromagnetic neutrality = loss of net oriented coupling at the enclosing boundary.$$
+$$\text{electromagnetic~neutrality} = \text{loss~of~net~oriented~coupling~at~the~enclosing~boundary}.$$
 
 This is another example of recursive replacement.
 
@@ -1379,7 +1446,9 @@ $$q \rightarrow - q.$$
 
 Charge is consequently orientation odd:
 
-$$q( - \sigma) = - q(\sigma).$$Mass is orientation even:
+$$q( - \sigma) = - q(\sigma).$$
+
+Mass is orientation even:
 
 $$m( - \sigma) = m(\sigma).$$
 
@@ -1418,7 +1487,7 @@ $$\Sigma_{ab}.$$
 
 That permits its physical orientation to reverse between the two relational classes. Thus:
 
-$$single - boundary scalar \rightarrow even in \sigma,$$
+$$\text{single~-~boundary~scalar} \rightarrow \text{even~in~}\sigma,$$
 
 whereas
 
@@ -1430,16 +1499,17 @@ This is exactly the algebraic structure required for an orientation-sensitive in
 
 This order is important. The field does not create charge polarity. Gauge symmetry does not create charge polarity. Electromagnetic force does not create charge polarity. The binary orientation structure exists before any of those projected descriptions are introduced. The sequence is:
 
-$${\text{binary~count~structure}
-}{\downarrow
-}{\text{opposed~local~orientations}
-}{\downarrow
-}{\text{enclosing~asymmetry~selects~realization}
-}{\downarrow
-}{\text{recursive~classification~retains~orientation}
-}{\downarrow
-}{q = \sigma \mid q \mid .
-}$$
+$$\begin{gathered}
+{\text{binary~count~structure}}\\
+{\downarrow}\\
+{\text{opposed~local~orientations}}\\
+{\downarrow}\\
+{\text{enclosing~asymmetry~selects~realization}}\\
+{\downarrow}\\
+{\text{recursive~classification~retains~orientation}}\\
+{\downarrow}\\
+{q = \sigma \mid q \mid .}
+\end{gathered}$$
 
 Only afterward does the shared enclosing relation among charged peers acquire a physical field description. That field will be the subject of a later chapter.
 
@@ -1463,7 +1533,7 @@ Muscle therefore supplies the empirical prototype for direction. Charge supplies
 
 The orientation result raises an obvious geometric possibility. A cyclic physical representation in two dimensions possesses two natural orientations:
 
-$$\circlearrowright and \circlearrowleft.$$
+$$\circlearrowright\text{~and~}\circlearrowleft.$$
 
 These provide an intuitive geometric read of
 
@@ -1471,11 +1541,11 @@ $$\sigma = \pm 1.$$
 
 It is therefore tempting to propose
 
-$$charge \leftrightarrow oriented 2D closure read.$$
+$$\text{charge} \leftrightarrow \text{oriented~2D~closure~read}.$$
 
 Likewise, an enclosing isotropic realization that no longer distinguishes the two subordinate orientations might naturally be associated with a more enclosing spatial read such as a three-dimensional well. This would suggest
 
-$$oriented 2D closure \rightarrow charge - like coupling.$$
+$$\text{oriented~2D~closure} \rightarrow \text{charge~-~like~coupling}.$$
 
 followed by
 
@@ -1491,11 +1561,11 @@ Whether the physical realization of that orientation is specifically two-dimensi
 
 The same caution applies to mass. Part III and the gravitational development suggest that the physical mass projection may occur where orientation has been replaced by an enclosing isotropic relation. That makes a three-dimensional physical read plausible. But Part I does not prove
 
-$$m = 3D multiplicity well.$$
+$$m = \text{3D~multiplicity~well}.$$
 
 The count statement is instead:
 
-$$mass - like coupling does not retain the relevant subordinate orientation.$$
+$$\text{mass~-~like~coupling~does~not~retain~the~relevant~subordinate~orientation}.$$
 
 A later physical geometry may show that the orientation-even projection corresponds naturally to three-dimensional enclosure. If so, the dimensional hierarchy would follow from the prior count hierarchy rather than being assumed as its cause.
 
@@ -1525,7 +1595,7 @@ $$q_{a}$$
 
 does not, by itself, define an electric field. Those effects require an enclosing relation containing multiple peer boundaries. Thus:
 
-$$local coupling \neq field.$$
+$$\text{local~coupling} \neq \text{field}.$$
 
 The coupling tells us how the local boundary participates in an enclosing physical relation. The next question is what supplies the reference against which any change in that participation can be read. That brings Part IV first to background and motion. Only afterward will many coupled peers be assembled into the shared-boundary field relation.
 
@@ -1551,7 +1621,9 @@ $$\mathcal{C}^{+}, \mathcal{C}^{-}.$$
 
 Binaryity therefore supplies polarity. It does not supply directional preference. Directional realization requires unequal enclosing compatibility and constraint. Thus:
 
-$$\text{binaryity} \rightarrow \text{opposed~alternatives}$$while
+$$\text{binaryity} \rightarrow \text{opposed~alternatives}$$
+
+while
 
 $$\text{enclosing~asymmetry} \rightarrow \text{favored~realization}\text{.}$$
 
@@ -1579,7 +1651,7 @@ orientation has been quotiented out at the enclosing boundary.
 
 The physical mass projection reads coupling magnitude without retaining the relevant orientation:
 
-$$m = orientation - even boundary coupling.$$
+$$m = \text{orientation~-~even~boundary~coupling}.$$
 
 The physical charge projection retains both coupling magnitude and orientation:
 
@@ -1639,7 +1711,9 @@ Part I establishes that directional possibility is defined through unequal enclo
 
 But a transient directional realization is not yet charge. Charge requires orientation itself to survive recursive replacement. Let
 
-$$\mathcal{C}^{+}$$and
+$$\mathcal{C}^{+}$$
+
+and
 
 $$\mathcal{C}^{-}$$
 
@@ -1663,9 +1737,11 @@ $$\kappa = \sigma \mid \kappa \mid .$$
 
 Part IV identifies the two principal physical reads:
 
-$$m = \text{orientation-even~coupling}\text{.}$$and
+$$m = \text{orientation-even~coupling}\text{.}$$
 
-$$q = orientation - retaining coupling.$$
+and
+
+$$q = \text{orientation~-~retaining~coupling}.$$
 
 This is the structural relationship between mass and charge. They are not the same physical quantity. They occupy the same projection position. Mass retains coupling magnitude after orientation has been replaced. Charge retains both magnitude and orientation. For two charged peers, the relative orientation
 
@@ -1735,7 +1811,9 @@ $$N_{T}$$
 
 and define the enclosing distinction
 
-$$N_{H} - N_{T}.$$The nondirectional condition is
+$$N_{H} - N_{T}.$$
+
+The nondirectional condition is
 
 $$N_{H} - N_{T} = 0.$$
 
@@ -1765,7 +1843,9 @@ It describes how many enclosing realizations are compatible with a local possibi
 
 Background,
 
-$$b_{n},$$is already realized count. Therefore:
+$$b_{n},$$
+
+is already realized count. Therefore:
 
 $$\boxed{\Phi_{n} \neq P_{n}.}$$
 
@@ -1827,7 +1907,7 @@ $$\begin{aligned}
 
 Temperature does not define which way the gas is moving. A gas can have the same temperature in different bulk frames. Conversely, changing the bulk frame need not change its temperature. Thus:
 
-$$temperature \neq background frame.$$
+$$\text{temperature} \neq \text{background~frame}.$$
 
 The two are physical reads of different aspects of one enclosing statistical relation.
 
@@ -1835,7 +1915,7 @@ The two are physical reads of different aspects of one enclosing statistical rel
 
 This also clarifies what a thermometer measures. No single kinetic occurrence contains temperature. A molecule can possess a physical velocity. It does not thereby possess the temperature of the ensemble. Temperature is inferred from or equilibrated with an enclosing statistical relation. Thus, there can be microscopic dynamics of a thermometer, but the temperature it reads is not a purely same-boundary kinetic property. The physical architecture is:
 
-$$\left\{ \text{local~kinetic~occurrences} \right\} \rightarrow \text{enclosing~statistical~relation} \rightarrow T\text{~read}\text{.}$$
+$$\left\lbrace\text{local~kinetic~occurrences} \right\rbrace\rightarrow \text{enclosing~statistical~relation} \rightarrow T\text{~read}\text{.}$$
 
 Or, in R²D language:
 
@@ -1883,19 +1963,29 @@ The background is the reference relation. It cannot be projected onto one of the
 
 Now consider physical motion dynamically. Let
 
-$$B_{n,a}$$possess readable macrostates
+$$B_{n,a}$$
 
-$$i, i + 1, \ldots$$with physical position reads
+possess readable macrostates
 
-$$x_{i}, x_{i + 1}, \ldots$$Then a local readable transition
+$$i, i + 1, \ldots$$
 
-$$i \rightarrow i + 1$$acquires the physical position read
+with physical position reads
+
+$$x_{i}, x_{i + 1}, \ldots$$
+
+Then a local readable transition
+
+$$i \rightarrow i + 1$$
+
+acquires the physical position read
 
 $$x_{i} \rightarrow x_{i + 1}.$$
 
 The position coordinate therefore belongs first to the local macrostate distinction. It is not necessary to begin with a point object moving continuously through a pre-existing trajectory. The primitive count relation is simply:
 
-$$\text{one~readable~local~macrostate} \rightarrow \text{another~readable~local~macrostate}\text{.}$$The physical displacement
+$$\text{one~readable~local~macrostate} \rightarrow \text{another~readable~local~macrostate}\text{.}$$
+
+The physical displacement
 
 $$\Delta x = x_{i + 1} - x_{i}$$
 
@@ -1931,7 +2021,9 @@ $$F_{a}$$
 
 biases the local positional realization. The boundary changes macrostate:
 
-$$i \rightarrow i + 1.$$Physically,
+$$i \rightarrow i + 1.$$
+
+Physically,
 
 $$x_{i} \rightarrow x_{i + 1}.$$
 
@@ -1953,7 +2045,7 @@ $$F_{a} \rightarrow \Delta x_{a} \rightarrow F_{a}\text{~relaxation} \rightarrow
 
 The local position does not return to its original value. The **constraint relation** closes while the positional macrostate advances. This is an anisotropic closure. The same physical geometry appears in muscle:
 
-$$possibility \rightarrow force \rightarrow position change \rightarrow force relaxation \rightarrow regeneration.$$
+$$\text{possibility} \rightarrow \text{force} \rightarrow \text{position~change} \rightarrow \text{force~relaxation} \rightarrow \text{regeneration}.$$
 
 In externally driven mechanics, the physical direction is reversed in the sense that the experiment begins by supplying the constraint. The recursive geometry is the same.
 
@@ -2001,17 +2093,19 @@ $$v = \frac{dx}{dt}$$
 
 inside one continuous spacetime geometry. R²D begins from two different count relations. At $B_{n}$:
 
-$$readable positional distinction.$$
+$$\text{readable~positional~distinction}.$$
 
 At $B_{n + 1}$:
 
-$$recurrence of the enclosing occurrence relative to background.$$
+$$\text{recurrence~of~the~enclosing~occurrence~relative~to~background}.$$
 
 Only after a physical clock calibration is supplied can those count relations be compressed into
 
-$$v.$$Thus:
+$$v.$$
 
-$$v = physical cross - boundary read of positional realization relative to background..$$
+Thus:
+
+$$v = \text{physical~cross~-~boundary~read~of~positional~realization~relative~to~background}..$$
 
 The calculus expression
 
@@ -2045,17 +2139,23 @@ $$\mathbf{v}_{\Phi,a} = \mathbf{v}_{a} - \mathbf{u}_{n + 1}^{\Phi},$$
 
 one can compare successive velocity occurrences. For two successive enclosing states,
 
-$$\mathbf{v}_{\Phi,a}^{(1)}$$and
+$$\mathbf{v}_{\Phi,a}^{(1)}$$
 
-$$\mathbf{v}_{\Phi,a}^{(2)},$$define
+and
 
-$$\Delta\mathbf{v}_{\Phi,a} = \mathbf{v}_{\Phi,a}^{(2)} - \mathbf{v}_{\Phi,a}^{(1)}.$$After physical clock calibration,
+$$\mathbf{v}_{\Phi,a}^{(2)},$$
+
+define
+
+$$\Delta\mathbf{v}_{\Phi,a} = \mathbf{v}_{\Phi,a}^{(2)} - \mathbf{v}_{\Phi,a}^{(1)}.$$
+
+After physical clock calibration,
 
 $$\mathbf{a}_{a} = \frac{d\mathbf{v}_{\Phi,a}}{dt}.$$
 
 Applied acceleration is therefore not a primitive change in a primitive velocity. It is a physical read of changing enclosing motion of one selected boundary relative to its immediate background. Thus:
 
-$$a = differential motion of one peer relative to its enclosing reference.$$
+$$a = \text{differential~motion~of~one~peer~relative~to~its~enclosing~reference}.$$
 
 This will become important when Chapter 4 distinguishes $a$ from $g$.
 
@@ -2079,9 +2179,13 @@ belongs to conventional mechanics. R²D supplies the boundary architecture withi
 
 Chapter 2 identified mass as an orientation-even boundary-coupling read. Now its mechanical role becomes visible. The local boundary
 
-$$B_{n,a}$$has coupling read
+$$B_{n,a}$$
 
-$$m_{a}.$$Its enclosing motion change is read as
+has coupling read
+
+$$m_{a}.$$
+
+Its enclosing motion change is read as
 
 $$a_{a}.$$
 
@@ -2137,7 +2241,9 @@ Both are persistent enclosing classifications. The primitive distinction is not 
 
 The same ordering changes the interpretation of kinetic energy. Once the physical quantities
 
-$$m$$ and
+$$m$$
+
+ and
 
 $$v_{\Phi}$$
 
@@ -2167,15 +2273,25 @@ $$\boxed{K \rightarrow \text{background~reference}.}$$
 
 The familiar object "a moving mass" compresses several recursive relations into one physical phrase. It contains:
 
-$$B_{n,a},$$the local boundary;
+$$B_{n,a},$$
 
-$$m_{a},$$its orientation-even coupling read;
+the local boundary;
 
-$$x_{a},$$its local positional macrostate read;
+$$m_{a},$$
 
-$$\mathcal{C}_{n,a}^{x},$$its local closure relation;
+its orientation-even coupling read;
 
-$$\mathbf{u}_{n + 1}^{\Phi},$$the enclosing physical background frame;
+$$x_{a},$$
+
+its local positional macrostate read;
+
+$$\mathcal{C}_{n,a}^{x},$$
+
+its local closure relation;
+
+$$\mathbf{u}_{n + 1}^{\Phi},$$
+
+the enclosing physical background frame;
 
 and
 
@@ -2189,7 +2305,7 @@ This is a useful projection. It is not the primitive architecture.
 
 Once velocity and acceleration are assigned to the local mass, it becomes easy to forget that their zero was defined by an enclosing relation. The projected mechanical ontology becomes:
 
-$$mass + position + velocity + force.$$
+$$\text{mass} + \text{position} + \text{velocity} + \text{force}.$$
 
 The background disappears. Then kinetic energy appears to belong intrinsically to the moving mass. Inertia appears to be a property residing inside matter. Motion appears to occur through a self-existing spacetime. R²D identifies this as the characteristic projection error.
 
@@ -2219,7 +2335,7 @@ The count architecture constrains the properties of such a physical read. To fun
 
 Thus R²D requires a physical background of the general form:
 
-$$pervasive + approximately isotropic + spectrally scaled + motion - sensitive.$$
+$$\text{pervasive} + \text{approximately~isotropic} + \text{spectrally~scaled} + \text{motion~-~sensitive}.$$
 
 This is what is meant by a **CMB-like background**. The requirement follows from the background/reference architecture. It does not depend on first identifying the observed cosmic microwave background with that required read.
 
@@ -2242,11 +2358,13 @@ The formal background remains a count relation. The CMB is the obvious physical 
 
 This conclusion does not restore Newtonian absolute space. The R²D background is boundary relative. A background at one recursive level need not be identical to the background at another:
 
-$$\mathcal{F}_{n}^{\Phi} \neq \mathcal{F}_{n + 1}^{\Phi}$$in general.
+$$\mathcal{F}_{n}^{\Phi} \neq \mathcal{F}_{n + 1}^{\Phi}$$
+
+in general.
 
 A gas has a bulk frame. A galaxy can possess another enclosing frame. A still larger cosmological boundary can possess another. The hierarchy is recursive. Thus:
 
-$$physically measurable reference frame \neq one absolute frame primitive to all physics.$$
+$$\text{physically~measurable~reference~frame} \neq \text{one~absolute~frame~primitive~to~all~physics}.$$
 
 R²D requires enclosing references. It does not require one universal Euclidean container within which every boundary is defined.
 
@@ -2290,7 +2408,9 @@ $$\mathbf{v}_{\Phi,a}.$$
 
 Successive changes in that read acquire a clock-calibrated acceleration:
 
-$$\mathbf{a}_{a} = \frac{d\mathbf{v}_{\Phi,a}}{dt}.$$Thus:
+$$\mathbf{a}_{a} = \frac{d\mathbf{v}_{\Phi,a}}{dt}.$$
+
+Thus:
 
 $$B_{n,a} \rightarrow m_{a} \rightarrow x_{a} \rightarrow F_{a} \rightarrow \mathcal{C}_{n,a}\overset{\text{recursive~read}}{\Rightarrow}v_{\Phi,a} \rightarrow a_{a}.$$
 
@@ -2300,9 +2420,13 @@ The arrows connecting physical quantities are schematic ordering relations, not 
 
 The final point is crucial for the next chapter. Everything developed so far concerns one selected boundary:
 
-$$B_{n,a}.$$The applied force
+$$B_{n,a}.$$
 
-$$F_{a}$$acts differentially on that boundary.
+The applied force
+
+$$F_{a}$$
+
+acts differentially on that boundary.
 
 Its acceleration
 
@@ -2312,7 +2436,7 @@ is the changing motion read of that boundary relative to its immediate enclosing
 
 The next chapter will change only one thing. Instead of asking how one selected boundary is constrained, it will place many equivalent local boundaries inside one shared enclosing count domain:
 
-$$B_{n + 1} \supset \left\{ B_{n,1},B_{n,2},\ldots,B_{n,N} \right\}.$$
+$$B_{n + 1} \supset \left\lbrace B_{n,1},B_{n,2},\ldots,B_{n,N} \right\rbrace.$$
 
 At that point the same local boundary will no longer be read only as an isolated selected object. It will also be one peer among many. That single change produces the foundation for fields, gravity, and electromagnetism.
 
@@ -2322,7 +2446,7 @@ At that point the same local boundary will no longer be read only as an isolated
 
 A local directional state cannot define its own nondirectional zero. The zero reference belongs to an enclosing relation in which subordinate directional classifications have been replaced by an enclosing count. Thus:
 
-$$local direction \rightarrow requires enclosing reference.$$
+$$\text{local~direction} \rightarrow \text{requires~enclosing~reference}.$$
 
 In a physical mechanical realization, this enclosing background may acquire a frame read
 
@@ -2391,9 +2515,11 @@ $$K = \frac{1}{2}mv_{\Phi}^{2},$$
 
 is a physical coordinate constructed after mass, background, and velocity have already acquired physical meanings. Therefore:
 
-$$\text{background} \rightarrow v_{\Phi} \rightarrow K,$$not
+$$\text{background} \rightarrow v_{\Phi} \rightarrow K,$$
 
-$$K \rightarrow background.$$
+not
+
+$$K \rightarrow \text{background}.$$
 
 Kinetic energy can be physically real and dynamically useful without being the primitive source of motion or reference.
 
@@ -2417,7 +2543,9 @@ are formal count relations. They are not empty spacetime and are not identical t
 
 In a mechanical physical realization, however, background can acquire a frame read. A thermal gas makes this directly visible. Individual molecular velocities fluctuate around an enclosing bulk velocity,
 
-$$\mathbf{u}_{\Phi},$$with
+$$\mathbf{u}_{\Phi},$$
+
+with
 
 $$\left\langle \mathbf{v} - \mathbf{u}_{\Phi} \right\rangle = 0.$$
 
@@ -2479,7 +2607,7 @@ $$B_{n,a}.$$
 
 That boundary could possess a physical coupling read, a positional macrostate read, and an enclosing motion read relative to background. An applied constraint could be imposed specifically upon it. Nothing in that construction required a field. Nothing required gravity. Nothing required electromagnetism. Those concepts become necessary only when the state of one local boundary is no longer the complete physical problem. Now introduce many peer boundaries:
 
-$$\left\{ B_{n,1},B_{n,2},\ldots,B_{n,N} \right\}.$$
+$$\left\lbrace B_{n,1},B_{n,2},\ldots,B_{n,N} \right\rbrace.$$
 
 Let them be contained within one enclosing boundary,
 
@@ -2495,7 +2623,7 @@ Part I already answers this question. The answer is the enclosing boundary.
 
 At every nonprimitive boundary, the formal microstate domain is constructed from compatible joint realizations of peer subordinate boundaries. For the peer set
 
-$$\left\{ B_{n,\alpha} \right\},$$
+$$\left\lbrace B_{n,\alpha} \right\rbrace,$$
 
 a formal microstate at $B_{n + 1}$ has the form
 
@@ -2511,7 +2639,9 @@ This is not an additional physical hypothesis introduced for gravity or electrom
 
 Suppose two peers are
 
-$$B_{n,a}$$and
+$$B_{n,a}$$
+
+and
 
 $$B_{n,b}.$$
 
@@ -2521,7 +2651,7 @@ $$\left( B_{n,a},B_{n,b} \right)$$
 
 belong to a state at $B_{n + 1}$. That rule belongs to the enclosing boundary. Therefore:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,a},B_{n,b},\ldots \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,a},B_{n,b},\ldots \right\rbrace.$$
 
 The arrow denotes causal organization. The enclosing occurrence defines which local peer realizations are jointly compatible with it. The peers realize that relation locally. Part I explicitly prevents reversing this causal relation: compatible peer closures provide the local realization of an enclosing occurrence; they do not combine from below to construct it. This result is the foundation of the R²D field interpretation.
 
@@ -2541,7 +2671,7 @@ Part I already identifies this projection sequence: stable enclosing compatibili
 
 Chapter 3 introduced background as realized count whose relevant subordinate directional classification is no longer readable at the boundary where it functions as background. A field is different. A field is a **distinguishable relation**. It varies. It can possess orientation. Different local boundaries can read different values of it. Therefore:
 
-$$field \neq background.$$
+$$\text{field} \neq \text{background}.$$
 
 Background supplies the physical reference against which a relation can be defined. The field supplies the physically distinguishable organization of peers relative to that reference. Thus:
 
@@ -2560,11 +2690,13 @@ $$\kappa_{a}.$$
 
 The coupling belongs to the local boundary. The field belongs to the enclosing relation. This gives the general projection architecture:
 
-$$local coupling \times enclosing field read \rightarrow local physical constraint.$$
+$$\text{local~coupling} \times \text{enclosing~field~read} \rightarrow \text{local~physical~constraint}.$$
 
 In one physical regime,
 
-$$\kappa_{a} \rightarrow m_{a}.$$In another,
+$$\kappa_{a} \rightarrow m_{a}.$$
+
+In another,
 
 $$\kappa_{a} \rightarrow q_{a}.$$
 
@@ -2586,7 +2718,7 @@ $$m_{a} = \text{orientation-even~boundary~coupling}\text{.}$$
 
 Now place many mass-bearing peers within one enclosing gravitational relation:
 
-$$B_{n + 1}^{G} \supset \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1}^{G} \supset \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 The joint realization is defined at
 
@@ -2594,7 +2726,7 @@ $$B_{n + 1}^{G}.$$
 
 The gravitational relation therefore belongs first to this enclosing boundary, not to any one peer. Schematically:
 
-$$B_{n + 1}^{G} \Rightarrow \left\{ B_{n,1},B_{n,2},\ldots,B_{n,N} \right\}.$$
+$$B_{n + 1}^{G} \Rightarrow \left\lbrace B_{n,1},B_{n,2},\ldots,B_{n,N} \right\rbrace.$$
 
 When that enclosing relation is represented through a local physical gravitational coordinate, write the corresponding acceleration-like read as
 
@@ -2618,7 +2750,9 @@ $$m_{i} = m_{g} = m_{a}.$$
 
 R²D does not contain two primitive masses that must subsequently be shown equivalent. The local boundary has not changed. What has changed is the **constraint relation in which that boundary participates**. The meaningful distinction is therefore not
 
-$$m_{i} \text{versus} m_{g}.$$It is
+$$m_{i} \text{versus} m_{g}.$$
+
+It is
 
 $$F_{a} \text{versus} F_{g}.$$
 
@@ -2638,9 +2772,13 @@ $$B_{n + 1}^{G}.$$
 
 The gravitational constraint is therefore associated with the shared peer relation. Its local mechanical projection is
 
-$$F_{g,a}.$$Thus:
+$$F_{g,a}.$$
 
-$$F_{a} = \text{constraint~on~one~selected~}B_{n,a},$$whereas
+Thus:
+
+$$F_{a} = \text{constraint~on~one~selected~}B_{n,a},$$
+
+whereas
 
 $$F_{g,a} = \text{local~projection~of~the~shared~constraint~on~the~same~}B_{n,a}\text{~as~one~peer~among~many}\text{.}$$
 
@@ -2690,9 +2828,11 @@ $$\mathbf{g} \sim \frac{d}{dt}\left( \mathbf{u}_{n + 1}^{\Phi} - \mathbf{u}_{n +
 
 This is a physical-read schematic, not a formal R²D equation. The structural distinction is the important result:
 
-$$a = \text{one~peer~changing~relative~to~its~immediate~background}\text{,}$$while
+$$a = \text{one~peer~changing~relative~to~its~immediate~background}\text{,}$$
 
-$$g = the shared peer relation changing relative to a larger background.$$
+while
+
+$$g = \text{the~shared~peer~relation~changing~relative~to~a~larger~background}.$$
 
 Conventional mechanics assigns both the dimensions of acceleration because both are ultimately read through changes of motion. They need not occupy the same recursive position.
 
@@ -2724,9 +2864,11 @@ There is no contradiction. The two quantities describe different relations. Appl
 
 Now support the same object on the ground. The support imposes a local differential constraint that neighboring freely falling peers do not share. The selected boundary is prevented from realizing the same enclosing gravitational relation. A local distinction therefore appears. The accelerometer reads it. Thus:
 
-$$\text{free~fall} = \text{shared~realization}\text{,}$$while
+$$\text{free~fall} = \text{shared~realization}\text{,}$$
 
-$$support = differential constraint relative to shared realization.$$
+while
+
+$$\text{support} = \text{differential~constraint~relative~to~shared~realization}.$$
 
 The familiar sensation of weight therefore belongs to the applied local constraint, not to the common-mode gravitational realization itself.
 
@@ -2734,7 +2876,9 @@ The familiar sensation of weight therefore belongs to the applied local constrai
 
 Conventional physics begins with the empirical equivalence of locally uniform gravity and an accelerating reference frame. R²D begins earlier. It distinguishes the two underlying constraint structures:
 
-$$F_{a} = \text{differential~local~constraint}\text{,}$$and
+$$F_{a} = \text{differential~local~constraint}\text{,}$$
+
+and
 
 $$F_{g} = \text{projection~of~shared~enclosing~constraint}\text{.}$$
 
@@ -2766,7 +2910,9 @@ $$\text{variation~across~peers} \rightarrow \text{locally~distinguishable}\text{
 
 The gravitational field now has a specific R²D position. It is not the background. It is not mass. It is not a primitive attractive substance. It is the physical representation of the shared enclosing relation among orientation-even coupled peers. Thus:
 
-$$\text{enclosing~gravitational~compatibility}\overset{\text{projection}}{\rightarrow}\mathbf{g}\left( \mathbf{x} \right).$$The function
+$$\text{enclosing~gravitational~compatibility}\overset{\text{projection}}{\rightarrow}\mathbf{g}\left( \mathbf{x} \right).$$
+
+The function
 
 $$\mathbf{g}\left( \mathbf{x} \right)$$
 
@@ -2780,11 +2926,13 @@ $$\mathbf{g}$$
 
 belongs to the enclosing relation. It is therefore defined before the local test boundary's mass is multiplied into the local force read. Conventional mechanics writes
 
-$$\mathbf{F}_{g} = m_{a}\mathbf{g}.$$Then
+$$\mathbf{F}_{g} = m_{a}\mathbf{g}.$$
+
+Then
 
 $$\mathbf{a} = \frac{\mathbf{F}_{g}}{m_{a}} = \mathbf{g}$$
 
-for ideal free fall. The cancellation of $m_{a}$ is no mystery in the R²D ordering. The shared gravitational relation does not originate inside the local mass. Mass determines the local force coordinate used to read that relation. Thus, $\mathbf{g}$ belongs to the enclosing relation; $m_{a}\text{~}$belongs to the local boundary.
+for ideal free fall. The cancellation of $m_{a}$ is no mystery in the R²D ordering. The shared gravitational relation does not originate inside the local mass. Mass determines the local force coordinate used to read that relation. Thus, $\mathbf{g}$ belongs to the enclosing relation; $m_{a}\text{ }$ belongs to the local boundary.
 
 ### 4.19 Gravity Does Not Yet Require the Inverse-Square Law
 
@@ -2816,7 +2964,7 @@ $$q_{a} = \sigma_{a} \mid q_{a} \mid , \sigma_{a} = \pm 1.$$
 
 The coupling retains an orientation distinction that survives recursive classification. Place many such peers within one enclosing electromagnetic relation:
 
-$$B_{n + 1}^{EM} \supset \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1}^{EM} \supset \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 As before, the enclosing boundary defines their joint compatibility. But unlike gravity, the local coupling now carries orientation. The enclosing relation must therefore remain sensitive not merely to coupling magnitude but also to relative orientation.
 
@@ -2863,8 +3011,10 @@ The physical fields are different. The local coupling reads are different. The r
 
 For two charged peers,
 
-$${q_{a} = \sigma_{a} \mid q_{a} \mid ,
-}{q_{b} = \sigma_{b} \mid q_{b} \mid .}$$
+$$\begin{gathered}
+{q_{a} = \sigma_{a} \mid q_{a} \mid ,}\\
+{q_{b} = \sigma_{b} \mid q_{b} \mid .}
+\end{gathered}$$
 
 Their relative orientation is
 
@@ -2910,7 +3060,9 @@ When the enclosing boundary is omitted, the visible local coupling distribution 
 
 Suppose an enclosing physical boundary contains many charged peers. Its net charge read is
 
-$$Q = \sum_{\alpha}q_{\alpha}.$$If
+$$Q = \sum_{\alpha}q_{\alpha}.$$
+
+If
 
 $$Q = 0,$$
 
@@ -3027,7 +3179,7 @@ $$\mathbf{E}, \mathbf{B}.$$
 
 Relativity shows that the distinction between these components depends upon the observer's state of motion. Electric and magnetic fields are components of one electromagnetic field tensor. This strongly supports treating them not as two primitive substances but as different physical reads of one enclosing electromagnetic relation. Thus:
 
-$$\text{one~EM~enclosing~relation} \rightarrow \left\{ \mathbf{E},\mathbf{B} \right\}\text{~under~a~chosen~physical~frame~decomposition}\text{.}$$
+$$\text{one~EM~enclosing~relation} \rightarrow \left\lbrace\mathbf{E},\mathbf{B} \right\rbrace\text{~under~a~chosen~physical~frame~decomposition}\text{.}$$
 
 R²D does not derive the Lorentz transformation between them here. It only refuses to make the decomposition more primitive than the relation being decomposed.
 
@@ -3045,7 +3197,9 @@ R²D does not derive this equation from its count variables. But its structure n
 
 This is where Chapters 3 and 4 join. The background supplies the reference frame. The field supplies the distinguishable enclosing relation. Changing physical frame can alter the decomposition of the electromagnetic field into
 
-$$\mathbf{E}$$and
+$$\mathbf{E}$$
+
+and
 
 $$\mathbf{B}.$$
 
@@ -3087,7 +3241,7 @@ This separation will be useful when electromagnetic and gravitational radiation 
 
 Part I distinguishes two directions of recursive organization. Across peers at one scale, stable enclosing compatibility generates stable correlations. Across boundaries, recursive carry changes the count meaning of a completed realization. Fields belong primarily to the first. They are **horizontal physical reads** of how one enclosing relation organizes many peer boundaries. Schematically:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\} \overset{\text{physical~read}}{\rightarrow} \text{field~over~peer~domain}\text{.}$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace\overset{\text{physical~read}}{\rightarrow} \text{field~over~peer~domain}\text{.}$$
 
 Radiation will introduce the second relation:
 
@@ -3175,7 +3329,7 @@ laws of gravity, electrostatics, and radiation appear. This ordering prevents th
 
 Let
 
-$$\left\{ B_{n,\alpha} \right\}$$
+$$\left\lbrace B_{n,\alpha} \right\rbrace$$
 
 be peer local boundaries contained within an enclosing boundary
 
@@ -3183,7 +3337,7 @@ $$B_{n + 1}.$$
 
 A formal state at $B_{n + 1}$ is a compatible joint realization of those peers. Therefore, the shared relation among the peers belongs first to the enclosing boundary:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 When this enclosing relation acquires a domain-specific physical representation over the peer domain, that representation is a field. Thus:
 
@@ -3324,7 +3478,7 @@ $$B_{n + 1},$$
 
 a state is not the state of one independently complete object. It is a classification of compatible joint peer realizations. Therefore, the common relation among the peers belongs first to the enclosing boundary. The causal structure is:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 When that shared relation acquires a physical representation over the peer domain, it is read as a field. Thus, a field is not required as a primitive mediator connecting objects that were complete before the relation existed. The local objects and the field are complementary reads of one larger organization. The distinction between local coupling and enclosing field then makes gravity and electromagnetism structurally parallel.
 
@@ -3410,7 +3564,7 @@ But a radius is not a boundary. An area is. The next chapter therefore begins wi
 
 Chapter 4 established a shared-boundary interpretation of fields. Peer boundaries
 
-$$\left\{ B_{n,\alpha} \right\}$$
+$$\left\lbrace B_{n,\alpha} \right\rbrace$$
 
 participate in one enclosing count domain
 
@@ -3424,13 +3578,13 @@ Nothing required Euclidean space. The field relation existed first because the e
 
 This exposes a basic problem with the conventional two-body picture. Two objects are usually drawn as
 
-$$a\text{\:\,}\overset{ r }{\leftrightarrow}\text{\:\,}b.$$
+$$a\quad \overset{ r }{\leftrightarrow}\quad b.$$
 
 The line connecting them becomes the primitive geometry. The corresponding force law is then written as a function of that separation.
 
 R²D reverses the order. The primitive count relation is
 
-$$B_{n + 1}^{ab} \supset \left\{ B_{n,a},B_{n,b},\ldots \right\}.$$
+$$B_{n + 1}^{ab} \supset \left\lbrace B_{n,a},B_{n,b},\ldots \right\rbrace.$$
 
 The physical separation
 
@@ -3798,11 +3952,11 @@ The relation of electromagnetic calibration to electromagnetic background will b
 
 The usual two-body diagram emphasizes one line:
 
-$$m_{a}\text{\:\,} - - - r - - - \text{\:\,}m_{b}.$$
+$$m_{a}\quad  - - - r - - - \quad m_{b}.$$
 
 R²D instead begins with the enclosing relation
 
-$$B_{n + 1}^{ab} \supset \left\{ B_{n,a},B_{n,b} \right\}.$$
+$$B_{n + 1}^{ab} \supset \left\lbrace B_{n,a},B_{n,b} \right\rbrace.$$
 
 Its spatial field read can be represented through an enclosing surface
 
@@ -3810,7 +3964,7 @@ $$\mathcal{A}_{ab}.$$
 
 The radial coordinate then parameterizes this surface. Thus:
 
-$$\left\{ B_{n,a},B_{n,b} \right\} \subset B_{n + 1}^{ab}\overset{\text{spatial~read}}{\rightarrow}\mathcal{A}_{ab}\overset{\text{radial~parameter}}{\rightarrow}r.$$
+$$\left\lbrace B_{n,a},B_{n,b} \right\rbrace\subset B_{n + 1}^{ab}\overset{\text{spatial~read}}{\rightarrow}\mathcal{A}_{ab}\overset{\text{radial~parameter}}{\rightarrow}r.$$
 
 The pairwise force law is therefore already a compressed representation of a larger areal relation.
 
@@ -4070,9 +4224,13 @@ Likewise, the Bekenstein-Hawking entropy is not the Second-Law background increm
 
 The horizon is often where area first becomes conceptually striking. R²D suggests the opposite historical reading. Area has been present all along. At the elementary field level:
 
-$$g \propto \mathcal{A}^{-1}.$$At the orbital level:
+$$g \propto \mathcal{A}^{-1}.$$
 
-$$\frac{d\mathcal{A}_{K}}{dt} = \text{constant}\text{.}$$At the horizon:
+At the orbital level:
+
+$$\frac{d\mathcal{A}_{K}}{dt} = \text{constant}\text{.}$$
+
+At the horizon:
 
 $$S_{H} \propto \mathcal{A}_{H}.$$
 
@@ -4146,13 +4304,17 @@ Planck area is therefore a calibration of gravitational areal readability. It is
 
 The hierarchy can now be stated clearly. The formal primitive is
 
-$$B_{n}.$$Its spatial field read is
+$$B_{n}.$$
+
+Its spatial field read is
 
 $$\mathcal{A.}$$
 
 Under spherical symmetry, a radial coordinate is defined by
 
-$$r = \sqrt{\frac{\mathcal{A}}{4\pi}}.$$Therefore:
+$$r = \sqrt{\frac{\mathcal{A}}{4\pi}}.$$
+
+Therefore:
 
 $$B_{n}\mathcal{\rightarrow A \rightarrow}r$$
 
@@ -4382,15 +4544,19 @@ $$r^{- 2}$$
 
 therefore has a simple explanation. Whenever a physical quantity is read per unit area of an approximately isotropic enclosing boundary,
 
-$$\mathcal{A} = 4\pi r^{2},$$ the radial form will contain
+$$\mathcal{A} = 4\pi r^{2},$$
+
+ the radial form will contain
 
 $$r^{- 2}.$$
 
 This can occur for:
 
-$${\text{gravitational~field},
-}{\text{electric~field},
-}{\text{radiative~intensity}.}$$
+$$\begin{gathered}
+{\text{gravitational~field},}\\
+{\text{electric~field},}\\
+{\text{radiative~intensity}.}
+\end{gathered}$$
 
 The physical source quantity differs. The calibration differs. The dynamics differ. The projection geometry is the same. Thus, inverse-square laws identify an areal readability class, not a unique fundamental force class.
 
@@ -4428,9 +4594,13 @@ Thus inverse-square behavior is the radial representation of inverse-area readab
 
 Gravitational boundary readability becomes increasingly explicit through area. At the ordinary field level,
 
-$$g \propto \mathcal{A}^{-1}.$$In Keplerian closure,
+$$g \propto \mathcal{A}^{-1}.$$
 
-$$\frac{d\mathcal{A}_{K}}{dt} = \text{constant}\text{.}$$At the horizon,
+In Keplerian closure,
+
+$$\frac{d\mathcal{A}_{K}}{dt} = \text{constant}\text{.}$$
+
+At the horizon,
 
 $$S_{H} = \frac{\mathcal{A}_{H}}{4\mathcal{l}_{P}^{2}}.$$
 
@@ -4444,7 +4614,9 @@ $$\text{hidden~area} \rightarrow \text{recurrent~area} \rightarrow \text{horizon
 
 A bound orbital system preserves both the enclosing areal read and recurrence. For a complete elliptical orbit,
 
-$$\mathcal{A}_{K} = \pi ab,$$while Kepler's second law gives
+$$\mathcal{A}_{K} = \pi ab,$$
+
+while Kepler's second law gives
 
 $$\frac{d\mathcal{A}_{K}}{dt} = \text{constant}.$$
 
@@ -4464,13 +4636,17 @@ Area is not created at the horizon. The horizon exposes the areal boundary coord
 
 Gravity satisfies
 
-$$g = 4\pi G\frac{M}{\mathcal{A}},$$while electrostatics satisfies
+$$g = 4\pi G\frac{M}{\mathcal{A}},$$
+
+while electrostatics satisfies
 
 $$E = \frac{Q}{\epsilon_{0}\mathcal{A}}.$$
 
 Therefore, they share an inverse-area spatial projection. They differ in local coupling architecture:
 
-$$m$$is orientation even, while
+$$m$$
+
+is orientation even, while
 
 $$q = \sigma \mid q \mid$$
 
@@ -4512,11 +4688,17 @@ $$\mathcal{A} = 4\pi r^{2}.$$
 
 This immediately changes the interpretation of inverse-square laws. Newtonian gravity,
 
-$$g = G\frac{M}{r^{2}},$$becomes
+$$g = G\frac{M}{r^{2}},$$
 
-$$g = 4\pi G\frac{M}{\mathcal{A}}.$$Electrostatics,
+becomes
 
-$$E = \frac{1}{4\pi\epsilon_{0}}\frac{Q}{r^{2}},$$becomes
+$$g = 4\pi G\frac{M}{\mathcal{A}}.$$
+
+Electrostatics,
+
+$$E = \frac{1}{4\pi\epsilon_{0}}\frac{Q}{r^{2}},$$
+
+becomes
 
 $$E = \frac{Q}{\epsilon_{0}\mathcal{A}}.$$
 
@@ -4572,7 +4754,7 @@ The next chapter therefore adds the count operation missing from the present one
 
 Chapter 4 defined a field as the physical read of a shared enclosing relation among peer boundaries. For electromagnetism,
 
-$$B_{n + 1}^{EM} \supset \left\{ B_{n,\alpha} \right\},$$
+$$B_{n + 1}^{EM} \supset \left\lbrace B_{n,\alpha} \right\rbrace,$$
 
 and the enclosing boundary defines which joint realizations of the orientation-retaining peers are compatible. A stable enclosing relation can therefore produce a stable physical field:
 
@@ -4790,9 +4972,11 @@ $$\chi_{n + 1}^{EM}$$
 
 is distinguishable **within** this receiving electromagnetic count domain. Thus, the emerging physical architecture is
 
-$${\text{local~oriented~closure~at~}B_{n}
-}{\overset{\text{recursive~read}}{\Rightarrow}
-}{\text{distinguishable~EM~occurrence~within~background~at~}B_{n + 1}.}$$
+$$\begin{gathered}
+{\text{local~oriented~closure~at~}B_{n}}\\
+{\overset{\text{recursive~read}}{\Rightarrow}}\\
+{\text{distinguishable~EM~occurrence~within~background~at~}B_{n + 1}.}
+\end{gathered}$$
 
 This is the precise sense in which electromagnetic radiation can be understood as a local closure becoming an occurrence within an enclosing electromagnetic background.
 
@@ -4804,8 +4988,10 @@ $$b_{n + 1}^{EM}$$
 
 is a count relation. It is not assumed to be a mechanical substance through which electromagnetic waves physically push. Likewise:
 
-$${\Phi^{EM} \neq A_{\mu}.
-}{\Phi^{EM} \neq F_{\mu\nu},}$$
+$$\begin{gathered}
+{\Phi^{EM} \neq A_{\mu}.}\\
+{\Phi^{EM} \neq F_{\mu\nu},}
+\end{gathered}$$
 
 and
 
@@ -4937,7 +5123,7 @@ Background supplies two complementary physical references. Its nondirectionality
 
 $$\mathbf{v}_{\Phi} = \mathbf{v} - \mathbf{u}_{\Phi},$$
 
-while its spatial and recurrence references together supply a propagation calibration. Let $\mathcal{l}_{\Phi}$ be the spatial advance corresponding to one complete cycle of the reference whose frequency is $f_{\Phi}$. Then
+while its spatial and recurrence references together supply a propagation calibration. Let $\mathcal{l} _ {\Phi}$ be the spatial advance corresponding to one complete cycle of the reference whose frequency is $f_{\Phi}$. Then
 
 $$c_{\Phi} = \mathcal{l}_{\Phi}f_{\Phi}.$$
 
@@ -5081,9 +5267,11 @@ $$P = \frac{q^{2}a^{2}}{6\pi\epsilon_{0}c^{3}}.$$
 
 This equation is an especially useful test of the emerging architecture. It contains four structural features:
 
-$${P = 0 \text{when~}a = 0,
-}{P \propto q^{2},
-}{P \propto a^{2},}$$
+$$\begin{gathered}
+{P = 0 \text{when~}a = 0,}\\
+{P \propto q^{2},}\\
+{P \propto a^{2},}
+\end{gathered}$$
 
 and radiative intensity subsequently satisfies
 
@@ -5251,11 +5439,13 @@ The domain-specific physical consequence depends on what local coupling structur
 
 A radiative occurrence is distinguishable at the boundary from which it is read as radiation. But recursive replacement continues. At a still more enclosing boundary, the detailed direction, phase, source identity, or local occurrence class may cease to remain readable. The realized radiation can then contribute to nondirectional background count. Schematically:
 
-$${\text{local~closure}
-}{\overset{\text{carry}}{\Rightarrow}
-}{\text{radiative~occurrence}
-}{\overset{\text{further~replacement}}{\Rightarrow}
-}{\text{background}.}$$
+$$\begin{gathered}
+{\text{local~closure}}\\
+{\overset{\text{carry}}{\Rightarrow}}\\
+{\text{radiative~occurrence}}\\
+{\overset{\text{further~replacement}}{\Rightarrow}}\\
+{\text{background}.}
+\end{gathered}$$
 
 This gives a natural recursive progression:
 
@@ -5303,7 +5493,9 @@ $$f,\omega,\phi.$$
 
 Its completed counts can be read as
 
-$$N.$$Thus:
+$$N.$$
+
+Thus:
 
 $$\begin{aligned}
 \text{recurrent~EM~occurrence} & \rightarrow \text{wave/phase~read}, \\
@@ -5336,18 +5528,20 @@ The three physical descriptions need not correspond to three primitive substance
 
 The quantum chapters should therefore not begin with a photon. The photon is already too late. The correct order is:
 
-$${\text{binary~oriented~local~structure}
-}{\downarrow
-}{\text{shared~electromagnetic~relation}
-}{\downarrow
-}{\text{changing~relation}
-}{\downarrow
-}{\text{recurrent~EM~occurrence}
-}{\downarrow
-}\left\{ \begin{matrix}
+$$\begin{gathered}
+{\text{binary~oriented~local~structure}}\\
+{\downarrow}\\
+{\text{shared~electromagnetic~relation}}\\
+{\downarrow}\\
+{\text{changing~relation}}\\
+{\downarrow}\\
+{\text{recurrent~EM~occurrence}}\\
+{\downarrow}\\
+\left\lbrace\begin{matrix}
 \text{phase/wave~read}, \\
 \text{particle/count~read}.
-\end{matrix} \right.$$
+\end{matrix} \right.
+\end{gathered}$$
 
 Only then should conventional quantum dynamics be introduced. This ordering is one of the principal structural results of Part IV.
 
@@ -5357,7 +5551,9 @@ Only then should conventional quantum dynamics be introduced. This ordering is o
 
 A field is the physical read of a persistent shared enclosing relation among peer boundaries. Radiation requires a changing enclosing relation to be distinguishable as an occurrence and for that occurrence to recur. Thus:
 
-$$\text{field} = \text{persistent~enclosing~relation}\text{,}$$while
+$$\text{field} = \text{persistent~enclosing~relation}\text{,}$$
+
+while
 
 $$\text{radiation} = \text{recurrent~enclosing~occurrence}\text{.}$$
 
@@ -5369,9 +5565,13 @@ The two can share spatial geometry without sharing the same recurrence structure
 
 Let
 
-$$B_{n,a}$$carry a retained orientation class
+$$B_{n,a}$$
 
-$$\sigma_{a}$$with electromagnetic coupling read
+carry a retained orientation class
+
+$$\sigma_{a}$$
+
+with electromagnetic coupling read
 
 $$q_{a} = \sigma_{a} \mid q_{a} \mid .$$
 
@@ -5391,7 +5591,9 @@ Repeated enclosing occurrences acquire a physical recurrence read as electromagn
 
 At the receiving electromagnetic boundary, the detailed subordinate directional classification need not remain readable. Its nondirectional realized count defines electromagnetic background,
 
-$$b_{n + 1}^{EM}.$$The radiative occurrence
+$$b_{n + 1}^{EM}.$$
+
+The radiative occurrence
 
 $$\chi_{n + 1}^{EM}$$
 
@@ -5421,10 +5623,14 @@ No identification of formal R²D occurrence coordinate with physical time is imp
 
 Once a radiative occurrence has been physically defined, its flux through an approximately isotropic enclosing spatial boundary is read over area:
 
-$$I = \frac{P}{\mathcal{A}}.$$For
+$$I = \frac{P}{\mathcal{A}}.$$
 
-$${\mathcal{A} = 4\pi r^{2},
-}{I = \frac{P}{4\pi r^{2}}.}$$
+For
+
+$$\begin{gathered}
+{\mathcal{A} = 4\pi r^{2},}\\
+{I = \frac{P}{4\pi r^{2}}.}
+\end{gathered}$$
 
 The inverse-square dependence of radiative intensity is therefore an areal projection. The far-field radiation amplitude itself scales as $1/r$, not $1/r^{2}$.
 
@@ -5454,7 +5660,9 @@ Acceleration changes it.
 
 For an orientation-retaining charged boundary, that change modifies the enclosing electromagnetic relation. Therefore:
 
-$$a = 0 \rightarrow \text{no~acceleration-generated~radiative~occurrence}\text{,}$$while
+$$a = 0 \rightarrow \text{no~acceleration-generated~radiative~occurrence}\text{,}$$
+
+while
 
 $$a \neq 0 \rightarrow \text{an~EM~radiative~occurrence~becomes~physically~admissible}\text{.}$$
 
@@ -5514,13 +5722,17 @@ $$\text{positional~closure} + \text{retained~orientation}\text{.}$$
 
 The enclosing read is an electromagnetic occurrence. The recursive parallel with mechanics is direct:
 
-$$\text{local~positional~closure}\overset{\text{read}}{\Rightarrow}\text{motion~occurrence}\text{,}$$while
+$$\text{local~positional~closure}\overset{\text{read}}{\Rightarrow}\text{motion~occurrence}\text{,}$$
+
+while
 
 $$\text{local~oriented~positional~closure}\overset{\text{read}}{\Rightarrow}\text{electromagnetic~occurrence}\text{.}$$
 
 One occurrence is not yet radiation. Radiation requires recurrence. Repeated electromagnetic occurrences can acquire a physical frequency,
 
-$$f,$$and phase,
+$$f,$$
+
+and phase,
 
 $$\phi.$$
 
@@ -5763,7 +5975,7 @@ $$\psi_{i} = e^{G_{i}/2 + i\phi_{i}} = \sqrt{c_{i}}\text{ }e^{i\phi_{i}}.$$
 
 The phase-independent realized occupancy is obtained by conjugate closure:
 
-$$\psi_{i}^{*}\psi_{i} = c_{i}.$$
+$$\psi_{i}^{\ast }\psi_{i} = c_{i}.$$
 
 Normalizing total occupancy therefore gives
 
@@ -6045,7 +6257,7 @@ from primitive counting. Those are physical mappings and empirical relations sup
 
 Therefore:
 
-$$\text{Schr}\overset{¨}{\text{o}}\text{dinger~equation} \neq \text{R2D~law}\text{,}$$
+$$\text{Schr}\text{ö}\text{dinger~equation} \neq \text{R2D~law}\text{,}$$
 
 The two formalisms operate at different levels. The R²D law concerns dimensionless recursive count relations. The Schrödinger equation governs a physical quantum coordinate system after:
 
@@ -6241,20 +6453,22 @@ Quantum mechanics is therefore not merely a particle mechanics at small scale. F
 
 The full sequence developed across Chapters 2--7 is:
 
-$${\text{binary~oriented~count~structure}
-}{\downarrow
-}{q = \sigma \mid q \mid
-}{\downarrow
-}{\text{shared~electromagnetic~relation}
-}{\downarrow
-}{\text{changing~EM~relation}
-}{\downarrow
-}{\text{recurrent~EM~occurrence}
-}{\downarrow
-}\left\{ \begin{matrix}
+$$\begin{gathered}
+{\text{binary~oriented~count~structure}}\\
+{\downarrow}\\
+{q = \sigma \mid q \mid}\\
+{\downarrow}\\
+{\text{shared~electromagnetic~relation}}\\
+{\downarrow}\\
+{\text{changing~EM~relation}}\\
+{\downarrow}\\
+{\text{recurrent~EM~occurrence}}\\
+{\downarrow}\\
+\left\lbrace\begin{matrix}
 \text{phase/wave~read}, \\
 \text{completed~count/particle~read}.
-\end{matrix} \right.$$
+\end{matrix} \right.
+\end{gathered}$$
 
 This is the new foundation of the quantum branch of Part IV. The particle comes last. The recurrence comes first.
 
@@ -6721,7 +6935,7 @@ $$A_{\mu} = \text{projected~connection}\text{,}$$
 
 while
 
-$$\text{enclosing count architecture} \longrightarrow \left\{W_{n,i}\right\}.$$
+$$\text{enclosing count architecture} \longrightarrow \left\lbrace W_{n,i}\right\rbrace.$$
 
 The field coordinates can vary. The mathematical state architecture cannot vary without changing the state itself.
 
@@ -6745,11 +6959,13 @@ $$F_{\mu\nu}^{'} = F_{\mu\nu}.$$
 
 The electromagnetic field strength is gauge invariant. The hierarchy is therefore:
 
-$${\text{invariant~underlying~state}
-}{\downarrow
-}{\text{reference-dependent~connection~}A_{\mu}
-}{\downarrow
-}{\text{reference-independent~field~relation~}F_{\mu\nu}.}$$
+$$\begin{gathered}
+{\text{invariant~underlying~state}}\\
+{\downarrow}\\
+{\text{reference-dependent~connection~}A_{\mu}}\\
+{\downarrow}\\
+{\text{reference-independent~field~relation~}F_{\mu\nu}.}
+\end{gathered}$$
 
 This is precisely the kind of physical structure expected when the coordinate representation contains more information than the physical distinction itself.
 
@@ -6765,7 +6981,7 @@ $$\mathbf{E}, \mathbf{B}.$$
 
 Thus Chapter 4's claim can now be sharpened. Electric and magnetic fields are not two independent primitive substances. They are frame-dependent physical components of one gauge-invariant electromagnetic field relation. Schematically:
 
-$$F_{\mu\nu}\overset{\text{frame~decomposition}}{\rightarrow}\left\{ \mathbf{E},\mathbf{B} \right\}.$$
+$$F_{\mu\nu}\overset{\text{frame~decomposition}}{\rightarrow}\left\lbrace\mathbf{E},\mathbf{B} \right\rbrace.$$
 
 The physical frame matters to the decomposition. Gauge reference matters to the potential. The field tensor remains invariant under gauge transformation. These are distinct layers of physical representation.
 
@@ -6801,7 +7017,7 @@ $$\mid q \mid$$
 
 sets the magnitude of the coupling between the projected state and the electromagnetic connection. Thus, the two pieces developed in Chapter 2 appear naturally in the gauge representation:
 
-$$q = \underset{\text{orientation}}{\overset{\sigma}{︸}}\underset{\text{coupling~magnitude}}{\overset{\mid q \mid}{︸}}.$$
+$$q = \underbrace{\sigma}_{\text{orientation}}\underbrace{\mid q \mid}_{\text{coupling~magnitude}}.$$
 
 The physical gauge transformation uses both. This gives the charge decomposition a direct physical consequence. But it still does not derive:
 
@@ -6883,7 +7099,7 @@ The connection can contain essential relational information without being primit
 
 ### 8.24 Closed-Loop Gauge Relations Are Especially Natural in R²D
 
-The Aharonov-Bohm structure is particularly interesting because the physically consequential relation is associated with closure. Local values of the connection depend upon gauge. But a closed-loop relational quantity can remain invariant. This resembles the R²D distinction: local representation can vary while $\text{closed count relation remains invariant. }$The two formalisms should not be identified term by term.
+The Aharonov-Bohm structure is particularly interesting because the physically consequential relation is associated with closure. Local values of the connection depend upon gauge. But a closed-loop relational quantity can remain invariant. This resembles the R²D distinction: local representation can vary while $\text{closed count relation remains invariant. }$ The two formalisms should not be identified term by term.
 
 A Wilson loop is not automatically an R²D closure. But the conceptual architecture is closely aligned. Local coordinate freedom does not eliminate invariant relational structure around closure.
 
@@ -6971,7 +7187,7 @@ $$\psi$$
 
 at one point cannot correspond one-to-one with primitive physical ontology. Some of its mathematical content is representational. The physical state lies in the gauge-equivalence class. Schematically:
 
-$$\lbrack\psi\rbrack = \left\{ \psi^{'} \mid \psi^{'}\text{~gauge~equivalent~to~}\psi \right\}.$$
+$$\lbrack\psi\rbrack = \left\lbrace\psi^{'} \mid \psi^{'}\text{~gauge~equivalent~to~}\psi \right\rbrace.$$
 
 This is strikingly similar to the quotient-state architecture of Part I. Boundary-defined states are equivalence classes of compatible realizations. Gauge theory likewise identifies multiple coordinate representations as one physical state. The mathematical details differ. The structural operation is familiar:
 
@@ -6993,11 +7209,13 @@ That is exactly what R²D predicts should happen.
 
 The hierarchy is now:
 
-$${\text{boundary-defined~count~structure}
-}{\downarrow
-}{\text{physical~state}
-}{\downarrow
-}\text{gauge-equivalent~representations}$$
+$$\begin{gathered}
+{\text{boundary-defined~count~structure}}\\
+{\downarrow}\\
+{\text{physical~state}}\\
+{\downarrow}\\
+\text{gauge-equivalent~representations}
+\end{gathered}$$
 
 Gauge transformations move within the bottom level. They do not alter the top. This is why the gauge field cannot be the mathematical glue of the deepest ontology. Gauge theory begins after the physical state architecture already exists. Recursive counting begins before it.
 
@@ -7043,7 +7261,7 @@ This is the deeper connection between gauge invariance and the hidden structure 
 
 The enclosing classification defines the admissible state architecture. Its numerical multiplicities
 
-$$\left\{ W_{n,i} \right\}$$
+$$\left\lbrace W_{n,i} \right\rbrace$$
 
 can remain unchanged even when the permissible joint records differ. Physical projection assigns coordinates
 
@@ -7303,17 +7521,19 @@ Gauge theory does not create charge. It represents how an already orientation-se
 
 The photon is a count read. Charge is a coupling classification. Gauge potential is a connection read. Electromagnetic field strength is an invariant relational read. These are different aspects of one physical domain. The chapter therefore produces the full sequence:
 
-$${\text{hidden~count~structure}
-}{\downarrow
-}{\text{retained~oriented~coupling}
-}{\downarrow
-}{\text{recurrent~electromagnetic~occurrence}
-}{\downarrow
-}{\text{phase~representation}
-}{\downarrow
-}{\text{local~reference~freedom}
-}{\downarrow
-}{\text{gauge~connection}\text{.}}$$
+$$\begin{gathered}
+{\text{hidden~count~structure}}\\
+{\downarrow}\\
+{\text{retained~oriented~coupling}}\\
+{\downarrow}\\
+{\text{recurrent~electromagnetic~occurrence}}\\
+{\downarrow}\\
+{\text{phase~representation}}\\
+{\downarrow}\\
+{\text{local~reference~freedom}}\\
+{\downarrow}\\
+{\text{gauge~connection}\text{.}}
+\end{gathered}$$
 
 The physical representation becomes increasingly elaborate. The underlying count structure does not. This is why gauge invariance is not an exotic symmetry imposed upon an otherwise mechanical universe.
 
@@ -7331,7 +7551,7 @@ The preceding chapters have used the language of physics because physics makes p
 
 At boundary $B_{n}$, compatible realizations are classified into readable macrostates. Their multiplicities define a possible-count structure. An enclosing boundary classifies compatible joint realizations of its subordinate peers into a new state domain. Therefore, the central relation
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace$$
 
 does not depend upon whether the subordinate boundaries are interpreted physically as particles, molecules, proteins, cells, organisms, or agents. The domain-specific objects change. The recursive count architecture does not. Projection should therefore occur wherever:
 
@@ -7405,7 +7625,7 @@ $$X_{a} \rightarrow Y.$$
 
 But the enclosing architecture can still be
 
-$$B_{n + 1} \Rightarrow \left\{ X_{a},X_{b},X_{c},\ldots \right\} \Rightarrow Y.$$
+$$B_{n + 1} \Rightarrow \left\lbrace X_{a},X_{b},X_{c},\ldots \right\rbrace\Rightarrow Y.$$
 
 Thus:
 
@@ -7577,7 +7797,7 @@ The larger state is not reconstructed from a permanent list of component identit
 
 The phrase *top-down causation* can sound metaphysical if one assumes that only local forces can be causal. R²D gives it a precise meaning. The enclosing boundary defines the compatibility relation within which subordinate realizations occur:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace$$
 
 No mysterious force has to descend from an abstract whole. The larger boundary constrains which joint subordinate realizations count as one of its states. Thus, top-down causation is compatibility selection, not an additional mechanical force.
 
@@ -7635,7 +7855,7 @@ These should not all be identified with physical gauge or gravitational fields. 
 
 The general lesson is therefore not: everything is literally a field.
 
-It is: when an enclosing relation is omitted, science often represents its distributed consequences through an organizing coordinate. $Type equation here.$
+It is: when an enclosing relation is omitted, science often represents its distributed consequences through an organizing coordinate.
 
 Physics calls several such coordinates fields. Other disciplines use different names.
 
@@ -7701,7 +7921,7 @@ This does not eliminate agency. It indexes it. An organism can be an effective c
 
 Consider a market containing many agents:
 
-$$\left\{ B_{n,\alpha}^{agent} \right\}.$$
+$$\left\lbrace B_{n,\alpha}^{agent} \right\rbrace.$$
 
 An individual agent can submit an order. That order is a real local event. But the market price is not contained in any one agent. It is defined by the enclosing relation among many compatible and competing orders, inventories, constraints, and institutional rules. Thus:
 
@@ -7763,7 +7983,7 @@ No supernatural agency has been added. The causal relation is boundary-defined c
 
 Across these examples, constraint repeatedly appears as causal without being a separate substance. A mechanical constraint can be a physical apparatus. A chemical constraint can be an environmental condition. A biological constraint can be tissue architecture. An institutional constraint can be a rule. Their physical implementations differ. What they share is relational form:
 
-$$constraint reduces or biases admissible realization.$$
+$$\text{constraint~reduces~or~biases~admissible~realization}.$$
 
 Thus, causal efficacy does not require every cause to be a locally conserved substance. A boundary relation can be causally effective by determining which realizations remain compatible.
 
@@ -7845,11 +8065,11 @@ R²D distinguishes their meanings.
 
 Causal organization:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.,$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.,$$
 
 Local realization:
 
-$$\left\{ B_{n,\alpha} \right\}\text{~realize~}B_{n + 1}.$$
+$$\left\lbrace B_{n,\alpha} \right\rbrace\text{~realize~}B_{n + 1}.$$
 
 Recursive carry:
 
@@ -8042,7 +8262,7 @@ $$B_{n + 1},$$
 
 compatible joint subordinate realizations define the state domain. Therefore:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 This is top-down causal organization through compatibility. The subordinate boundaries remain the local realizers of the enclosing state. No additional nonlocal force is implied.
 
@@ -8114,7 +8334,7 @@ $$B_{n + 1},$$
 
 those same local objects participate as subordinate realizations in a new count domain. Their identities need not persist unchanged. The larger state is defined through its own classification of compatible joint realizations. Thus:
 
-$$B_{n + 1} \Rightarrow \left\{ B_{n,\alpha} \right\}.$$
+$$B_{n + 1} \Rightarrow \left\lbrace B_{n,\alpha} \right\rbrace.$$
 
 This is the same architecture that produced physical fields.
 
@@ -8144,13 +8364,15 @@ Finite observers read finite boundaries. They construct useful objects and varia
 
 R²D restores the omitted relation without discarding the projected science. The general architecture is:
 
-$${\text{enclosing~count~structure}
-}{\Downarrow
-}{\text{compatible~subordinate~realization}
-}{\Downarrow
-}{\text{boundary-specific~observable}
-}{\Downarrow
-}{\text{effective~object,~mechanism,~or~organizing~coordinate}\text{.}}$$
+$$\begin{gathered}
+{\text{enclosing~count~structure}}\\
+{\Downarrow}\\
+{\text{compatible~subordinate~realization}}\\
+{\Downarrow}\\
+{\text{boundary-specific~observable}}\\
+{\Downarrow}\\
+{\text{effective~object,~mechanism,~or~organizing~coordinate}\text{.}}
+\end{gathered}$$
 
 This architecture extends across scientific domains because it precedes their domain-specific physical quantities. But one domain presents a special problem.
 
@@ -8357,7 +8579,7 @@ This is the same distinction applied throughout Part IV. A particle can be real 
 
 Thus:
 
-$$projected cosmological origin \neq illusory cosmological origin.$$
+$$\text{projected~cosmological~origin} \neq \text{illusory~cosmological~origin}.$$
 
 The hot early universe may be a correct physical reconstruction. The open question is whether its earliest coordinate limit is an ontological absolute.
 
@@ -8445,7 +8667,7 @@ Different physical horizons can therefore answer different questions. One should
 
 The observable universe is exactly such a domain. It consists of regions from which physical signals can participate in our present observational relation under the cosmological spacetime history. Thus, its boundary is operational.
 
-It says: What can presently enter this observation count domain?$Type equation here.$
+It says: What can presently enter this observation count domain?
 
 It does not establish: What exists in total?
 
@@ -8561,7 +8783,9 @@ This becomes especially important when assigning entropy to horizons, radiation,
 
 Chapter 5 distinguished horizon state count
 
-$$S_{H} = \frac{\mathcal{A}_{H}}{4\mathcal{l}_{P}^{2}}$$from R²D background
+$$S_{H} = \frac{\mathcal{A}_{H}}{4\mathcal{l}_{P}^{2}}$$
+
+from R²D background
 
 $$\Phi = \ln b.$$
 
@@ -8898,7 +9122,7 @@ Unlike the apparent-dark-matter relation, this conclusion is not yet an algebrai
 
 The CMB is the natural candidate for a readable large-scale background reference. The gravitational calibration $G$ may also reflect the same large-scale enclosing relation. Therefore, both may be downstream physical reads of one cosmological background architecture. Schematically:
 
-$$\text{large-scale~enclosing~relation} \rightarrow \left\{ \begin{matrix}
+$$\text{large-scale~enclosing~relation} \rightarrow \left\lbrace\begin{matrix}
 \text{CMB-like~frame/scale~read}, \\
 \text{gravitational~calibration}.
 \end{matrix} \right.$$
@@ -8935,7 +9159,9 @@ with its formal count variables. They belong to the mature geometric projection.
 
 This returns Part IV to one of Part I's foundational claims. R2D count relations are defined before spacetime geometry. Therefore, spacetime cannot be the primitive mathematical container in which recursive distinguishability first exists. Thus:
 
-$$\text{recursive~count} \rightarrow \text{physical~spacetime~read}\text{,}$$not
+$$\text{recursive~count} \rightarrow \text{physical~spacetime~read}\text{,}$$
+
+not
 
 $$\text{spacetime} \rightarrow \text{possibility~of~counting}.$$
 
@@ -9033,27 +9259,29 @@ $$\text{space} + \text{matter} + \text{forces} \rightarrow \text{complex~world}\
 
 Part IV has produced a different order:
 
-$${\boxed{\text{count~boundary}}
-}{\downarrow
-}{\boxed{\text{multiplicity}}
-}{\downarrow
-}{\boxed{\text{possibility,~constraint,~and~closure}}
-}{\downarrow
-}{\boxed{\text{boundary~coupling}}
-}{\downarrow
-}{\boxed{\text{background~reference}}
-}{\downarrow
-}{\boxed{\text{shared~relation}}
-}{\downarrow
-}{\boxed{\text{field}}
-}{\downarrow
-}{\boxed{\text{spatial~area}}
-}{\downarrow
-}{\boxed{\text{radiative~occurrence}}
-}{\downarrow
-}{\boxed{\text{wave~and~particle}}
-}{\downarrow
-}\boxed{\text{gauge~and~spacetime~geometry}.}$$
+$$\begin{gathered}
+{\boxed{\text{count~boundary}}}\\
+{\downarrow}\\
+{\boxed{\text{multiplicity}}}\\
+{\downarrow}\\
+{\boxed{\text{possibility,~constraint,~and~closure}}}\\
+{\downarrow}\\
+{\boxed{\text{boundary~coupling}}}\\
+{\downarrow}\\
+{\boxed{\text{background~reference}}}\\
+{\downarrow}\\
+{\boxed{\text{shared~relation}}}\\
+{\downarrow}\\
+{\boxed{\text{field}}}\\
+{\downarrow}\\
+{\boxed{\text{spatial~area}}}\\
+{\downarrow}\\
+{\boxed{\text{radiative~occurrence}}}\\
+{\downarrow}\\
+{\boxed{\text{wave~and~particle}}}\\
+{\downarrow}\\
+\boxed{\text{gauge~and~spacetime~geometry}.}
+\end{gathered}$$
 
 The visible physics comes late. The counting architecture comes first.
 
@@ -9250,7 +9478,9 @@ $$a(t)$$
 
 is a physical geometric coordinate. Recursive boundary index
 
-$$n$$is a count-domain relation. Therefore:
+$$n$$
+
+is a count-domain relation. Therefore:
 
 $$a(t) \neq n.$$
 
@@ -9371,7 +9601,9 @@ Modern science usually begins with physical objects and asks how mathematics des
 
 The inversion is therefore:
 
-$$\text{objects} \rightarrow \text{mathematics}$$becomes
+$$\text{objects} \rightarrow \text{mathematics}$$
+
+becomes
 
 $$\text{recursive~mathematics} \rightarrow \text{readable~objects}$$
 
@@ -9515,8 +9747,10 @@ $$f_{G,n}^{\Phi} < f_{G,n - 1}^{\Phi}.$$
 
 This is an ordering of the matched clocks. If the physical background recurrence supplies the relevant time, length and energy calibration through
 
-$${t_{G,n}^{\Phi} = \frac{1}{f_{G,n}^{\Phi}},
-}{\mathcal{l}_{G,n}^{\Phi} = \frac{c}{f_{G,n}^{\Phi}},}$$
+$$\begin{gathered}
+{t_{G,n}^{\Phi} = \frac{1}{f_{G,n}^{\Phi}},}\\
+{\mathcal{l}_{G,n}^{\Phi} = \frac{c}{f_{G,n}^{\Phi}},}
+\end{gathered}$$
 
 and
 
@@ -9728,8 +9962,10 @@ $$mg_{n}H_{n} = k_{B}T.$$
 
 Thus, at
 
-$${\Delta z = H_{n},
-}{R_{atm} = 1.}$$
+$$\begin{gathered}
+{\Delta z = H_{n},}\\
+{R_{atm} = 1.}
+\end{gathered}$$
 
 The gravitational and thermal reads are then directly comparable in one dimensionless coordinate.
 
@@ -9855,11 +10091,13 @@ is not a new R²D primitive. It is a useful physical indicator of how strongly t
 
 At the gravitational horizon, the organizing thermodynamic relation is no longer jointly readable. The observer retains the gravitational consequences:
 
-$${\text{mass},
-}{\text{field},
-}{\text{potential},
-}{\text{metric},
-}{\text{curvature}.}$$
+$$\begin{gathered}
+{\text{mass},}\\
+{\text{field},}\\
+{\text{potential},}\\
+{\text{metric},}\\
+{\text{curvature}.}
+\end{gathered}$$
 
 Those quantities become the natural physical language. The atmosphere lies closer to the thermodynamic window. There, the observer can simultaneously read:
 
@@ -10103,15 +10341,17 @@ $$g \rightarrow mg\Delta z \rightarrow \frac{mg\Delta z}{k_{B}T} \rightarrow R_{
 
 The separate gravitational projection does not become false. It becomes unnecessary as a primitive explanation because the relation that it had replaced becomes directly readable. Thus, the gravitational branch closes back onto the thermodynamic architecture:
 
-$${\text{thermodynamic~joint~readability}
-}{\downarrow
-}{\text{l}\text{oss~of~enclosing~recurrence~readability}
-}{\downarrow
-}{\text{gravitational~field~and~geometry}
-}{\downarrow_{\text{toward~faster~recursive~background}}
-}{\text{joint~readability~restored}
-}{\downarrow
-}\text{thermodynamic~retention~and~occupancy}$$
+$$\begin{gathered}
+{\text{thermodynamic~joint~readability}}\\
+{\downarrow}\\
+{\text{l}\text{oss~of~enclosing~recurrence~readability}}\\
+{\downarrow}\\
+{\text{gravitational~field~and~geometry}}\\
+{\downarrow_{\text{toward~faster~recursive~background}}}\\
+{\text{joint~readability~restored}}\\
+{\downarrow}\\
+\text{thermodynamic~retention~and~occupancy}
+\end{gathered}$$
 
 The primitive structure has not changed. Only the physical read has.
 
@@ -10237,7 +10477,7 @@ This is the missing return path.
 
 Gravity is not merely philosophically compatible with the count architecture. At the thermodynamic boundary, its observable organization is directly expressible within it.
 
-**A Boundary-Dependent** $\mathbf{G}$\*\* Strengthens the Connection\*\*
+**A Boundary-Dependent** $\mathbf{G}$ **Strengthens the Connection**
 
 The gravitational projection also suggests that the dimensional gravitational constant need not itself be the invariant object. If the gravitational background recurrence at boundary $B_{n}$ is
 

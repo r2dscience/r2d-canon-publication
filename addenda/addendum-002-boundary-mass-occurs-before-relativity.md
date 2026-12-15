@@ -38,7 +38,7 @@ A physical mass is not a primitive object that retains identical ontological sta
 boundary changes. A mass belongs to a specified recursively realized boundary. That boundary
 possesses a native multiplicity landscape,
 
-$$\mathcal W_n=\{W_{n,i}\}.$$
+$$\mathcal W_n=\lbrace W_{n,i}\rbrace.$$
 
 whose possible-count architecture is defined before any particular realization occurs. The
 landscape determines the boundary class to which an orientation-even physical coupling can
@@ -49,7 +49,9 @@ of the units counted by that landscape.
 Thus two boundaries may possess isomorphic multiplicity landscapes while representing
 radically different physical mass scales. An ensemble of binary spins and an ensemble of binary
 protein switches may share
+
 $$W_i=\binom{N}{i}.$$
+
 without possessing the same physical mass, energy, or recurrence scale. The counting
 architecture is the same; the recursively realized units being counted are not.
 
@@ -114,7 +116,7 @@ and an observer-dependent spatial coordinate.
 
 That ordering already assumes something R²D cannot assume:
 
-                 $m$ exists independently of the count boundary used to define it.
+$m$ exists independently of the count boundary used to define it.
 
 R²D begins earlier.
 
@@ -235,7 +237,7 @@ $$W_{n,i}=|\pi_n^{-1}(i)|.$$
 The native multiplicity landscape is
 
 $$
-\mathcal W_n=\{W_{n,i}\}_{i\in\mathcal M_n}.
+\mathcal W_n=\lbrace W_{n,i}\rbrace_{i\in\mathcal M_n}.
 $$
 
 The total boundary multiplicity is
@@ -315,16 +317,14 @@ $$
 where
 
 $$
-K_{n+1\mid n,i}
-=
+K_{n+1\mid n,i} =
 \frac{\Theta_{n+1\mid n,i}}{W_{n,i}}.
 $$
 
 Direction appears through a difference,
 
 $$
-\Delta P_{n,i\to k}
-=
+\Delta P_{n,i\to k} =
 \ln\frac{K_{n+1\mid n,k}}{K_{n+1\mid n,i}}.
 $$
 
@@ -338,6 +338,7 @@ Equal enclosing compatibility gives no preferred direction regardless of the tot
 compatible possibility.
 
 Retention is separately defined by the productive constraint:
+
 $$
 \Delta R_n=C_{n+1}^{\mathrm{out}}\lambda_n.
 $$
@@ -378,7 +379,7 @@ The existing R²D canon already establishes the appropriate physical projection 
 Suppose subordinate closure structure possesses opposed orientations
 
 $$
-\mathcal C_+,\;\mathcal C_-.
+\mathcal C_+,\ \mathcal C_-.
 $$
 
 If the relevant enclosing classification identifies them,
@@ -568,7 +569,7 @@ At $B_{n+1}$ , one count may represent an already replaced $B_n$ landscape.
 Thus,
 
 $$
-1_{n-1},\;1_n,\;1_{n+1}
+1_{n-1},\ 1_n,\ 1_{n+1}
 $$
 
 are numerically identical but recursively inequivalent.
@@ -645,7 +646,7 @@ Physical size
 This is a later dimensional mapping of recursive scale into quantities such as
 
 $$
-m,\;E,\;\ell,\;t.
+m,\ E,\ \ell,\ t.
 $$
 
 These three meanings are not interchangeable.
@@ -888,7 +889,7 @@ $$m_n=m_n^\Phi\mu_n.$$
 Enclosing directional relation
 
 $$
-\Delta P_n,\;\Delta R_n.
+\Delta P_n,\ \Delta R_n.
 $$
 
 Residual asymmetry
@@ -933,7 +934,7 @@ $$
 The local boundary owns
 
 $$
-\mathcal W_m,\;\mu_m,\;m_m.
+\mathcal W_m,\ \mu_m,\ m_m.
 $$
 
 The enclosing experimental relation supplies the directional constraint.
@@ -1007,7 +1008,7 @@ The solar system becomes the selected boundary.
 The Sun, Earth, Jupiter, and other bodies possess valid mass reads at their own local boundaries:
 
 $$
-m_\odot,\;m_\oplus,\;m_J,\ldots
+m_\odot,\ m_\oplus,\ m_J,\ldots
 $$
 
 But at $B_{\mathrm{SS}}$ , those are subordinate physical realization coordinates.
@@ -1045,11 +1046,11 @@ But they can occupy the same recursive role.
 
 Atmosphere:
 
-$$\{B_{\mathrm{mol},\alpha}\}\longrightarrow B_{\mathrm{atm}}.$$
+$$\lbrace B_{\mathrm{mol},\alpha}\rbrace\longrightarrow B_{\mathrm{atm}}.$$
 
 Solar system:
 
-$$\{B_{\mathrm{body},\alpha}\}\longrightarrow B_{\mathrm{SS}}.$$
+$$\lbrace B_{\mathrm{body},\alpha}\rbrace\longrightarrow B_{\mathrm{SS}}.$$
 
 In both cases:
 
@@ -1097,6 +1098,7 @@ $$
 $$
 
 Hence,
+
 $$
 S_{AB}^B=S_A^B+S_B^B.
 $$
@@ -1442,8 +1444,7 @@ $$
 while
 
 $$
-\mathfrak g_{n+1}
-=
+\mathfrak g_{n+1} =
 \text{physical read of enclosing gravitational organization}.
 $$
 
@@ -1553,7 +1554,7 @@ Relative motion is then an enclosing read of that same boundary.
 The Lorentz transformation changes
 
 $$
-E_{n+1\mid n},\;p_{n+1\mid n},
+E_{n+1\mid n},\ p_{n+1\mid n},
 $$
 
 and the observer-relative clock and ruler reads.
@@ -1587,14 +1588,13 @@ The next addendum will ask whether the same background also independently define
 physical acceleration and force scales:
 
 $$
-a_n^\Phi,\;F_n^\Phi.
+a_n^\Phi,\ F_n^\Phi.
 $$
 
 If so, Newton's second law can be written dimensionlessly as
 
 $$
-\frac{F_n}{F_n^\Phi}
-=
+\frac{F_n}{F_n^\Phi} =
 \frac{m_n}{m_n^\Phi}
 \frac{a_n}{a_n^\Phi}.
 $$
@@ -1610,6 +1610,7 @@ $$
 <!-- source_pdf_page: 985 -->
 
 and
+
 $$
 \widehat a_n=\frac{a_n}{a_n^\Phi},
 $$
@@ -1633,7 +1634,7 @@ Derived from the existing R²D count architecture
 A boundary $B_n$ owns its native multiplicity landscape:
 
 $$
-\mathcal W_n=\{W_{n,i}\}.
+\mathcal W_n=\lbrace W_{n,i}\rbrace.
 $$
 
 Its total multiplicity is

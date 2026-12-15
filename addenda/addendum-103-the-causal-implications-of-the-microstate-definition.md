@@ -140,8 +140,7 @@ For macrostates $i$ and $j$, define
 
 $$
 \boxed{
-T_{n,i\rightarrow j}
-=
+T_{n,i\rightarrow j} =
 T_n\cap(F_{n,i}\times F_{n,j}).
 }
 $$
@@ -249,13 +248,13 @@ For example, consider two binary coins.
 The one-head macrostate contains
 
 $$
-F_1=\{HT,TH\}.
+F_1=\lbrace HT,TH\rbrace.
 $$
 
 The two-head macrostate contains
 
 $$
-F_2=\{HH\}.
+F_2=\lbrace HH\rbrace.
 $$
 
 A transition
@@ -449,8 +448,7 @@ R²D defines the mean compatible enclosing extension per local possibility as
 
 $$
 \boxed{
-K_{n+1|n,i}
-=
+K_{n+1|n,i} =
 \frac{\Theta_{n+1|n,i}}{W_{n,i}}.
 }
 $$
@@ -473,8 +471,7 @@ the directional possibility difference is
 
 $$
 \boxed{
-\Delta P_{n,i\rightarrow k}
-=
+\Delta P_{n,i\rightarrow k} =
 \ln\frac{K_{n+1|n,k}}{K_{n+1|n,i}}.
 }
 $$
@@ -484,8 +481,7 @@ $$
 Let
 
 $$
-\Delta S_{n,i\rightarrow k}
-=
+\Delta S_{n,i\rightarrow k} =
 \ln\frac{W_{n,k}}{W_{n,i}}.
 $$
 
@@ -493,10 +489,8 @@ Then
 
 $$
 \boxed{
-\Delta S_{n,i\rightarrow k}
-+
-\Delta P_{n,i\rightarrow k}
-=
+\Delta S_{n,i\rightarrow k} +
+\Delta P_{n,i\rightarrow k} =
 \ln
 \frac{\Theta_{n+1|n,k}}
 {\Theta_{n+1|n,i}}.
@@ -508,10 +502,8 @@ $$
 Substituting the definitions,
 
 $$
-\Delta S+\Delta P
-=
-\ln\frac{W_k}{W_i}
-+
+\Delta S+\Delta P =
+\ln\frac{W_k}{W_i} +
 \ln\left(
 \frac{\Theta_k/W_k}{\Theta_i/W_i}
 \right).
@@ -520,8 +512,7 @@ $$
 Combining the logarithms,
 
 $$
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{\Theta_k}{\Theta_i}.
 $$
 
@@ -627,8 +618,7 @@ For a selected peer $g$, the enclosing multiplicity compatible with local state 
 
 $$
 \boxed{
-\Theta_{n+1|n,g,i}^{(J)}
-=
+\Theta_{n+1|n,g,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 $$
@@ -641,8 +631,7 @@ The corresponding extension factor is
 
 $$
 \boxed{
-K_{n+1|n,g,i}^{(J)}
-=
+K_{n+1|n,g,i}^{(J)} =
 \binom{90}{J-i}.
 }
 $$
@@ -657,8 +646,7 @@ the directional possibility difference is exactly
 
 $$
 \boxed{
-\Delta P^{(J)}_{i\rightarrow i+1}
-=
+\Delta P^{(J)}_{i\rightarrow i+1} =
 \ln\left(
 \frac{J-i}{91-J+i}
 \right).
@@ -682,10 +670,8 @@ $$
 The native multiplicity difference is
 
 $$
-\Delta S_{5\rightarrow6}
-=
-\ln\frac{\binom{10}{6}}{\binom{10}{5}}
-=
+\Delta S_{5\rightarrow6} =
+\ln\frac{\binom{10}{6}}{\binom{10}{5}} =
 \ln\frac56
 \approx-0.1823.
 $$
@@ -695,8 +681,7 @@ Thus the native local multiplicity favors state 5.
 But the enclosing possibility difference is
 
 $$
-\Delta P_{5\rightarrow6}^{(60)}
-=
+\Delta P_{5\rightarrow6}^{(60)} =
 \ln\frac{55}{36}
 \approx0.4238.
 $$
@@ -705,8 +690,7 @@ The complete compatible-count difference becomes
 
 $$
 \boxed{
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{275}{216}
 \approx0.2415>0.
 }
@@ -758,10 +742,8 @@ $$
 The native local multiplicity difference around this closed path is
 
 $$
-\Delta S_{\mathcal C}
-=
-\ln\frac56+\ln\frac65
-=
+\Delta S_{\mathcal C} =
+\ln\frac56+\ln\frac65 =
 0.
 $$
 
@@ -795,12 +777,10 @@ Therefore,
 
 $$
 \boxed{
-\Delta P_{\mathcal C}
-=
+\Delta P_{\mathcal C} =
 \ln\left(
 \frac{55}{36}\frac{56}{35}
-\right)
-=
+\right) =
 \ln\frac{154}{63}>0.
 }
 $$
@@ -832,10 +812,8 @@ The resulting possibility asymmetry is not supplied by an independently primitiv
 However, net closure asymmetry also involves retention:
 
 $$
-\Delta A_{\mathcal C}
-=
-\Delta P_{\mathcal C}
--
+\Delta A_{\mathcal C} =
+\Delta P_{\mathcal C} -
 \Delta R_{\mathcal C}.
 $$
 
@@ -915,10 +893,8 @@ R²D postulates
 
 $$
 \boxed{
-\Delta G_{n,i\rightarrow k}
-=
-\Delta\tau_{n,i\rightarrow k}
-+
+\Delta G_{n,i\rightarrow k} =
+\Delta\tau_{n,i\rightarrow k} +
 \Delta A_{n,i\rightarrow k}.
 }
 $$
@@ -932,8 +908,7 @@ $$
 where productive retention is
 
 $$
-\Delta R
-=
+\Delta R =
 C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 $$
 
@@ -954,8 +929,7 @@ $$
 \Delta G_{n,i\rightarrow k}
 \approx
 \ln\frac{\Theta_{n+1|n,k}}
-{\Theta_{n+1|n,i}}
--
+{\Theta_{n+1|n,i}} -
 \Delta R_{n,i\rightarrow k}.
 }
 $$
@@ -1037,8 +1011,7 @@ Part I separately postulates the recurrence-weighted equality
 $$
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
@@ -1047,8 +1020,7 @@ $$
 For positive local recurrence count, define
 
 $$
-\rho_{n+1|n,a}
-=
+\rho_{n+1|n,a} =
 \frac{N_{\mathcal D_R}(\chi_{n+1})}
 {N_{\mathcal D_R}(\mathcal C_{n,a})}.
 $$
@@ -1057,8 +1029,7 @@ Then
 
 $$
 \boxed{
-\Delta A_{n,a,\mathcal C}
-=
+\Delta A_{n,a,\mathcal C} =
 C_{n+1}\lambda_{n+1}\rho_{n+1|n,a}.
 }
 $$

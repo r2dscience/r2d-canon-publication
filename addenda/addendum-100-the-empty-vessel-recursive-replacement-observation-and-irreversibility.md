@@ -117,18 +117,15 @@ $$
 Explicitly,
 
 $$
-\{W_{n,i}\}
-=
-\{1,10,45,120,210,252,210,120,45,10,1\}.
+\lbrace W_{n,i}\rbrace =
+\lbrace1,10,45,120,210,252,210,120,45,10,1\rbrace.
 $$
 
 The total multiplicity is
 
 $$
-\Theta_n
-=
-\sum_{i=0}^{10}\binom{10}{i}
-=
+\Theta_n =
+\sum_{i=0}^{10}\binom{10}{i} =
 2^{10}.
 $$
 
@@ -217,10 +214,8 @@ $$
 For neighboring macrostates,
 
 $$
-\frac{T_{i,i+1}}{T_{i+1,i}}
-=
-\frac{10-i}{i+1}
-=
+\frac{T_{i,i+1}}{T_{i+1,i}} =
+\frac{10-i}{i+1} =
 \frac{W_{n,i+1}}{W_{n,i}}.
 $$
 
@@ -228,8 +223,7 @@ Therefore,
 
 $$
 \boxed{
-\ln\frac{T_{i,i+1}}{T_{i+1,i}}
-=
+\ln\frac{T_{i,i+1}}{T_{i+1,i}} =
 S_{n,i+1}-S_{n,i}.
 }
 $$
@@ -393,7 +387,7 @@ $$
 the enclosing boundary's complete multiplicity structure remains
 
 $$
-\{W_{n,i}\}_{i=0}^{10}.
+\lbrace W_{n,i}\rbrace_{i=0}^{10}.
 $$
 
 Therefore,
@@ -485,8 +479,7 @@ The exact possible-count comparison is
 
 $$
 \boxed{
-\Delta S_{E\to F}
-=
+\Delta S_{E\to F} =
 \ln\frac{\Theta_F}{\Theta_E}.
 }
 $$
@@ -494,8 +487,7 @@ $$
 Part I already establishes the corresponding directional count identity:
 
 $$
-\Delta S+\Delta P
-=
+\Delta S+\Delta P =
 \ln\frac{\Theta_F}{\Theta_E}.
 $$
 
@@ -505,8 +497,7 @@ $$
 \boxed{
 \Delta G_{E\to F}
 \approx
-\ln\frac{\Theta_F}{\Theta_E}
--
+\ln\frac{\Theta_F}{\Theta_E} -
 \Delta R_{E\to F}.
 }
 $$
@@ -516,8 +507,7 @@ This gives three regimes while both alternatives remain readable.
 When
 
 $$
-\ln\frac{\Theta_F}{\Theta_E}
->
+\ln\frac{\Theta_F}{\Theta_E} >
 \Delta R_{E\to F},
 $$
 
@@ -537,8 +527,7 @@ At equality,
 
 $$
 \boxed{
-\ln\frac{\Theta_F}{\Theta_E}
-=
+\ln\frac{\Theta_F}{\Theta_E} =
 \Delta R_{E\to F},
 }
 $$
@@ -572,8 +561,7 @@ $$
 the species-label multiplicity of mixing is
 
 $$
-W_{\mathrm{mix}}
-=
+W_{\mathrm{mix}} =
 \frac{(N_A+N_B)!}{N_A!N_B!}.
 $$
 
@@ -688,8 +676,7 @@ where $M_n$ is the number of independently available peer units.
 The total multiplicity per new enclosing unit is
 
 $$
-\Theta_{n+1}^{unit}
-=
+\Theta_{n+1}^{unit} =
 (\Theta_n^{unit})^q.
 $$
 
@@ -697,8 +684,7 @@ Consequently,
 
 $$
 \boxed{
-M_{n+1}\ln\Theta_{n+1}^{unit}
-=
+M_{n+1}\ln\Theta_{n+1}^{unit} =
 M_n\ln\Theta_n^{unit}.
 }
 $$
@@ -849,8 +835,7 @@ Nor does it assert that every locally reversible phase change produces nonrecipr
 The latter remains a separate R²D relation:
 
 $$
-L_{\tau,n,a,\mathcal C}
-=
+L_{\tau,n,a,\mathcal C} =
 -\ln\eta_{n,a,\mathcal C}.
 $$
 

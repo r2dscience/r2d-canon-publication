@@ -90,9 +90,9 @@ $$N_+(h),\qquad N_-(h).$$
 
 Its orientation-even and orientation-odd coordinates are
 
-$$\boxed{N_{\mathrm{even}}(h)=N_+(h)+N_-(h),} \tag{131.1}$$
+$$\boxed{N_{\mathrm{even}}(h)=N_+(h)+N_-(h),} \qquad\text{(131.1)}$$
 
-$$\boxed{N_{\mathrm{odd}}(h)=N_+(h)-N_-(h).} \tag{131.2}$$
+$$\boxed{N_{\mathrm{odd}}(h)=N_+(h)-N_-(h).} \qquad\text{(131.2)}$$
 
 A reciprocal record can satisfy $N_{\mathrm{odd}}=0$ while $N_{\mathrm{even}}>0$. A directionally biased realized record has $N_{\mathrm{odd}}\ne0$. These are **completed-cycle** coordinates; they must not be substituted for opposed-leg occurrence counts in Part I's Second Law.
 
@@ -112,9 +112,9 @@ $$N_+(\sigma h)=N_-(h),\qquad N_-(\sigma h)=N_+(h).$$
 
 Then
 
-$$\boxed{N_{\mathrm{even}}(\sigma h)=N_{\mathrm{even}}(h),} \tag{131.3}$$
+$$\boxed{N_{\mathrm{even}}(\sigma h)=N_{\mathrm{even}}(h),} \qquad\text{(131.3)}$$
 
-$$\boxed{N_{\mathrm{odd}}(\sigma h)=-N_{\mathrm{odd}}(h).} \tag{131.4}$$
+$$\boxed{N_{\mathrm{odd}}(\sigma h)=-N_{\mathrm{odd}}(h).} \qquad\text{(131.4)}$$
 
 **Proof.** Substitute the two exchanged counts into (131.1)–(131.2). Their sum is unchanged and their difference changes sign. $\square$
 
@@ -134,7 +134,7 @@ This count labels background recurrence positions, not seconds and not the scala
 
 Let the enclosing relation admit cyclic translations of the following *complete* turbine record and its orientation reversal:
 
-$$h_F:\quad A\,B\,C\,A\,C\,B\,A\,B\,C\,A\,C\,B\;(\to A).$$
+$$h_F:\quad A\ B\ C\ A\ C\ B\ A\ B\ C\ A\ C\ B\ (\to A).$$
 
 The cyclic record contains two forward and two reverse complete oriented cycles, with no intervening unpaired state-changing leg:
 
@@ -146,13 +146,13 @@ $$N_{\mathrm{even}}(h_F)=4,\qquad N_{\mathrm{odd}}(h_F)=0.$$
 
 Its dimensionless local-to-background recurrence ratio is
 
-$$\boxed{\chi_F=\frac{N_{\mathrm{even}}}{N_J^\Phi}=\frac4{12}=\frac13.} \tag{131.5}$$
+$$\boxed{\chi_F=\frac{N_{\mathrm{even}}}{N_J^\Phi}=\frac4{12}=\frac13.} \qquad\text{(131.5)}$$
 
 Because each permitted cyclic translation and reversal has the same counts, the ratio is fixed for every admitted complete record. This is an exact determination by the **specified enclosing relation**; no kinetic rate or physical time has been introduced.
 
 Now hold the turbine architecture, reference count, and one-position state multiplicities fixed, but consider a second symmetric enclosing relation admitting translations and reversal of
 
-$$h_S:\quad A\,A\,B\,B\,C\,C\,A\,A\,C\,C\,B\,B\;(\to A).$$
+$$h_S:\quad A\ A\ B\ B\ C\ C\ A\ A\ C\ C\ B\ B\ (\to A).$$
 
 Runs of identical states contribute no state-changing leg. This record has one forward and one reverse completed cycle:
 
@@ -160,7 +160,7 @@ $$N_+(h_S)=1,\qquad N_-(h_S)=1,$$
 
 so
 
-$$\boxed{\chi_S=\frac2{12}=\frac16.} \tag{131.6}$$
+$$\boxed{\chi_S=\frac2{12}=\frac16.} \qquad\text{(131.6)}$$
 
 Both records contain four occurrences each of $A$, $B$, and $C$ in the twelve reference positions. Both are orientation-balanced, and both are supported by a symmetric enclosing relation. Yet $\chi_F\ne\chi_S$.
 
@@ -176,11 +176,11 @@ $$\chi_J(h)=\frac{E(h)}{M(h)}.$$
 
 Let $H\subseteq\Gamma_J$ be the nonempty set of admitted realized records under comparison. The enclosing relation **uniquely fixes a positive dimensionless symmetric recurrence ratio** on $H$ if and only if there exists $\chi_J>0$ such that
 
-$$\boxed{E(h)=\chi_JM(h)\quad\text{for every }h\in H.} \tag{131.7}$$
+$$\boxed{E(h)=\chi_JM(h)\quad\text{for every }h\in H.} \qquad\text{(131.7)}$$
 
 Equivalently, at least one record $h_0\in H$ must have $E(h_0)>0$, and for every pair $h,h'\in H$,
 
-$$\boxed{E(h)M(h')=E(h')M(h).} \tag{131.8}$$
+$$\boxed{E(h)M(h')=E(h')M(h).} \qquad\text{(131.8)}$$
 
 **Proof.** Equation (131.7) gives $E(h)>0$ for every record in $H$ and implies (131.8). Conversely, set $h'=h_0$ in (131.8). Since all reference counts are positive, division by $M(h)M(h_0)$ gives $E(h)/M(h)=E(h_0)/M(h_0)>0$ for every $h\in H$. The record $h_0$ fixes the unique value of $\chi_J$. $\square$
 
@@ -224,7 +224,7 @@ uses opposed **leg occurrence counts** $\nu_H,\nu_L$, not the possible extension
 
 Consider one nucleotide-coupled actomyosin architecture under alternative enclosing chemical relations.
 
-**Equilibrium ATP–ADP–$P_i$ environment.** Nucleotide binding, hydrolysis-related changes, dissociation, rebinding, and reverse reaction occurrences can continue when the chemical affinities are balanced. The *net* steady-state chemical-cycle flux vanishes under detailed balance, but gross transition activity need not. For example, ATP binding promotes detachment of strongly bound actomyosin; the myosin–ADP–$P_i$ state generally has weak actin affinity. These are distinct biochemical pathways within the same nucleotide-coupled state architecture, not interchangeable reactions.
+**Equilibrium $\text{ATP–ADP–}P_i$ environment.** Nucleotide binding, hydrolysis-related changes, dissociation, rebinding, and reverse reaction occurrences can continue when the chemical affinities are balanced. The *net* steady-state chemical-cycle flux vanishes under detailed balance, but gross transition activity need not. For example, ATP binding promotes detachment of strongly bound actomyosin; the $\text{myosin–ADP–}P_i$ state generally has weak actin affinity. These are distinct biochemical pathways within the same nucleotide-coupled state architecture, not interchangeable reactions.
 
 **Maintained ATP-hydrolysis gradient.** Changing nucleotide activities changes enclosing chemical compatibility and favors one direction of the coupled cycle. The native state architecture need not be reconstructed; the directed incidence of completed realizations and associated mechanical output can change.
 
@@ -262,7 +262,7 @@ is a frequency-equivalent energetic scale, not automatically the completed recur
 
 When both a turbine closure and a compatible reference background have independently established physical frequency reads over the same physical interval, their count comparison yields
 
-$$\boxed{\frac{f_B}{f_J^\Phi}=\chi_J.} \tag{131.9}$$
+$$\boxed{\frac{f_B}{f_J^\Phi}=\chi_J.} \qquad\text{(131.9)}$$
 
 A proposed identification
 
@@ -280,7 +280,8 @@ Part III describes complementary limits of joint recursive readability. At the q
 
 Background may remain a scale and frame reference across both limits. Thus the same proposed causal ordering could be represented differently:
 
-$$\text{thermal joint read}\longrightarrow\begin{cases}\text{quantum: recurrence-side read},\\\text{gravitational: geometry-side read}.\end{cases}$$
+$$\text{thermal joint read}\longrightarrow\begin{cases}\text{quantum: recurrence-side read},\\
+\text{gravitational: geometry-side read}.\end{cases}$$
 
 This is a **research target**, not yet an identity between a quantum frequency and gravitational geometry. A quantum IR frequency is not automatically the rate of complete structural return. Gravitationally observable orbital motion is not automatically the unreadable enclosing recurrence class. Both require faithful, boundary-native physical identifications.
 

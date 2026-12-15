@@ -180,8 +180,7 @@ Addendum 84, *Paradox as Boundary Projection*, examines the continuation of a co
 Its muscle example gives a conditional mechanical threshold for a specified reversible process:
 
 $$
-\kappa_{\mathrm{sys}}d^2
-=
+\kappa_{\mathrm{sys}}d^2 =
 T\Delta\Delta S_{\mathrm{th}}.
 $$
 

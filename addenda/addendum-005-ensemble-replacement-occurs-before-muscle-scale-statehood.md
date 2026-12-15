@@ -30,11 +30,11 @@ equation_audit_scope: all_display_math_reconstructed_and_checked_against_pdf; so
 
 Addendum 4 showed that the two states of the myosin switch,
 
-$M_1\equiv M_1\!\cdot D\!\cdot P_i$
+$M_1\equiv M_1 \cdot D \cdot P_i$
 
 and
 
-$M_2\equiv A\!\cdot M_2\!\cdot D$,
+$M_2\equiv A \cdot M_2 \cdot D$,
 
 can be spectroscopically resolved and their ensemble distribution measured directly.
 
@@ -55,7 +55,7 @@ The myosin ensemble does not preserve the identities or trajectories of its indi
 
 Let N myosin switches each occupy one of two states,
 
-$$x_\alpha\in\{M_1,M_2\},\qquad\alpha=1,\ldots,N.$$
+$$x_\alpha\in\lbrace M_1,M_2\rbrace,\qquad\alpha=1,\ldots,N.$$
 
 A labeled subordinate realization is
 
@@ -67,11 +67,11 @@ The enclosing ensemble does not distinguish every such assignment.
 
 Instead, it distinguishes the number of switches occupying M2 :
 
-$$i=\#\{\alpha:x_\alpha=M_2\}.$$
+$$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace.$$
 
 The replacement map is therefore
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\},$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace,$$
 
 with
 
@@ -159,7 +159,7 @@ Let the muscle contain N myosin switches.
 
 Each switch has its own state domain:
 
-$$\mathcal X_\alpha=\{M_1,M_2\}.$$
+$$\mathcal X_\alpha=\lbrace M_1,M_2\rbrace.$$
 
 For switch α,
 
@@ -203,15 +203,15 @@ It is classified by the distribution between M1 and M2 .
 
 Let
 
-$$i=\#\{\alpha:x_\alpha=M_2\}.$$
+$$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace.$$
 
 Then
 
-$$N-i=\#\{\alpha:x_\alpha=M_1\}.$$
+$$N-i=\mathrm{card}\lbrace\alpha:x_\alpha=M_1\rbrace.$$
 
 The ensemble macrostate is therefore indexed by
 
-$$i\in\{0,1,\ldots,N\}.$$
+$$i\in\lbrace0,1,\ldots,N\rbrace.$$
 
 The count domain has changed.
 
@@ -219,7 +219,7 @@ The count domain has changed.
 
 Define the enclosing classification
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\}$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace$$
 
 by
 
@@ -445,11 +445,11 @@ It also applies to trajectories.
 
 Let
 
-$$\Gamma^{(1)}=\{\mathbf x^{(1)}(t)\}$$
+$$\Gamma^{(1)}=\lbrace\mathbf x^{(1)}(t)\rbrace$$
 
 and
 
-$$\Gamma^{(2)}=\{\mathbf x^{(2)}(t)\}$$
+$$\Gamma^{(2)}=\lbrace\mathbf x^{(2)}(t)\rbrace$$
 
 be two different subordinate histories.
 
@@ -666,7 +666,7 @@ $$i=\frac{N}{2}.$$
 
 The corresponding binomial multiplicity is maximal:
 
-$$W_N\!\left(\frac{N}{2}\right)=W_{N,\max}.$$
+$$W_N \left(\frac{N}{2}\right)=W_{N,\max}.$$
 
 Thus:
 
@@ -785,7 +785,7 @@ It reflects a change in the physical count domain.
 
 For an ensemble of $N$ two-state switches,
 
-$$\pi_N:\{M_1,M_2\}^N\longrightarrow\{0,\ldots,N\}.$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^N\longrightarrow\lbrace0,\ldots,N\rbrace.$$
 
 Distinct subordinate assignments with the same image are one enclosing macrostate.
 
@@ -863,13 +863,13 @@ and responds to chemical possibility and mechanical retention.
 
 For N binary switches,
 
-$$i=\#(M_2)$$
+$$i=\mathrm{card}(M_2)$$
 
 defines the enclosing occupancy macrostate.
 
 **Replacement Map**
 
-$$\pi_N:\{M_1,M_2\}^N\longrightarrow\{0,1,\ldots,N\}.$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^N\longrightarrow\lbrace0,1,\ldots,N\rbrace.$$
 
 **Multiplicity**
 
@@ -914,7 +914,7 @@ Those claims require the next stages of the program.
 
 The full switch-to-ensemble architecture can now be written:
 
-> individual switch states → $\mathbf x=(x_1,\ldots,x_N)$ → $i=\#(M_2)$ (under $\pi_N$)
+> individual switch states → $\mathbf x=(x_1,\ldots,x_N)$ → $i=\mathrm{card}(M_2)$ (under $\pi_N$)
 
 $$W_N(i)=|\pi_N^{-1}(i)|.$$
 > ↓
@@ -958,7 +958,7 @@ But the enclosing ensemble does not preserve that labeled state as its own state
 
 It distinguishes instead the occupancy
 
-$i=\#\{\alpha:x_\alpha=M_2\}$.
+$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace$.
 
 The mapping
 

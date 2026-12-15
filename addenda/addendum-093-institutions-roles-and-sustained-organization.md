@@ -134,7 +134,7 @@ The relevant distinction is:
 
 $$
 \text{dependence on a function}
-\ \not\Rightarrow\
+\ \not\Rightarrow\quad
 \text{dependence on one uniquely necessary occupant}.
 $$
 

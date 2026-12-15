@@ -85,7 +85,7 @@ In R²D, the enclosing boundary owns the classification of its states and compat
 
 ## 108.3. The No-Occupation-From-Decomposition Result
 
-**Premises.** Fix a boundary $B$, its classification $\pi_B$, and a set of mutually exclusive readable detector labels $\{i\}$. Let $R_B$ denote a mathematical representation that contains contributions associated with several labels. Let $O_B(i)$ mean that an occurrence of label $i$ is established at $B$.
+**Premises.** Fix a boundary $B$, its classification $\pi_B$, and a set of mutually exclusive readable detector labels $\lbrace i\rbrace$. Let $R_B$ denote a mathematical representation that contains contributions associated with several labels. Let $O_B(i)$ mean that an occurrence of label $i$ is established at $B$.
 
 **Result.** The representation and its decomposition alone do not imply $O_B(i)$ for every represented label:
 

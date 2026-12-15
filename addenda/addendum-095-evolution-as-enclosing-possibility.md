@@ -122,7 +122,7 @@ A realized event can change which member occurs or which state is occupied. Whil
 $$
 \boxed{
 \text{change in realization}
-\ \not\Rightarrow\
+\ \not\Rightarrow\quad
 \text{creation of the fixed multiplicity landscape}.
 }
 $$
@@ -239,17 +239,16 @@ Provided the next total is positive,
 
 $$
 p'
-=\frac{p\,w_A}{p\,w_A+(1-p)w_B}.
+=\frac{p\ w_A}{p\ w_A+(1-p)w_B}.
 $$
 
 Subtracting $p$ gives
 
 $$
 \boxed{
-p'-p
-=
+p'-p =
 \frac{p(1-p)(w_A-w_B)}
-{p\,w_A+(1-p)w_B}.
+{p\ w_A+(1-p)w_B}.
 }
 $$
 
@@ -272,7 +271,7 @@ This model also omits finite-population sampling. Its normalized deterministic c
 A proposed mapping could establish, under specified realization conditions,
 
 $$
-w_i=c\,\Theta_i,
+w_i=c\ \Theta_i,
 \qquad c>0,
 $$
 
@@ -409,7 +408,7 @@ The primary diagnostic is whether possible multiplicity has been replaced by rea
 For the two-type model, inspect
 
 $$
-p\,w_A+(1-p)w_B.
+p\ w_A+(1-p)w_B.
 $$
 
 If it is zero, there is no positive next-generation abundance under the model. The next normalized frequency is undefined; a population composition must not be fabricated by dividing zero by zero.

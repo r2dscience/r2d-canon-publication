@@ -53,7 +53,7 @@ Let $Y_t$ be the observing boundary's readable classification set at index $r_t$
 
 $$
 q_t:H_J\longrightarrow Y_t.
-\tag{139.1}
+\qquad\text{(139.1)}
 $$
 
 Their joint read is
@@ -61,7 +61,7 @@ Their joint read is
 $$
 Q_J(h)=\big(q_0(h),\ldots,q_k(h)\big),
 \qquad \Gamma_J^{(k)}=Q_J(H_J).
-\tag{139.2}
+\qquad\text{(139.2)}
 $$
 
 $\Gamma_J^{(k)}$ is the complete **admitted sequence relation**. It need not equal the join of separately known adjacent pair projections. Nothing in (139.1)–(139.2) assumes that the same subordinate formal microstate persists across $r_t$.
@@ -69,8 +69,8 @@ $\Gamma_J^{(k)}$ is the complete **admitted sequence relation**. It need not equ
 For an observed sequence $y=(y_0,\ldots,y_k)$ define the compatible complete-record fiber
 
 $$
-F_J(y)=\{h\in H_J:Q_J(h)=y\}.
-\tag{139.3}
+F_J(y)=\lbrace h\in H_J:Q_J(h)=y\rbrace.
+\qquad\text{(139.3)}
 $$
 
 **Definition 139.1 (sequence admissibility).** The sequence $y$ is admitted by $J$ precisely when $F_J(y)\neq\varnothing$. This is an existence claim about complete possible records, not a claim that $y$ was realized.
@@ -81,7 +81,7 @@ Let
 
 $$
 I_J:H_J\longrightarrow\mathcal S_J
-\tag{139.4}
+\qquad\text{(139.4)}
 $$
 
 be an enclosing-owned **complete relational response classification**. Its values may distinguish translated patterns, complete returns, or other identified relational organizations. Its status as a native readable class or a specified compatibility-response class must be declared; assigning the same descriptive name to unrelated possibilities is not sufficient.
@@ -90,7 +90,7 @@ be an enclosing-owned **complete relational response classification**. Its value
 
 $$
 \boxed{F_J(y)\ne\varnothing,\qquad |I_J(F_J(y))|=1.}
-\tag{139.5}
+\qquad\text{(139.5)}
 $$
 
 **Proof.** The first condition ensures at least one complete compatible record. The second states that all records compatible with the observation share exactly one $I_J$ value. If two such records have different values, the observed sequence cannot determine which class applies. $\square$
@@ -102,7 +102,7 @@ The condition does **not** require $|F_J(y)|=1$. Multiple distinct fine realizat
 $$
 Q_J(h)=Q_J(h')\Longrightarrow I_J(h)=I_J(h')
 \quad\text{for all }h,h'\in H_J.
-\tag{139.6}
+\qquad\text{(139.6)}
 $$
 
 Equivalently, there is a unique map on the image $\overline I_J:\Gamma_J^{(k)}\to\mathcal S_J$ with $I_J=\overline I_J\circ Q_J$.
@@ -118,22 +118,22 @@ For a fixed declared complete domain $H_J$, let $T_{t,L}\subseteq Y_t\times Y_{t
 Define
 
 $$
-A_{t,L}=\{h\in H_J:(q_t(h),q_{t+1}(h))\in T_{t,L}\},
-\tag{139.7}
+A_{t,L}=\lbrace h\in H_J:(q_t(h),q_{t+1}(h))\in T_{t,L}\rbrace,
+\qquad\text{(139.7)}
 $$
 
 $$
 H_J^{\mathrm{coh}}(j,L)=\bigcap_{t=0}^{j-1}A_{t,L},
 \qquad
 K_J(j,L)=|H_J^{\mathrm{coh}}(j,L)|.
-\tag{139.8}
+\qquad\text{(139.8)}
 $$
 
 **Theorem 2 (complete compatibility survival).** The relationship $L$ remains admitted through the first $j$ background comparisons if and only if $K_J(j,L)>0$. Moreover,
 
 $$
 \boxed{H_J^{\mathrm{coh}}(j+1,L)\subseteq H_J^{\mathrm{coh}}(j,L),\qquad K_J(j+1,L)\le K_J(j,L).}
-\tag{139.9}
+\qquad\text{(139.9)}
 $$
 
 **Proof.** A complete record persists under $L$ precisely when it satisfies all $j$ required comparisons. The intersection defines those records. One additional requirement can only remove members from that fixed set. $\square$
@@ -142,20 +142,20 @@ A normalized fraction
 
 $$
 C_J(j,L)=\frac{K_J(j,L)}{|H_J|}
-\tag{139.10}
+\qquad\text{(139.10)}
 $$
 
 is defined when $|H_J|>0$ and counts the fraction of *possible complete records* satisfying this persistence requirement. It is neither a realized occurrence probability nor a measured physical autocorrelation. The monotonicity in (139.9) concerns a fixed complete domain and nested requirements, not a general law of coherence loss across changing native boundaries. The possibility count may change with the comparison domain, and further measurements may simultaneously *improve identification* of a completed relational class while its earlier two-point physical correlation decreases.
 
 ## 139.5. Finite counterexample — Equal local reads, different complete coherence
 
-Choose four readable position classes $X=\mathbb Z_4=\{0,1,2,3\}$ and five background comparison indices $r_0,\ldots,r_4$. Specify a *common abstract record-index set* for two alternative enclosing owners,
+Choose four readable position classes $X=\mathbb Z_4=\lbrace0,1,2,3\rbrace$ and five background comparison indices $r_0,\ldots,r_4$. Specify a *common abstract record-index set* for two alternative enclosing owners,
 
 $$
-D=\mathbb Z_4\times\{-1,+1\}\times\{-1,+1\},
+D=\mathbb Z_4\times\lbrace-1,+1\rbrace\times\lbrace-1,+1\rbrace,
 \qquad h=(s,\sigma,\varepsilon),
 \qquad |D|=16.
-\tag{139.11}
+\qquad\text{(139.11)}
 $$
 
 The owners declare these as 16 **distinct counted complete comparison possibilities**; the third coordinate is a genuine admitted complete-context distinction, not an invented duplicate presentation. It need not remain readable in the observable position sequence. The two owners may also share any fixed instantaneous native local multiplicity landscape, for example $W_{B,x}=2$ for every $x\in X$. These *local native* counts are separate from the 16 *complete comparison* counts.
@@ -165,7 +165,7 @@ The owners declare these as 16 **distinct counted complete comparison possibilit
 $$
 x_t^P(h)=s+t\sigma\pmod4,
 \qquad t=0,\ldots,4.
-\tag{139.12}
+\qquad\text{(139.12)}
 $$
 
 The finer alternative $\varepsilon$ is compatible context that does not affect this particular position read. Every admitted sequence has increments $(\sigma,\sigma,\sigma,\sigma)$.
@@ -174,14 +174,14 @@ The finer alternative $\varepsilon$ is compatible context that does not affect t
 
 $$
 (d_0,d_1,d_2,d_3)=(\sigma,\varepsilon,-\sigma,-\varepsilon)
-\tag{139.13}
+\qquad\text{(139.13)}
 $$
 
 and
 
 $$
 x_0^F=s,\qquad x_{t+1}^F=x_t^F+d_t\pmod4.
-\tag{139.14}
+\qquad\text{(139.14)}
 $$
 
 Thus its complete read is
@@ -189,7 +189,7 @@ Thus its complete read is
 $$
 (x_0^F,\ldots,x_4^F)
 =(s,s+\sigma,s+\sigma+\varepsilon,s+\varepsilon,s)\pmod4.
-\tag{139.15}
+\qquad\text{(139.15)}
 $$
 
 Both owners admit all $s,\sigma,\varepsilon$ choices and are symmetric under simultaneous reversal $(s,\sigma,\varepsilon)\mapsto(-s,-\sigma,-\varepsilon)$ of the position read. Both return to their initial position class after four background comparisons. Neither stipulates a stochastic transition law or a physically realized trajectory.
@@ -199,8 +199,8 @@ Both owners admit all $s,\sigma,\varepsilon$ choices and are symmetric under sim
 **Proof.** For either owner, fixed $(\sigma,\varepsilon)$ makes $x_t$ a translation of $s$, so for each $t$ and $x\in X$,
 
 $$
-|\{h\in D:x_t^P(h)=x\}|=|\{h\in D:x_t^F(h)=x\}|=4.
-\tag{139.16}
+|\lbrace h\in D:x_t^P(h)=x\rbrace|=|\lbrace h\in D:x_t^F(h)=x\rbrace|=4.
+\qquad\text{(139.16)}
 $$
 
 At any stage, the adjacent displacement is $+1$ or $-1$. For each given initial position and displacement, exactly two of the four choices of $(\sigma,\varepsilon)$ realize that displacement. Hence for either owner and every $t=0,1,2,3$,
@@ -211,10 +211,10 @@ K_{J,t}(x,x')=
 2,&x'-x\equiv 1\ \text{or}\ -1\pmod4,\\
 0,&\text{otherwise}.
 \end{cases}
-\tag{139.17}
+\qquad\text{(139.17)}
 $$
 
-The persistent-translation criterion requires **one** $\delta\in\{-1,+1\}$ with $x_{t+1}-x_t\equiv\delta\pmod4$ at every one of the first $j$ comparisons. All 16 $J_P$ records satisfy it for $j=1,2,3,4$. For $J_F$, the increments $(\sigma,\varepsilon,-\sigma,-\varepsilon)$ give 16 admissible records at $j=1$, eight at $j=2$ (only $\varepsilon=\sigma$), and none at $j\ge3$ (since $-\sigma\ne\sigma$ in $\mathbb Z_4$ for $\sigma=\pm1$). Thus:
+The persistent-translation criterion requires **one** $\delta\in\lbrace-1,+1\rbrace$ with $x_{t+1}-x_t\equiv\delta\pmod4$ at every one of the first $j$ comparisons. All 16 $J_P$ records satisfy it for $j=1,2,3,4$. For $J_F$, the increments $(\sigma,\varepsilon,-\sigma,-\varepsilon)$ give 16 admissible records at $j=1$, eight at $j=2$ (only $\varepsilon=\sigma$), and none at $j\ge3$ (since $-\sigma\ne\sigma$ in $\mathbb Z_4$ for $\sigma=\pm1$). Thus:
 
 | Background comparisons $j$ | $K_{J_P}(j,\mathrm{translation})$ | $K_{J_F}(j,\mathrm{translation})$ |
 |---:|---:|---:|
@@ -235,33 +235,33 @@ A fixed owner with an admitted translated read
 
 $$
 x_t=x_0+t\delta\pmod m,
-\tag{139.18}
+\qquad\text{(139.18)}
 $$
 
 may be inspected only at every $k$-th background comparison. The reduced read satisfies
 
 $$
 x_{(j+1)k}-x_{jk}\equiv k\delta\pmod m.
-\tag{139.19}
+\qquad\text{(139.19)}
 $$
 
 **Theorem 4 (modular aliasing).** Two fine translation classes $\delta,\delta'$ are indistinguishable through this reduced increment read if and only if
 
 $$
 \boxed{k(\delta-\delta')\equiv0\pmod m.}
-\tag{139.20}
+\qquad\text{(139.20)}
 $$
 
 If all $m$ translation classes are admitted, their distinct reduced increments number
 
 $$
 \boxed{m/\gcd(m,k).}
-\tag{139.21}
+\qquad\text{(139.21)}
 $$
 
 **Proof.** Their coarse increments agree precisely under (139.20). Multiplication by $k$ on $\mathbb Z_m$ has image of cardinality $m/\gcd(m,k)$. $\square$
 
-For $m=4$, reads at stride one distinguish all four translations, stride two distinguishes two, and stride four distinguishes only one. On the restricted subset $\delta\in\{-1,0,+1\}$, stride two identifies forward with reverse while retaining stationarity; stride four identifies all three.
+For $m=4$, reads at stride one distinguish all four translations, stride two distinguishes two, and stride four distinguishes only one. On the restricted subset $\delta\in\lbrace-1,0,+1\rbrace$, stride two identifies forward with reverse while retaining stationarity; stride four identifies all three.
 
 The complete enclosing relationship need not change when the observer's retained comparisons change. Moreover a coarse apparent return or displacement need not establish persistent fine translation. **Temporal thinning of one read is not, by itself, recursive replacement**, because it leaves the original native count domain fixed.
 
@@ -273,7 +273,7 @@ $$
 a:D_L\to\mathfrak M_B,
 \qquad b:D_L\to\mathfrak M_{B'},
 \qquad u:D_L\to U_L,
-\tag{139.22}
+\qquad\text{(139.22)}
 $$
 
 where $u$ records any enclosing context needed for correct compatibility. This is Addendum 120's general replacement architecture. It does not assume a function transporting one native microstate to another. Nor are the two native domains equal by definition.
@@ -284,14 +284,14 @@ Let the original native background distinguish a selected observational relation
 
 $$
 I_B\circ a=I_{B'}\circ b
-\tag{139.23}
+\qquad\text{(139.23)}
 $$
 
 if and only if
 
 $$
 \boxed{b(d)=b(d')\Longrightarrow I_B(a(d))=I_B(a(d'))}
-\tag{139.24}
+\qquad\text{(139.24)}
 $$
 
 for all $d,d'\in D_L$.
@@ -302,20 +302,20 @@ The theorem preserves the selected **classification**, not necessarily the sourc
 
 ## 139.8. Theorem 6 — Derive the maximal common invariant without selecting one
 
-Theorem 5 tests a selected invariant. We now derive the complete surviving classification from the enclosing correspondence *without choosing any $I$ beforehand*.
+Theorem 5 tests a selected invariant. We now derive the complete surviving classification from the enclosing correspondence *without choosing any* $I$ *beforehand*.
 
 Let $q_B:D_L\to Y_B$ and $q_{B'}:D_L\to Y_{B'}$ be the specified native or complete-sequence response reads from the same admitted comparison domain. Define
 
 $$
 \boxed{
-\approx_L=\operatorname{Eq}\big(\ker q_B\cup\ker q_{B'}\big),
+\approx_L=\mathrm{Eq}\big(\ker q_B\cup\ker q_{B'}\big),
 \qquad
-\mathcal I_{BB'}=D_L/\!\approx_L.
+\mathcal I_{BB'}=D_L/ \approx_L.
 }
-\tag{139.25}
+\qquad\text{(139.25)}
 $$
 
-Here $\operatorname{Eq}$ is the equivalence closure generated by equality under either read.
+Here $\mathrm{Eq}$ is the equivalence closure generated by equality under either read.
 
 **Theorem 6 (maximal common background classification).** The quotient $\mathcal I_{BB'}$ is the most informative classification that can be recovered separately from each of the two background reads. Every other common invariant is a function of it.
 
@@ -327,17 +327,17 @@ For example, if four complete comparison records have respective fine-sequence r
 
 $$
 000,\quad010,\quad012,\quad032
-\tag{139.26}
+\qquad\text{(139.26)}
 $$
 
 and coarser endpoint reads
 
 $$
 00,\quad00,\quad02,\quad02,
-\tag{139.27}
+\qquad\text{(139.27)}
 $$
 
-then the common quotient has two classes, $\{000,010\}$ and $\{012,032\}$. Only afterward can they be interpreted as *return* versus *displacement*. The distinctions *stationary versus excursion and return*, and *which intermediate route yielded displacement*, do not survive the endpoint read. The owner supplied the complete records and the two native reads; the partition was computed from them without predetermining which invariant should survive.
+then the common quotient has two classes, $\lbrace000,010\rbrace$ and $\lbrace012,032\rbrace$. Only afterward can they be interpreted as *return* versus *displacement*. The distinctions *stationary versus excursion and return*, and *which intermediate route yielded displacement*, do not survive the endpoint read. The owner supplied the complete records and the two native reads; the partition was computed from them without predetermining which invariant should survive.
 
 **Limit.** The quotient can be trivial. If the compatibility bipartite graph is connected, every commonly readable scalar invariant is constant. The existing R²D axioms do not guarantee multiple components or require any particular physical coherence observable to span them.
 
@@ -348,16 +348,16 @@ Let one specified comparison owner supply $n+1$ coherent background read maps $q
 $$
 \boxed{
 \mathcal I_{0:n}=
-D_L/\operatorname{Eq}\left(\bigcup_{i=0}^{n}\ker q_i\right).
+D_L/\mathrm{Eq}\left(\bigcup_{i=0}^{n}\ker q_i\right).
 }
-\tag{139.28}
+\qquad\text{(139.28)}
 $$
 
 **Theorem 7 (finite common-read hierarchy).** $\mathcal I_{0:n}$ is the most informative classification readable independently from every $q_i$, and
 
 $$
 \boxed{|\mathcal I_{0:n+1}|\le|\mathcal I_{0:n}|.}
-\tag{139.29}
+\qquad\text{(139.29)}
 $$
 
 **Proof.** Theorem 6 applies to the family of all fiber equivalences. Adding another read can only enlarge the generated equivalence relation, thus merge quotient classes, never split them. $\square$
@@ -417,14 +417,14 @@ The most consequential finite result is
 
 $$
 \boxed{\text{Equal instantaneous and adjacent counts}\not\Rightarrow\text{equal complete observational coherence}.}
-\tag{139.30}
+\qquad\text{(139.30)}
 $$
 
 For a change between two native observing backgrounds, the complete classification of relationships readable from both is derived, not selected in advance:
 
 $$
-\boxed{\mathcal I_{BB'}=D_L/\operatorname{Eq}(\ker q_B\cup\ker q_{B'}).}
-\tag{139.31}
+\boxed{\mathcal I_{BB'}=D_L/\mathrm{Eq}(\ker q_B\cup\ker q_{B'}).}
+\qquad\text{(139.31)}
 $$
 
 Thus observational coherence can survive native replacement without persistence of subordinate identity or invariance of physical frequency. Whether the common quotient is nontrivial and physically realized depends on the enclosing compatibility and its independently established projection. The remaining task is to determine how much of that relation the primitive background and recursive-carry architecture actually selects.

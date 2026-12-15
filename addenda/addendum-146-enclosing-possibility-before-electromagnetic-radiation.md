@@ -77,7 +77,7 @@ Assume that an enclosing quantum-side background $J_Q$ admits a medium of binary
 At a selected local boundary $B$, the readable alternatives are
 
 $$
-q_B\in\{+,-\}.
+q_B\in\lbrace+,-\rbrace.
 $$
 
 These are boundary-defined distinctions.
@@ -92,7 +92,7 @@ $$
 \boxed{
 W_B(k)=\binom Nk.
 }
-\tag{146.1}
+\qquad\text{(146.1)}
 $$
 
 The logarithmic entropic coordinate is
@@ -101,7 +101,7 @@ $$
 \boxed{
 S_B(k)=\ln W_B(k).
 }
-\tag{146.2}
+\qquad\text{(146.2)}
 $$
 
 The landscape possesses neither intrinsic physical spatial extent nor intrinsic recurrence duration.
@@ -136,12 +136,11 @@ The canonical possibility coordinate is
 
 $$
 \boxed{
-P_{B,i}
-=
+P_{B,i} =
 \ln
 \frac{\Theta_{J_Q\mid B,i}}{W_{B,i}}.
 }
-\tag{146.3}
+\qquad\text{(146.3)}
 $$
 
 Retention is defined through the enclosing constraint relation.
@@ -152,7 +151,7 @@ $$
 \boxed{
 \Delta R=C_{J_Q}^{out}\lambda.
 }
-\tag{146.4}
+\qquad\text{(146.4)}
 $$
 
 The resulting local asymmetry is
@@ -161,7 +160,7 @@ $$
 \boxed{
 \Delta A=\Delta P-\Delta R.
 }
-\tag{146.5}
+\qquad\text{(146.5)}
 $$
 
 Possibility and retention are not separate physical directions.
@@ -193,7 +192,7 @@ $$
 \qquad
 \Delta R>0.
 }
-\tag{146.6}
+\qquad\text{(146.6)}
 $$
 
 On the opposed branch,
@@ -204,7 +203,7 @@ $$
 \qquad
 \Delta R<0.
 }
-\tag{146.7}
+\qquad\text{(146.7)}
 $$
 
 The two changes belong to one entropic landscape.
@@ -219,21 +218,19 @@ $$
 \qquad
 \Delta_{\mathcal C}R=0.
 }
-\tag{146.8}
+\qquad\text{(146.8)}
 $$
 
 Therefore,
 
 $$
 \boxed{
-\Delta A_{\mathcal C}
-=
-\Delta_{\mathcal C}P
--
+\Delta A_{\mathcal C} =
+\Delta_{\mathcal C}P -
 \Delta_{\mathcal C}R
 =0.
 }
-\tag{146.9}
+\qquad\text{(146.9)}
 $$
 
 The completed cycle has zero net closure asymmetry.
@@ -278,7 +275,7 @@ $$
 \boxed{
 N_{\mathcal D_R}(\mathcal C_B)>0
 }
-\tag{146.10}
+\qquad\text{(146.10)}
 $$
 
 while retaining
@@ -287,7 +284,7 @@ $$
 \boxed{
 \Delta A_{\mathcal C_B}=0.
 }
-\tag{146.11}
+\qquad\text{(146.11)}
 $$
 
 These are different count statements.
@@ -304,12 +301,11 @@ and the corresponding R²D background increment is
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_{J_Q}
-=
+\delta_{\mathcal C}\Phi_{J_Q} =
 \ln\frac{\nu_H}{\nu_L}
 =0.
 }
-\tag{146.12}
+\qquad\text{(146.12)}
 $$
 
 Zero background increment does not mean zero background organization or zero completed recurrence.
@@ -350,25 +346,23 @@ Define the subset of records compatible with the completed local cycle:
 
 $$
 \boxed{
-E_{J_Q}(\mathcal C_B)
-=
-\left\{
+E_{J_Q}(\mathcal C_B) =
+\left\lbrace
 h\in\mathcal H_{J_Q}:
 h\text{ admits }\mathcal C_B
-\right\}.
+\right\rbrace.
 }
-\tag{146.13}
+\qquad\text{(146.13)}
 $$
 
 Its extension count is
 
 $$
 \boxed{
-\Theta_{J_Q\mid B}(\mathcal C_B)
-=
+\Theta_{J_Q\mid B}(\mathcal C_B) =
 |E_{J_Q}(\mathcal C_B)|.
 }
-\tag{146.14}
+\qquad\text{(146.14)}
 $$
 
 When
@@ -419,7 +413,7 @@ $$
 \text{Enclosing occurrence reading}.
 \end{gathered}
 }
-\tag{146.15}
+\qquad\text{(146.15)}
 $$
 
 The arrows summarize organizing dependence and boundary-relative readout. They are not a claim that subordinate changes generate the enclosing possibility domain.
@@ -441,7 +435,7 @@ $$
 (\mathcal C_{B,a})_a
 \in\mathfrak D_{J_Q,\chi}.
 }
-\tag{146.16}
+\qquad\text{(146.16)}
 $$
 
 Under a change of count boundary, a completed local realization acquires an enclosing identity:
@@ -452,7 +446,7 @@ $$
 \overset{\kappa_B}{\mapsto}
 \chi_{J_Q}^{(r)}.
 }
-\tag{146.17}
+\qquad\text{(146.17)}
 $$
 
 These are two boundary-specific descriptions of one compatible realization.
@@ -492,7 +486,7 @@ These are labels of distinguishable relations within one complete enclosing coun
 Let the local readable distinction be binary:
 
 $$
-q_j(n)\in\{+,-\},
+q_j(n)\in\lbrace+,-\rbrace,
 $$
 
 where $n$ indexes a background recurrence comparison, not elapsed physical time.
@@ -503,7 +497,7 @@ $$
 \boxed{
 q_j(n)=F(j-n\pmod m).
 }
-\tag{146.18}
+\qquad\text{(146.18)}
 $$
 
 This is one compatible directional propagation class from Addendum 145.
@@ -514,7 +508,7 @@ $$
 \boxed{
 q_j(n+m)=q_j(n).
 }
-\tag{146.19}
+\qquad\text{(146.19)}
 $$
 
 Equation (146.19) gives a common period for all the local readings. Their least period is the smallest positive shift $d$ for which $F(j-d)=F(j)$ at every position. Since $d$ divides $m$, the same local pattern can recur $m/d$ times during one traversal of the $m$ positions.
@@ -525,7 +519,7 @@ $$
 \boxed{
 X_{n+m}-X_n=m.
 }
-\tag{146.20}
+\qquad\text{(146.20)}
 $$
 
 Thus local return and enclosing directional classification are compatible.
@@ -549,12 +543,11 @@ For a selected representative local closure and its corresponding constrained en
 $$
 \boxed{
 \Delta A_{\mathcal C_B}
-N_{\mathcal D_R}(\mathcal C_B)
-=
+N_{\mathcal D_R}(\mathcal C_B) =
 C_{J_Q}\lambda_{J_Q}
 N_{\mathcal D_R}(\chi_{J_Q}).
 }
-\tag{146.21}
+\qquad\text{(146.21)}
 $$
 
 For the exact reciprocal local cycle,
@@ -570,7 +563,7 @@ $$
 C_{J_Q}\lambda_{J_Q}
 N_{\mathcal D_R}(\chi_{J_Q})=0.
 }
-\tag{146.22}
+\qquad\text{(146.22)}
 $$
 
 If the selected enclosing transition has

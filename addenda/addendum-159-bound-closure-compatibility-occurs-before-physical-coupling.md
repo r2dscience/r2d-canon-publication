@@ -57,7 +57,7 @@ Structural universality does not require identical energetic values or identical
 
 $$
 W_n=n^2,\qquad N_n=n^3,\qquad N_n^2=W_n^3.
-\tag{159.1}
+\qquad\text{(159.1)}
 $$
 
 The phase count and retained return class are specifications of complete enclosing compatibility, not consequences of bare multiplicity. The count-to-clock correspondence is a physical mapping. Neither a metre nor a second occurs in (159.1).
@@ -66,7 +66,7 @@ For a family with fixed length and time calibrations $\ell_B,t_B$,
 
 $$
 a_n=\ell_Bn^2,\qquad T_n=t_Bn^3.
-\tag{159.2}
+\qquad\text{(159.2)}
 $$
 
 Here $a_n$ is the semimajor-axis read, not the physical area of an ellipse, and $T_n$ the completed orbital recurrence under the selected clock. At fixed eccentricity the actual ellipse area scales as $n^4$.
@@ -76,7 +76,7 @@ Define the shared enclosing Keplerian coefficient
 $$
 \boxed{\mu_B=\frac{4\pi^2a_n^3}{T_n^2}
 =4\pi^2\frac{\ell_B^3}{t_B^2}.}
-\tag{159.3}
+\qquad\text{(159.3)}
 $$
 
 This is the directly accessible relationship between geometry and recurrence. It is independent of $n$ within the calibrated family. No decomposition into force, field, charge, or mass has yet been made.
@@ -89,7 +89,7 @@ Define a coupling length
 
 $$
 \ell_\mu=\frac{\mu_B}{c^2}.
-\tag{159.4}
+\qquad\text{(159.4)}
 $$
 
 It follows from (159.3) that
@@ -99,7 +99,7 @@ $$
 \left(\frac{2\pi a}{cT}\right)^2
 =\frac{\ell_\mu}{a}.
 }
-\tag{159.5}
+\qquad\text{(159.5)}
 $$
 
 The left read compares a complete orbital recurrence scale with the background propagation reference. The right read compares two spatial calibrations.
@@ -116,7 +116,7 @@ Define the complete mechanical action read
 
 $$
 \mathcal I_B=\frac{1}{2\pi}\oint m_r\dot{\mathbf r}\cdot d\mathbf r .
-\tag{159.6}
+\qquad\text{(159.6)}
 $$
 
 This is the conventional principal action of the ideal planar Kepler problem. We derive its value using the observed closure relationships rather than a gravitational or Coulomb potential.
@@ -130,7 +130,7 @@ $$
 
 $$
 dt=\frac{1-e\cos E}{\Omega}dE.
-\tag{159.7}
+\qquad\text{(159.7)}
 $$
 
 The second relation is Keplerian areal recurrence. Differentiation gives
@@ -138,7 +138,7 @@ The second relation is Keplerian areal recurrence. Differentiation gives
 $$
 |\dot{\mathbf r}|^2
 =a^2\Omega^2\frac{1+e\cos E}{1-e\cos E}.
-\tag{159.8}
+\qquad\text{(159.8)}
 $$
 
 The integral is therefore
@@ -156,7 +156,7 @@ Thus
 
 $$
 \boxed{\mathcal I_B=m_ra^2\Omega=m_r\sqrt{\mu_Ba}.}
-\tag{159.9}
+\qquad\text{(159.9)}
 $$
 
 The eccentricity cancels exactly. This is a whole-closure action, not in general the orbital angular momentum. The latter is $m_ra^2\Omega\sqrt{1-e^2}$ for the same ellipse. The equality of the two holds for circular closure.
@@ -177,14 +177,14 @@ Define the physical action calibration
 
 $$
 \mathcal I_0=\frac{2\pi m_r\ell_B^2}{t_B}.
-\tag{159.10}
+\qquad\text{(159.10)}
 $$
 
 Then
 
 $$
 \boxed{\mathcal I_n=\mathcal I_0n.}
-\tag{159.11}
+\qquad\text{(159.11)}
 $$
 
 The same count organization therefore admits a linear action read, a quadratic spatial read, and a cubic recurrence read:
@@ -195,7 +195,7 @@ $$
 a_n\propto n^2,\qquad
 T_n\propto n^3.
 }
-\tag{159.12}
+\qquad\text{(159.12)}
 $$
 
 The action exponent is a consequence of the two physical mappings in (159.2). It is not an independent scaling postulate. It also does not require assigning quantum action units to a classical orbit.
@@ -217,7 +217,7 @@ $$
 \alpha_B=\frac{\ell_\mu}{\ell_C}
 =\frac{m_r\mu_B}{\hbar c}.
 }
-\tag{159.13}
+\qquad\text{(159.13)}
 $$
 
 Using $\mu_B=a^3\Omega^2$ and (159.9), we find
@@ -226,7 +226,7 @@ $$
 \boxed{
 \alpha_B=\frac{\mathcal I_B}{\hbar}\frac{a\Omega}{c}.
 }
-\tag{159.14}
+\qquad\text{(159.14)}
 $$
 
 This identity is exact for the ideal Keplerian ellipse and independent of eccentricity. It is meaningful even if the complete classical action is not an integer multiple of $\hbar$.
@@ -242,7 +242,7 @@ The ideal nonrelativistic Keplerian family admits an independent binding-energy 
 $$
 E_K=-\frac{m_r\mu_B}{2a},\qquad
 B_K\equiv |E_K|=\frac{m_r\mu_B}{2a}.
-\tag{159.B1}
+\qquad\text{(159.B1)}
 $$
 
 This conventional binding-energy read is a downstream physical input, not a theorem of generic count compatibility, and is not the rest energy of either mass. Equations (159.3) and (159.13) then imply
@@ -250,7 +250,7 @@ This conventional binding-energy read is a downstream physical input, not a theo
 $$
 \boxed{B_Ka=\frac{m_r\mu_B}{2},\qquad
 \alpha_B=\frac{2B_Ka}{\hbar c}.}
-\tag{159.B2}
+\qquad\text{(159.B2)}
 $$
 
 This is independent of eccentricity in the ideal Keplerian family at fixed common calibration and reduced mass. It is not a general relativistic binding-energy formula. In particular, exact preservation of the Schwarzschild circular coordinate period does not imply that the relativistic binding energy continues to have the Newtonian form (159.B1).
@@ -261,7 +261,7 @@ $$
 \boxed{B_Ga=\frac{Gm_1m_2}{2},
 \qquad B_Ea=\frac{|q_1q_2|}{8\pi\epsilon_0}
 =\frac{\hbar c\alpha_E}{2}.}
-\tag{159.B3}
+\qquad\text{(159.B3)}
 $$
 
 The hydrogenic characteristic length and binding-energy scales of Sections 159.9–159.10 give the same identity without identifying the quantum state with a classical trajectory.
@@ -270,7 +270,7 @@ The thermodynamic comparison is now explicit. With consistent force and ensemble
 
 $$
 \boxed{B_Md_M=F_0d_M^2.}
-\tag{159.B4}
+\qquad\text{(159.B4)}
 $$
 
 The product has the same physical dimensions as $B_Ka$, and can be compared with $\hbar c$ to form a dimensionless ratio. It is not asserted to be a fine-structure constant of muscle. Unlike (159.B2) in a fixed Keplerian family, no general invariance of $B_Md_M$ across independently defined muscle closure scales is presently established.
@@ -303,7 +303,7 @@ $$
 \alpha_G=\frac{m_r\mu_G}{\hbar c}
 =\frac{Gm_1m_2}{\hbar c}.
 }
-\tag{159.15}
+\qquad\text{(159.15)}
 $$
 
 The mass product enters after the shared boundary coefficient. In the dominant-source limit, $\mu_G\simeq GM$ and $m_r$ approaches the smaller mass.
@@ -312,7 +312,7 @@ With the Planck mass $m_P=\sqrt{\hbar c/G}$, this also reads
 
 $$
 \alpha_G=\frac{m_1m_2}{m_P^2}.
-\tag{159.16}
+\qquad\text{(159.16)}
 $$
 
 The gravitational fine-structure constant and its use for idealized gravitational bound states are established in conventional physics [2,3]. R²D's proposed interpretation is that the common closure calibration precedes this mass decomposition.
@@ -334,10 +334,10 @@ $$
 \alpha_E=\frac{m_r\mu_E}{\hbar c}
 =\frac{|q_1q_2|}{4\pi\epsilon_0\hbar c}.
 }
-\tag{159.17}
+\qquad\text{(159.17)}
 $$
 
-For elementary charge magnitudes $e$, this reduces to the electromagnetic fine-structure constant $\alpha_{\rm EM}=e^2/(4\pi\epsilon_0\hbar c)$.
+For elementary charge magnitudes $e$, this reduces to the electromagnetic fine-structure constant $\alpha_{\mathrm{EM}}=e^2/(4\pi\epsilon_0\hbar c)$.
 
 The magnitude is the bound-closure coupling. It does not encode the orientation sign determining the attractive versus repulsive electromagnetic projection. Repulsive Coulomb interaction is not an instance of the bound Keplerian family considered here. Gravity and electromagnetism may admit the same bound-closure scaling without having identical sign classifications, field representations, or underlying physical compatibility.
 
@@ -351,7 +351,7 @@ $$
 Gm_1m_2/(\hbar c),&\text{gravitational read},\\
 |q_1q_2|/(4\pi\epsilon_0\hbar c),&\text{attractive electromagnetic read}.
 \end{cases}}
-\tag{159.18}
+\qquad\text{(159.18)}
 $$
 
 The standard two-body calibrations on the right are physical inputs, not independently derived by the primitive counting theorem.
@@ -362,7 +362,7 @@ Now consider the physical mapping in which one native action-count unit is assig
 
 $$
 \mathcal I_0=\hbar.
-\tag{159.19}
+\qquad\text{(159.19)}
 $$
 
 Then $\mathcal I_n=n\hbar$ follows from (159.11). This is an explicit quantum action calibration; the integer count model alone does not derive Planck's constant or prove physical quantization.
@@ -378,7 +378,7 @@ Hence
 
 $$
 \boxed{\alpha_B=\frac{2\pi\ell_B}{ct_B}.}
-\tag{159.20}
+\qquad\text{(159.20)}
 $$
 
 The native scale label cancels. The coupling is a ruler–clock ratio of the calibrated closure family, relative to the propagation reference.
@@ -393,7 +393,7 @@ $$
 =\frac{\mathcal I_n}{\hbar}\frac{a_n\Omega_n}{c}
 =\frac{2\pi\ell_B}{ct_B}
 }
-\tag{159.21}
+\qquad\text{(159.21)}
 $$
 
 with the last equality conditional on quantum unit-action calibration. These are not three separate coupling mechanisms.
@@ -408,7 +408,7 @@ $$
 \qquad
 t_B=\frac{2\pi\hbar}{m_rc^2\alpha_B^2}.
 }
-\tag{159.22}
+\qquad\text{(159.22)}
 $$
 
 Thus the compatible bound-closure scales are
@@ -419,7 +419,7 @@ a_n=\frac{\hbar}{m_rc\alpha_B}n^2,
 \qquad
 T_n=\frac{2\pi\hbar}{m_rc^2\alpha_B^2}n^3.
 }
-\tag{159.23}
+\qquad\text{(159.23)}
 $$
 
 For opposite elementary charges, the spatial coefficient is the reduced-mass hydrogenic Bohr radius. For an ideal gravitational atom, the same expression with $\alpha_G$ gives its nonrelativistic gravitational Bohr radius.
@@ -430,7 +430,7 @@ Notice also that
 
 $$
 \frac{a_n\Omega_n}{c}=\frac{\alpha_B}{n}.
-\tag{159.24}
+\qquad\text{(159.24)}
 $$
 
 The small normalized recurrence read at large $n$ is compatible with the semiclassical weak-speed regime.
@@ -441,7 +441,7 @@ The conventional ideal nonrelativistic attractive Coulomb spectrum and its forma
 
 $$
 E_n=-\frac{m_rc^2\alpha_B^2}{2n^2}.
-\tag{159.25}
+\qquad\text{(159.25)}
 $$
 
 This spectral formula is an independent physical mapping, not a theorem of square-shell multiplicity. It provides a check on the recurrence calibration (159.22).
@@ -452,7 +452,7 @@ $$
 \frac{1}{\hbar}\frac{dE_n}{dn}
 =\frac{m_rc^2\alpha_B^2}{\hbar n^3}
 =\frac{2\pi}{T_n}.
-\tag{159.26}
+\qquad\text{(159.26)}
 $$
 
 The exact adjacent-level transition frequency is instead
@@ -461,10 +461,10 @@ $$
 \omega_{n+1,n}
 =\frac{m_rc^2\alpha_B^2}{2\hbar}
 \left(\frac{1}{n^2}-\frac{1}{(n+1)^2}\right).
-\tag{159.27}
+\qquad\text{(159.27)}
 $$
 
-Its ratio to $2\pi/T_n$ is $n(2n+1)/[2(n+1)^2]$, tending to unity as $n$ becomes large. Thus the $n^3$ period is the semiclassical recurrence scale, not an exact finite-$n$ transition period or the time taken by an electron to complete a localized trajectory. Radius-like quantities in quantum states are likewise characteristic scales, not uniquely assigned particle paths.
+Its ratio to $2\pi/T_n$ is $n(2n+1)/[2(n+1)^2]$, tending to unity as $n$ becomes large. Thus the $n^3$ period is the semiclassical recurrence scale, not an exact $\text{finite-}n$ transition period or the time taken by an electron to complete a localized trajectory. Radius-like quantities in quantum states are likewise characteristic scales, not uniquely assigned particle paths.
 
 This comparison is nonetheless a meaningful consistency check across the classical and quantum physical representations. The same $\alpha_B$ calibrates the linear action, quadratic length, and cubic recurrence scales.
 
@@ -474,8 +474,8 @@ For uniform phase recurrence at common physical $\omega_H$, harmonic closure pre
 
 $$
 \mathcal I_H
-=\frac{m_r\omega_H}{2}(u_{\rm phys}^2+v_{\rm phys}^2),
-\tag{159.28}
+=\frac{m_r\omega_H}{2}(u_{\mathrm{phys}}^2+v_{\mathrm{phys}}^2),
+\qquad\text{(159.28)}
 $$
 
 obtained by integrating $m_r|\dot{\mathbf r}|^2dt/(2\pi)$ over a full cycle. Thus the action changes with amplitude even though the recurrence count is preserved.
@@ -490,21 +490,21 @@ Addendum 158 establishes that the orientation-odd coordinate period for opposed 
 
 $$
 T_o=\frac{T_+-T_-}{2}=\frac{2\pi J}{Mc^2}.
-\tag{159.29}
+\qquad\text{(159.29)}
 $$
 
 Define the source-associated Compton recurrence scale
 
 $$
 T_C=\frac{h}{Mc^2}=\frac{2\pi\hbar}{Mc^2}.
-\tag{159.30}
+\qquad\text{(159.30)}
 $$
 
 Then
 
 $$
 \boxed{\frac{T_o}{T_C}=\frac{J}{\hbar}.}
-\tag{159.31}
+\qquad\text{(159.31)}
 $$
 
 This links the classical rotation-dependent recurrence read to the dimensionless angular momentum $j=J/\hbar$ already employed in Addendum 48. Reversing the rotation changes the sign of $T_o$, whereas the orientation-even Keplerian period remains unchanged.
@@ -513,7 +513,7 @@ Equivalently, with dimensionless Kerr spin $\chi=Jc/(GM^2)$ and gravitational ti
 
 $$
 T_o=2\pi\chi t_G.
-\tag{159.32}
+\qquad\text{(159.32)}
 $$
 
 Equations (159.31)–(159.32) are exact algebraic calibrations of the Kerr coordinate-clock effect. They do not establish that the source physically oscillates at its Compton frequency, that classical angular momentum must be quantized, or that $\hbar$ appears independently in the classical Kerr dynamics. The Compton scale is a comparison of physical projection dictionaries.
@@ -547,7 +547,7 @@ In particular, the common dimensionless formula does not establish that $\alpha_
 6. Kerr's orientation-odd coordinate period admits an exact comparison with the source-associated Compton scale through dimensionless angular momentum.
 7. The ideal nonrelativistic Keplerian coupling is exactly a normalized binding–distinguishability product, $\alpha_B=2B_Ka/(\hbar c)$. Muscle offers a directly readable thermodynamic comparison, $B_Md_M=F_0d_M^2$, separating closure binding from sustained recurrence.
 
-**Not established:** a universal muscle binding–distinguishability invariant, a derivation of Keplerian scaling from ATP saturation or stall fluctuations, a physical identification of muscle with port-complete recurrence, numerical values of $G,c,\hbar$ or $\alpha_{\rm EM}$ from primitive count; an actual quantum orbital trajectory; a universal identity of mass and charge compatibility; selection of physical return maps from retention alone; or exact finite-level quantum transition periods from the classical orbit period.
+**Not established:** a universal muscle binding–distinguishability invariant, a derivation of Keplerian scaling from ATP saturation or stall fluctuations, a physical identification of muscle with port-complete recurrence, numerical values of $G,c,\hbar$ or $\alpha_{\mathrm{EM}}$ from primitive count; an actual quantum orbital trajectory; a universal identity of mass and charge compatibility; selection of physical return maps from retention alone; or exact finite-level quantum transition periods from the classical orbit period.
 
 The significance is that bound closure does not require its later gravitational, electromagnetic, or quantum physical representations as primitive causes. Thermodynamics exposes the relationship and its sustaining background together. The same specified enclosing count architecture admits the linear action, quadratic distinguishability, and cubic recurrence reads, while the background supplies the physical calibration. These particular exponents are conditional consequences of the compatible Keplerian class, not the definition of primitive closure.
 

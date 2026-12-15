@@ -164,7 +164,7 @@ wave projection
 
 <!-- source_pdf_page: 1715 -->
 
-$$h_{ij}^{\mathrm{TT}}=\frac{2G}{c^4R}\ddot Q_{ij}^{\mathrm{TT}}\!\left(t-\frac Rc\right)$$
+$$h_{ij}^{\mathrm{TT}}=\frac{2G}{c^4R}\ddot Q_{ij}^{\mathrm{TT}} \left(t-\frac Rc\right)$$
 
 The metric strain is therefore a downstream physical representation of the radiative occurrence.
 
@@ -1066,7 +1066,7 @@ In the far weak-field regime, conventional general relativity gives
 
 <!-- source_pdf_page: 1735 -->
 
-$$h_{ij}^{\mathrm{TT}}=\frac{2G}{c^4R}\ddot Q_{ij}^{\mathrm{TT}}\!\left(t-\frac Rc\right)$$
+$$h_{ij}^{\mathrm{TT}}=\frac{2G}{c^4R}\ddot Q_{ij}^{\mathrm{TT}} \left(t-\frac Rc\right)$$
 
 This relation maps source quadrupolar recurrence onto a spacetime strain read.
 

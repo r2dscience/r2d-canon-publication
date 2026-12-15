@@ -47,7 +47,7 @@ The enclosing background owns two distinct physical calibrations:
 $$
 L_J>0 \quad\text{(spatial scale)},\qquad
 \tau_J>0 \quad\text{(duration per specified background reference interval)}.
-\tag{141.1}
+\qquad\text{(141.1)}
 $$
 
 These physical calibrations are not definitions of the scalar R²D background count $b_J$, its logarithm $\Phi_J=\ln b_J$, or its accumulated increment $\delta\Phi_J$. The recurring background reference count $N_J^\Phi$ is also distinct from $b_J$. The present analysis does not identify these count types.
@@ -58,7 +58,7 @@ $$
 \boxed{\text{enclosing compatibility and background calibration}
 \Longrightarrow \text{compatible turbine realization}
 \Longrightarrow \text{mechanical observation}.}
-\tag{141.2}
+\qquad\text{(141.2)}
 $$
 
 Neither spatial scale nor temporal scale originates in the subordinate turbine. The turbine does not cause its enclosing recurrence.
@@ -70,7 +70,7 @@ Let $\mathcal H_J$ be the finite domain of complete enclosing-admitted compariso
 $$
 \ell_J(h)\in\mathbb Z,\qquad
 n_J(h)\in\mathbb N_{>0}.
-\tag{141.3}
+\qquad\text{(141.3)}
 $$
 
 The signed integer $\ell_J$ counts an oriented spatial distinction in units of the background's spatial scale. The positive integer $n_J$ counts the background recurrence intervals separating the two observations. The ordered pairing must be supplied by one common enclosing owner; a Cartesian product of independently specified spatial and temporal possibilities is not automatically compatible.
@@ -79,22 +79,22 @@ Define the **joint spatial–recurrence compatibility**
 
 $$
 \Gamma_J^{\ell n}
-=\{(\ell_J(h),n_J(h)):h\in\mathcal H_J\}.
-\tag{141.4}
+=\lbrace(\ell_J(h),n_J(h)):h\in\mathcal H_J\rbrace.
+\qquad\text{(141.4)}
 $$
 
 and the dimensionless interval-motion classification
 
 $$
 \boxed{r_J(h)=\frac{\ell_J(h)}{n_J(h)}.}
-\tag{141.5}
+\qquad\text{(141.5)}
 $$
 
 Its possible complete-record count is
 
 $$
-\Theta_J(r)=|\{h\in\mathcal H_J:r_J(h)=r\}|.
-\tag{141.6}
+\Theta_J(r)=|\lbrace h\in\mathcal H_J:r_J(h)=r\rbrace|.
+\qquad\text{(141.6)}
 $$
 
 These are counts of complete possible comparison records, not automatically the native multiplicity $W_B$, realized occurrence count $\nu$, or structural occupancy count $c$.
@@ -103,7 +103,7 @@ These are counts of complete possible comparison records, not automatically the 
 
 $$
 \boxed{q_J(h)=q_J(h')\ \Longrightarrow\ r_J(h)=r_J(h').}
-\tag{141.7}
+\qquad\text{(141.7)}
 $$
 
 **Proof.** If the ratio is a function of $q_J$, it is constant on its fibers. Conversely, fiber constancy permits the definition $\widehat r_J(q_J(h))=r_J(h)$, independently of the representative $h$. $\square$
@@ -117,15 +117,15 @@ For a comparison admitted by $J$, the subordinate mechanical observer reads
 $$
 \Delta x_J=L_J\ell_J,\qquad
 \Delta t_J=\tau_Jn_J.
-\tag{141.8}
+\qquad\text{(141.8)}
 $$
 
 Consequently the physical interval-averaged motion read is
 
 $$
-\boxed{v_J(h)=\frac{L_J}{\tau_J}\,r_J(h)
+\boxed{v_J(h)=\frac{L_J}{\tau_J}\ r_J(h)
 =\frac{L_J}{\tau_J}\frac{\ell_J(h)}{n_J(h)}.}
-\tag{141.9}
+\qquad\text{(141.9)}
 $$
 
 The background supplies the scale $L_J/\tau_J$; the complete enclosing relation supplies the dimensionless pair. The turbine realizes their compatible occurrence. Equation (141.9) is a projection identity, not a primitive equation of motion or the assertion of a continuously existing subordinate microstate trajectory.
@@ -139,28 +139,28 @@ Let the enclosing domain admit an involution $\sigma:\mathcal H_J\to\mathcal H_J
 $$
 \ell_J(\sigma h)=-\ell_J(h),\qquad
 n_J(\sigma h)=n_J(h),\qquad \sigma^2=\mathrm{id}.
-\tag{141.10}
+\qquad\text{(141.10)}
 $$
 
 **Theorem 141.2 (reversal of physical motion).** The paired possible records satisfy
 
 $$
 \boxed{r_J(\sigma h)=-r_J(h),\qquad v_J(\sigma h)=-v_J(h).}
-\tag{141.11}
+\qquad\text{(141.11)}
 $$
 
 The possible-record counts of $r$ and $-r$ agree. If the corresponding realized occurrence weights are also reciprocal, the observed signed mean is zero:
 
 $$
 \boxed{\langle v_J\rangle=0.}
-\tag{141.12}
+\qquad\text{(141.12)}
 $$
 
 When a nonzero motion class occurs, its squared contribution is positive:
 
 $$
 \boxed{\langle v_J^2\rangle>0.}
-\tag{141.13}
+\qquad\text{(141.13)}
 $$
 
 **Proof.** Substitute (141.10) into (141.5) and (141.9). Because $\sigma$ is a bijection, each possible record has a distinct reversed counterpart unless its signed spatial read is zero. Reciprocal realized weights cancel the odd contributions, while squared contributions are nonnegative and strictly positive if nonzero classes occur. $\square$
@@ -176,7 +176,7 @@ $$
 A\xrightarrow{\mathrm{abs}} B &: (\ell,n)=(+\lambda,r),\\
 B\xrightarrow{\mathrm{em}} A &: (\ell,n)=(-\lambda,r),
 \end{aligned}
-\tag{141.14}
+\qquad\text{(141.14)}
 $$
 
 where $\lambda,r\in\mathbb N_{>0}$ are counts belonging to the specified joint enclosing relation. Here **background radiation** denotes the reciprocal background-recurrence exchange read; it does not mean electromagnetic radiation or a stream of photons. Equation (141.14) specifies the physical exchange interpretation of this turbine, rather than deriving universal absorption–emission pairing from the bare definition of closure.
@@ -185,7 +185,7 @@ The subordinate spatial interval is
 
 $$
 d_J=L_J\lambda,
-\tag{141.15}
+\qquad\text{(141.15)}
 $$
 
 and each leg occupies $r$ background reference intervals. The opposite interval-motion reads are
@@ -193,7 +193,7 @@ and each leg occupies $r$ background reference intervals. The opposite interval-
 $$
 \boxed{v_+=\frac{L_J}{\tau_J}\frac{\lambda}{r},
 \qquad v_-=-\frac{L_J}{\tau_J}\frac{\lambda}{r}.}
-\tag{141.16}
+\qquad\text{(141.16)}
 $$
 
 One complete $A\to B\to A$ return occupies $2r$ background intervals, giving
@@ -201,7 +201,7 @@ One complete $A\to B\to A$ return occupies $2r$ background intervals, giving
 $$
 \boxed{f_{\mathrm{turn}}=\frac{1}{2r\tau_J},\qquad
 |v_\pm|=2d_Jf_{\mathrm{turn}}.}
-\tag{141.17}
+\qquad\text{(141.17)}
 $$
 
 This exact relation connects the background's ruler and clock, the complete enclosing incidence counts, and the subordinate physical oscillation. The net displacement around the return is zero although each leg has a nonzero interval-motion read. More elaborate turbines need not have equal-duration reciprocal legs; their complete incidence counts determine the corresponding frequency.
@@ -212,7 +212,7 @@ Let $J$ and $J'$ be two independently specified native background reads. A valid
 
 $$
 q_J:D\to Y_J,\qquad q_{J'}:D\to Y_{J'}.
-\tag{141.18}
+\qquad\text{(141.18)}
 $$
 
 The domain $D$ expresses admissible *relationships* among the two readings. It is not a population of persistent molecular microstates transported across recursive boundaries.
@@ -222,7 +222,7 @@ On a common complete comparison $d\in D$, let
 $$
 r_J(d)=\frac{\ell_J(d)}{n_J(d)},\qquad
 r_{J'}(d)=\frac{\ell_{J'}(d)}{n_{J'}(d)},
-\tag{141.19}
+\qquad\text{(141.19)}
 $$
 
 where the read coordinates are well-defined through their respective native maps. The background scales are $(L_J,\tau_J)$ and $(L_{J'},\tau_{J'})$.
@@ -231,7 +231,7 @@ where the read coordinates are well-defined through their respective native maps
 
 $$
 \boxed{\ell_{J'}(d)n_J(d)=\ell_J(d)n_{J'}(d).}
-\tag{141.20}
+\qquad\text{(141.20)}
 $$
 
 **Proof.** The denominator counts are positive. Cross-multiplication is equivalent to $r_{J'}(d)=r_J(d)$. $\square$
@@ -245,7 +245,7 @@ $$
 \frac{L_{J'}}{\tau_{J'}}r_{J'}(d)
 =\frac{L_J}{\tau_J}r_J(d).
 }
-\tag{141.21}
+\qquad\text{(141.21)}
 $$
 
 Equivalently,
@@ -255,7 +255,7 @@ $$
 r_{J'}(d)
 =\frac{L_J\tau_{J'}}{\tau_JL_{J'}}r_J(d).
 }
-\tag{141.22}
+\qquad\text{(141.22)}
 $$
 
 **Proof.** Apply the physical read (141.9) in both backgrounds and equate the results. $\square$
@@ -274,7 +274,7 @@ q_{J'}(d)=q_{J'}(d')
 \Longrightarrow
 r_J(d)=r_J(d')
 }
-\tag{141.23}
+\qquad\text{(141.23)}
 $$
 
 for all $d,d'\in D$.
@@ -289,10 +289,10 @@ One can derive the most informative relation readable independently from both na
 
 $$
 \boxed{
-\approx_D=\operatorname{Eq}(\ker q_J\cup\ker q_{J'}),
-\qquad \mathcal I_{JJ'}=D/\!\approx_D.
+\approx_D=\mathrm{Eq}(\ker q_J\cup\ker q_{J'}),
+\qquad \mathcal I_{JJ'}=D/ \approx_D.
 }
-\tag{141.24}
+\qquad\text{(141.24)}
 $$
 
 As established in Addendum 139, every common classification factors through this quotient. A spatial–recurrence invariant survives as a *common* readable class only when it factors through the quotient. The common class need not retain every original motion distinction.
@@ -329,14 +329,14 @@ but
 
 $$
 \boxed{v_{J'}=\frac{2L}{3\tau}=v_J.}
-\tag{141.25}
+\qquad\text{(141.25)}
 $$
 
 For a reciprocal $A\to B\to A$ turbine with equal opposite legs, the completed return duration is $6\tau$ in either calibration, and
 
 $$
 \boxed{f_{\mathrm{turn}}=\frac{1}{6\tau}.}
-\tag{141.26}
+\qquad\text{(141.26)}
 $$
 
 The example exhibits preservation of one calibrated physical relationship while its dimensionless representation is replaced. It specifies a coherent comparison, not a universal rule forcing independently defined backgrounds to share a physical velocity.
@@ -348,7 +348,7 @@ A complete enclosing comparison with three evenly spaced background-reference re
 $$
 \boxed{a_j=\frac{L_J}{\tau_J^2}
 (\ell_{j+1}-2\ell_j+\ell_{j-1}).}
-\tag{141.27}
+\qquad\text{(141.27)}
 $$
 
 Here each step is one calibrated reference interval $\tau_J$. The expression is a physical projection of the complete spatial–recurrence record; it is not a primitive local force or an independently supplied law selecting that record. Reversal symmetry pairs opposite acceleration reads where the complete reversal also reverses the spatial comparisons.

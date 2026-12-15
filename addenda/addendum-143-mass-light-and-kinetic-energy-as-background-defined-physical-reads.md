@@ -50,7 +50,7 @@ $$
 \Downarrow\\
 \text{Calibrated energetic reads: }mc^2\text{ and }K.
 \end{gathered}}
-\tag{143.1}
+\qquad\text{(143.1)}
 $$
 
 ## 143.2. Symmetric recurrence is activity without directed output
@@ -60,14 +60,14 @@ A complete realized record $h$ for one turbine may admit two oppositely oriented
 $$
 N_{\mathrm{even}}=N_++N_-,\qquad
 N_{\mathrm{odd}}=N_+-N_-.
-\tag{143.2}
+\qquad\text{(143.2)}
 $$
 
 Under orientation reversal $\sigma$, the former is invariant and the latter reverses sign. An admitted, reciprocally realized record may satisfy
 
 $$
 N_+=N_->0,\qquad N_{\mathrm{odd}}=0,\qquad N_{\mathrm{even}}>0.
-\tag{143.3}
+\qquad\text{(143.3)}
 $$
 
 Thus zero directed output does not imply zero completed recurrence or absence of a realized background. These are counts of *completed turbine returns*: they are not native possible multiplicities $W$, state occurrence counts $\nu$, the realized scalar background $b$, or the independently specified background recurrence $N_J^\Phi$. Nor are they electromagnetic photon counts or observed spectral frequencies.
@@ -84,14 +84,14 @@ $$
 \pi_{+}(\mathcal C^+)=\pi_{+}(\mathcal C^-)
 \quad\Longrightarrow\quad
 \text{orientation is not retained in that read}.
-\tag{143.4}
+\qquad\text{(143.4)}
 $$
 
 The proposed mass projection is the **physical magnitude read of such an orientation-even boundary coupling**:
 
 $$
 \boxed{\kappa_B\ \overset{\text{physical mass read}}{\longmapsto}\ m_B.}
-\tag{143.5}
+\qquad\text{(143.5)}
 $$
 
 Equation (143.5) is not the assertion that the dimensionless native count $\kappa_B$ has already been uniquely selected or numerically calibrated. Mass is an invariant mechanical coupling of a specified *complete physical system*. It is not an independently conserved substance copied from subordinate boundaries. A new enclosing boundary can have a mass different from the arithmetic sum of subordinate rest masses.
@@ -100,7 +100,7 @@ For a calibrated physical energy–momentum read in flat spacetime,
 
 $$
 \boxed{m_B^2c^4=E_B^2-c^2|\mathbf p_B|^2.}
-\tag{143.6}
+\qquad\text{(143.6)}
 $$
 
 This equation is the conventional measurement of the invariant coupling, not the primitive R²D definition of its native count magnitude. The physical mass read is available wherever an appropriate complete-system coupling is defined; one need not be at an astrophysical event horizon to measure mass.
@@ -111,7 +111,7 @@ Addendum 141 defines a complete enclosing spatial–recurrence comparison by dim
 
 $$
 v_J=\frac{L_J}{\tau_J}\frac{\ell_J}{n_J},
-\tag{143.7}
+\qquad\text{(143.7)}
 $$
 
 where $L_J$ and $\tau_J$ are supplied by the observing background. Neither originates in a subordinate moving object.
@@ -120,7 +120,7 @@ For a physical electromagnetic propagation class whose corresponding dimensionle
 
 $$
 \boxed{c_\Phi=\frac{L_\Phi}{\tau_\Phi}q_{Q,\mathrm{null}}.}
-\tag{143.8}
+\qquad\text{(143.8)}
 $$
 
 The designation *null* describes the independently specified physical class of electromagnetic propagation. Merely defining the quotient does not prove nullity or identify the physical electromagnetic field. The familiar wave relation $c=\lambda f$ is a downstream physical representation involving a measured wavelength and frequency; it is not an equality of an R²D turbine-return count with a photon count.
@@ -134,7 +134,7 @@ Addendum 142 distinguishes ordinal peer comparison from the enclosing magnitude 
 $$
 \boxed{v_{a|\Phi}=u_\Phi^{\mathrm{ref}}+
 \frac{L_\Phi}{\tau_\Phi}g_\Phi(r_a).}
-\tag{143.9}
+\qquad\text{(143.9)}
 $$
 
 A finite observed rank must not be equated automatically with a possible-count percentile; the appropriate realization relation is required. The essential point is that the reference, physical scale, and compatible magnitude classification all belong to the enclosure. Velocity does not originate as an isolated molecule's background-independent property.
@@ -144,7 +144,7 @@ In the *separately calibrated relativistic physical representation* of Addenda 3
 $$
 \boxed{\beta=\frac vc=\tanh\xi,\qquad
 \gamma=\cosh\xi=(1-\beta^2)^{-1/2}.}
-\tag{143.10}
+\qquad\text{(143.10)}
 $$
 
 Equation (143.10) is not asserted to follow from the uncalibrated rank function $g_\Phi$ for every physical background. It is the relativistic motion read to which a valid R²D propagation/reference mapping must correspond.
@@ -155,7 +155,7 @@ Let a mass-bearing physical boundary have positive reciprocal mechanical respons
 
 $$
 \Pi_\pm=\Pi_0e^{\pm a\xi},\qquad a>0,
-\tag{143.11}
+\qquad\text{(143.11)}
 $$
 
 and defines orientation-odd and orientation-even mechanical coordinates
@@ -163,16 +163,16 @@ and defines orientation-odd and orientation-even mechanical coordinates
 $$
 p=\frac{\Pi_+-\Pi_-}{2},\qquad
 Q=\frac{\Pi_++\Pi_-}{2}.
-\tag{143.12}
+\qquad\text{(143.12)}
 $$
 
-With the independent physical calibrations $m=(dp/dv)_{v=0}$, $E=bcQ$, and $dE=v\,dp$, Addendum 36 obtains $a=b=1$ and $\Pi_0=mc$. Hence
+With the independent physical calibrations $m=(dp/dv)_{v=0}$, $E=bcQ$, and $dE=v\ dp$, Addendum 36 obtains $a=b=1$ and $\Pi_0=mc$. Hence
 
 $$
-\boxed{\Pi_\pm=mc\,e^{\pm\xi},\qquad
+\boxed{\Pi_\pm=mc\ e^{\pm\xi},\qquad
 p=mc\sinh\xi,\qquad
 E=mc^2\cosh\xi.}
-\tag{143.13}
+\qquad\text{(143.13)}
 $$
 
 The reciprocal norm does not depend on the motion reference:
@@ -180,14 +180,14 @@ The reciprocal norm does not depend on the motion reference:
 $$
 \boxed{\Pi_+\Pi_-=m^2c^2,\qquad
 E^2-p^2c^2=m^2c^4.}
-\tag{143.14}
+\qquad\text{(143.14)}
 $$
 
 At zero background-relative rapidity $\xi=0$, momentum vanishes but the invariant coupling remains positive:
 
 $$
 \boxed{p=0,\qquad E_0=mc^2.}
-\tag{143.15}
+\qquad\text{(143.15)}
 $$
 
 Thus $mc^2$ is **the zero-momentum energetic representation of the invariant mass-bearing boundary coupling**. It is not proof that a stationary object has no recurrence or that its entire rest energy is externally frame-dependent kinetic energy. The two physical calibrations of Addendum 36 are explicit premises, not consequences of bare native counts.
@@ -204,7 +204,7 @@ Define the difference from the zero-momentum energetic read:
 
 $$
 \boxed{K_\Phi(v)=E-E_0=(\gamma-1)mc^2.}
-\tag{143.16}
+\qquad\text{(143.16)}
 $$
 
 For $|v|\ll c$,
@@ -213,7 +213,7 @@ $$
 \gamma=1+\frac12\frac{v^2}{c^2}+O(v^4/c^4),
 \quad\Longrightarrow\quad
 \boxed{K_\Phi(v)=\tfrac12mv^2+O(mv^4/c^2).}
-\tag{143.17}
+\qquad\text{(143.17)}
 $$
 
 This result gives kinetic energy its R²D physical meaning: **an energetic difference associated with a change in the motion read relative to a specified background**, rather than an additional primitive energy substance inside the object.
@@ -225,7 +225,7 @@ K_{a|\Phi}^{\mathrm{thermal}}=\tfrac12m_a|\mathbf v_a-\mathbf u_\Phi|^2,
 \qquad
 \langle K^{\mathrm{thermal}}\rangle
 =\tfrac12m_a\langle|\mathbf v_a-\mathbf u_\Phi|^2\rangle.
-\tag{143.18}
+\qquad\text{(143.18)}
 $$
 
 This is a physical, ensemble-relative kinetic-energy read. Its distribution and thermal calibration belong to the complete enclosing statistical organization; its existence does not imply that independently energetic microscopic trajectories generate the background. In particular, the classical thermal expression and the relativistic bulk kinetic-energy difference refer to different specified physical comparisons.
@@ -237,14 +237,14 @@ The new native mathematical contribution is a composition distinction. Fix one a
 $$
 \mathbf n_J(h)=(n_{t,s}(h))_{t,s},\qquad
 n_{t,s}=|\mathcal I_{t,s}(h)|.
-\tag{143.19}
+\qquad\text{(143.19)}
 $$
 
 **Theorem 143.1 — Additivity of native response incidence.** If one complete admitted record has a disjoint, exhaustive incidence partition $\mathcal I_J=\mathcal I_A\sqcup\mathcal I_B$, then
 
 $$
 \boxed{\mathbf n_J=\mathbf n_A+\mathbf n_B.}
-\tag{143.20}
+\qquad\text{(143.20)}
 $$
 
 **Proof.** Every incidence of each type and orientation belongs to exactly one partition class. Its cardinalities therefore add coordinatewise. $\square$
@@ -255,7 +255,7 @@ For a selected nonnegative additive two-orientation response $R_\pm$, define the
 
 $$
 \mu_J=2\sqrt{R_{J,+}R_{J,-}}.
-\tag{143.21}
+\qquad\text{(143.21)}
 $$
 
 **Theorem 143.2 — Nonadditive paired composition.** If $R_{J,\pm}=R_{A,\pm}+R_{B,\pm}$, then
@@ -263,7 +263,7 @@ $$
 $$
 \boxed{\mu_J^2=\mu_A^2+\mu_B^2+
 4\bigl(R_{A,+}R_{B,-}+R_{B,+}R_{A,-}\bigr).}
-\tag{143.22}
+\qquad\text{(143.22)}
 $$
 
 **Proof.** Expand $4(R_{A,+}+R_{B,+})(R_{A,-}+R_{B,-})$ and group the two within-subdomain products. $\square$
@@ -275,14 +275,14 @@ Under a common, independently established **one-axis physical** response calibra
 $$
 E_J=\varepsilon_\Phi(R_{J,+}+R_{J,-}),\qquad
 cp_J=\varepsilon_\Phi(R_{J,+}-R_{J,-}),
-\tag{143.23}
+\qquad\text{(143.23)}
 $$
 
 both energy and momentum add for that complete partition, while
 
 $$
 \boxed{M_J=\frac{\varepsilon_\Phi}{c^2}\mu_J}
-\tag{143.24}
+\qquad\text{(143.24)}
 $$
 
 is generally nonadditive. In more than one spatial dimension, the conventional complete-system relation becomes $M_J^2c^4=E_J^2-c^2|\mathbf p_J|^2$; one pair of collinear response coordinates does not by itself derive its full angular structure.
@@ -297,7 +297,7 @@ If $q_G:\mathcal H_J\to\mathcal G$ is a physically specified gravitational read 
 
 $$
 \boxed{q_G(h)=q_G(h')\ \Longrightarrow\ \kappa_J(h)=\kappa_J(h').}
-\tag{143.25}
+\qquad\text{(143.25)}
 $$
 
 To claim that the same nontrivial invariant survives both quantum and gravitational reads, the corresponding fiber condition must also hold for the quantum map $q_Q$, as established in Addendum 132. A readable mass classification does not uniquely reveal the complete reciprocal recurrence history.
@@ -316,7 +316,7 @@ $$
 \text{Light speed }c &: \text{background-calibrated electromagnetic propagation read},\\
 \text{Kinetic energy }K &: \text{additional energetic read of relative motion}.
 \end{aligned}}
-\tag{143.26}
+\qquad\text{(143.26)}
 $$
 
 The zero-momentum energy $mc^2$ is the invariant coupling's energetic calibration; the relativistic kinetic-energy difference $K=(\gamma-1)mc^2$ and its low-speed limit $mv^2/2$ follow when that same system is compared under a nonzero motion read. Positive symmetric recurrence may sustain a complete organization with no net directional output. A null one-sided propagation read may have zero individual invariant mass while two appropriately composed null responses have positive enclosing mass.

@@ -180,8 +180,7 @@ the measured realization weight is
 
 $$
 \boxed{
-|\psi_Q|^2
-=
+|\psi_Q|^2 =
 A_a^2+A_b^2+
 2A_aA_b\cos(\phi_b-\phi_a).
 }
@@ -215,7 +214,7 @@ The enclosing measurement relation $B_M$ defines their joint compatibility:
 
 $$
 \boxed{
-B_M\Longrightarrow\{B_Q,B_D\}.
+B_M\Longrightarrow\lbrace B_Q,B_D\rbrace.
 }
 $$
 
@@ -264,7 +263,7 @@ $$
 The conventional quantum prediction is represented by
 
 $$
-p_D(i)=\operatorname{Tr}(\rho_QE_i).
+p_D(i)=\mathrm{Tr}(\rho_QE_i).
 $$
 
 Consistency requires the two physical reads to agree when they describe the same calibrated measurement boundary:
@@ -301,7 +300,7 @@ That relation defines the possible joint realization of its peers:
 
 $$
 \boxed{
-B_{AB}\Longrightarrow\{B_A,B_B\}.
+B_{AB}\Longrightarrow\lbrace B_A,B_B\rbrace.
 }
 $$
 
@@ -325,9 +324,9 @@ $$
 The local reduced density operators,
 
 $$
-\rho_A=\operatorname{Tr}_B\rho_{AB},
+\rho_A=\mathrm{Tr}_B\rho_{AB},
 \qquad
-\rho_B=\operatorname{Tr}_A\rho_{AB},
+\rho_B=\mathrm{Tr}_A\rho_{AB},
 $$
 
 are incomplete local representations of the joint relation.
@@ -340,12 +339,11 @@ Joint statehood is defined before independently complete local descriptions.
 
 The same quantum representation can satisfy no-signaling.
 
-For complete local measurement classifications $\{E_i^{(a)}\}$ and $\{F_j^{(b)}\}$,
+For complete local measurement classifications $\lbrace E_i^{(a)}\rbrace$ and $\lbrace F_j^{(b)}\rbrace$,
 
 $$
-p(i,j\mid a,b)
-=
-\operatorname{Tr}
+p(i,j\mid a,b) =
+\mathrm{Tr}
 \left[
 \rho_{AB}
 (E_i^{(a)}\otimes F_j^{(b)})
@@ -356,9 +354,8 @@ Summing over Bob's outcomes gives
 
 $$
 \boxed{
-p(i\mid a,b)
-=
-\operatorname{Tr}
+p(i\mid a,b) =
+\mathrm{Tr}
 \left[
 \rho_{AB}
 (E_i^{(a)}\otimes I_B)
@@ -403,8 +400,7 @@ Physical clock, ruler, and propagation calibrations come afterward.
 The corresponding spacetime interval is
 
 $$
-d\tau^2
-=
+d\tau^2 =
 dt^2-\frac{dx^2}{c_\Phi^2}
 $$
 

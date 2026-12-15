@@ -47,7 +47,7 @@ W_{B,i}=|\pi_B^{-1}(i)|,\qquad
 P_{B,i}=\ln\frac{\Theta_{J\mid B,i}}{W_{B,i}},\qquad
 \Delta R=C_J^{out}\lambda,\qquad
 \Delta A=\Delta P-\Delta R.
-\tag{150.1}
+\qquad\text{(150.1)}
 $$
 
 These are boundary-indexed definitions. Neither physical temperature nor electromagnetic energy nor gravitational mass belongs to them primitively. Part II introduces domain-specific energetic reads; Part IV distinguishes orientation-even mass coupling from orientation-retaining charge coupling. Addenda 132 and 139 prove the fiber criterion and common-quotient construction for relationships simultaneously readable across different receiving boundaries. Addenda 143–149 develop scale and electromagnetic examples.
@@ -58,20 +58,20 @@ We distinguish throughout (i) a possible native record, (ii) a possible complete
 
 ## 150.2. A finite molecule–background owner
 
-Let a selected two-class molecular boundary $M$ have native label $q\in\{0,1\}$. Let a finite background $B$ have six distinguishable binary site labels $b_i\in\{0,1\}$, $i=1,\ldots,6$. These labels are *distinguishable excitation classifications*; they are not primitive particles or physical energy quanta.
+Let a selected two-class molecular boundary $M$ have native label $q\in\lbrace0,1\rbrace$. Let a finite background $B$ have six distinguishable binary site labels $b_i\in\lbrace0,1\rbrace$, $i=1,\ldots,6$. These labels are *distinguishable excitation classifications*; they are not primitive particles or physical energy quanta.
 
 Specify the complete enclosing owner $J$ by the joint condition
 
 $$
 \boxed{q+\sum_{i=1}^{6}b_i=3.}
-\tag{150.2}
+\qquad\text{(150.2)}
 $$
 
 Its admitted complete native domain is
 
 $$
-\boxed{\mathcal H_J=\left\{(q,b_1,\ldots,b_6)\in\{0,1\}^{7}:q+\sum_i b_i=3\right\}.}
-\tag{150.3}
+\boxed{\mathcal H_J=\left\lbrace(q,b_1,\ldots,b_6)\in\lbrace0,1\rbrace^{7}:q+\sum_i b_i=3\right\rbrace.}
+\qquad\text{(150.3)}
 $$
 
 This is a single compatibility, not a Cartesian product of independently chosen molecular and background states. A local molecular classification has one native alternative in either state, so $W_M(0)=W_M(1)=1$ in the selected two-class presentation. The reservoir at fixed excitation count $b=\sum_i b_i$ has native multiplicity $W_B(b)=\binom6b$.
@@ -88,7 +88,7 @@ Consequently
 
 $$
 \boxed{|\mathcal H_J|=20+15=35=\binom73.}
-\tag{150.4}
+\qquad\text{(150.4)}
 $$
 
 Let $H_0$ and $H_1$ denote these two molecular-class fibers. Their possible cardinalities are $|H_0|=20$ and $|H_1|=15$. Neither cardinality is an observed occupancy frequency.
@@ -99,28 +99,28 @@ The local molecule has $W_M(q)=1$, so the canonical possibility is calculated fr
 
 $$
 \boxed{P_M(0)=\ln20,\qquad P_M(1)=\ln15.}
-\tag{150.5}
+\qquad\text{(150.5)}
 $$
 
 Therefore
 
 $$
 \boxed{\Delta P_{0\to1}=P_M(1)-P_M(0)=\ln\frac34=-\ln\frac43.}
-\tag{150.6}
+\qquad\text{(150.6)}
 $$
 
 Meanwhile the reservoir-native entropy at fixed $b$ is $S_B(b)=\ln\binom6b$. Thus, on the complete admitted domain,
 
 $$
 \boxed{P_M(q)=S_B(3-q),}
-\tag{150.7}
+\qquad\text{(150.7)}
 $$
 
 and its contrast is
 
 $$
 \boxed{\mathscr I_J=S_B(3)-S_B(2)=\ln\frac43\approx0.287682072.}
-\tag{150.8}
+\qquad\text{(150.8)}
 $$
 
 This is a positive **between-class compatibility contrast**, not a primitive energy gap or a realized entropy-production increment. It is fixed by the count organization. A particular complete record still belongs to one of the two different classes.
@@ -133,14 +133,14 @@ A possible exchange incidence changes the molecular classification $0\to1$ while
 
 $$
 \boxed{E_{0\to1}^{possible}=20\cdot3=60.}
-\tag{150.9}
+\qquad\text{(150.9)}
 $$
 
 The inverse incidence $1\to0$ changes one previously empty reservoir site to occupied. Every record in $H_1$ has four such possible incidences, giving
 
 $$
 \boxed{E_{1\to0}^{possible}=15\cdot4=60.}
-\tag{150.10}
+\qquad\text{(150.10)}
 $$
 
 Every forward incidence has an exact inverse, because it connects the same pair of complete native records. The undirected exchange graph therefore has **60 edges**; the two orientations of those edges produce 60 possible directed incidences each, not 120 distinct undirected relationships.
@@ -158,7 +158,7 @@ Canonical possibility has already been fixed by the complete possible counts. To
 $$
 \boxed{C_J^{out}=d:=\ln\frac43>0,\qquad
 \lambda_{0\to1}=+1,\quad\lambda_{1\to0}=-1.}
-\tag{150.11}
+\qquad\text{(150.11)}
 $$
 
 This is an explicitly specified positive productive constraint equal numerically to the calculated compatibility contrast. The equality is a *selection for this model*, not a rule identifying $C_J^{out}$ universally with an entropy contrast. Choose the reference $R(0)=0$; then $R(1)=d$, and
@@ -173,7 +173,7 @@ Thus an admitted complete return $0\to1\to0$ satisfies
 
 $$
 \boxed{\Delta_{\mathcal C}P=\Delta_{\mathcal C}R=\Delta A_{\mathcal C}=0.}
-\tag{150.12}
+\qquad\text{(150.12)}
 $$
 
 Both oriented branches can have nonzero asymmetry although the whole return is reciprocal. An *admitted* return is a possible complete comparison; a positive *realized* $N_{\mathcal C}$ requires realization of such a return in a separately specified recurrence-comparison domain.
@@ -186,11 +186,11 @@ Define three maps on exactly the same thirty-five records:
 
 $$
 \begin{aligned}
-q_T(h)&=b(h)=\sum_i b_i\in\{2,3\},\\
-q_Q(h)&=q(h)\in\{0,1\},\\
-q_G^{loc}(h)&=\kappa_{q(h)}\in\{\kappa_0,\kappa_1\},\quad \kappa_0\ne\kappa_1.
+q_T(h)&=b(h)=\sum_i b_i\in\lbrace2,3\rbrace,\\
+q_Q(h)&=q(h)\in\lbrace0,1\rbrace,\\
+q_G^{loc}(h)&=\kappa_{q(h)}\in\lbrace\kappa_0,\kappa_1\rbrace,\quad \kappa_0\ne\kappa_1.
 \end{aligned}
-\tag{150.13}
+\qquad\text{(150.13)}
 $$
 
 The subscript $T$ indicates a reservoir-configuration **candidate thermodynamic read**; $Q$ a molecular-level **candidate quantum read**; $G^{loc}$ a **locally resolved orientation-even coupling read** that might subsequently admit gravitational calibration. The $\kappa_q$ are merely distinct count-level coupling labels here. No gravitational mass or flux is assigned, and the canonical count relation does not itself force $\kappa_0\ne\kappa_1$ to remain readable in every gravitational experiment.
@@ -199,7 +199,7 @@ The compatibility (150.2) makes the three labels jointly constrained:
 
 $$
 \boxed{q_T=3-q_Q,\qquad q_G^{loc}=\kappa_{q_Q}.}
-\tag{150.14}
+\qquad\text{(150.14)}
 $$
 
 Thus these are different *presentations* of the one shared two-class relation, not three independent physical causes. Every map identifies exactly the records belonging to $H_0$ or $H_1$, while suppressing the remaining reservoir-site details.
@@ -210,21 +210,22 @@ Define one nonconstant enclosing read on the same complete domain:
 
 $$
 \boxed{I_J(h)=\ln\binom6{3-q(h)}.}
-\tag{150.15}
+\qquad\text{(150.15)}
 $$
 
 It takes two distinct values,
 
 $$
-I_J(h)=\begin{cases}\ln20,&h\in H_0,\\\ln15,&h\in H_1.\end{cases}
-\tag{150.16}
+I_J(h)=\begin{cases}\ln20,&h\in H_0,\\
+\ln15,&h\in H_1.\end{cases}
+\qquad\text{(150.16)}
 $$
 
 By (150.14), $I_J$ is determined separately by each of the three receiving reads. Explicitly, there are functions $I_T,I_Q,I_G$ on their respective reached images such that
 
 $$
 \boxed{I_J=I_T\circ q_T=I_Q\circ q_Q=I_G\circ q_G^{loc}.}
-\tag{150.17}
+\qquad\text{(150.17)}
 $$
 
 **Theorem 150.2 — Exact nontrivial three-read classification.** For the selected common owner and three read maps (150.13), the most informative common classification has precisely two classes, $H_0,H_1$, with sizes twenty and fifteen. Its nonconstant scalar read $I_J$ is given by (150.15), and its between-class contrast is $\mathscr I_J=\ln(4/3)$.
@@ -232,8 +233,8 @@ $$
 **Proof.** By (150.14), every $q_T$ fiber, every $q_Q$ fiber, and every $q_G^{loc}$ fiber is either $H_0$ or $H_1$. Thus the equivalence closure generated by their kernels is exactly the two-class partition. By the common-read theorem of Addenda 132 and 139, the quotient
 
 $$
-\boxed{\mathcal I_{TQG}=\mathcal H_J/\operatorname{Eq}(\ker q_T\cup\ker q_Q\cup\ker q_G^{loc})=\{H_0,H_1\}}
-\tag{150.18}
+\boxed{\mathcal I_{TQG}=\mathcal H_J/\mathrm{Eq}(\ker q_T\cup\ker q_Q\cup\ker q_G^{loc})=\lbrace H_0,H_1\rbrace}
+\qquad\text{(150.18)}
 $$
 
 is the most informative classification recoverable independently from every read. Equation (150.16) proves it is nonconstant. Equation (150.8) gives its contrast. $\square$
@@ -246,7 +247,7 @@ Consider a different, larger-boundary read that retains only the complete excita
 
 $$
 \boxed{q_G^{tot}(h)=q(h)+b(h)=3\qquad\forall h\in\mathcal H_J.}
-\tag{150.19}
+\qquad\text{(150.19)}
 $$
 
 This is a count-level **whole-system inventory read**, proposed as the appropriate abstract comparison to a coarser orientation-even total-coupling or gravitational-monopole read. It is *not yet* a theorem that measured gravitational mass is literally $q+b$.
@@ -254,8 +255,8 @@ This is a count-level **whole-system inventory read**, proposed as the appropria
 Because $q_G^{tot}$ is constant, its sole fiber is the entire thirty-five-record domain. The three-read quotient with this coarser read is
 
 $$
-\boxed{\mathcal I_{TQG}^{tot}=\{\mathcal H_J\},\qquad|\mathcal I_{TQG}^{tot}|=1.}
-\tag{150.20}
+\boxed{\mathcal I_{TQG}^{tot}=\lbrace\mathcal H_J\rbrace,\qquad|\mathcal I_{TQG}^{tot}|=1.}
+\qquad\text{(150.20)}
 $$
 
 **Theorem 150.3 — Boundary-dependent erasure.** Replacing $q_G^{loc}$ by the whole-boundary read $q_G^{tot}$ makes every nonconstant common scalar invariant unreadable from all three receiving read maps jointly, although the native complete domain and its twenty/fifteen possible-count partition have not changed.
@@ -285,11 +286,11 @@ These distinctions prevent the words *shared invariant*, *conserved quantity*, a
 
 ## 150.10. General finite theorem: $N$ sites and $K$ retained distinctions
 
-The construction is a member of an exact finite family. Let $N\ge1$ binary background sites, a two-class local subsystem $q\in\{0,1\}$, and a selected complete count $1\le K\le N$:
+The construction is a member of an exact finite family. Let $N\ge1$ binary background sites, a two-class local subsystem $q\in\lbrace0,1\rbrace$, and a selected complete count $1\le K\le N$:
 
 $$
-\mathcal H_{N,K}=\{(q,b_1,\ldots,b_N):q+\sum_i b_i=K\}.
-\tag{150.21}
+\mathcal H_{N,K}=\lbrace(q,b_1,\ldots,b_N):q+\sum_i b_i=K\rbrace.
+\qquad\text{(150.21)}
 $$
 
 Then
@@ -301,14 +302,14 @@ $$
 |\mathcal H_{N,K}|&=\binom{N+1}K,\\
 \Delta P_{0\to1}&=\ln\frac{K}{N-K+1}.
 \end{aligned}}
-\tag{150.22}
+\qquad\text{(150.22)}
 $$
 
 Every $q=0$ record has $K$ possible forward exchanges; every $q=1$ record has $N-K+1$ reverse exchanges. Hence
 
 $$
 \boxed{\binom NK K=\binom N{K-1}(N-K+1)}
-\tag{150.23}
+\qquad\text{(150.23)}
 $$
 
 counts the same unoriented exchange edges from both endpoint classes.
@@ -343,7 +344,7 @@ The new finite **witness**, rather than the pre-existing common-read abstract th
 1. One joint, explicitly molecular/background-compatible domain has exactly thirty-five native possible records, partitioned twenty/fifteen.
 2. Those counts produce the canonical molecular possibility difference $-\ln(4/3)$ and the identical reservoir multiplicity contrast of opposite sign.
 3. Exactly sixty undirected exchange incidences admit paired possible orientations, notwithstanding unequal state-class cardinalities.
-4. A selected productive constraint supplies a nonzero reciprocal $P$–$R$ exchange with zero complete-cycle asymmetry.
+4. A selected productive constraint supplies a nonzero reciprocal $P\text{–}R$ exchange with zero complete-cycle asymmetry.
 5. Three separately defined receiving reads can share an exact nonconstant two-class quotient, while one coarser whole-boundary read collapses that quotient to one class.
 6. The exchange graph is connected, proving that cross-read preservation of a nonconstant classification is not the same as conservation of that classification through every possible exchange.
 7. The formulas hold for the general finite $(N,K)$ family under the stated constraints.

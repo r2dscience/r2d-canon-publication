@@ -42,7 +42,7 @@ $A_M=P_M-R_M$.
 
 Addendum 5 showed that individual switch identities are replaced by ensemble occupancy:
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\},$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace,$$
 
 with multiplicity
 
@@ -207,7 +207,7 @@ This is the regime exposed by biological systems.
 
 Let
 
-$$\mathcal W_J=\{B_n:(\lambda_n,\nu_n)=(R,R)\}.$$
+$$\mathcal W_J=\lbrace B_n:(\lambda_n,\nu_n)=(R,R)\rbrace.$$
 
 Within
 
@@ -639,7 +639,8 @@ This gives the phase–radius duality an empirical center.
 The three regimes are:
 
 $$\boxed{\begin{array}{c|cc}
- & \lambda & \nu \\ \hline
+ & \lambda & \nu \\
+ \hline
 \text{Quantum} & U & R \\
 \text{Biology/Thermodynamics} & R & R \\
 \text{Gravity} & R & U
@@ -1317,7 +1318,7 @@ Several neighboring replacements are observable from both sides.
 
 Addendum 9
 
-$$(R,R)\longrightarrow\{(U,R),(R,U)\}.$$
+$$(R,R)\longrightarrow\lbrace(U,R),(R,U)\rbrace.$$
 
 Direct deprojection terminates at complementary quantum and gravitational readability horizons.
 
@@ -1416,7 +1417,8 @@ The sequence is:
 >
 > ⇓
 
-$$(R,R)\longrightarrow\begin{cases}(U,R)&\text{quantum}\\(R,U)&\text{gravity}\end{cases}.$$
+$$(R,R)\longrightarrow\begin{cases}(U,R)&\text{quantum}\\
+(R,U)&\text{gravity}\end{cases}.$$
 
 The later quantum and gravitational programs therefore begin not from two unrelated primitive theories,
 but from opposite limits of the same experimentally anchored recursive architecture.

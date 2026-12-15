@@ -126,7 +126,7 @@ $$T_c$$
 
 to one completed closure of the selected clock class:
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 For a locally stable clock,
 
@@ -162,7 +162,7 @@ Therefore,
 
 <!-- source_pdf_page: 1979 -->
 
-$$\operatorname{sgn}H=\operatorname{sgn}\mathcal H_{\zeta\mid c}$$
+$$\mathrm{sgn}\ H=\mathrm{sgn}\ \mathcal H_{\zeta\mid c}$$
 
 The cosmological branch direction remains in the numerator:
 
@@ -234,7 +234,7 @@ closure calibrations define mutually compatible duration reads.
 
 Let
 
-$$\mathcal K_\zeta=\{B_{c,\alpha}\}$$
+$$\mathcal K_\zeta=\lbrace B_{c,\alpha}\rbrace$$
 
 denote such an admissible clock class.
 
@@ -335,7 +335,7 @@ $$a\propto\sqrt{A_\zeta}$$
 
 Therefore,
 
-$$d\ln a=\frac12\,d\ln A_\zeta$$
+$$d\ln a=\frac12\ d\ln A_\zeta$$
 
 The geometric numerator of the Hubble rate has therefore been identified.
 
@@ -467,7 +467,7 @@ $$T_c$$
 
 For an ideal locally stable clock,
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 This is the conversion from recurrence count to physical duration.
 
@@ -535,7 +535,7 @@ $$\mathcal H_{\zeta\mid c}=\frac{1}{2\Delta N_C^{(c)}}\ln\frac{A_{\zeta,2}}{A_{\
 
 For constant clock calibration over the comparison domain,
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 Therefore,
 
@@ -688,7 +688,7 @@ Then
 
 $H=f_c\mathcal H_{\zeta\mid c}$ implies
 
-$$\operatorname{sgn}H=\operatorname{sgn}\mathcal H_{\zeta\mid c}$$
+$$\mathrm{sgn}\ H=\mathrm{sgn}\ \mathcal H_{\zeta\mid c}$$
 
 ## 30. Branch Direction Lies in Cosmological Progress
 
@@ -891,7 +891,7 @@ That introduces a further physical coherence condition.
 
 Let
 
-$$\mathcal K_\zeta=\{B_{c,\alpha}\}$$
+$$\mathcal K_\zeta=\lbrace B_{c,\alpha}\rbrace$$
 
 be a family of subordinate physical clocks participating in the cosmological projection.
 
@@ -906,7 +906,7 @@ one shared duration coordinate.
 
 Schematically:
 
-$$T_{c,\alpha}\,dN_C^{(c,\alpha)}=dt$$
+$$T_{c,\alpha}\ dN_C^{(c,\alpha)}=dt$$
 
 for the common cosmological time read after the appropriate physical calibration.
 
@@ -986,7 +986,7 @@ $$T_c$$
 
 to one completed clock closure:
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 For a stable local calibration,
 
@@ -1012,7 +1012,7 @@ $$f_c > 0$$
 
 Therefore:
 
-$$\operatorname{sgn}H=\operatorname{sgn}\mathcal H_{\zeta\mid c}$$
+$$\mathrm{sgn}\ H=\mathrm{sgn}\ \mathcal H_{\zeta\mid c}$$
 
 The physical clock calibrates temporal magnitude.
 
@@ -1086,7 +1086,7 @@ $$\mathcal H_{\zeta\mid c}\equiv\frac12\frac{d\ln A_\zeta}{dN_C^{(c)}}$$
 
 New Physical-Time Calibration
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 Derived Hubble Decomposition
 
@@ -1146,7 +1146,7 @@ $$\mathcal H_{\zeta\mid c}\equiv\frac12\frac{d\ln A_\zeta}{dN_C^{(c)}}$$
 
 Physical clock calibration supplies
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 or
 
@@ -1210,7 +1210,7 @@ $$T_c$$
 
 Thus:
 
-$$dt=T_c\,dN_C^{(c)}$$
+$$dt=T_c\ dN_C^{(c)}$$
 
 Equivalently,
 

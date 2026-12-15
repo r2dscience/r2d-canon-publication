@@ -99,7 +99,7 @@ be the continuum read of net oriented coupling per projected spatial volume.
 
 For a region Ω,
 
-$$ Q_\Omega=\int_\Omega\rho_q\,d^3x$$
+$$ Q_\Omega=\int_\Omega\rho_q\ d^3x$$
 
 If this coupling classification is retained under boundary-preserving electromagnetic evolution, the charge
 contained in a fixed region can change only through transfer across its enclosing boundary.
@@ -110,7 +110,7 @@ $$\mathbf J_q$$
 
 Then
 
-$$\frac{d}{dt}\int_\Omega\rho_q\,d^3x=-\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S$$
+$$\frac{d}{dt}\int_\Omega\rho_q\ d^3x=-\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S$$
 
 <!-- source_pdf_page: 2624 -->
 
@@ -137,7 +137,7 @@ The same conservation condition arises independently from gauge consistency.
 At the level where charged matter has been represented by an effective source current, its coupling to the
 electromagnetic connection has the form
 
-$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\,d^4x$$
+$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\ d^4x$$
 
 up to the chosen space-time normalization convention.
 
@@ -147,11 +147,11 @@ $$ A_{\mathrm{EM},\mu}\to A_{\mathrm{EM},\mu}+\partial_\mu\chi$$
 
 the change in source action is
 
-$$\delta S_{\mathrm{src}}=-\int J^\mu\partial_\mu\chi\,d^4x$$
+$$\delta S_{\mathrm{src}}=-\int J^\mu\partial_\mu\chi\ d^4x$$
 
 After integration by parts,
 
-$$\delta S_{\mathrm{src}}=\int\chi\,\partial_\mu J^\mu\,d^4x$$
+$$\delta S_{\mathrm{src}}=\int\chi\ \partial_\mu J^\mu\ d^4x$$
 
 apart from the boundary contribution.
 
@@ -204,7 +204,7 @@ But if the mature physical projection is required to be:
 
 then the leading bulk curvature-support functional is quadratic:
 
-$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\,d^4x. $$
+$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\ d^4x. $$
 
 <!-- source_pdf_page: 2626 -->
 
@@ -230,7 +230,7 @@ $$\delta F_{\mu\nu}=\partial_\mu\delta A_{\mathrm{EM},\nu}-\partial_\nu\delta A_
 
 After integration by parts,
 
-$$\delta S_{\mathrm{EM}}=\int\left[\kappa_{\mathrm{EM}}\partial_\mu F^{\mu\nu}-J^\nu\right]\delta A_{\mathrm{EM},\nu}\,d^4x$$
+$$\delta S_{\mathrm{EM}}=\int\left[\kappa_{\mathrm{EM}}\partial_\mu F^{\mu\nu}-J^\nu\right]\delta A_{\mathrm{EM},\nu}\ d^4x$$
 
 Stationarity for arbitrary connection variation requires
 
@@ -276,7 +276,7 @@ It follows from the local existence of a connection.
 
 The source equation involves the dual curvature
 
-$${*F}$$
+$${\ast F}$$
 
 The Hodge dual requires physical space-time metric structure.
 
@@ -380,7 +380,7 @@ The density is defined only after the continuum spatial projection has been intr
 
 ## 9. Total Oriented Coupling in a Region Is
 
-$$ Q_\Omega=\int_\Omega\rho_q\,d^3x$$
+$$ Q_\Omega=\int_\Omega\rho_q\ d^3x$$
 
 ## 10. Fix the Enclosing Charge Domain
 
@@ -402,7 +402,7 @@ be the physical spatial flux density of retained oriented coupling.
 
 ## 13. Conservation Over a Fixed Region Gives
 
-$$\frac{d}{dt}\int_\Omega\rho_q\,d^3x=-\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S$$
+$$\frac{d}{dt}\int_\Omega\rho_q\ d^3x=-\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S$$
 
 ## 14. The Minus Sign Records Outward Loss
 
@@ -410,7 +410,7 @@ Positive outward flux reduces the oriented coupling retained inside the region.
 
 ## 15. Apply the Divergence Theorem
 
-$$\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S=\int_\Omega\nabla\cdot\mathbf J_q\,d^3x$$
+$$\oint_{\partial\Omega}\mathbf J_q\cdot d\mathbf S=\int_\Omega\nabla\cdot\mathbf J_q\ d^3x$$
 
 <!-- source_pdf_page: 2631 -->
 
@@ -461,7 +461,7 @@ $$ A_{\mathrm{EM},\mu}\to A_{\mathrm{EM},\mu}+\partial_\mu\chi$$
 
 At the continuum level write
 
-$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\,d^4x$$
+$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\ d^4x$$
 
 ## 25. Transform the Connection
 
@@ -471,11 +471,11 @@ $$\delta A_{\mathrm{EM},\mu}=\partial_\mu\chi$$
 
 Therefore:
 
-$$\delta S_{\mathrm{src}}=-\int J^\mu\partial_\mu\chi\,d^4x$$
+$$\delta S_{\mathrm{src}}=-\int J^\mu\partial_\mu\chi\ d^4x$$
 
 ## 26. Integrate by Parts
 
-$$\delta S_{\mathrm{src}}=\int\chi\partial_\mu J^\mu\,d^4x-\int_{\partial M}\chi J^\mu\,d\Sigma_\mu$$
+$$\delta S_{\mathrm{src}}=\int\chi\partial_\mu J^\mu\ d^4x-\int_{\partial M}\chi J^\mu\ d\Sigma_\mu$$
 
 ## 27. Under Appropriate Boundary Conditions
 
@@ -485,7 +485,7 @@ Thus:
 
 <!-- source_pdf_page: 2633 -->
 
-$$\delta S_{\mathrm{src}}=\int\chi\partial_\mu J^\mu\,d^4x$$
+$$\delta S_{\mathrm{src}}=\int\chi\partial_\mu J^\mu\ d^4x$$
 
 ## 28. Local Gauge Invariance Requires
 
@@ -577,7 +577,7 @@ Select the leading theory to be:
 
 ## 39. Under Those Conditions the Leading Curvature Functional Is
 
-$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\,d^4x$$
+$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\ d^4x$$
 
 ## 40. The Calibration κEM Is Not Yet Primitive
 
@@ -623,7 +623,7 @@ $$ F_{\mu\nu}=-F_{\nu\mu}$$
 
 the curvature contribution becomes
 
-$$\delta S_{\mathrm{curv}}=-\kappa_{\mathrm{EM}}\int F^{\mu\nu}\partial_\mu\delta A_{\mathrm{EM},\nu}\,d^4x$$
+$$\delta S_{\mathrm{curv}}=-\kappa_{\mathrm{EM}}\int F^{\mu\nu}\partial_\mu\delta A_{\mathrm{EM},\nu}\ d^4x$$
 
 ## 47. Integrate by Parts
 
@@ -631,15 +631,15 @@ Ignoring the boundary term,
 
 <!-- source_pdf_page: 2637 -->
 
-$$\delta S_{\mathrm{curv}}=\kappa_{\mathrm{EM}}\int\partial_\mu F^{\mu\nu}\delta A_{\mathrm{EM},\nu}\,d^4x$$
+$$\delta S_{\mathrm{curv}}=\kappa_{\mathrm{EM}}\int\partial_\mu F^{\mu\nu}\delta A_{\mathrm{EM},\nu}\ d^4x$$
 
 ## 48. The Source Variation Is
 
-$$\delta S_{\mathrm{src}}=-\int J^\nu\delta A_{\mathrm{EM},\nu}\,d^4x$$
+$$\delta S_{\mathrm{src}}=-\int J^\nu\delta A_{\mathrm{EM},\nu}\ d^4x$$
 
 ## 49. Therefore
 
-$$\delta S_{\mathrm{EM}}=\int\left[\kappa_{\mathrm{EM}}\partial_\mu F^{\mu\nu}-J^\nu\right]\delta A_{\mathrm{EM},\nu}\,d^4x$$
+$$\delta S_{\mathrm{EM}}=\int\left[\kappa_{\mathrm{EM}}\partial_\mu F^{\mu\nu}-J^\nu\right]\delta A_{\mathrm{EM},\nu}\ d^4x$$
 
 ## 50. Stationarity Requires
 
@@ -719,7 +719,7 @@ $$ dF=0$$
 
 The source equation is
 
-$$ d{*F}=\mu_0{*J}$$
+$$ d{\ast F}=\mu_0{\ast J}$$
 
 with the precise current-form notation depending on convention.
 
@@ -727,7 +727,7 @@ with the precise current-form notation depending on convention.
 
 The operation
 
-$${*F}$$
+$${\ast F}$$
 
 requires a metric and orientation on physical space-time.
 
@@ -739,7 +739,7 @@ is metric independent,
 
 whereas
 
-$$ d{*F}\propto J$$
+$$ d{\ast F}\propto J$$
 
 depends on the physical space-time geometry used to define the dual.
 
@@ -994,7 +994,7 @@ not directly on gauge-dependent connection coordinates.
 
 Under the stated physical assumptions,
 
-$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\,d^4x$$
+$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\ d^4x$$
 
 ## 89. Principle — Conserved Source Coupling Completes the Leading Action
 
@@ -1020,7 +1020,7 @@ comes from connection geometry.
 
 <!-- source_pdf_page: 2647 -->
 
-$$ d{*F}=\mu_0{*J}$$
+$$ d{\ast F}=\mu_0{\ast J}$$
 
 comes from source-supported curvature dynamics.
 
@@ -1028,7 +1028,7 @@ comes from source-supported curvature dynamics.
 
 The Hodge dual
 
-$${*F}$$
+$${\ast F}$$
 
 requires physical metric structure.
 
@@ -1096,11 +1096,11 @@ The leading curvature theory is taken to be:
 
 Leading Curvature-Support Functional
 
-$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\,d^4x$$
+$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\ d^4x$$
 
 Source Coupling
 
-$$ S_{\mathrm{src}}=-\int J^\mu A_\mu\,d^4x$$
+$$ S_{\mathrm{src}}=-\int J^\mu A_\mu\ d^4x$$
 
 Derived Source-Curvature Law
 
@@ -1285,11 +1285,11 @@ parity-even scalar support, lowest curvature order, and linear bulk dynamics.
 
 The leading functional is then
 
-$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\,d^4x$$
+$$ S_{\mathrm{curv}}=-\frac{\kappa_{\mathrm{EM}}}{4}\int F_{\mu\nu}F^{\mu\nu}\ d^4x$$
 
 Couple the retained source through
 
-$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\,d^4x$$
+$$ S_{\mathrm{src}}=-\int J^\mu A_{\mathrm{EM},\mu}\ d^4x$$
 
 Stationarity gives
 
@@ -1319,7 +1319,7 @@ The source equation contains another important clue.
 
 Its differential-form representation is
 
-$$ d{*F}=\mu_0{*J}$$
+$$ d{\ast F}=\mu_0{\ast J}$$
 
 Unlike
 

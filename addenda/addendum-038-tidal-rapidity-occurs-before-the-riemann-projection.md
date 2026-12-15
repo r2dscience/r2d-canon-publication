@@ -70,11 +70,11 @@ $$\zeta^\mu.$$
 In a local freely falling orthonormal frame, infinitesimal relative rapidity components $\delta\xi^{\hat i}$ satisfy, to first
 order,
 
-$$\frac{D\zeta^{\hat i}}{D\tau}=c\,\delta\xi^{\hat i}.$$
+$$\frac{D\zeta^{\hat i}}{D\tau}=c\ \delta\xi^{\hat i}.$$
 
 Therefore,
 
-$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\,\delta\xi^{\hat i}}{D\tau}.$$
+$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\ \delta\xi^{\hat i}}{D\tau}.$$
 
 The continuous limit of the finite tidal-rapidity relation is thus relative free-fall acceleration.
 
@@ -278,7 +278,7 @@ $$\tanh(\delta\xi^{\hat i})=\delta\xi^{\hat i}+O((\delta\xi)^3).$$
 
 Therefore,
 
-$$\delta v^{\hat i}=c\,\delta\xi^{\hat i}+O((\delta\xi)^2).$$
+$$\delta v^{\hat i}=c\ \delta\xi^{\hat i}+O((\delta\xi)^2).$$
 
 The linear tidal limit retains only the leading term.
 
@@ -290,7 +290,7 @@ $$\delta v^{\hat i}=\frac{D\zeta^{\hat i}}{D\tau}.$$
 
 Thus, to first order,
 
-$$\frac{D\zeta^{\hat i}}{D\tau}=c\,\delta\xi^{\hat i}.$$
+$$\frac{D\zeta^{\hat i}}{D\tau}=c\ \delta\xi^{\hat i}.$$
 
 This is the first continuous bridge from the finite peer relation of Addendum 37 to local geometric motion.
 
@@ -300,11 +300,11 @@ This is the first continuous bridge from the finite peer relation of Addendum 37
 
 Differentiate again along the proper time of the central free-fall reference:
 
-$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\,\delta\xi^{\hat i}}{D\tau}.$$
+$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\ \delta\xi^{\hat i}}{D\tau}.$$
 
 Therefore,
 
-$$\delta g^{\hat i}=c\frac{D\,\delta\xi^{\hat i}}{D\tau}.$$
+$$\delta g^{\hat i}=c\frac{D\ \delta\xi^{\hat i}}{D\tau}.$$
 
 The changing peer rapidity has acquired the continuous physical read of differential free-fall acceleration.
 
@@ -754,11 +754,11 @@ This is tidal gravity as differential peer realization.
 
 Outside the matter source,
 
-$$\operatorname{Tr}\mathcal E_G=\frac{2GM}{r_A^3}-\frac{GM}{r_A^3}-\frac{GM}{r_A^3}.$$
+$$\mathrm{Tr}\ \mathcal E_G=\frac{2GM}{r_A^3}-\frac{GM}{r_A^3}-\frac{GM}{r_A^3}.$$
 
 Therefore,
 
-$$\operatorname{Tr}\mathcal E_G=0.$$
+$$\mathrm{Tr}\ \mathcal E_G=0.$$
 
 Yet
 
@@ -791,11 +791,11 @@ $$\nabla\cdot\mathbf g_G=-4\pi G\rho.$$
 
 Since
 
-$$\operatorname{Tr}\mathcal E_G=\nabla\cdot\mathbf g_G,$$
+$$\mathrm{Tr}\ \mathcal E_G=\nabla\cdot\mathbf g_G,$$
 
 we obtain
 
-$$\operatorname{Tr}\mathcal E_G=-4\pi G\rho.$$
+$$\mathrm{Tr}\ \mathcal E_G=-4\pi G\rho.$$
 
 The source-dependent part of the tidal map therefore appears in its trace.
 
@@ -807,15 +807,15 @@ $$\mathcal E^{\hat i}{}_{\hat j}=-c^2R^{\hat i}{}_{\hat0\hat j\hat0}.$$
 
 Take the spatial trace:
 
-$$\operatorname{Tr}\mathcal E=-c^2\sum_{\hat i}R^{\hat i}{}_{\hat0\hat i\hat0}.$$
+$$\mathrm{Tr}\ \mathcal E=-c^2\sum_{\hat i}R^{\hat i}{}_{\hat0\hat i\hat0}.$$
 
 For the curvature convention adopted here, this is
 
-$$\operatorname{Tr}\mathcal E=-c^2R_{\hat0\hat0}.$$
+$$\mathrm{Tr}\ \mathcal E=-c^2R_{\hat0\hat0}.$$
 
 Combine with
 
-$$\operatorname{Tr}\mathcal E=-4\pi G\rho.$$
+$$\mathrm{Tr}\ \mathcal E=-4\pi G\rho.$$
 
 Therefore,
 
@@ -831,7 +831,7 @@ The tidal map now naturally separates two kinds of gravitational structure.
 
 The trace
 
-$$\operatorname{Tr}\mathcal E$$
+$$\mathrm{Tr}\ \mathcal E$$
 
 is locally source sensitive.
 
@@ -1100,11 +1100,11 @@ $$(\mathcal E_G)^i{}_{j}=\frac{GM}{r_A^3}(3n^i n_j-\delta^i{}_{j}).$$
 
 Outside matter,
 
-$$\operatorname{Tr}\mathcal E_G=0.$$
+$$\mathrm{Tr}\ \mathcal E_G=0.$$
 
 With matter density,
 
-$$\operatorname{Tr}\mathcal E_G=-4\pi G\rho.$$
+$$\mathrm{Tr}\ \mathcal E_G=-4\pi G\rho.$$
 
 Therefore,
 
@@ -1190,11 +1190,11 @@ $$\zeta^\mu.$$
 
 Their infinitesimal relative rapidity determines the rate of change of separation:
 
-$$\frac{D\zeta^{\hat i}}{D\tau}=c\,\delta\xi^{\hat i}.$$
+$$\frac{D\zeta^{\hat i}}{D\tau}=c\ \delta\xi^{\hat i}.$$
 
 Its change gives relative free-fall acceleration:
 
-$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\,\delta\xi^{\hat i}}{D\tau}.$$
+$$\frac{D^2\zeta^{\hat i}}{D\tau^2}=c\frac{D\ \delta\xi^{\hat i}}{D\tau}.$$
 
 Smooth local projection then defines the tidal operator:
 
@@ -1235,7 +1235,7 @@ Its trace vanishes outside matter while its tidal structure remains nonzero.
 
 When matter is present,
 
-$$\operatorname{Tr}\mathcal E_G=-4\pi G\rho,$$
+$$\mathrm{Tr}\ \mathcal E_G=-4\pi G\rho,$$
 
 which maps to
 

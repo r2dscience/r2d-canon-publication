@@ -600,7 +600,7 @@ denote proper spatial distance measured along a specified radial spatial path.
 
 In a metric representation,
 
-$$d\ell_r=\sqrt{g_{r_Ar_A}}\,dr_A.$$
+$$d\ell_r=\sqrt{g_{r_Ar_A}}\ dr_A.$$
 
 for the relevant radial spatial slice.
 
@@ -744,7 +744,7 @@ $$A_G=4\pi r_A^2.$$
 
 Then
 
-$$dA_G=8\pi r_A\,dr_A.$$
+$$dA_G=8\pi r_A\ dr_A.$$
 
 Therefore,
 
@@ -968,7 +968,7 @@ The areal radius does not in general equal proper radial distance.
 
 Once a metric projection is supplied,
 
-$$d\ell_r=\sqrt{g_{r_Ar_A}}\,dr_A.$$
+$$d\ell_r=\sqrt{g_{r_Ar_A}}\ dr_A.$$
 
 Therefore,
 
@@ -1035,7 +1035,7 @@ remains the definition of areal radius.
 
 But generally,
 
-$$d\ell_r=\sqrt{g_{r_Ar_A}}\,dr_A\ne dr_A.$$
+$$d\ell_r=\sqrt{g_{r_Ar_A}}\ dr_A\ne dr_A.$$
 
 Thus curvature changes radial ruler relations without requiring the area–areal-radius definition to fail.
 
@@ -1085,7 +1085,7 @@ Strong-Gravity Geometric Clarification
 
 Areal radius and proper radial distance are distinct:
 
-$$d\ell_r=\sqrt{g_{r_Ar_A}}\,dr_A.$$
+$$d\ell_r=\sqrt{g_{r_Ar_A}}\ dr_A.$$
 
 Not Derived Here
 
@@ -1246,7 +1246,7 @@ This also makes gravitational distinguishability area first.
 
 From
 
-$$dA_G=8\pi r_A\,dr_A,$$
+$$dA_G=8\pi r_A\ dr_A,$$
 
 we obtain
 

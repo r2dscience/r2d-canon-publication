@@ -59,35 +59,36 @@ Let $X_J$ be a selected connected closed oriented cellular surface determined fr
 
 $$
 \boxed{L=H_1(X_J;\mathbb Z)\cong\mathbb Z^{2g},\qquad g\ge1.}
-\tag{155.1}
+\qquad\text{(155.1)}
 $$
 
 The owner supplies an integral intersection pairing
 
 $$
 \boxed{I:L\times L\longrightarrow\mathbb Z}
-\tag{155.2}
+\qquad\text{(155.2)}
 $$
 
 which is bilinear, alternating, and unimodular. In the particular complete closures under consideration, choose an integral symplectic basis $(a_1,b_1,\ldots,a_g,b_g)$, giving
 
 $$
 \boxed{I(u,v)=u^{\mathsf T}\mathbb J_gv,\qquad
-\mathbb J_g=\operatorname{diag}(J_2,\ldots,J_2),\qquad
-J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.}
-\tag{155.3}
+\mathbb J_g=\mathrm{diag}(J_2,\ldots,J_2),\qquad
+J_2=\begin{pmatrix}0&1\\
+-1&0\end{pmatrix}.}
+\qquad\text{(155.3)}
 $$
 
 The form has $\det\mathbb J_g=1$. Its sign changes if the complete orientation convention is reversed; its nondegeneracy does not.
 
-**Interpretive distinction.** $X_J$ is the cellular complex used to classify the completed oriented relations. The real classical phase space constructed below is a different mathematical object, namely a real completion of $H_1(X_J;\mathbb Z)$ and, initially, a quotient of that completion. We do not identify a genus-$g$ cellular surface with a physical phase-space manifold of dimension $2g$.
+**Interpretive distinction.** $X_J$ is the cellular complex used to classify the completed oriented relations. The real classical phase space constructed below is a different mathematical object, namely a real completion of $H_1(X_J;\mathbb Z)$ and, initially, a quotient of that completion. We do not identify a $\text{genus-}g$ cellular surface with a physical phase-space manifold of dimension $2g$.
 
 For each $N\ge2$, reduce only the recurrence labels and pairing:
 
 $$
 \boxed{V_N=L/NL\cong(\mathbb Z/N\mathbb Z)^{2g},\qquad
 I_N(\bar u,\bar v)=I(u,v)\bmod N.}
-\tag{155.4}
+\qquad\text{(155.4)}
 $$
 
 Because $\det\mathbb J_g=1$ is invertible modulo every $N$, $I_N$ is nondegenerate even for composite moduli. The finite domain has exactly $N^{2g}$ distinguishable labels. These label **possible count classifications**, not realized occurrences.
@@ -100,7 +101,7 @@ $$
 \boxed{\Sigma_N=\mathcal P(V_N),\qquad
 m_N(E)=|E|,\qquad
 U_N(E)=\frac{|E|}{N^{2g}}.}
-\tag{155.5}
+\qquad\text{(155.5)}
 $$
 
 The normalized measure $U_N$ is selected by treating the $N^{2g}$ distinct labels uniformly. This is a **possible-label normalization**, not a realized stochastic law. It is the unique normalized measure invariant under every translation of the finite abelian group $V_N$; that transitive translation symmetry belongs to the selected finite label owner, not automatically to every R²D system.
@@ -109,14 +110,14 @@ For $N\mid M$, reduction defines
 
 $$
 \boxed{r_{M\to N}:V_M\longrightarrow V_N.}
-\tag{155.6}
+\qquad\text{(155.6)}
 $$
 
 **Theorem 155.1 — Equal-fiber projective count consistency.** For every $N\mid M$ and every event $E\subseteq V_N$,
 
 $$
-\boxed{U_M\!\left(r_{M\to N}^{-1}(E)\right)=U_N(E).}
-\tag{155.7}
+\boxed{U_M \left(r_{M\to N}^{-1}(E)\right)=U_N(E).}
+\qquad\text{(155.7)}
 $$
 
 Moreover, the finite alternating pairings commute with reduction:
@@ -124,7 +125,7 @@ Moreover, the finite alternating pairings commute with reduction:
 $$
 I_N(r_{M\to N}\bar u,r_{M\to N}\bar v)
 =r_{M\to N}\bigl(I_M(\bar u,\bar v)\bigr).
-\tag{155.8}
+\qquad\text{(155.8)}
 $$
 
 **Proof.** Write $M=kN$. Each residue label in $V_N$ has exactly $k^{2g}$ lifts in $V_M$. Thus the numerator of the finer normalized measure is $k^{2g}|E|$, and its denominator is $(kN)^{2g}$; their ratio is $|E|/N^{2g}$. Reduction of the integer bilinear form proves (155.8). $\square$
@@ -136,11 +137,11 @@ The distinction from Addendum 152 is structural: the complete fibers of this fin
 The inverse-limit count space
 
 $$
-\varprojlim_N V_N
-\tag{155.9}
+\underset{N}{\underset{\longleftarrow}{\lim}} V_N
+\qquad\text{(155.9)}
 $$
 
-with the modular reduction maps is a **profinite** topological group (isomorphic to $\widehat{\mathbb Z}^{\,2g}$ when all moduli are included). It is not $\mathbb R^{2g}$ and not $\mathbb R^{2g}/\mathbb Z^{2g}$. Its natural limiting measure is profinite Haar measure, not automatically classical Liouville measure on a real manifold.
+with the modular reduction maps is a **profinite** topological group (isomorphic to $\widehat{\mathbb Z}^{\ 2g}$ when all moduli are included). It is not $\mathbb R^{2g}$ and not $\mathbb R^{2g}/\mathbb Z^{2g}$. Its natural limiting measure is profinite Haar measure, not automatically classical Liouville measure on a real manifold.
 
 Thus **(155.7) is necessary finite compatibility information for this route, but is not a derivation of the real continuum**. The next construction makes the additional mathematical completion explicit.
 
@@ -151,14 +152,14 @@ Select the real extension already used conditionally in Addendum 153:
 $$
 \boxed{L_{\mathbb R}=L\otimes_{\mathbb Z}\mathbb R
 \cong\mathbb R^{2g}.}
-\tag{155.10}
+\qquad\text{(155.10)}
 $$
 
 This is a declared **receiving mathematical representation**. Finite counting alone does not require or uniquely determine the ordered field $\mathbb R$, its topology, or any physical ruler. For a compact, normalized example form
 
 $$
 \boxed{T=L_{\mathbb R}/L\cong\mathbb R^{2g}/\mathbb Z^{2g}.}
-\tag{155.11}
+\qquad\text{(155.11)}
 $$
 
 Use the integral symplectic basis of (155.3) to choose the half-open fundamental region $F=[0,1)^{2g}$ and dimensionless real coordinates $(x_1,y_1,\ldots,x_g,y_g)$. No physical position or momentum meaning is assigned to them at this step.
@@ -168,15 +169,15 @@ For $k\ge0$, put $N_k=2^k$. Divide $F$ into $N_k^{2g}$ half-open dyadic cells
 $$
 \boxed{Q_{k,\mathbf j}=\prod_{r=1}^{2g}
 \left[\frac{j_r}{2^k},\frac{j_r+1}{2^k}\right),
-\quad \mathbf j\in\{0,\ldots,2^k-1\}^{2g}.}
-\tag{155.12}
+\quad \mathbf j\in\lbrace0,\ldots,2^k-1\rbrace^{2g}.}
+\qquad\text{(155.12)}
 $$
 
 Each cell is assigned one distinct finite label. Let $\mathcal Q_k$ denote this finite cell set and $\mathcal A_k$ the algebra of unions of its cells. Set
 
 $$
-\boxed{U_k^{\mathrm{cell}}(A)=\frac{\#\{Q\in\mathcal Q_k:Q\subseteq A\}}{2^{2gk}},\qquad A\in\mathcal A_k.}
-\tag{155.13}
+\boxed{U_k^{\mathrm{cell}}(A)=\frac{\mathrm{card}\lbrace Q\in\mathcal Q_k:Q\subseteq A\rbrace}{2^{2gk}},\qquad A\in\mathcal A_k.}
+\qquad\text{(155.13)}
 $$
 
 These are again finite counting measures, now on **cells in the specified real completion**, not on an independently given physical probability density.
@@ -185,7 +186,7 @@ When the resolution increases from $k$ to $k+1$, every cell has exactly $2^{2g}$
 
 $$
 \boxed{\pi_{k+1,k}(\mathbf j)_r=\left\lfloor\frac{j_r}{2}\right\rfloor.}
-\tag{155.14}
+\qquad\text{(155.14)}
 $$
 
 **The modular map and the cell map are not the same map.** Modular reduction uses $\mathbf j\bmod 2^k$ on residue labels. Dyadic cell containment uses $\lfloor\mathbf j/2\rfloor$. Although their underlying finite label sets have the same cardinalities, their two refinement relationships must not be substituted for one another. In particular, the cell map uses the chosen real affine ordering; it is not an additional consequence of (155.7).
@@ -194,7 +195,7 @@ $$
 
 $$
 \boxed{U_{k+1}^{\mathrm{cell}}(A)=U_k^{\mathrm{cell}}(A).}
-\tag{155.15}
+\qquad\text{(155.15)}
 $$
 
 **Proof.** If $A$ contains $r$ coarse cells, it contains precisely $2^{2g}r$ finer cells. Divide by the total number $2^{2g(k+1)}$ of finer cells. The result is $r/2^{2gk}$. $\square$
@@ -209,19 +210,19 @@ Let $\mathcal A=\bigcup_{k\ge0}\mathcal A_k$ (using the natural inclusion of coa
 
 $$
 \boxed{\mu_{\mathrm{count}}(Q_{k,\mathbf j})=2^{-2gk}.}
-\tag{155.16}
+\qquad\text{(155.16)}
 $$
 
 For every half-open axis-parallel rectangle $R=\prod_{r=1}^{2g}[a_r,b_r)$ represented in the fundamental region,
 
 $$
 \boxed{\mu_{\mathrm{count}}(R)=\prod_{r=1}^{2g}(b_r-a_r).}
-\tag{155.17}
+\qquad\text{(155.17)}
 $$
 
 **Proof.** One construction avoids presupposing a phase-space density. At each subdivision step, give each of the $2^{2g}$ equally admitted child-label words the probability $2^{-2g}$. These finite cylinder assignments are consistent and yield the usual product measure on infinite binary label sequences. Map the binary sequence in each coordinate to its point $x_r=\sum_{k\ge1}\epsilon_{r,k}2^{-k}\pmod1$. The exceptional sequences with ambiguous binary endpoints form a null set, because an individual infinite specified tail has probability zero. The pushforward is a Borel probability measure on $T$ assigning exactly $2^{-2gk}$ to every dyadic cell.
 
-Dyadic cells generate the selected Borel sigma-algebra, so any two Borel probabilities with the prescribed cell values agree by the uniqueness theorem for measures on a generating algebra (or the $\pi$–$\lambda$ theorem). This proves existence and uniqueness. Formula (155.17) follows first for rectangles whose endpoints are dyadic rationals, by exact finite cell counting, and then for arbitrary endpoints by nested dyadic approximation and continuity of the finite measure. $\square$
+Dyadic cells generate the selected Borel sigma-algebra, so any two Borel probabilities with the prescribed cell values agree by the uniqueness theorem for measures on a generating algebra (or the $\pi\text{–}\lambda$ theorem). This proves existence and uniqueness. Formula (155.17) follows first for rectangles whose endpoints are dyadic rationals, by exact finite cell counting, and then for arbitrary endpoints by nested dyadic approximation and continuity of the finite measure. $\square$
 
 This theorem is a **count-derived measure extension on a specified real Borel space**. It uses the ordinary mathematical probability-measure extension theorem as part of the representation; it does not identify equally possible labels with equally frequent realized occurrences.
 
@@ -235,16 +236,16 @@ $$
 \boxed{U_2^{\mathrm{cell}}(E)=\frac6{16}
 =U_3^{\mathrm{cell}}(E)=\frac{24}{64}=\frac38
 =\mu_{\mathrm{count}}(E).}
-\tag{155.18}
+\qquad\text{(155.18)}
 $$
 
 For every continuous $f:T\to\mathbb R$, the corresponding uniform grid averages converge:
 
 $$
 \boxed{\lim_{k\to\infty}\frac{1}{2^{2gk}}
-\sum_{\mathbf j} f\!\left(\frac{\mathbf j}{2^k}\right)
-=\int_T f\,d\mu_{\mathrm{count}}.}
-\tag{155.19}
+\sum_{\mathbf j} f \left(\frac{\mathbf j}{2^k}\right)
+=\int_T f\ d\mu_{\mathrm{count}}.}
+\qquad\text{(155.19)}
 $$
 
 This follows because $f$ is uniformly continuous on compact $T$: the difference between each cell average and a chosen point value is bounded by the modulus of continuity at the cell diameter.
@@ -255,14 +256,14 @@ Return to the integral intersection pairing $I$ supplied by the complete finite 
 
 $$
 \boxed{\omega_x(v,w)=I_{\mathbb R}(v,w),\qquad x\in L_{\mathbb R}.}
-\tag{155.20}
+\qquad\text{(155.20)}
 $$
 
 Because this alternating form is constant and translation-invariant, it descends to $T$. In the chosen paired real coordinates its representation is
 
 $$
 \boxed{\omega=\sum_{i=1}^{g}dx_i\wedge dy_i.}
-\tag{155.21}
+\qquad\text{(155.21)}
 $$
 
 This is a symplectic form: it is closed ($d\omega=0$), and its coefficient matrix is $\mathbb J_g$, whose determinant is one. At this stage $x_i,y_i$ are **dimensionless real recurrence-class coordinates**, not measured positions and momenta.
@@ -272,7 +273,7 @@ Its top exterior power is
 $$
 \boxed{\Omega_L=\frac{\omega^{\wedge g}}{g!}
 =dx_1\wedge dy_1\wedge\cdots\wedge dx_g\wedge dy_g.}
-\tag{155.22}
+\qquad\text{(155.22)}
 $$
 
 The associated positive Liouville measure of a Borel event $E$ is $\mu_L(E)=\int_E|\Omega_L|$, where the bars indicate the positive density obtained from the oriented top form.
@@ -282,7 +283,7 @@ The associated positive Liouville measure of a Borel event $E$ is $\mu_L(E)=\int
 $$
 \boxed{\mu_{\mathrm{count}}(E)=\mu_L(E)
 \qquad\text{for every Borel }E\subseteq T.}
-\tag{155.23}
+\qquad\text{(155.23)}
 $$
 
 **Proof.** On a dyadic cell $Q_{k,\mathbf j}$, the constant top-form density in (155.22) gives
@@ -300,7 +301,7 @@ This is an **equality of measures**, not an analogy between uniform counting and
 
 Uniform cell counts on a real torus can produce its normalized Haar measure even if no symplectic form has been specified. **Counting alone does not select $\omega$.** The role of Addenda 153–154 is to supply an independent, nondegenerate alternating pairing; only then can the count-derived Borel measure be *identified as Liouville measure for that specified symplectic structure*.
 
-Unimodularity fixes the normalization match. For a general integral alternating matrix $K$, the symplectic volume of the standard unit lattice fundamental region is $|\operatorname{Pf}(K)|$. In the present models $|\operatorname{Pf}(\mathbb J_g)|=1$, so no further normalization is needed. For a non-unimodular pairing, normalized count/Haar measure would equal the **normalized** symplectic volume rather than the unnormalized Liouville volume.
+Unimodularity fixes the normalization match. For a general integral alternating matrix $K$, the symplectic volume of the standard unit lattice fundamental region is $|\mathrm{Pf}(K)|$. In the present models $|\mathrm{Pf}(\mathbb J_g)|=1$, so no further normalization is needed. For a non-unimodular pairing, normalized count/Haar measure would equal the **normalized** symplectic volume rather than the unnormalized Liouville volume.
 
 A simultaneous reversal of the enclosing orientation changes $I$ and $\omega$ by a sign, but leaves the associated positive volume density and nondegeneracy unchanged. Thus the positive count/Liouville measure does not require choosing an absolute physical handedness.
 
@@ -310,7 +311,7 @@ Let $M:L\to L$ be an integral recurrence-class automorphism satisfying the test 
 
 $$
 \boxed{M^{\mathsf T}\mathbb J_gM=\mathbb J_g.}
-\tag{155.24}
+\qquad\text{(155.24)}
 $$
 
 For every $N$, reduction of $M$ gives a bijection $\bar M_N:V_N\to V_N$ preserving $I_N$. It is therefore a permutation of the $N^{2g}$ distinguishable finite labels.
@@ -320,19 +321,19 @@ For every $N$, reduction of $M$ gives a bijection $\bar M_N:V_N\to V_N$ preservi
 $$
 \boxed{U_N(\bar M_N E)=U_N(E)
 \quad\text{for all }E\subseteq V_N,\ N\ge2,}
-\tag{155.25}
+\qquad\text{(155.25)}
 $$
 
 and its real torus automorphism satisfies
 
 $$
-\boxed{M^*\omega=\omega,\qquad
+\boxed{M^{\ast}\omega=\omega,\qquad
 \mu_L(ME)=\mu_L(E)
 \quad\text{for Borel }E\subseteq T.}
-\tag{155.26}
+\qquad\text{(155.26)}
 $$
 
-**Proof.** The finite claim follows because a bijection preserves the cardinality of every event. The integral symplectic identity gives $M^*\omega=\omega$ on the real extension and hence on the torus. Taking the $g$th wedge power preserves the positive Liouville measure, which equals $\mu_{\mathrm{count}}$ by Theorem 155.4. $\square$
+**Proof.** The finite claim follows because a bijection preserves the cardinality of every event. The integral symplectic identity gives $M^{\ast}\omega=\omega$ on the real extension and hence on the torus. Taking the $g\text{th}$ wedge power preserves the positive Liouville measure, which equals $\mu_{\mathrm{count}}$ by Theorem 155.4. $\square$
 
 The modular reductions and $M$ commute. The chosen **dyadic parent maps need not commute with $M$**, because an integer symplectic map need not send every dyadic cube to another cube at the same resolution. This is not an obstruction to preservation of the *continuum measure*: that follows from the symplectic identity, not from a false claim of exact cell-partition equivariance.
 
@@ -349,7 +350,7 @@ $$
 \end{pmatrix},\qquad
 \det V=1,\qquad
 V^{\mathsf T}\mathbb J_2V\ne\mathbb J_2.}
-\tag{155.27}
+\qquad\text{(155.27)}
 $$
 
 This integer automorphism permutes every finite modular count domain and preserves its uniform count measure. Its real extension preserves the top-dimensional volume density because $\det V=1$. Nevertheless, it changes the pairing between recurrence generators in the first and second symplectic blocks, so it is **not symplectic**.
@@ -362,7 +363,7 @@ A symplectic continuum does not by itself specify evolution. To consider classic
 
 $$
 \boxed{\iota_{X_H}\omega=dH.}
-\tag{155.28}
+\qquad\text{(155.28)}
 $$
 
 Since $\omega$ is closed, Cartan's identity gives
@@ -371,27 +372,27 @@ $$
 \mathcal L_{X_H}\omega
 =d(\iota_{X_H}\omega)+\iota_{X_H}(d\omega)
 =d^2H=0.
-\tag{155.29}
+\qquad\text{(155.29)}
 $$
 
 **Theorem 155.6 — Liouville invariance of admitted Hamiltonian evolution.** Wherever the flow $\Phi_t$ of $X_H$ is defined,
 
 $$
-\boxed{\Phi_t^*\omega=\omega,
-\qquad\Phi_t^*\left(\frac{\omega^{\wedge g}}{g!}\right)
+\boxed{\Phi_t^{\ast}\omega=\omega,
+\qquad\Phi_t^{\ast}\left(\frac{\omega^{\wedge g}}{g!}\right)
 =\frac{\omega^{\wedge g}}{g!},
 \qquad\mu_L(\Phi_tE)=\mu_L(E).}
-\tag{155.30}
+\qquad\text{(155.30)}
 $$
 
 **Proof.** Differentiating the pullback along the flow yields
 
 $$
-\frac{d}{dt}\Phi_t^*\omega
-=\Phi_t^*(\mathcal L_{X_H}\omega)=0.
+\frac{d}{dt}\Phi_t^{\ast}\omega
+=\Phi_t^{\ast}(\mathcal L_{X_H}\omega)=0.
 $$
 
-Since $\Phi_0$ is the identity, $\Phi_t^*\omega=\omega$. Taking wedge powers proves invariance of the Liouville top form and its positive measure. $\square$
+Since $\Phi_0$ is the identity, $\Phi_t^{\ast}\omega=\omega$. Taking wedge powers proves invariance of the Liouville top form and its positive measure. $\square$
 
 On compact $T$, every smooth autonomous Hamiltonian vector field is complete. On noncompact $L_{\mathbb R}$ the claim is restricted to flow times for which solutions exist; smoothness alone does not ensure global completeness.
 
@@ -405,7 +406,7 @@ It is well defined on $T=\mathbb R^2/\mathbb Z^2$. The associated flow is
 
 $$
 \Phi_t(x,y)=(x+t\sin(2\pi y),\ y)\pmod1.
-\tag{155.31}
+\qquad\text{(155.31)}
 $$
 
 It is nontrivial, smooth, and preserves $dx\wedge dy$ and the count-derived Borel measure.
@@ -422,10 +423,10 @@ Partition $\mathbb R^{2g}$ into half-open cubes of side $2^{-k}$. For a bounded 
 
 $$
 \boxed{\lim_{k\to\infty}2^{-2gk}
-\#\{Q_{k,\mathbf j}\subseteq R\}
+\mathrm{card}\lbrace Q_{k,\mathbf j}\subseteq R\rbrace
 =\prod_{r=1}^{2g}(b_r-a_r),
 \quad R=\prod_r[a_r,b_r).}
-\tag{155.32}
+\qquad\text{(155.32)}
 $$
 
 Boundary discrepancies occupy a vanishing fraction of the bounded grid. By standard Borel-measure extension this produces the unique sigma-finite Lebesgue measure on the noncompact real completion, equal to the Liouville measure of the constant $\omega$ from (155.21). It is not a normalized global probability measure: the full noncompact phase space has infinite volume.
@@ -436,7 +437,7 @@ $$
 \boxed{q_i=\ell_i x_i,
 \qquad p_i=\kappa_i y_i,\qquad
 \ell_i,\kappa_i>0.}
-\tag{155.33}
+\qquad\text{(155.33)}
 $$
 
 The usual physically calibrated canonical form and its positive Liouville density are
@@ -444,10 +445,10 @@ The usual physically calibrated canonical form and its positive Liouville densit
 $$
 \boxed{\omega_{\mathrm{phys}}=\sum_{i=1}^{g}dq_i\wedge dp_i,
 \qquad d\mu_{L,\mathrm{phys}}
-=\prod_{i=1}^{g}dq_i\,dp_i
+=\prod_{i=1}^{g}dq_i\ dp_i
 =\left(\prod_i\ell_i\kappa_i\right)
-\prod_{i=1}^{g}dx_i\,dy_i.}
-\tag{155.34}
+\prod_{i=1}^{g}dx_i\ dy_i.}
+\qquad\text{(155.34)}
 $$
 
 The product of scales is the physical volume calibration. If the individual products $\ell_i\kappa_i$ differ, $\omega_{\mathrm{phys}}$ is not simply a single common multiple of the dimensionless form; its **top-density** has the indicated product factor. The primitive finite count does not determine absolute meters, seconds, momenta, action units, or the numerical calibration of a particular experimental Hamiltonian.
@@ -462,8 +463,8 @@ Consider a coarse owner with two labels $a,b$ assigned equal normalized counts $
 
 $$
 \boxed{(U_{\mathrm{coarse}}(a),U_{\mathrm{coarse}}(b))=(1/2,1/2),
-\qquad (r_*U_{\mathrm{fine}})(a,b)=(1/4,3/4).}
-\tag{155.35}
+\qquad (r_{\ast}U_{\mathrm{fine}})(a,b)=(1/4,3/4).}
+\qquad\text{(155.35)}
 $$
 
 These disagree. Therefore independently uniform finite count measures do not generally define a consistent continuum measure, let alone Liouville measure. This is the same logical obstruction illustrated by the unequal process extensions in Addendum 152.
@@ -489,9 +490,9 @@ $$
 \text{exact identification}
 \Longrightarrow \mu_{\mathrm{count}}=\mu_L,\\
 \text{admitted smooth Hamiltonian evolution}
-\Longrightarrow (\Phi_t)_*\mu_L=\mu_L.
+\Longrightarrow (\Phi_t)_{\ast}\mu_L=\mu_L.
 \end{gathered}}
-\tag{155.36}
+\qquad\text{(155.36)}
 $$
 
 The first arrow is the conditional attachment reconstruction of Addenda 153–154. The second is finite algebra and cardinality. The third is **not forced by the second**: it explicitly introduces a real affine completion and a regular compatible cell scheme. The fourth identifies the real symplectic structure from the existing integral intersection counts rather than inferring it from volume preservation. The fifth is a measure-identification theorem. The last is the familiar classical Liouville theorem for the admitted Hamiltonian read.
@@ -528,7 +529,7 @@ $$
 \boxed{\mu_{\mathrm{count}}(E)=\int_E\left|\frac{\omega^{\wedge g}}{g!}\right|,
 \qquad E\in\mathcal B(T),\qquad
 \omega=\sum_{i=1}^{g}dx_i\wedge dy_i.}
-\tag{155.37}
+\qquad\text{(155.37)}
 $$
 
 The count side is defined on finite, uniform, refining event cells and extended by measure theory; the symplectic side is determined by the integral intersection relation of the complete oriented closure. Their equality is a theorem for the specified real completion, not an assumption that all uniform counting is inherently symplectic. Hamiltonian measure invariance follows for every smooth admitted Hamiltonian flow.

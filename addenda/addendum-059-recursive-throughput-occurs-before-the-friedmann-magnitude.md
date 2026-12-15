@@ -977,7 +977,7 @@ $$ F_\zeta=\frac{8\pi G}{3c^2}\epsilon_\zeta-\frac{kc^2}{a^2}+\frac{\Lambda c^2}
 
 From
 
-$$ H=f_a\delta_{A,\chi}\rho_{\zeta\mid\zeta-1,a}.$$,
+$$ H=f_a\delta_{A,\chi}\rho_{\zeta\mid\zeta-1,a}.$$
 
 we have
 

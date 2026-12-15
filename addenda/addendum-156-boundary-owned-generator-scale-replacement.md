@@ -47,21 +47,21 @@ Part I assigns to a count boundary $B$ a native domain $\mathfrak M_B$ of compat
 
 $$
 \pi_B:\mathfrak M_B\longrightarrow\mathcal M_B.
-\tag{156.1}
+\qquad\text{(156.1)}
 $$
 
 For a selected readable class $i$ with positive native multiplicity,
 
 $$
 \boxed{W_{B,i}=|\pi_B^{-1}(i)|,\qquad S_{B,i}=\ln W_{B,i}.}
-\tag{156.2}
+\qquad\text{(156.2)}
 $$
 
 A separately specified enclosing owner $L$ admits distinct *enclosing native realizations* compatible with $i$, whose count is $\Theta_{L\mid B,i}$. The canonical across-boundary possibility is
 
 $$
 \boxed{P_{B,i}=\ln\frac{\Theta_{L\mid B,i}}{W_{B,i}}.}
-\tag{156.3}
+\qquad\text{(156.3)}
 $$
 
 These quantities count **possible** compatible native records. They are not realized state occurrences $\nu$, structural occupancy $c$, completed-recurrence counts, probabilities, or physical scale coordinates.
@@ -76,7 +76,7 @@ W_{\mathrm{joint}}&=\prod_a W_a
 W_{\mathrm{union}}&=\sum_k W_k
 &&\text{for mutually exclusive admitted classes}.
 \end{aligned}}
-\tag{156.4}
+\qquad\text{(156.4)}
 $$
 
 Their logarithmic projections differ:
@@ -85,9 +85,9 @@ $$
 \boxed{
 S_{\mathrm{joint}}=\sum_a S_a,
 \qquad
-S_{\mathrm{union}}=\ln\!\left(\sum_k e^{S_k}\right).
+S_{\mathrm{union}}=\ln \left(\sum_k e^{S_k}\right).
 }
-\tag{156.5}
+\qquad\text{(156.5)}
 $$
 
 A new readable multiplicity can arise from a sum without being a product of the selected subordinate counts. Moreover, when a subsequent boundary replaces that classification, its native identification may preserve the distinct old realizations as independent peer distinctions—or identify the entire old readable class as one parent-relative peer type. Numerical equality of the old and new descriptions is not enough to decide.
@@ -107,7 +107,7 @@ Fix a finite common comparison owner $J$. For each selected readable fiber/type 
 
 $$
 \boxed{F_t=\pi_t^{-1}(t),\qquad w(t)=|F_t|>0.}
-\tag{156.6}
+\qquad\text{(156.6)}
 $$
 
 The symbol $F_t$ denotes distinguishable native realizations at the selected boundary. It does not assert that one subordinate object persists across recursive changes of boundary.
@@ -118,7 +118,7 @@ Two presented factor types are **$J$-equivalent**, written
 
 $$
  t\simeq_J t',
-\tag{156.7}
+\qquad\text{(156.7)}
 $$
 
 when their complete owner supplies a bijective correspondence of native realizations that preserves the declared readable classes, admitted/rejected contextual comparisons, and response identities. A bijection between bare sets of equal size is not, by itself, such a correspondence. This is the profile-preserving identification discipline of Addendum 120.
@@ -135,7 +135,7 @@ For a certified product,
 
 $$
 \boxed{w(h)=w(t)w(u),\qquad S(h)=S(t)+S(u).}
-\tag{156.8}
+\qquad\text{(156.8)}
 $$
 
 **Proof.** The native-identification bijection sends the $w(t)w(u)$ members of $F_t\times F_u$ to distinct, exhaustive members of $F_h$. Taking logarithms proves the second equality. $\square$
@@ -156,16 +156,16 @@ This is a representation-sensitive criterion: it decides whether the *given* enc
 
 Assume $J$ admits a coherent collection $\mathcal T_J$ of contextual factor classes, including a unit type $\mathbf 1$ of native multiplicity one. Where the indicated complete products exist, write their contextual equivalence classes as $[t\otimes_J u]$.
 
-**Definition 156.2 — Contextual atom.** A nonunit type $g\in\mathcal T_J$ is *multiplicatively indecomposable at $J$* if there are no nonunit $t,u\in\mathcal T_J$ for which $J$ certifies
+**Definition 156.2 — Contextual atom.** A nonunit type $g\in\mathcal T_J$ is *multiplicatively indecomposable at* $J$ if there are no nonunit $t,u\in\mathcal T_J$ for which $J$ certifies
 
 $$
 \boxed{g\simeq_J t\otimes_J u.}
-\tag{156.9}
+\qquad\text{(156.9)}
 $$
 
 This is an owner's factorization property, not an assertion that the native fiber $F_g$ is physically indivisible or lacks subordinate realizations. With an unrestricted coherent commutative monoid of factor types, it is the usual notion of an atom. In a partial system it is relative to the products $J$ actually admits.
 
-**Definition 156.3 — Operational factor admission.** A nonunit type $g$ is *independently deployable at $J$* if some nonunit peer $u$ participates with $g$ in a certificate $g\otimes_J u$. An owner may recognize $g$ as a candidate atom without yet admitting any such product. In that case its independent-factor role is not operationally established.
+**Definition 156.3 — Operational factor admission.** A nonunit type $g$ is *independently deployable at* $J$ if some nonunit peer $u$ participates with $g$ in a certificate $g\otimes_J u$. An owner may recognize $g$ as a candidate atom without yet admitting any such product. In that case its independent-factor role is not operationally established.
 
 Now compare two recursively related count boundaries with the help of a specified complete enclosing comparison $L$. Let $\mathcal I_{\mathrm{old}\to L}$ be the types or certified products of the earlier boundary that $L$ actually identifies with its current contextual factor types. This is a comparison relation or compatible class mapping; it need not be a state-preserving function between subordinate native domains.
 
@@ -185,17 +185,17 @@ The decision procedure for a specified finite owner is therefore:
 $$
 \boxed{
 \begin{gathered}
-\text{New native class}\
-\Downarrow\
-\text{Independent-product witness?}\
-\Downarrow\
-\text{No certified nontrivial factorization?}\
-\Downarrow\
-\text{Not equivalent to an inherited class?}\
-\Downarrow\
+\text{New native class}\\
+\Downarrow\\
+\text{Independent-product witness?}\\
+\Downarrow\\
+\text{No certified nontrivial factorization?}\\
+\Downarrow\\
+\text{Not equivalent to an inherited class?}\\
+\Downarrow\\
 \text{New independent generator.}
 \end{gathered}}
-\tag{156.10}
+\qquad\text{(156.10)}
 $$
 
 **Theorem 156.2 — Exact contextual classification.** For a finite coherent factor system with a complete cross-boundary comparison, Definitions 156.1–156.4 yield a presentation-invariant distinction among (i) equivalent reclassifications, (ii) new native types without independent product admission, (iii) newly admitted but decomposable factors, and (iv) new indecomposable generator types. In case (iv), every certified product with $g$ has the logarithmic contribution $\ln w(g)$ as an independent multiplicative-count factor.
@@ -209,32 +209,32 @@ The four cases identify the selected outcomes of the generator-admission test; t
 Consider one local fiber
 
 $$
-F=\{f_1,f_2,f_3,f_4,f_5\},\qquad W_B=5.
-\tag{156.11}
+F=\lbrace f_1,f_2,f_3,f_4,f_5\rbrace,\qquad W_B=5.
+\qquad\text{(156.11)}
 $$
 
 Construct two complete enclosing owners. In each, every admitted pair is a distinct enclosing native realization compatible with the single readable local class. Therefore each total pair count below is a native enclosing extension count $\Theta$, not a count of duplicate presentations.
 
-**Owner A — complete independent product.** Let $C_A=\{c_1,c_2,c_3\}$ and admit
+**Owner A — complete independent product.** Let $C_A=\lbrace c_1,c_2,c_3\rbrace$ and admit
 
 $$
 \boxed{\Gamma_A=F\times C_A,\qquad |\Gamma_A|=15.}
-\tag{156.12}
+\qquad\text{(156.12)}
 $$
 
 The identity map from the admitted pairs to the enclosing native records is faithful. This is a certified $5\times3$ independent product.
 
-**Owner B — context-dependent compatibility.** Let $C_B=\{c_1,c_2,c_3,c_4\}$. Declare all $20$ pairs candidates, but reject exactly
+**Owner B — context-dependent compatibility.** Let $C_B=\lbrace c_1,c_2,c_3,c_4\rbrace$. Declare all $20$ pairs candidates, but reject exactly
 
 $$
-\{(f_1,c_1),(f_2,c_2),(f_3,c_3),(f_4,c_4),(f_5,c_4)\}.
+\lbrace(f_1,c_1),(f_2,c_2),(f_3,c_3),(f_4,c_4),(f_5,c_4)\rbrace.
 $$
 
 Thus
 
 $$
 \boxed{\Gamma_B\subsetneq F\times C_B,\qquad |\Gamma_B|=20-5=15.}
-\tag{156.13}
+\qquad\text{(156.13)}
 $$
 
 Every row $f_i$ has three compatible peer labels. Every column appears in at least one admitted pair, but **no three peer labels are compatible with all five $f_i$**. The column degrees are $(4,4,4,3)$ rather than the $(5,5,5)$ of a faithful product with a three-valued peer. Keeping the native peer context, Owner B does not certify the $5\times3$ relation.
@@ -246,7 +246,7 @@ $$
 W_B=5,\qquad \Theta_{L\mid B}=15,\qquad
 P_B=\ln\frac{15}{5}=\ln3.
 }
-\tag{156.14}
+\qquad\text{(156.14)}
 $$
 
 **Theorem 156.3 — Count signatures cannot select independent factors.** The three numerical quantities $(W,\Theta,P)$, even when computed from the correct native counts, do not determine whether the enclosing compatibility admits an independently readable factor of size three.
@@ -260,38 +260,38 @@ A set-theoretic bijection between the fifteen admitted native records of Owner B
 Let the subordinate owner distinguish two disjoint classes of native alternatives,
 
 $$
-F_2=\{a_1,a_2\},\qquad
-F_3=\{b_1,b_2,b_3\}.
+F_2=\lbrace a_1,a_2\rbrace,\qquad
+F_3=\lbrace b_1,b_2,b_3\rbrace.
 $$
 
 Its next enclosing readable class groups these alternatives in a disjoint compatible union:
 
 $$
 \boxed{F=F_2\sqcup F_3,\qquad w(F)=2+3=5.}
-\tag{156.15}
+\qquad\text{(156.15)}
 $$
 
 The corresponding logarithmic read is
 
 $$
 \boxed{S(F)=\ln5=\ln(e^{\ln2}+e^{\ln3}),}
-\tag{156.16}
+\qquad\text{(156.16)}
 $$
 
 not $\ln2+\ln3$. Nothing about the five-valued macrostate requires five primitive subordinate objects or a persistent native identity across boundaries.
 
-Now declare a subsequent enclosing owner that admits all the pairings between the five native alternatives of $F$ (as its selected peer export) and a three-valued peer $C=\{c_1,c_2,c_3\}$, with faithful native identification:
+Now declare a subsequent enclosing owner that admits all the pairings between the five native alternatives of $F$ (as its selected peer export) and a three-valued peer $C=\lbrace c_1,c_2,c_3\rbrace$, with faithful native identification:
 
 $$
 \boxed{F_L\cong F\times C,\qquad w(F_L)=5\cdot3=15.}
-\tag{156.17}
+\qquad\text{(156.17)}
 $$
 
 The logarithmic projection becomes
 
 $$
 \boxed{S(F_L)=\ln5+\ln3.}
-\tag{156.18}
+\qquad\text{(156.18)}
 $$
 
 At the earlier boundary, the five possibilities were **assembled by an enclosing sum**. At the later owner, the five-valued classification is **deployed as an independent factor**. If that owner also certifies no contextual decomposition of $F$ into nonunit factors and the preceding comparison establishes its novelty, $F$ is a new generator-scale class under Definition 156.4.
@@ -300,7 +300,7 @@ A different, equally admissible recursive replacement could export only *one* ne
 
 $$
 \boxed{1\cdot3=3.}
-\tag{156.19}
+\qquad\text{(156.19)}
 $$
 
 The two outcomes belong to distinct enclosing owners. The former retains a five-fold peer distinction for a new independent product; the latter replaces it by one parent-relative distinction. Neither is selected by the old number five alone.
@@ -317,7 +317,7 @@ Let
 
 $$
 \boxed{\mathcal N=(\mathbb N_{>0},\times,1).}
-\tag{156.20}
+\qquad\text{(156.20)}
 $$
 
 The nonunit atoms of this commutative monoid are precisely the primes. Indeed, an integer $n>1$ is an atom if and only if there are no $a,b>1$ with $n=ab$.
@@ -326,14 +326,14 @@ Unique prime factorization supplies the free commutative representation
 
 $$
 \boxed{n=\prod_{p\ \mathrm{prime}}p^{v_p(n)},\qquad v_p(n)\in\mathbb N_0,}
-\tag{156.21}
+\qquad\text{(156.21)}
 $$
 
 with only finitely many nonzero exponents. Under the logarithmic read,
 
 $$
 \boxed{\ln n=\sum_{p\ \mathrm{prime}}v_p(n)\ln p.}
-\tag{156.22}
+\qquad\text{(156.22)}
 $$
 
 For a prime $p$, no nontrivial sum of logarithms of **integer multiplicities** can reproduce its logarithm:
@@ -348,11 +348,11 @@ This is not a claim about arbitrary real logarithms: allowing freely chosen real
 
 $$
 \boxed{
-\mathcal G_A=\{p\le A:p\text{ prime}\},\quad
+\mathcal G_A=\lbrace p\le A:p\text{ prime}\rbrace,\quad
 K(A):=|\mathcal G_A|=\pi(A),\quad
-K(A)-K(A-1)=\mathbf1_{\{A\ \mathrm{prime}\}}.
+K(A)-K(A-1)=\mathbf1_{\lbrace A\ \mathrm{prime}\rbrace}.
 }
-\tag{156.23}
+\qquad\text{(156.23)}
 $$
 
 **Proof.** By the definition of atomicity in $\mathcal N$, the eligible irreducibles through $A$ are exactly the primes at or below $A$. Their cardinality is $\pi(A)$. Increasing the capacity from $A-1$ to $A$ changes the set of atoms exactly when $A$ itself is prime. $\square$
@@ -392,7 +392,7 @@ The arithmetic specialization gives a count-native projection in which prime num
 
 $$
 \boxed{p_{j+1}-p_j}
-\tag{156.24}
+\qquad\text{(156.24)}
 $$
 
 measure separations in numerical count capacity between generator admissions. This is compatible with the area-before-radius epistemology if an enclosing area boundary is independently calibrated by this arithmetic count capacity. That identification has not been proved by the primitive count axioms and is not used in Theorems 156.1–156.5.
@@ -430,17 +430,17 @@ The result is a finite, boundary-owned criterion for a discrete *generator-scale
 $$
 \boxed{
 \begin{gathered}
-\text{enclosing native classification}\
-\Downarrow\
-\text{faithful independently admitted product}\
-\Downarrow\
-\text{contextual indecomposability and noninheritance}\
-\Downarrow\
-\text{new factor generator}\
-\Downarrow\
+\text{enclosing native classification}\\
+\Downarrow\\
+\text{faithful independently admitted product}\\
+\Downarrow\\
+\text{contextual indecomposability and noninheritance}\\
+\Downarrow\\
+\text{new factor generator}\\
+\Downarrow\\
 \text{additive logarithmic projection }S=\ln W.
 \end{gathered}}
-\tag{156.25}
+\qquad\text{(156.25)}
 $$
 
 The count-insufficiency result also anticipates the distinction in Addenda 158–163 between universal primitive closure, specified occurrence scaling, and background-dependent coefficients. In particular, Addendum 162 shows that relative source–background compatibility may survive a change in absolute multiplicity. The numerical counts alone cannot select that complete relationship or its physical coefficient. This is the same enclosing-first discipline as the independent-product certificate.

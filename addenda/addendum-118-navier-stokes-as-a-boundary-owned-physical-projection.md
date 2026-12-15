@@ -51,18 +51,14 @@ A conventional incompressible Newtonian fluid is represented by
 $$
 \boxed{
 \rho\left(
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
-\right)
-=
--\nabla p
-+
-\mu\nabla^2\mathbf u
-+
+\right) =
+-\nabla p +
+\mu\nabla^2\mathbf u +
 \rho\mathbf f,
 }
-\tag{118.1}
+\qquad\text{(118.1)}
 $$
 
 with
@@ -71,7 +67,7 @@ $$
 \boxed{
 \nabla\cdot\mathbf u=0.
 }
-\tag{118.2}
+\qquad\text{(118.2)}
 $$
 
 The equation contains several familiar physical distinctions:
@@ -132,7 +128,7 @@ M,\mathbf q,\mathbf k,
 \gamma_{\mathrm{ref}}
 \right).
 }
-\tag{118.3}
+\qquad\text{(118.3)}
 $$
 
 Here:
@@ -181,16 +177,15 @@ The boundary also determines which complete subordinate returns are compatible w
 
 $$
 \boxed{
-\mathfrak D_{J,\chi}
-=
-\left\{
+\mathfrak D_{J,\chi} =
+\left\lbrace
 (\mathcal C_a)_{a\in I},
 \gamma^{out}_\chi,
 \gamma^\Phi_\chi:
 \text{the complete record is compatible with }\chi
-\right\}.
+\right\rbrace.
 }
-\tag{118.4}
+\qquad\text{(118.4)}
 $$
 
 The causal realization relation is
@@ -202,7 +197,7 @@ $$
 (\mathcal C_a)_{a\in I}
 \in\mathfrak D_{J,\chi}.
 }
-\tag{118.5}
+\qquad\text{(118.5)}
 $$
 
 The subordinate closures do not define the enclosing state, its compatibility relation, or its directional output classes.
@@ -236,7 +231,7 @@ Let the enclosing boundary distinguish $m$ regional inventory reads and $E$ orie
 Define the interface-incidence matrix
 
 $$
-D\in\{-1,0,1\}^{m\times E}.
+D\in\lbrace-1,0,1\rbrace^{m\times E}.
 $$
 
 Each internal interface has one source and one receiver.
@@ -247,7 +242,7 @@ $$
 \boxed{
 \mathbf1^{\mathsf T}D=0.
 }
-\tag{118.6}
+\qquad\text{(118.6)}
 $$
 
 Let $N_\chi$ count completed enclosing occurrences of class $\chi$ over a specified common comparison domain.
@@ -255,8 +250,7 @@ Let $N_\chi$ count completed enclosing occurrences of class $\chi$ over a specif
 The accumulated material-output record is
 
 $$
-\Delta\mathbf z_M
-=
+\Delta\mathbf z_M =
 \sum_\chi N_\chi\mathbf h_\chi^M.
 $$
 
@@ -264,13 +258,11 @@ The enclosing inventory compatibility relation is
 
 $$
 \boxed{
-\Delta\mathbf q
-=
--D\sum_\chi N_\chi\mathbf h_\chi^M
-+
+\Delta\mathbf q =
+-D\sum_\chi N_\chi\mathbf h_\chi^M +
 \mathbf s^M,
 }
-\tag{118.7}
+\qquad\text{(118.7)}
 $$
 
 where $\mathbf s^M$ records admitted external inventory changes if the selected enclosing boundary is open.
@@ -284,8 +276,7 @@ $$
 Summing equation (118.7) over all regional reads gives
 
 $$
-\mathbf1^{\mathsf T}\Delta\mathbf q
-=
+\mathbf1^{\mathsf T}\Delta\mathbf q =
 -\mathbf1^{\mathsf T}D
 \sum_\chi N_\chi\mathbf h_\chi^M.
 $$
@@ -296,20 +287,18 @@ $$
 \boxed{
 \Delta Q_J=0.
 }
-\tag{118.8}
+\qquad\text{(118.8)}
 $$
 
 The directional-momentum compatibility relation has the corresponding form
 
 $$
 \boxed{
-\Delta\mathbf k
-=
--D\sum_\chi N_\chi\mathbf h_\chi^P
-+
+\Delta\mathbf k =
+-D\sum_\chi N_\chi\mathbf h_\chi^P +
 \mathbf s^P.
 }
-\tag{118.9}
+\qquad\text{(118.9)}
 $$
 
 For the three-dimensional case, the incidence operator acts separately on the directional components of the jointly admissible momentum-count vector.
@@ -326,7 +315,7 @@ $$
 \boxed{
 \Delta\mathbf K_J=0.
 }
-\tag{118.10}
+\qquad\text{(118.10)}
 $$
 
 ### Theorem 118.1 — Exact Conservation of Jointly Classified Output
@@ -384,7 +373,7 @@ $$
 \boxed{
 j_{UA}=j_{AB}=j_{BL}.
 }
-\tag{118.11}
+\qquad\text{(118.11)}
 $$
 
 The common throughput may be nonzero.
@@ -397,7 +386,7 @@ $$
 \neq
 \text{zero enclosing throughput}.
 }
-\tag{118.12}
+\qquad\text{(118.12)}
 $$
 
 The same result holds for conserved material inventory.
@@ -412,7 +401,7 @@ $$
 \boxed{
 h_M=0,\qquad h_P\neq0.
 }
-\tag{118.13}
+\qquad\text{(118.13)}
 $$
 
 Such an occurrence changes a directional-momentum read without changing net regional material inventory.
@@ -442,7 +431,7 @@ $$
 \boxed{
 \Delta S_{\mathcal C_{\chi,a}}=0.
 }
-\tag{118.14}
+\qquad\text{(118.14)}
 $$
 
 Its enclosing-compatible possibility need not return.
@@ -450,8 +439,7 @@ Its enclosing-compatible possibility need not return.
 For the two opposed legs,
 
 $$
-\Delta P_{\mathcal C_{\chi,a}}
-=
+\Delta P_{\mathcal C_{\chi,a}} =
 \ln\left(
 \frac{K_k^HK_i^L}
 {K_i^HK_k^L}
@@ -468,26 +456,22 @@ so its residual asymmetry is
 
 $$
 \boxed{
-\Delta A_{\mathcal C_{\chi,a}}
-=
-\Delta P_{\mathcal C_{\chi,a}}
--
+\Delta A_{\mathcal C_{\chi,a}} =
+\Delta P_{\mathcal C_{\chi,a}} -
 \Delta R_{\mathcal C_{\chi,a}}.
 }
-\tag{118.15}
+\qquad\text{(118.15)}
 $$
 
 The complete enclosing constraint is
 
 $$
 \boxed{
-C_{J,\chi}
-=
-C_{J,\chi}^{out}
-+
+C_{J,\chi} =
+C_{J,\chi}^{out} +
 C_{J,\chi}^{\Phi}.
 }
-\tag{118.16}
+\qquad\text{(118.16)}
 $$
 
 The canonical recurrence-weighted law gives
@@ -495,26 +479,24 @@ The canonical recurrence-weighted law gives
 $$
 \boxed{
 \Delta A_{\mathcal C_{\chi,a}}
-N_{\mathcal C_{\chi,a}}
-=
+N_{\mathcal C_{\chi,a}} =
 C_{J,\chi}\lambda_{J,\chi}N_\chi.
 }
-\tag{118.17}
+\qquad\text{(118.17)}
 $$
 
 For a nonzero constrained enclosing distinguishability,
 
 $$
 \boxed{
-\frac{N_\chi}{N_{\mathcal C_{\chi,a}}}
-=
+\frac{N_\chi}{N_{\mathcal C_{\chi,a}}} =
 \frac{
 \Delta A_{\mathcal C_{\chi,a}}
 }{
 C_{J,\chi}\lambda_{J,\chi}
 }.
 }
-\tag{118.18}
+\qquad\text{(118.18)}
 $$
 
 This is a relationship between two boundary-specific recurrence counts.
@@ -551,12 +533,11 @@ The canonical Second Law is
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}
 \geq0.
 }
-\tag{118.19}
+\qquad\text{(118.19)}
 $$
 
 The opposed-leg counts are not the positive and negative enclosing fluid-output occurrence counts.
@@ -571,7 +552,7 @@ C_J^\Phi\lambda_J
 \not\equiv
 \delta_{\mathcal C}\Phi_J.
 }
-\tag{118.20}
+\qquad\text{(118.20)}
 $$
 
 These distinctions are necessary for a consistent physical interpretation of viscous resistance and irreversible background.
@@ -583,16 +564,16 @@ We now introduce a specified low-speed mechanical calibration.
 For a finite water region, assign
 
 $$
-M_a=m_*q_a
+M_a=m_{\ast}q_a
 $$
 
 and
 
 $$
-\mathbf P_a=p_*\mathbf k_a,
+\mathbf P_a=p_{\ast}\mathbf k_a,
 $$
 
-where $m_*$ and $p_*$ are independently calibrated physical units for the selected inventory and directional-count realization.
+where $m_{\ast}$ and $p_{\ast}$ are independently calibrated physical units for the selected inventory and directional-count realization.
 
 The bulk velocity relative to the enclosing mechanical reference is
 
@@ -600,7 +581,7 @@ $$
 \boxed{
 \mathbf u_a=\frac{\mathbf P_a}{M_a}.
 }
-\tag{118.21}
+\qquad\text{(118.21)}
 $$
 
 This is a boundary-level physical momentum-to-mass read.
@@ -610,52 +591,47 @@ It does not require reconstructing uninterrupted trajectories of all subordinate
 For an enclosing interface occurrence, let
 
 $$
-\Delta M_e=m_*h_M
+\Delta M_e=m_{\ast}h_M
 $$
 
 and
 
 $$
-\Delta\mathbf P_e=p_*\mathbf h_P.
+\Delta\mathbf P_e=p_{\ast}\mathbf h_P.
 $$
 
 For a selected interface bulk-velocity read $\mathbf u_e$, the exact physical decomposition is
 
 $$
 \boxed{
-\Delta\mathbf P_e
-=
-\mathbf u_e\Delta M_e
-+
+\Delta\mathbf P_e =
+\mathbf u_e\Delta M_e +
 \left(
 \Delta\mathbf P_e-\mathbf u_e\Delta M_e
 \right).
 }
-\tag{118.22}
+\qquad\text{(118.22)}
 $$
 
 Define
 
 $$
 \boxed{
-\Delta\mathbf P_{\mathrm{rel},e}
-=
+\Delta\mathbf P_{\mathrm{rel},e} =
 \Delta\mathbf P_e-\mathbf u_e\Delta M_e.
 }
-\tag{118.23}
+\qquad\text{(118.23)}
 $$
 
 Then
 
 $$
 \boxed{
-\text{total momentum output}
-=
-\text{bulk advective output}
-+
+\text{total momentum output} =
+\text{bulk advective output} +
 \text{relative mechanical output}.
 }
-\tag{118.24}
+\qquad\text{(118.24)}
 $$
 
 This is an algebraic identity, not a separate constitutive assumption.
@@ -669,8 +645,7 @@ A zero-net-material occurrence may have nonzero relative momentum throughput.
 Under a common low-speed inertial-reference change by velocity $\mathbf V$,
 
 $$
-\Delta\mathbf P_e'
-=
+\Delta\mathbf P_e' =
 \Delta\mathbf P_e-\mathbf V\Delta M_e,
 $$
 
@@ -684,11 +659,10 @@ Therefore,
 
 $$
 \boxed{
-\Delta\mathbf P_{\mathrm{rel},e}'
-=
+\Delta\mathbf P_{\mathrm{rel},e}' =
 \Delta\mathbf P_{\mathrm{rel},e}.
 }
-\tag{118.25}
+\qquad\text{(118.25)}
 $$
 
 The relative mechanical output is invariant under this physical reference change.
@@ -714,13 +688,11 @@ The continuum physical reading of the finite inventory conservation relation is
 $$
 \boxed{
 \frac{d}{dt}
-\int_\Omega\rho\,dV
-=
--
+\int_\Omega\rho\ dV = -
 \int_{\partial\Omega}
-\mathbf j_m\cdot\mathbf n\,dA.
+\mathbf j_m\cdot\mathbf n\ dA.
 }
-\tag{118.26}
+\qquad\text{(118.26)}
 $$
 
 This equation requires the boundary-owned inventory counts to have a consistent mass calibration and the interfaces to admit a physical surface and clock representation.
@@ -729,11 +701,10 @@ Under a smooth physical projection,
 
 $$
 \boxed{
-\frac{\partial\rho}{\partial t}
-+
+\frac{\partial\rho}{\partial t} +
 \nabla\cdot\mathbf j_m=0.
 }
-\tag{118.27}
+\qquad\text{(118.27)}
 $$
 
 For a single-fluid mass-barycentric read, specify
@@ -742,18 +713,17 @@ $$
 \boxed{
 \mathbf j_m=\rho\mathbf u.
 }
-\tag{118.28}
+\qquad\text{(118.28)}
 $$
 
 Then
 
 $$
 \boxed{
-\frac{\partial\rho}{\partial t}
-+
+\frac{\partial\rho}{\partial t} +
 \nabla\cdot(\rho\mathbf u)=0.
 }
-\tag{118.29}
+\qquad\text{(118.29)}
 $$
 
 For constant density,
@@ -762,7 +732,7 @@ $$
 \boxed{
 \nabla\cdot\mathbf u=0.
 }
-\tag{118.30}
+\qquad\text{(118.30)}
 $$
 
 The logical distinction is precise.
@@ -782,8 +752,7 @@ Consider a physical surface with outward normal $\mathbf n$.
 For the single-fluid mass-barycentric read,
 
 $$
-j_m(\mathbf n)
-=
+j_m(\mathbf n) =
 \rho\mathbf u\cdot\mathbf n.
 $$
 
@@ -792,31 +761,28 @@ The bulk momentum transferred per unit mass is $\mathbf u$.
 Thus the corresponding advective momentum-flux vector is
 
 $$
-\mathbf j_{P,\mathrm{adv}}(\mathbf n)
-=
-\mathbf u\,j_m(\mathbf n).
+\mathbf j_{P,\mathrm{adv}}(\mathbf n) =
+\mathbf u\ j_m(\mathbf n).
 $$
 
 Substituting,
 
 $$
 \boxed{
-\mathbf j_{P,\mathrm{adv}}(\mathbf n)
-=
+\mathbf j_{P,\mathrm{adv}}(\mathbf n) =
 \rho\mathbf u(\mathbf u\cdot\mathbf n).
 }
-\tag{118.31}
+\qquad\text{(118.31)}
 $$
 
 This is represented by the rank-one tensor
 
 $$
 \boxed{
-\mathbf F_{\mathrm{adv}}
-=
+\mathbf F_{\mathrm{adv}} =
 \rho\mathbf u\otimes\mathbf u.
 }
-\tag{118.32}
+\qquad\text{(118.32)}
 $$
 
 The two velocity factors have different physical roles.
@@ -835,21 +801,17 @@ Using the product rule,
 
 $$
 \begin{aligned}
-&\frac{\partial(\rho\mathbf u)}{\partial t}
-+
+&\frac{\partial(\rho\mathbf u)}{\partial t} +
 \nabla\cdot(\rho\mathbf u\otimes\mathbf u)\\
 &=
 \rho
 \left(
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
-\right)
-+
+\right) +
 \mathbf u
 \left(
-\frac{\partial\rho}{\partial t}
-+
+\frac{\partial\rho}{\partial t} +
 \nabla\cdot(\rho\mathbf u)
 \right).
 \end{aligned}
@@ -861,18 +823,15 @@ Therefore,
 
 $$
 \boxed{
-\frac{\partial(\rho\mathbf u)}{\partial t}
-+
-\nabla\cdot(\rho\mathbf u\otimes\mathbf u)
-=
+\frac{\partial(\rho\mathbf u)}{\partial t} +
+\nabla\cdot(\rho\mathbf u\otimes\mathbf u) =
 \rho
 \left(
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
 \right).
 }
-\tag{118.33}
+\qquad\text{(118.33)}
 $$
 
 Thus the familiar nonlinear advective expression is the differential physical reading of joint mass and momentum transport under a common bulk velocity.
@@ -889,9 +848,9 @@ For the specified pressure–volume thermodynamic realization,
 
 $$
 \boxed{
-k_BT\,dR=-p\,dV.
+k_BT\ dR=-p\ dV.
 }
-\tag{118.34}
+\qquad\text{(118.34)}
 $$
 
 The pressure is a physical response coordinate conjugate to an admissible volume distinction.
@@ -922,11 +881,10 @@ After physical impulse and area calibration,
 
 $$
 \boxed{
-\left(\frac{\Delta P_A}{\Delta t}\right)_p
-=
+\left(\frac{\Delta P_A}{\Delta t}\right)_p =
 \mathcal A(p_L-p_R).
 }
-\tag{118.35}
+\qquad\text{(118.35)}
 $$
 
 If the pressure is uniform,
@@ -947,8 +905,7 @@ For a region of physical volume $V_A=\mathcal A L$,
 
 $$
 \frac1{V_A}
-\left(\frac{\Delta P_A}{\Delta t}\right)_p
-=
+\left(\frac{\Delta P_A}{\Delta t}\right)_p =
 -\frac{p_R-p_L}{L}.
 $$
 
@@ -958,7 +915,7 @@ $$
 \boxed{
 \mathbf f_p=-\nabla p.
 }
-\tag{118.36}
+\qquad\text{(118.36)}
 $$
 
 The pressure gradient is the spatial reading of unequal retained normal constraints across the enclosing region.
@@ -1015,7 +972,7 @@ $$
 \boxed{
 U=a_s\lambda_sr_s,
 }
-\tag{118.37}
+\qquad\text{(118.37)}
 $$
 
 with displacement calibration $a_s$.
@@ -1024,11 +981,10 @@ Suppose the same complete occurrence admits the dissipative mechanical-power rea
 
 $$
 \boxed{
-\mathcal P_\Phi
-=
+\mathcal P_\Phi =
 \mathcal E_s C_{J,s}^\Phi\lambda_sr_s.
 }
-\tag{118.38}
+\qquad\text{(118.38)}
 $$
 
 This is a proposed boundary-specific mechanical calibration analogous to Part II's muscle frictional read.
@@ -1036,8 +992,7 @@ This is a proposed boundary-specific mechanical calibration analogous to Part II
 For positive planar shear, the resisting traction magnitude $\tau_s$ over area $\mathcal A_s$ satisfies
 
 $$
-\mathcal P_\Phi
-=
+\mathcal P_\Phi =
 \tau_s\mathcal A_sU.
 $$
 
@@ -1045,12 +1000,11 @@ Combining these relations for nonzero shear recurrence gives
 
 $$
 \boxed{
-\tau_s
-=
+\tau_s =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 C_{J,s}^\Phi.
 }
-\tag{118.39}
+\qquad\text{(118.39)}
 $$
 
 The dimensions are those of stress.
@@ -1077,12 +1031,11 @@ Therefore,
 
 $$
 \boxed{
-\mu_{\mathrm{eff},J}
-=
+\mu_{\mathrm{eff},J} =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 \frac{C_{J,s}^\Phi}{g}.
 }
-\tag{118.40}
+\qquad\text{(118.40)}
 $$
 
 This makes the physical status of viscosity explicit.
@@ -1096,8 +1049,7 @@ It is not a primitive universal count constant.
 Suppose the prepared physical fluid boundary has the small-shear response
 
 $$
-C_{J,s}^\Phi(g)
-=
+C_{J,s}^\Phi(g) =
 \kappa_{s,J}g+o(g).
 $$
 
@@ -1105,12 +1057,11 @@ Then
 
 $$
 \boxed{
-\mu_J
-=
+\mu_J =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 \kappa_{s,J}.
 }
-\tag{118.41}
+\qquad\text{(118.41)}
 $$
 
 The stress is linear in shear rate to first order.
@@ -1133,16 +1084,14 @@ Define the symmetric rate-of-deformation tensor
 
 $$
 \boxed{
-D_{ij}
-=
+D_{ij} =
 \frac12
 \left(
-\frac{\partial u_i}{\partial x_j}
-+
+\frac{\partial u_i}{\partial x_j} +
 \frac{\partial u_j}{\partial x_i}
 \right).
 }
-\tag{118.42}
+\qquad\text{(118.42)}
 $$
 
 Rigid rotation can possess a nonzero velocity gradient while producing no ordinary viscous deformation response.
@@ -1155,20 +1104,17 @@ Under additional isotropy, local linearity, and ordinary frame-indifferent defor
 
 $$
 \boxed{
-\boldsymbol\tau^\Phi
-=
-2\mu_J\mathbf D^\circ
-+
+\boldsymbol\tau^\Phi =
+2\mu_J\mathbf D^\circ +
 \zeta_J(\nabla\cdot\mathbf u)\mathbf I,
 }
-\tag{118.43}
+\qquad\text{(118.43)}
 $$
 
 where
 
 $$
-\mathbf D^\circ
-=
+\mathbf D^\circ =
 \mathbf D-\frac13(\nabla\cdot\mathbf u)\mathbf I.
 $$
 
@@ -1186,18 +1132,17 @@ $$
 \boxed{
 \boldsymbol\tau^\Phi=2\mu_J\mathbf D.
 }
-\tag{118.44}
+\qquad\text{(118.44)}
 $$
 
 When $\mu_J$ is spatially constant,
 
 $$
 \boxed{
-\nabla\cdot\boldsymbol\tau^\Phi
-=
+\nabla\cdot\boldsymbol\tau^\Phi =
 \mu_J\nabla^2\mathbf u.
 }
-\tag{118.45}
+\qquad\text{(118.45)}
 $$
 
 Thus the familiar viscous Laplacian is a differential physical representation of the specified linear, isotropic deformation-constraint read.
@@ -1224,15 +1169,12 @@ The total outward momentum-flux tensor is
 
 $$
 \boxed{
-\mathbf F_{\mathrm{total}}
-=
-\rho\mathbf u\otimes\mathbf u
-+
-p\mathbf I
--
+\mathbf F_{\mathrm{total}} =
+\rho\mathbf u\otimes\mathbf u +
+p\mathbf I -
 \boldsymbol\tau^\Phi.
 }
-\tag{118.46}
+\qquad\text{(118.46)}
 $$
 
 The three terms are:
@@ -1250,14 +1192,12 @@ For a physical control region $\Omega$, the finite enclosing momentum-conservati
 $$
 \boxed{
 \frac{d}{dt}
-\int_\Omega\rho\mathbf u\,dV
-+
+\int_\Omega\rho\mathbf u\ dV +
 \int_{\partial\Omega}
-\mathbf F_{\mathrm{total}}\mathbf n\,dA
-=
-\int_\Omega\rho\mathbf f\,dV.
+\mathbf F_{\mathrm{total}}\mathbf n\ dA =
+\int_\Omega\rho\mathbf f\ dV.
 }
-\tag{118.47}
+\qquad\text{(118.47)}
 $$
 
 Here $\rho\mathbf f$ denotes an independently admitted physical body-force density.
@@ -1268,17 +1208,13 @@ Where the enclosing physical representation is sufficiently smooth,
 
 $$
 \boxed{
-\frac{\partial(\rho\mathbf u)}{\partial t}
-+
-\nabla\cdot(\rho\mathbf u\otimes\mathbf u)
-=
--\nabla p
-+
-\nabla\cdot\boldsymbol\tau^\Phi
-+
+\frac{\partial(\rho\mathbf u)}{\partial t} +
+\nabla\cdot(\rho\mathbf u\otimes\mathbf u) =
+-\nabla p +
+\nabla\cdot\boldsymbol\tau^\Phi +
 \rho\mathbf f.
 }
-\tag{118.48}
+\qquad\text{(118.48)}
 $$
 
 Using continuity,
@@ -1286,18 +1222,14 @@ Using continuity,
 $$
 \boxed{
 \rho\left[
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
-\right]
-=
--\nabla p
-+
-\nabla\cdot\boldsymbol\tau^\Phi
-+
+\right] =
+-\nabla p +
+\nabla\cdot\boldsymbol\tau^\Phi +
 \rho\mathbf f.
 }
-\tag{118.49}
+\qquad\text{(118.49)}
 $$
 
 For constant-density incompressible Newtonian flow with constant $\mu_J$,
@@ -1305,18 +1237,14 @@ For constant-density incompressible Newtonian flow with constant $\mu_J$,
 $$
 \boxed{
 \rho\left[
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
-\right]
-=
--\nabla p
-+
-\mu_J\nabla^2\mathbf u
-+
+\right] =
+-\nabla p +
+\mu_J\nabla^2\mathbf u +
 \rho\mathbf f.
 }
-\tag{118.50}
+\qquad\text{(118.50)}
 $$
 
 This is the incompressible Navier–Stokes momentum equation.
@@ -1354,8 +1282,7 @@ The total physical momentum balance does not by itself establish irreversible ba
 For a Newtonian passive fluid, the mechanical deformation-power density is
 
 $$
-\mathcal P_\Phi^{\mathrm{vol}}
-=
+\mathcal P_\Phi^{\mathrm{vol}} =
 \boldsymbol\tau^\Phi:\mathbf D.
 $$
 
@@ -1363,13 +1290,11 @@ Using equation (118.43),
 
 $$
 \boxed{
-\mathcal P_\Phi^{\mathrm{vol}}
-=
-2\mu_J\mathbf D^\circ:\mathbf D^\circ
-+
+\mathcal P_\Phi^{\mathrm{vol}} =
+2\mu_J\mathbf D^\circ:\mathbf D^\circ +
 \zeta_J(\nabla\cdot\mathbf u)^2.
 }
-\tag{118.51}
+\qquad\text{(118.51)}
 $$
 
 For nonnegative physical viscosity coefficients,
@@ -1384,8 +1309,7 @@ The canonical Second Law remains
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}.
 }
 $$
@@ -1405,10 +1329,8 @@ $$
 The pressure-work contribution obeys
 
 $$
--\mathbf u\cdot\nabla p
-=
--\nabla\cdot(p\mathbf u)
-+
+-\mathbf u\cdot\nabla p =
+-\nabla\cdot(p\mathbf u) +
 p\nabla\cdot\mathbf u.
 $$
 
@@ -1416,11 +1338,10 @@ Therefore,
 
 $$
 \boxed{
--\mathbf u\cdot\nabla p
-=
+-\mathbf u\cdot\nabla p =
 -\nabla\cdot(p\mathbf u).
 }
-\tag{118.52}
+\qquad\text{(118.52)}
 $$
 
 The retained pressure read can redistribute mechanical energy through physical boundaries without acting as a local irreversible source.
@@ -1549,25 +1470,23 @@ The independent R²D contribution would arise when the completed compatible clos
 For an enclosing occurrence class with nonzero constrained distinguishability,
 
 $$
-N_\chi
-=
+N_\chi =
 \frac{\Delta A_{\mathcal C}}
 {C_J\lambda_J}
 N_{\mathcal C}.
 $$
 
-If each completed enclosing occurrence has an independently calibrated material-volume output $v_*$, and the same comparison counts admit a clock interval $\Delta t$, the corresponding physical volume-throughput read is
+If each completed enclosing occurrence has an independently calibrated material-volume output $v_{\ast}$, and the same comparison counts admit a clock interval $\Delta t$, the corresponding physical volume-throughput read is
 
 $$
 \boxed{
-Q
-=
-v_*
+Q =
+v_{\ast}
 \frac{\Delta A_{\mathcal C}}
 {C_J\lambda_J}
 r_{\mathcal C}.
 }
-\tag{118.53}
+\qquad\text{(118.53)}
 $$
 
 This applies to a selected single directed output class. Multiple positive and negative output classes require their separate compatible recurrence relations before their signed net output is formed.
@@ -1588,17 +1507,13 @@ For a sufficiently regular chosen velocity and pressure pair, one can formally d
 
 $$
 \boxed{
-\mathbf f_{\mathrm{res}}
-=
-\frac{\partial\mathbf u}{\partial t}
-+
-(\mathbf u\cdot\nabla)\mathbf u
--
-\nu\nabla^2\mathbf u
-+
+\mathbf f_{\mathrm{res}} =
+\frac{\partial\mathbf u}{\partial t} +
+(\mathbf u\cdot\nabla)\mathbf u -
+\nu\nabla^2\mathbf u +
 \nabla p
 }
-\tag{118.54}
+\qquad\text{(118.54)}
 $$
 
 in the incompressible constant-density kinematic representation, with the force understood per unit mass.
@@ -1668,7 +1583,7 @@ $$
 \text{Navier–Stokes projection}.
 \end{aligned}
 }
-\tag{118.55}
+\qquad\text{(118.55)}
 $$
 
 The organization is foundational.

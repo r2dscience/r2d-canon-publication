@@ -76,11 +76,11 @@ boundary.
 
 Over an infinitesimal physical clock interval dt, the corresponding local phase transformation can be written
 
-$$ \psi(x,t+dt)=e^{-i\,d\phi_V(x,t)}\psi(x,t). $$
+$$ \psi(x,t+dt)=e^{-i\ d\phi_V(x,t)}\psi(x,t). $$
 
 For the constraint term acting alone,
 
-$$ \left|e^{-i\,d\phi_V}\right|=1, $$
+$$ \left|e^{-i\ d\phi_V}\right|=1, $$
 
 so the transformation changes phase without directly changing normalized realization magnitude.
 
@@ -146,7 +146,7 @@ The potential changes only global phase.
 
 More generally, for a spatially uniform time-dependent offset V0 (t),
 
-$$\psi\to\exp\!\left[-\frac{i}{\hbar}\int^t V_0(t')\,dt'\right]\psi$$
+$$\psi\to\exp \left[-\frac{i}{\hbar}\int^t V_0(t')\ dt'\right]\psi$$
 
 Normalized realization is unchanged.
 
@@ -323,13 +323,13 @@ The constraint modifies its local phase relation.
 
 ## 11. A Local Phase-Only Transformation Has the Form
 
-$$\psi(x,t+dt)=e^{-i\,d\phi_V(x,t)}\psi(x,t)$$
+$$\psi(x,t+dt)=e^{-i\ d\phi_V(x,t)}\psi(x,t)$$
 
 <!-- source_pdf_page: 2543 -->
 
 ## 12. Its Modulus Is Unity
 
-$$\left|e^{-i\,d\phi_V}\right|=1$$
+$$\left|e^{-i\ d\phi_V}\right|=1$$
 
 Therefore, for the constraint contribution acting alone,
 
@@ -459,7 +459,7 @@ $$ V_0=V_0(t)$$
 
 Then:
 
-$$\psi\to\exp\!\left[-\frac{i}{\hbar}\int^t V_0(t')\,dt'\right]\psi$$
+$$\psi\to\exp \left[-\frac{i}{\hbar}\int^t V_0(t')\ dt'\right]\psi$$
 
 Again only global phase changes.
 
@@ -816,7 +816,7 @@ The scalar potential belongs to its relation with an enclosing constraint.
 
 For the local constraint contribution,
 
-$$\psi\to e^{-i\,d\phi_V}\psi$$
+$$\psi\to e^{-i\ d\phi_V}\psi$$
 
 ## 74. Principle — Constraint Phase Rate Precedes Potential Energy
 
@@ -976,7 +976,7 @@ The state therefore acquires local phase evolution:
 
 > ↓
 
-$$\psi\to e^{-iV\,dt/\hbar}\psi$$
+$$\psi\to e^{-iV\ dt/\hbar}\psi$$
 
 Together with native translation recurrence:
 
@@ -1036,7 +1036,7 @@ It can first bias its local recurrence phase.
 
 That phase-only contribution has the infinitesimal form
 
-$$\psi\to e^{-i\,d\phi_V}\psi$$
+$$\psi\to e^{-i\ d\phi_V}\psi$$
 
 The corresponding local phase rate is
 

@@ -50,9 +50,9 @@ For a collection of regions and interfaces, the exact count relation is
 
 $$
 \boxed{
-\Delta\mathbf k=-D\,\Delta\mathbf z_P,
+\Delta\mathbf k=-D\ \Delta\mathbf z_P,
 }
-\tag{117.1}
+\qquad\text{(117.1)}
 $$
 
 where $\mathbf k$ is the regional directional-count vector, $\mathbf z_P$ is the completed momentum-output record, and $D$ is the enclosing interface-incidence relation.
@@ -69,7 +69,7 @@ $$
 \boxed{
 \Delta K_J=0.
 }
-\tag{117.2}
+\qquad\text{(117.2)}
 $$
 
 The relation establishes conservation for the specified enclosing compatibility class.
@@ -98,7 +98,7 @@ $$
 \boxed{
 C_J=C_J^{out}+C_J^\Phi.
 }
-\tag{117.3}
+\qquad\text{(117.3)}
 $$
 
 The retained/output component $C_J^{out}$ enters local retention.
@@ -107,11 +107,10 @@ For a readable local transition $i\rightarrow k$,
 
 $$
 \boxed{
-\Delta R_{i\rightarrow k}
-=
+\Delta R_{i\rightarrow k} =
 C_J^{out}\lambda_{i\rightarrow k}.
 }
-\tag{117.4}
+\qquad\text{(117.4)}
 $$
 
 The background-associated component $C_J^\Phi$ does not subtract from local possibility through this retention relation.
@@ -122,19 +121,17 @@ For a representative completed local closure $\mathcal C$, the canonical R²D la
 
 $$
 \boxed{
-\Delta A_{\mathcal C}N_{\mathcal C}
-=
+\Delta A_{\mathcal C}N_{\mathcal C} =
 \left(C_J^{out}+C_J^\Phi\right)
 \lambda_JN_\chi.
 }
-\tag{117.5}
+\qquad\text{(117.5)}
 $$
 
 Here
 
 $$
-\Delta A_{\mathcal C}
-=
+\Delta A_{\mathcal C} =
 \Delta P_{\mathcal C}-\Delta R_{\mathcal C}.
 $$
 
@@ -156,11 +153,10 @@ Part I also establishes the Second Law of Recursive Counting:
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}\geq0.
 }
-\tag{117.6}
+\qquad\text{(117.6)}
 $$
 
 The two count relations must remain distinct.
@@ -177,7 +173,7 @@ C_J^\Phi\lambda_J
 \not\equiv
 \delta_{\mathcal C}\Phi_J.
 }
-\tag{117.7}
+\qquad\text{(117.7)}
 $$
 
 The background-associated constraint describes how a complete enclosing realization is partitioned.
@@ -216,7 +212,7 @@ k_BT C_J\lambda_Jr_J
 \longleftrightarrow
 (F+a_H)V.
 }
-\tag{117.8}
+\qquad\text{(117.8)}
 $$
 
 Combining this calibration with the local asymmetry read recovers the Hill relationship.
@@ -251,9 +247,9 @@ Part II introduced the thermodynamic pressure–volume retention mapping
 
 $$
 \boxed{
-k_BT\,dR=-p\,dV
+k_BT\ dR=-p\ dV
 }
-\tag{117.9}
+\qquad\text{(117.9)}
 $$
 
 for the specified isothermal physical realization.
@@ -280,7 +276,7 @@ Let $\lambda_e^c$ be an oriented, dimensionless local compression coordinate.
 Assign a physical normal displacement calibration $a_e$ such that
 
 $$
-dV_e=-\mathcal A_ea_e\,d\lambda_e^c.
+dV_e=-\mathcal A_ea_e\ d\lambda_e^c.
 $$
 
 The negative sign identifies increasing compression with decreasing physical volume.
@@ -288,7 +284,7 @@ The negative sign identifies increasing compression with decreasing physical vol
 For a locally constant retained normal constraint, write
 
 $$
-dR_e=C_{J,e}^{out,n}\,d\lambda_e^c.
+dR_e=C_{J,e}^{out,n}\ d\lambda_e^c.
 $$
 
 Here $C_{J,e}^{out,n}$ is the retained normal-mode reading of the enclosing constraint at the selected interface. It is not a new independently acting primitive pressure force.
@@ -298,15 +294,14 @@ Let $\mathcal E_e$ be the relevant physical energy calibration per dimensionless
 Then
 
 $$
-\mathcal E_e\,dR_e=-p_e\,dV_e
+\mathcal E_e\ dR_e=-p_e\ dV_e
 $$
 
 becomes
 
 $$
-\mathcal E_e C_{J,e}^{out,n}\,d\lambda_e^c
-=
-p_e\mathcal A_ea_e\,d\lambda_e^c.
+\mathcal E_e C_{J,e}^{out,n}\ d\lambda_e^c =
+p_e\mathcal A_ea_e\ d\lambda_e^c.
 $$
 
 For a nonzero admissible comparison increment,
@@ -317,7 +312,7 @@ p_e=
 \frac{\mathcal E_e}{\mathcal A_ea_e}
 C_{J,e}^{out,n}.
 }
-\tag{117.10}
+\qquad\text{(117.10)}
 $$
 
 This is the candidate retained-constraint pressure calibration.
@@ -325,8 +320,7 @@ This is the candidate retained-constraint pressure calibration.
 Its dimensions are correct:
 
 $$
-\frac{\mathrm J}{\mathrm{m^2}\mathrm m}
-=
+\frac{\mathrm J}{\mathrm{m^2}\mathrm m} =
 \mathrm{Pa}.
 $$
 
@@ -340,7 +334,7 @@ p_e=
 \frac{\partial R_e}{\partial\lambda_e^c}
 \right)_{\mathrm{preparation}}.
 }
-\tag{117.11}
+\qquad\text{(117.11)}
 $$
 
 Equation (117.10) is the constant-constraint special case.
@@ -365,16 +359,14 @@ If the physical representation uses a reference pressure $p_{\mathrm{ref}}$, the
 
 $$
 \boxed{
-p_e-p_{\mathrm{ref}}
-=
+p_e-p_{\mathrm{ref}} =
 \mathcal K_J
 \left(
-C_{J,e}^{out,n}
--
+C_{J,e}^{out,n} -
 C_{J,\mathrm{ref}}^{out,n}
 \right).
 }
-\tag{117.12}
+\qquad\text{(117.12)}
 $$
 
 This is a comparison of physical constraint readings.
@@ -411,7 +403,7 @@ $$
 \boxed{
 \Delta k_A=H_L-H_R.
 }
-\tag{117.13}
+\qquad\text{(117.13)}
 $$
 
 The source and receiving boundaries carry the equal-and-opposite companion records required for total directional-count conservation.
@@ -454,10 +446,10 @@ $$
 
 then the region possesses a nonzero signed momentum-output imbalance.
 
-After a physical momentum calibration $p_*$,
+After a physical momentum calibration $p_{\ast}$,
 
 $$
-\Delta P_A=p_*(H_L-H_R).
+\Delta P_A=p_{\ast}(H_L-H_R).
 $$
 
 Let the two physical faces have equal area $\mathcal A$, and let the completed records be counted over the same physical interval $\Delta t$.
@@ -465,24 +457,23 @@ Let the two physical faces have equal area $\mathcal A$, and let the completed r
 If the normal-output records acquire pressure-impulse calibrations
 
 $$
-\frac{p_*H_L}{\Delta t}=p_L\mathcal A,
+\frac{p_{\ast}H_L}{\Delta t}=p_L\mathcal A,
 $$
 
 and
 
 $$
-\frac{p_*H_R}{\Delta t}=p_R\mathcal A,
+\frac{p_{\ast}H_R}{\Delta t}=p_R\mathcal A,
 $$
 
 then
 
 $$
 \boxed{
-\left(\frac{\Delta P_A}{\Delta t}\right)_p
-=
+\left(\frac{\Delta P_A}{\Delta t}\right)_p =
 \mathcal A(p_L-p_R).
 }
-\tag{117.14}
+\qquad\text{(117.14)}
 $$
 
 This is the physical pressure contribution to the finite momentum balance.
@@ -505,8 +496,7 @@ Divide equation (117.14) by that volume:
 
 $$
 \frac1{V_A}
-\left(\frac{\Delta P_A}{\Delta t}\right)_p
-=
+\left(\frac{\Delta P_A}{\Delta t}\right)_p =
 \frac{p_L-p_R}{L}.
 $$
 
@@ -515,11 +505,10 @@ Equivalently,
 $$
 \boxed{
 \frac1{V_A}
-\left(\frac{\Delta P_A}{\Delta t}\right)_p
-=
+\left(\frac{\Delta P_A}{\Delta t}\right)_p =
 -\frac{p_R-p_L}{L}.
 }
-\tag{117.15}
+\qquad\text{(117.15)}
 $$
 
 This is an exact finite physical difference relation under the specified calibration.
@@ -538,7 +527,7 @@ $$
 \boxed{
 \mathbf f_p=-\nabla p.
 }
-\tag{117.16}
+\qquad\text{(117.16)}
 $$
 
 The pressure gradient is the spatial representation of the imbalance between enclosing normal-constraint readings.
@@ -551,12 +540,11 @@ For a physical fluid region $\Omega$ with oriented boundary faces $e$, the norma
 
 $$
 \boxed{
-\left(\frac{\Delta\mathbf P_\Omega}{\Delta t}\right)_p
-=
+\left(\frac{\Delta\mathbf P_\Omega}{\Delta t}\right)_p =
 -\sum_{e\in\partial\Omega}
 p_e\mathcal A_e\mathbf n_e.
 }
-\tag{117.17}
+\qquad\text{(117.17)}
 $$
 
 Here $\mathbf n_e$ is the outward normal.
@@ -574,9 +562,8 @@ Hence uniform nonzero pressure need not change the fluid region's total momentum
 In the smooth continuum representation,
 
 $$
--\int_{\partial\Omega}p\mathbf n\,dA
-=
--\int_\Omega\nabla p\,dV.
+-\int_{\partial\Omega}p\mathbf n\ dA =
+-\int_\Omega\nabla p\ dV.
 $$
 
 The gradient follows from the physical projection of face-to-face constraint differences.
@@ -607,7 +594,7 @@ $$
 \boxed{
 h_M=0,\qquad h_P\neq0.
 }
-\tag{117.18}
+\qquad\text{(117.18)}
 $$
 
 This is the finite-count architecture required for a shear-stress read.
@@ -625,16 +612,14 @@ Let the enclosing boundary possess a selected shear-mode occurrence $\chi_s$.
 Its complete representative local closure obeys
 
 $$
-\Delta A_{\mathcal C_s}N_{\mathcal C_s}
-=
+\Delta A_{\mathcal C_s}N_{\mathcal C_s} =
 C_{J,s}\lambda_{J,s}N_{\chi_s}.
 $$
 
 The shear-mode total constraint is
 
 $$
-C_{J,s}
-=
+C_{J,s} =
 C_{J,s}^{out}+C_{J,s}^{\Phi}.
 $$
 
@@ -642,12 +627,11 @@ Suppose the physical water realization admits the mechanical-power calibration
 
 $$
 \boxed{
-\mathcal P_\Phi
-=
+\mathcal P_\Phi =
 \mathcal E_s C_{J,s}^{\Phi}
 \lambda_{J,s}r_{\chi_s}.
 }
-\tag{117.19}
+\qquad\text{(117.19)}
 $$
 
 This is the fluid counterpart of Part II's frictional muscle-power mapping.
@@ -662,7 +646,7 @@ $$
 \boxed{
 U=a_s\lambda_{J,s}r_{\chi_s}.
 }
-\tag{117.20}
+\qquad\text{(117.20)}
 $$
 
 For positive shear orientation, let $\tau_\Phi$ be the magnitude of resisting tangential traction over interface area $\mathcal A_s$.
@@ -671,19 +655,17 @@ The corresponding physical mechanical-power read is
 
 $$
 \boxed{
-\mathcal P_\Phi
-=
+\mathcal P_\Phi =
 \tau_\Phi\mathcal A_s U.
 }
-\tag{117.21}
+\qquad\text{(117.21)}
 $$
 
 Combining equations (117.19)–(117.21), for nonzero shear recurrence,
 
 $$
 \tau_\Phi\mathcal A_s a_s
-\lambda_{J,s}r_{\chi_s}
-=
+\lambda_{J,s}r_{\chi_s} =
 \mathcal E_s C_{J,s}^{\Phi}
 \lambda_{J,s}r_{\chi_s}.
 $$
@@ -692,12 +674,11 @@ Therefore,
 
 $$
 \boxed{
-\tau_\Phi
-=
+\tau_\Phi =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 C_{J,s}^{\Phi}.
 }
-\tag{117.22}
+\qquad\text{(117.22)}
 $$
 
 This is the proposed **background-associated constraint-to-viscous-traction mapping**.
@@ -740,12 +721,11 @@ Using equation (117.22),
 
 $$
 \boxed{
-\mu_{\mathrm{eff},J}
-=
+\mu_{\mathrm{eff},J} =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 \frac{C_{J,s}^{\Phi}}{g}.
 }
-\tag{117.23}
+\qquad\text{(117.23)}
 $$
 
 Thus viscosity is a calibrated physical resistance read of the enclosing dissipative constraint **per unit shear rate**.
@@ -761,8 +741,7 @@ The R²D recurrence law describes the realization of that constraint across comp
 Suppose the physical water boundary admits a small-shear response
 
 $$
-C_{J,s}^{\Phi}(g)
-=
+C_{J,s}^{\Phi}(g) =
 \kappa_{s,J}g+o(g),
 \qquad g\rightarrow0^+.
 $$
@@ -770,8 +749,7 @@ $$
 For a fixed mechanical calibration, equation (117.22) gives
 
 $$
-\tau_\Phi
-=
+\tau_\Phi =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 \left(
 \kappa_{s,J}g+o(g)
@@ -782,12 +760,11 @@ Therefore,
 
 $$
 \boxed{
-\mu_0
-=
+\mu_0 =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 \kappa_{s,J}.
 }
-\tag{117.24}
+\qquad\text{(117.24)}
 $$
 
 This is the Newtonian-limit viscosity.
@@ -819,8 +796,7 @@ Rigid rotation provides the relevant distinction.
 Let the physical velocity-gradient tensor be
 
 $$
-G_{ij}
-=
+G_{ij} =
 \frac{\partial u_i}{\partial x_j}.
 $$
 
@@ -828,27 +804,23 @@ Its symmetric part is
 
 $$
 \boxed{
-D_{ij}
-=
+D_{ij} =
 \frac12
 \left(
-\frac{\partial u_i}{\partial x_j}
-+
+\frac{\partial u_i}{\partial x_j} +
 \frac{\partial u_j}{\partial x_i}
 \right),
 }
-\tag{117.25}
+\qquad\text{(117.25)}
 $$
 
 and its antisymmetric part is
 
 $$
-\Omega_{ij}
-=
+\Omega_{ij} =
 \frac12
 \left(
-\frac{\partial u_i}{\partial x_j}
--
+\frac{\partial u_i}{\partial x_j} -
 \frac{\partial u_j}{\partial x_i}
 \right).
 $$
@@ -881,11 +853,10 @@ For an ordinary fluid boundary without separate couple-stress modes, write the m
 
 $$
 \boxed{
-\mathsf B_J^\Phi
-=
+\mathsf B_J^\Phi =
 \mathcal C_J^\Phi[\mathbf D].
 }
-\tag{117.26}
+\qquad\text{(117.26)}
 $$
 
 The symbol $\mathsf B_J^\Phi$ denotes a signed dimensionless *physical projection* of the boundary's deformation-resistance constraints.
@@ -918,7 +889,7 @@ $$
 \boxed{
 T_{ij}=T_{ji}.
 }
-\tag{117.27}
+\qquad\text{(117.27)}
 $$
 
 This is a property of the physically calibrated mechanical boundary.
@@ -941,15 +912,14 @@ $$
 where
 
 $$
-\mathbf D^\circ
-=
-\mathbf D-\frac13(\operatorname{tr}\mathbf D)\mathbf I,
+\mathbf D^\circ =
+\mathbf D-\frac13(\mathrm{tr}\ \mathbf D)\mathbf I,
 $$
 
 and
 
 $$
-\theta=\operatorname{tr}\mathbf D=\nabla\cdot\mathbf u.
+\theta=\mathrm{tr}\ \mathbf D=\nabla\cdot\mathbf u.
 $$
 
 An isotropic linear map on symmetric tensors distinguishes a trace-free deformation sector and a scalar volumetric sector.
@@ -958,13 +928,11 @@ Its signed dimensionless constraint-response read therefore has the form
 
 $$
 \boxed{
-\mathsf B_J^\Phi
-=
-2\kappa_{s,J}\mathbf D^\circ
-+
+\mathsf B_J^\Phi =
+2\kappa_{s,J}\mathbf D^\circ +
 \kappa_{b,J}\theta\mathbf I.
 }
-\tag{117.28}
+\qquad\text{(117.28)}
 $$
 
 Assume, for this physical regime, that these modes admit a common stress calibration
@@ -977,8 +945,7 @@ $$
 The physical viscous stress is
 
 $$
-\boldsymbol\tau^\Phi
-=
+\boldsymbol\tau^\Phi =
 \sigma_J\mathsf B_J^\Phi.
 $$
 
@@ -998,13 +965,11 @@ Then
 
 $$
 \boxed{
-\boldsymbol\tau^\Phi
-=
-2\mu_J\mathbf D^\circ
-+
+\boldsymbol\tau^\Phi =
+2\mu_J\mathbf D^\circ +
 \zeta_J(\nabla\cdot\mathbf u)\mathbf I.
 }
-\tag{117.29}
+\qquad\text{(117.29)}
 $$
 
 This is the standard isotropic Newtonian viscous-stress form.
@@ -1027,14 +992,13 @@ $$
 \boxed{
 \boldsymbol\tau^\Phi=2\mu_J\mathbf D.
 }
-\tag{117.30}
+\qquad\text{(117.30)}
 $$
 
 For spatially constant $\mu_J$,
 
 $$
-\nabla\cdot\boldsymbol\tau^\Phi
-=
+\nabla\cdot\boldsymbol\tau^\Phi =
 \mu_J\nabla^2\mathbf u.
 $$
 
@@ -1042,11 +1006,10 @@ Thus
 
 $$
 \boxed{
-\nabla\cdot\boldsymbol\tau^\Phi
-=
+\nabla\cdot\boldsymbol\tau^\Phi =
 \mu_J\nabla^2\mathbf u.
 }
-\tag{117.31}
+\qquad\text{(117.31)}
 $$
 
 The Navier–Stokes viscous term is recovered as the spatial divergence of the mechanically calibrated dissipative stress.
@@ -1065,11 +1028,10 @@ For an ordinary fluid without additional elastic or couple-stress modes, define 
 
 $$
 \boxed{
-\mathbf T
-=
+\mathbf T =
 -p\mathbf I+\boldsymbol\tau^\Phi.
 }
-\tag{117.32}
+\qquad\text{(117.32)}
 $$
 
 The pressure term is the retained isotropic normal-constraint read.
@@ -1084,22 +1046,20 @@ The traction exerted on a selected fluid region by the material outside its phys
 
 $$
 \boxed{
-\mathbf t(\mathbf n)
-=
+\mathbf t(\mathbf n) =
 -p\mathbf n+\boldsymbol\tau^\Phi\mathbf n.
 }
-\tag{117.33}
+\qquad\text{(117.33)}
 $$
 
 Equivalently, with outward momentum-flux sign convention, the mechanical contribution is
 
 $$
 \boxed{
-\mathbf j_P^{\mathrm{mech}}(\mathbf n)
-=
+\mathbf j_P^{\mathrm{mech}}(\mathbf n) =
 p\mathbf n-\boldsymbol\tau^\Phi\mathbf n.
 }
-\tag{117.34}
+\qquad\text{(117.34)}
 $$
 
 The distinction between traction exerted *on* a region and momentum flux directed *out* of it fixes the signs.
@@ -1134,7 +1094,7 @@ $$
 \boxed{
 \Delta q_A=1-1=0.
 }
-\tag{117.35}
+\qquad\text{(117.35)}
 $$
 
 Let the bulk advective momentum readings be equal at inlet and outlet, so their net contribution to regional momentum accumulation is zero.
@@ -1152,11 +1112,10 @@ The complete compatibility relation is
 
 $$
 \boxed{
-\Delta k_A^{\mathrm{mech}}
-=
+\Delta k_A^{\mathrm{mech}} =
 3-2-1=0.
 }
-\tag{117.36}
+\qquad\text{(117.36)}
 $$
 
 The water inventory and regional momentum classification remain unchanged.
@@ -1167,47 +1126,46 @@ Nevertheless, the enclosing boundary distinguishes continued material throughput
 
 Let the inlet and outlet have the same physical area $\mathcal A$.
 
-Choose a common normal-impulse calibration $I_*$ per count unit over a physical interval $\Delta t$.
+Choose a common normal-impulse calibration $I_{\ast}$ per count unit over a physical interval $\Delta t$.
 
 Then the pressure readings satisfy
 
 $$
-p_I\mathcal A\Delta t=3I_*,
+p_I\mathcal A\Delta t=3I_{\ast},
 $$
 
 and
 
 $$
-p_O\mathcal A\Delta t=2I_*.
+p_O\mathcal A\Delta t=2I_{\ast}.
 $$
 
 The wall's resisting impulse is
 
 $$
-I_{\mathrm{wall}}=I_*.
+I_{\mathrm{wall}}=I_{\ast}.
 $$
 
 Thus
 
 $$
 \boxed{
-(p_I-p_O)\mathcal A
-=
+(p_I-p_O)\mathcal A =
 F_{\mathrm{wall}}.
 }
-\tag{117.37}
+\qquad\text{(117.37)}
 $$
 
 The mechanical momentum balance is exact within the specified finite calibration.
 
 It does not require the material inventory to accumulate or the regional flowing macrostate to change.
 
-Let the complete material-output occurrence additionally acquire a physical volume read $v_*$.
+Let the complete material-output occurrence additionally acquire a physical volume read $v_{\ast}$.
 
 If the enclosing output recurs at physically calibrated rate $r_\chi$, the volumetric throughput is
 
 $$
-Q=v_*r_\chi.
+Q=v_{\ast}r_\chi.
 $$
 
 For a steady hydraulic realization with no net storage or unresolved change in kinetic, gravitational, or other energetic output, the pressure-work loss is
@@ -1216,7 +1174,7 @@ $$
 \boxed{
 \mathcal P_\Phi=(p_I-p_O)Q.
 }
-\tag{117.38}
+\qquad\text{(117.38)}
 $$
 
 This is the hydraulic mechanical-power read of the dissipative constraint.
@@ -1224,8 +1182,7 @@ This is the hydraulic mechanical-power read of the dissipative constraint.
 A retained useful-output power can also be assigned when a physical output reference is specified. For example, against a fixed reference pressure $p_{\mathrm{ref}}$,
 
 $$
-\mathcal P_{\mathrm{ret}}
-=
+\mathcal P_{\mathrm{ret}} =
 (p_O-p_{\mathrm{ref}})Q.
 $$
 
@@ -1267,8 +1224,7 @@ $$
 Its possibility asymmetry is
 
 $$
-\Delta P_{\mathcal C}
-=
+\Delta P_{\mathcal C} =
 \ln\left(
 \frac{K_k^HK_i^L}
 {K_i^HK_k^L}
@@ -1278,8 +1234,7 @@ $$
 and its residual asymmetry is
 
 $$
-\Delta A_{\mathcal C}
-=
+\Delta A_{\mathcal C} =
 \Delta P_{\mathcal C}-\Delta R_{\mathcal C}.
 $$
 
@@ -1287,24 +1242,22 @@ The canonical law is
 
 $$
 \boxed{
-\Delta A_{\mathcal C}N_{\mathcal C}
-=
+\Delta A_{\mathcal C}N_{\mathcal C} =
 \left(C_J^{out}+C_J^\Phi\right)
 \lambda_JN_\chi.
 }
-\tag{117.39}
+\qquad\text{(117.39)}
 $$
 
 Where the two count readings receive the same independently specified physical clock calibration,
 
 $$
 \boxed{
-\Delta A_{\mathcal C}r_{\mathcal C}
-=
+\Delta A_{\mathcal C}r_{\mathcal C} =
 \left(C_J^{out}+C_J^\Phi\right)
 \lambda_Jr_\chi.
 }
-\tag{117.40}
+\qquad\text{(117.40)}
 $$
 
 The law applies to the complete enclosing occurrence and its representative compatible closure.
@@ -1319,13 +1272,12 @@ If that complete occurrence admits one energetic calibration $\mathcal E_J$, its
 
 $$
 \boxed{
-\mathcal E_J\Delta A_{\mathcal C}r_{\mathcal C}
-=
+\mathcal E_J\Delta A_{\mathcal C}r_{\mathcal C} =
 \mathcal E_J
 \left(C_J^{out}+C_J^\Phi\right)
 \lambda_Jr_\chi.
 }
-\tag{117.41}
+\qquad\text{(117.41)}
 $$
 
 The retained mechanical output and background-associated resistance are then the two calibrated portions of the right side.
@@ -1346,24 +1298,21 @@ For a physically Newtonian fluid, the mechanical deformation-power density is
 
 $$
 \boxed{
-\mathcal P_\Phi^{\mathrm{vol}}
-=
+\mathcal P_\Phi^{\mathrm{vol}} =
 \boldsymbol\tau^\Phi:\mathbf D.
 }
-\tag{117.42}
+\qquad\text{(117.42)}
 $$
 
 Using equation (117.29),
 
 $$
 \boxed{
-\mathcal P_\Phi^{\mathrm{vol}}
-=
-2\mu_J\mathbf D^\circ:\mathbf D^\circ
-+
+\mathcal P_\Phi^{\mathrm{vol}} =
+2\mu_J\mathbf D^\circ:\mathbf D^\circ +
 \zeta_J(\nabla\cdot\mathbf u)^2.
 }
-\tag{117.43}
+\qquad\text{(117.43)}
 $$
 
 For an ordinary passive fluid, the physically calibrated resistance coefficients satisfy
@@ -1388,11 +1337,10 @@ The latter remains
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}.
 }
-\tag{117.44}
+\qquad\text{(117.44)}
 $$
 
 If a specified enclosing thermal boundary completely receives the dissipated mechanical work, then physical energetic closure can relate the mechanical loss to a measured thermal-background increment.
@@ -1402,8 +1350,7 @@ That physical relation must be established for the same complete joint occurrenc
 It does not authorize the primitive identification
 
 $$
-C_J^\Phi\lambda_J
-=
+C_J^\Phi\lambda_J =
 \delta_{\mathcal C}\Phi_J.
 $$
 
@@ -1421,8 +1368,7 @@ Addendum 116 constructed the physical advective momentum-flux read under a selec
 
 $$
 \boxed{
-\mathbf F_{\mathrm{adv}}
-=
+\mathbf F_{\mathrm{adv}} =
 \rho\mathbf u\otimes\mathbf u.
 }
 $$
@@ -1431,8 +1377,7 @@ The present addendum supplies the complementary mechanical contribution:
 
 $$
 \boxed{
-\mathbf F_{\mathrm{mech}}
-=
+\mathbf F_{\mathrm{mech}} =
 p\mathbf I-\boldsymbol\tau^\Phi.
 }
 $$
@@ -1441,15 +1386,12 @@ Their sum is
 
 $$
 \boxed{
-\mathbf F_{\mathrm{total}}
-=
-\rho\mathbf u\otimes\mathbf u
-+
-p\mathbf I
--
+\mathbf F_{\mathrm{total}} =
+\rho\mathbf u\otimes\mathbf u +
+p\mathbf I -
 \boldsymbol\tau^\Phi.
 }
-\tag{117.45}
+\qquad\text{(117.45)}
 $$
 
 This is the outward physical momentum-flux representation.
@@ -1458,18 +1400,14 @@ The associated conservative momentum balance is
 
 $$
 \boxed{
-\frac{\partial(\rho\mathbf u)}{\partial t}
-+
+\frac{\partial(\rho\mathbf u)}{\partial t} +
 \nabla\cdot
-(\rho\mathbf u\otimes\mathbf u)
-=
--\nabla p
-+
-\nabla\cdot\boldsymbol\tau^\Phi
-+
+(\rho\mathbf u\otimes\mathbf u) =
+-\nabla p +
+\nabla\cdot\boldsymbol\tau^\Phi +
 \rho\mathbf f.
 }
-\tag{117.46}
+\qquad\text{(117.46)}
 $$
 
 Here $\rho\mathbf f$ is an additional physically admitted body-force density, where present.
@@ -1479,8 +1417,7 @@ It is not identified with the primitive R²D constraint.
 For constant-density incompressible flow, with constant Newtonian shear viscosity,
 
 $$
-\nabla\cdot\boldsymbol\tau^\Phi
-=
+\nabla\cdot\boldsymbol\tau^\Phi =
 \mu\nabla^2\mathbf u.
 $$
 
@@ -1490,18 +1427,14 @@ $$
 \boxed{
 \rho
 \left(
-\frac{\partial\mathbf u}{\partial t}
-+
+\frac{\partial\mathbf u}{\partial t} +
 (\mathbf u\cdot\nabla)\mathbf u
-\right)
-=
--\nabla p
-+
-\mu\nabla^2\mathbf u
-+
+\right) =
+-\nabla p +
+\mu\nabla^2\mathbf u +
 \rho\mathbf f.
 }
-\tag{117.47}
+\qquad\text{(117.47)}
 $$
 
 This is the familiar incompressible Navier–Stokes equation.

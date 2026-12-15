@@ -149,7 +149,7 @@ Following Addendum 106, consider a finite compatible domain of $L$ equivalent fo
 When all assignments are compatible,
 
 $$
-\mathfrak M_B=\{0,1\}^{L}.
+\mathfrak M_B=\lbrace0,1\rbrace^{L}.
 $$
 
 Let $k$ denote the number of positive assignments.
@@ -233,24 +233,21 @@ The vectors $|x\rangle$ are formal coordinates of compatible assignments, not in
 Normalized incidence between adjacent classes gives
 
 $$
-J_+|k\rangle
-=
+J_+|k\rangle =
 \sqrt{(L-k)(k+1)}|k+1\rangle
 $$
 
 and
 
 $$
-J_-|k\rangle
-=
+J_-|k\rangle =
 \sqrt{k(L-k+1)}|k-1\rangle.
 $$
 
 Define
 
 $$
-J_z|k\rangle
-=
+J_z|k\rangle =
 \left(k-\frac L2\right)|k\rangle.
 $$
 
@@ -315,24 +312,21 @@ $$
 For orientation class $|k\rangle$,
 
 $$
-J_z|k\rangle
-=
+J_z|k\rangle =
 \left(k-\frac L2\right)|k\rangle.
 $$
 
 Therefore,
 
 $$
-U_z(2\pi)|k\rangle
-=
+U_z(2\pi)|k\rangle =
 e^{-i2\pi(k-L/2)}|k\rangle.
 $$
 
 Separate the exponent:
 
 $$
-e^{-i2\pi(k-L/2)}
-=
+e^{-i2\pi(k-L/2)} =
 e^{-i2\pi k}e^{i\pi L}.
 $$
 
@@ -351,8 +345,7 @@ $$
 Consequently,
 
 $$
-U_z(2\pi)|k\rangle
-=
+U_z(2\pi)|k\rangle =
 (-1)^L|k\rangle.
 $$
 
@@ -448,8 +441,7 @@ Since class $k$ contains $L-k$ negative coordinates, the normalized symmetric cl
 Apply the transformation again:
 
 $$
-F_y^2|k\rangle
-=
+F_y^2|k\rangle =
 (-1)^{L-k}(-1)^k|k\rangle.
 $$
 
@@ -468,7 +460,7 @@ For even $L$, two half-turns restore it directly.
 Ordinary binary complementation satisfies
 
 $$
-\operatorname{comp}^2=\mathbf1.
+\mathrm{comp}^2=\mathbf1.
 $$
 
 The signed complement operation differs because it belongs to the oriented angular representation.
@@ -504,7 +496,7 @@ The rotation group $SO(3)$ and its double covering group $SU(2)$ encode differen
 The center of $SU(2)$ contains
 
 $$
-\{+\mathbf1,-\mathbf1\}.
+\lbrace+\mathbf1,-\mathbf1\rbrace.
 $$
 
 Both central elements correspond to the same identity orientation under the covering map to $SO(3)$.
@@ -540,18 +532,16 @@ One alternative undergoes a controlled rotation represented by $U(\theta)$. The 
 Within the conventional coherent quantum projection, the comparison factor is
 
 $$
-\Gamma(\theta)
-=
+\Gamma(\theta) =
 \langle\psi|U(\theta)|\psi\rangle.
 $$
 
 For a balanced two-output interferometer with calibrated visibility $V$, reference phase $\delta$, and no additional unaccounted relative phase, the detector probabilities are
 
 $$
-p_\pm(\theta,\delta)
-=
+p_\pm(\theta,\delta) =
 \frac12\left[
-1\pm V\operatorname{Re}
+1\pm V\mathrm{Re}
 \left(e^{i\delta}\Gamma(\theta)\right)
 \right].
 $$
@@ -566,8 +556,7 @@ Thus
 
 $$
 \boxed{
-p_\pm(2\pi,\delta)
-=
+p_\pm(2\pi,\delta) =
 \frac12\left[
 1\pm(-1)^L V\cos\delta
 \right].
@@ -593,8 +582,7 @@ Let $c_+$ and $c_-$ denote realized detector occurrences under a specified prepa
 Their normalized read is
 
 $$
-\widehat p_\pm
-=
+\widehat p_\pm =
 \frac{c_\pm}{c_++c_-}.
 $$
 
@@ -715,8 +703,7 @@ $$
 The conventional fermionic exchange statement is
 
 $$
-\Psi(\ldots,x_a,\ldots,x_b,\ldots)
-=
+\Psi(\ldots,x_a,\ldots,x_b,\ldots) =
 -\Psi(\ldots,x_b,\ldots,x_a,\ldots).
 $$
 

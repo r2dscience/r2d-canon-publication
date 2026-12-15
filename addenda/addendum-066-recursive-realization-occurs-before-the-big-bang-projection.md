@@ -441,7 +441,7 @@ $$ H^2\sim B_rA_\zeta^{-2}$$
 
 Therefore:
 
-$$|H|\sim\sqrt{B_r}\,A_\zeta^{-1}\to\infty$$
+$$|H|\sim\sqrt{B_r}\ A_\zeta^{-1}\to\infty$$
 
 ## 24. The Mathematical Singularity Is Real Within the Projection
 
@@ -797,7 +797,7 @@ $$ H^2=BA^{-s},\qquad s>0$$
 
 Then:
 
-$$|H|=\sqrt B\,A^{-s/2}$$
+$$|H|=\sqrt B\ A^{-s/2}$$
 
 Using
 
@@ -809,7 +809,7 @@ $$ H=\frac{1}{2A}\frac{dA}{dt}$$
 
 gives
 
-$$\left|\frac{dA}{dt}\right|=2\sqrt B\,A^{1-s/2}$$
+$$\left|\frac{dA}{dt}\right|=2\sqrt B\ A^{1-s/2}$$
 
 ## 57. The Formal Time to Zero Is
 

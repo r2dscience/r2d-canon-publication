@@ -372,7 +372,7 @@ Thus occurrence becomes readable without continuous subordinate microstate geome
 
 The empirical phase-energy relation is
 
-$$E=\hbar\omega.$$.
+$$E=\hbar\omega.$$
 
 Likewise,
 
@@ -411,7 +411,7 @@ The recurrence exists before the phase-energy calibration.
 
 Therefore:
 
-> ℏ$\ne$ primitive recurrence.
+> ℏ $\ne$ primitive recurrence.
 
 Rather:
 
@@ -521,7 +521,7 @@ The turbine underneath the conversions has not changed.
 
 The barometric relation can be written locally as
 
-$$d\ln c=-\frac{mg\,dr}{k_BT}$$
+$$d\ln c=-\frac{mg\ dr}{k_BT}$$
 
 The left side is a dimensionless occupancy change.
 
@@ -539,7 +539,7 @@ $$g=\frac{GM}{r^2}$$
 
 the barometric relation becomes
 
-$$d\ln c=-\frac{GMm}{k_BT\,r^2}\,dr$$
+$$d\ln c=-\frac{GMm}{k_BT\ r^2}\ dr$$
 
 The dimensionless count change is now expressed through:
 
@@ -652,7 +652,7 @@ These are not the same operation.
 
 Therefore:
 
-> G$\ne$ recursive replacement.
+> G $\ne$ recursive replacement.
 
 ## 24. G Does Not Convert One Microstate Count Into Another
 
@@ -1153,7 +1153,7 @@ This safeguard remains essential.
 When subordinate distinguishability is unavailable while recurrence remains readable, a physical phase
 recurrence may acquire the energetic read
 
-$$E=\hbar\omega.$$.
+$$E=\hbar\omega.$$
 
 <!-- source_pdf_page: 1813 -->
 
@@ -1248,7 +1248,7 @@ Established Physical Quantum Calibration
 
 For appropriate phase recurrence,
 
-$$E=\hbar\omega.$$.
+$$E=\hbar\omega.$$
 
 This is used as a physical recurrence-to-energy calibration.
 
@@ -1294,7 +1294,7 @@ Derived Place-Value Relations
 
 Given
 
-$$E=\hbar\omega.$$,
+$$E=\hbar\omega.$$
 
 and
 

@@ -31,13 +31,13 @@ date: "2026-11-02"
 
 Recursively Realized Distinguishability (R²D) defines native possible multiplicity at an enclosing count boundary before any subordinate realization is counted. Addendum 124 established that a complete enclosing compatibility relation can determine the native multiplicity landscape of competing closure-count configurations, its exact count-weighted incidences, and even the completed-count direction shared by every admissible configuration. Those possible-count results are not, by themselves, measurements of completed physical recurrences.
 
-This addendum determines the additional mathematical relations needed to connect that landscape to realized completed-closure statistics. Part I postulates proportional realization of **state-occurrence counts** from native multiplicity and separately defines **whole-closure recurrence counts** in a shared recurrence-comparison domain. We preserve that separation. For an enclosing boundary whose readable states classify complete configurations with $k$ closures of mode $\alpha$ and $M-k$ of mode $\beta$, let $W_*(k)$ be native multiplicity, $\nu_*(k)$ realized state occurrences, and $T_k$ completed recurrences of those entire configurations. An explicit complete-recurrence correspondence gives the exact identities
+This addendum determines the additional mathematical relations needed to connect that landscape to realized completed-closure statistics. Part I postulates proportional realization of **state-occurrence counts** from native multiplicity and separately defines **whole-closure recurrence counts** in a shared recurrence-comparison domain. We preserve that separation. For an enclosing boundary whose readable states classify complete configurations with $k$ closures of mode $\alpha$ and $M-k$ of mode $\beta$, let $W_{\ast}(k)$ be native multiplicity, $\nu_{\ast}(k)$ realized state occurrences, and $T_k$ completed recurrences of those entire configurations. An explicit complete-recurrence correspondence gives the exact identities
 
 $$
 N_\alpha=\sum_k kT_k,\qquad N_\beta=\sum_k(M-k)T_k.
 $$
 
-If $T_k=b_k\nu_*(k)$, the realized closure ratio is exactly a recurrence-weighted read of the state-occurrence landscape. If the correspondence factors $b_k$ are common across the readable classes and Part I's proportional occurrence-realization postulate applies, the aggregate recurrence ratio approximately equals the native count-weighted incidence ratio. In Addendum 124's explicitly specified product-compatible six-position boundary, this gives a conditional 2:1 completed-closure ratio without introducing a stochastic transition kernel.
+If $T_k=b_k\nu_{\ast}(k)$, the realized closure ratio is exactly a recurrence-weighted read of the state-occurrence landscape. If the correspondence factors $b_k$ are common across the readable classes and Part I's proportional occurrence-realization postulate applies, the aggregate recurrence ratio approximately equals the native count-weighted incidence ratio. In Addendum 124's explicitly specified product-compatible six-position boundary, this gives a conditional 2:1 completed-closure ratio without introducing a stochastic transition kernel.
 
 A finite counterexample shows why the correspondence cannot be omitted: the same native multiplicities and the same state-occurrence counts can accompany different completed-recurrence ratios. The canonical recurrence-weighted R²D law supplies additional cross-boundary constraints only for valid representative closures and their corresponding enclosing transitions; it does not authorize summing competing modes into an enclosing occurrence or identifying recurrence with occupancy. Markov frequencies are possible projections of realized counts, not the primitive source of the enclosing compatibility structure or a selector of individual occurrences.
 
@@ -64,25 +64,25 @@ The answer must keep distinct (i) possible configurations, (ii) occurrences of r
 
 ## 125.2. The four count domains
 
-Let $B_*$ be a specified enclosing count boundary with finite native domain $\mathfrak M_*$ and readable classification
+Let $B_{\ast}$ be a specified enclosing count boundary with finite native domain $\mathfrak M_{\ast}$ and readable classification
 
 $$
-\pi_*:\mathfrak M_*\longrightarrow\mathcal K_*,\qquad
-\mathcal K_*\subseteq\{0,1,\ldots,M\}.
+\pi_{\ast}:\mathfrak M_{\ast}\longrightarrow\mathcal K_{\ast},\qquad
+\mathcal K_{\ast}\subseteq\lbrace0,1,\ldots,M\rbrace.
 $$
 
-Each admitted native realization at this boundary is a **complete jointly compatible configuration** of $M$ closure positions, and $\pi_*(\mu)=k$ reads $k$ completed-closure positions of type $\alpha$ and $M-k$ of type $\beta$. These positions are elements of the enclosing comparison specification, not a primitive physical time coordinate or persistent microscopic particles.
+Each admitted native realization at this boundary is a **complete jointly compatible configuration** of $M$ closure positions, and $\pi_{\ast}(\mu)=k$ reads $k$ completed-closure positions of type $\alpha$ and $M-k$ of type $\beta$. These positions are elements of the enclosing comparison specification, not a primitive physical time coordinate or persistent microscopic particles.
 
 **Native possible count.** For each supported readable class,
 
 $$
-\boxed{W_*(k)=|\pi_*^{-1}(k)|.}
-\tag{125.1}
+\boxed{W_{\ast}(k)=|\pi_{\ast}^{-1}(k)|.}
+\qquad\text{(125.1)}
 $$
 
-**State occurrence.** In a specified finite occurrence-realization domain $\mathcal D_O$, let $\nu_*(k)$ count realized occurrences classified as state $k$. Part I's proportional occurrence postulate relates its *relative* structure to $W_*(k)$, in a sufficiently resolved realization domain. It does not equate $\nu_*(k)$ and $W_*(k)$.
+**State occurrence.** In a specified finite occurrence-realization domain $\mathcal D_O$, let $\nu_{\ast}(k)$ count realized occurrences classified as state $k$. Part I's proportional occurrence postulate relates its *relative* structure to $W_{\ast}(k)$, in a sufficiently resolved realization domain. It does not equate $\nu_{\ast}(k)$ and $W_{\ast}(k)$.
 
-**Structural occupancy.** Let $c_*(k)$ denote the corresponding structural occupancy read. Its relative realization depends on enclosing possibility and productive retention and must not be inferred merely by tallying occurrences of state $k$.
+**Structural occupancy.** Let $c_{\ast}(k)$ denote the corresponding structural occupancy read. Its relative realization depends on enclosing possibility and productive retention and must not be inferred merely by tallying occurrences of state $k$.
 
 **Completed recurrence.** In a fixed, jointly defined recurrence-comparison domain $\mathcal D_R$, let $T_k$ count completed recurrences of an **entire configuration** belonging to class $k$. Let $N_\alpha$ and $N_\beta$ count its subordinate completed closures of each mode, when the complete-recurrence specification permits those incidences to be assigned.
 
@@ -92,10 +92,10 @@ A class label $k$ may be a readable state without itself being one completed rec
 
 **Definition 1 — Complete-recurrence correspondence.** Say that a recurrence-comparison domain has an *exact complete-configuration correspondence* when all of the following hold:
 
-1. Every counted full-configuration recurrence has one declared readable class $k$, owned by the same $B_*$ specification.
+1. Every counted full-configuration recurrence has one declared readable class $k$, owned by the same $B_{\ast}$ specification.
 2. Every such completed configuration has exactly $k$ counted $\alpha$ closures and $M-k$ counted $\beta$ closures within the declared subordinate incidence comparison.
 3. Every subordinate closure included in $N_\alpha$ or $N_\beta$ belongs to exactly one counted full-configuration recurrence; the same closure is not duplicated across comparison presentations.
-4. The comparison does not assume that the subordinate native identities survive as identical native states at $B_*$. Only the stated complete-configuration incidence read is retained.
+4. The comparison does not assume that the subordinate native identities survive as identical native states at $B_{\ast}$. Only the stated complete-configuration incidence read is retained.
 
 These are explicit conditions on a proposed physical count mapping. They are not automatic consequences of merely writing down a formal product of closure labels.
 
@@ -103,18 +103,18 @@ These are explicit conditions on a proposed physical count mapping. They are not
 
 $$
 \boxed{
-N_\alpha=\sum_{k\in\mathcal K_*}kT_k,
+N_\alpha=\sum_{k\in\mathcal K_{\ast}}kT_k,
 \qquad
-N_\beta=\sum_{k\in\mathcal K_*}(M-k)T_k.
+N_\beta=\sum_{k\in\mathcal K_{\ast}}(M-k)T_k.
 }
-\tag{125.2}
+\qquad\text{(125.2)}
 $$
 
 Consequently,
 
 $$
 \boxed{N_\alpha+N_\beta=M\sum_kT_k.}
-\tag{125.3}
+\qquad\text{(125.3)}
 $$
 
 For positive $N_\beta$,
@@ -124,7 +124,7 @@ $$
 \frac{N_\alpha}{N_\beta}
 =\frac{\sum_k kT_k}{\sum_k(M-k)T_k}.
 }
-\tag{125.4}
+\qquad\text{(125.4)}
 $$
 
 **Proof.** Every full-configuration recurrence of class $k$ contributes exactly $k$ and $M-k$ subordinate completed closures to the two specified incidence counts. Summing over the $T_k$ complete recurrences and invoking the nonduplication and exhaustion conditions gives Equation (125.2). Their sum gives Equation (125.3), and division gives Equation (125.4). $\square$
@@ -133,26 +133,26 @@ This theorem is exact and finite. It contains no sampling postulate or stochasti
 
 ## 125.4. The state-occurrence-to-recurrence correspondence
 
-Theorem 1 still contains $T_k$, not $\nu_*(k)$. This distinction is not optional: Part I defines state occurrences and whole-closure recurrences separately.
+Theorem 1 still contains $T_k$, not $\nu_{\ast}(k)$. This distinction is not optional: Part I defines state occurrences and whole-closure recurrences separately.
 
-For supported classes with $\nu_*(k)>0$, define the measured or independently specified correspondence factor
+For supported classes with $\nu_{\ast}(k)>0$, define the measured or independently specified correspondence factor
 
 $$
-\boxed{b_k=\frac{T_k}{\nu_*(k)}.}
-\tag{125.5}
+\boxed{b_k=\frac{T_k}{\nu_{\ast}(k)}.}
+\qquad\text{(125.5)}
 $$
 
-If $\nu_*(k)=0$ in the chosen domain, a complete mapping must separately say whether $T_k=0$; otherwise the relation cannot be represented by a finite $b_k$ for that class.
+If $\nu_{\ast}(k)=0$ in the chosen domain, a complete mapping must separately say whether $T_k=0$; otherwise the relation cannot be represented by a finite $b_k$ for that class.
 
 With the positive-count convention, substitution into Theorem 1 gives the exact identity
 
 $$
 \boxed{
 \frac{N_\alpha}{N_\beta}
-=\frac{\sum_k k\,b_k\nu_*(k)}
-{\sum_k(M-k)b_k\nu_*(k)}.
+=\frac{\sum_k k\ b_k\nu_{\ast}(k)}
+{\sum_k(M-k)b_k\nu_{\ast}(k)}.
 }
-\tag{125.6}
+\qquad\text{(125.6)}
 $$
 
 The factors $b_k$ are **not** probabilities, primitive rates, state-multiplicity corrections, or a new R²D postulate. They state how two already distinguished count domains correspond. A physical construction may supply them through an exact matching of complete occurrences and completed recurrences; it may also fail to supply them, in which case the aggregate recurrence ratio remains only partially determined.
@@ -161,36 +161,36 @@ A particularly clear case is a *class-independent complete-recurrence correspond
 
 $$
 \boxed{b_k=b>0\quad\text{for every supported class}.}
-\tag{125.7}
+\qquad\text{(125.7)}
 $$
 
 Then $b$ cancels from Equation (125.6):
 
 $$
 \frac{N_\alpha}{N_\beta}
-=\frac{\sum_k k\nu_*(k)}{\sum_k(M-k)\nu_*(k)}.
-\tag{125.8}
+=\frac{\sum_k k\nu_{\ast}(k)}{\sum_k(M-k)\nu_{\ast}(k)}.
+\qquad\text{(125.8)}
 $$
 
 One full-configuration recurrence per counted state occurrence, $b=1$, is a sufficient special case, but not a canonical requirement. A common nonunit factor is equally sufficient for the ratio. The physical mapping must establish the commonality rather than fit it after observing the desired ratio.
 
 ## 125.5. Conditional aggregate recurrence-realization theorem
 
-Part I, Section 3.4 and Appendix A.4, postulates proportional *state occurrence* realization. For the supported readable classes of $B_*$, in one fixed and sufficiently resolved realization relation,
+Part I, Section 3.4 and Appendix A.4, postulates proportional *state occurrence* realization. For the supported readable classes of $B_{\ast}$, in one fixed and sufficiently resolved realization relation,
 
 $$
 \boxed{
-\frac{\nu_*(k)}{\nu_*(\ell)}
-\approx\frac{W_*(k)}{W_*(\ell)}.
+\frac{\nu_{\ast}(k)}{\nu_{\ast}(\ell)}
+\approx\frac{W_{\ast}(k)}{W_{\ast}(\ell)}.
 }
-\tag{125.9}
+\qquad\text{(125.9)}
 $$
 
 This is not an exact finite-sample equality, a stochastic choice rule, or a direct recurrence law.
 
 **Theorem 2 — Conditional aggregate completed-closure realization.** Suppose:
 
-1. The complete native count specification $(\mathfrak M_*,\pi_*)$ is physically admissible, and $W_*(k)$ counts distinct native realizations rather than comparison presentations.
+1. The complete native count specification $(\mathfrak M_{\ast},\pi_{\ast})$ is physically admissible, and $W_{\ast}(k)$ counts distinct native realizations rather than comparison presentations.
 2. The readable configuration classes and a fixed realization domain satisfy Part I's proportional state-occurrence postulate.
 3. Definition 1 holds in the matching complete-recurrence domain.
 4. The occurrence-to-recurrence correspondence is class independent, as in Equation (125.7).
@@ -202,13 +202,13 @@ $$
 \boxed{
 \frac{N_\alpha}{N_\beta}
 \approx
-\frac{\displaystyle\sum_k kW_*(k)}
-{\displaystyle\sum_k(M-k)W_*(k)}.
+\frac{\displaystyle\sum_k kW_{\ast}(k)}
+{\displaystyle\sum_k(M-k)W_{\ast}(k)}.
 }
-\tag{125.10}
+\qquad\text{(125.10)}
 $$
 
-**Proof.** Equation (125.7) removes the common correspondence factor from the exact recurrence identity (125.6). In the sufficiently resolved domain of Postulate 1, the relative occurrence counts $\nu_*(k)$ approximate a common positive multiple of $W_*(k)$. Substituting this relative structure into Equation (125.8) cancels that common multiplier and yields Equation (125.10), subject to the finite-realization approximation. $\square$
+**Proof.** Equation (125.7) removes the common correspondence factor from the exact recurrence identity (125.6). In the sufficiently resolved domain of Postulate 1, the relative occurrence counts $\nu_{\ast}(k)$ approximate a common positive multiple of $W_{\ast}(k)$. Substituting this relative structure into Equation (125.8) cancels that common multiplier and yields Equation (125.10), subject to the finite-realization approximation. $\square$
 
 The right-hand side is an **exact count-weighted incidence ratio of possible native configurations**. The left-hand side is an **observed completed-recurrence ratio**. Their correspondence is approximate because the realization postulate is approximate, even though the complete-configuration incidence identity is exact.
 
@@ -216,7 +216,7 @@ This is a derivation from R²D's existing realization postulate plus an explicit
 
 ## 125.6. The six-position result: from native 2:1 to completed 2:1
 
-Addendum 124 specifies one enclosing boundary $B_*$ that admits the entire six-position joint domain built from two $\alpha$-compatible and one $\beta$-compatible native labels per position. Its **complete native count**, under that explicitly declared product-compatible enclosing relation, is
+Addendum 124 specifies one enclosing boundary $B_{\ast}$ that admits the entire six-position joint domain built from two $\alpha$-compatible and one $\beta$-compatible native labels per position. Its **complete native count**, under that explicitly declared product-compatible enclosing relation, is
 
 $$
 W_6(k)=\binom6k2^k,
@@ -250,7 +250,7 @@ $$
 \boxed{
 \frac{N_\alpha}{N_\beta}\approx2.
 }
-\tag{125.11}
+\qquad\text{(125.11)}
 $$
 
 No coin, molecular switch, or closure mechanism must count the complete landscape or decide which mode has the larger native incidence. That relation was defined at the enclosing boundary before realization. The completed closures are the subordinate expression of the realized enclosing configurations.
@@ -261,12 +261,12 @@ Three qualifications are essential. First, this is a *product-compatible enclosi
 
 It is possible to hold both the native count landscape and the realized *state occurrence* landscape fixed while changing the tally of completed recurrences.
 
-**Theorem 3 — Native and state-occurrence counts do not uniquely determine completed-closure statistics.** In the absence of a specified complete-recurrence correspondence, two recurrence comparison domains may have identical $W_*(k)$ and $\nu_*(k)$ but different positive completed-closure ratios $N_\alpha/N_\beta$.
+**Theorem 3 — Native and state-occurrence counts do not uniquely determine completed-closure statistics.** In the absence of a specified complete-recurrence correspondence, two recurrence comparison domains may have identical $W_{\ast}(k)$ and $\nu_{\ast}(k)$ but different positive completed-closure ratios $N_\alpha/N_\beta$.
 
 **Finite witness.** Take the same six-position native landscape and, as a particularly simple idealized realized occurrence domain, choose
 
 $$
-\nu_*(k)=W_6(k)
+\nu_{\ast}(k)=W_6(k)
 $$
 
 for every $k$. This is an exact finite special case compatible with, but not required by, proportional realization.
@@ -274,7 +274,7 @@ for every $k$. This is an exact finite special case compatible with, but not req
 In **comparison A**, suppose a complete configuration recurs once per counted state occurrence:
 
 $$
-T_k^{A}=\nu_*(k),\qquad b_k^A=1.
+T_k^{A}=\nu_{\ast}(k),\qquad b_k^A=1.
 $$
 
 The exact incidence identity gives
@@ -287,8 +287,8 @@ $$
 In **comparison B**, retain the same native state domain and the same state-occurrence counts, but suppose the class $k=6$ contributes two completed full-configuration recurrences per counted state occurrence while the other classes contribute one:
 
 $$
-T_6^{B}=2\nu_*(6)=128,
-\qquad T_k^{B}=\nu_*(k)\quad(k\ne6).
+T_6^{B}=2\nu_{\ast}(6)=128,
+\qquad T_k^{B}=\nu_{\ast}(k)\quad(k\ne6).
 $$
 
 Then
@@ -307,7 +307,7 @@ $$
 }
 $$
 
-Both scenarios preserve $W_6$ and $\nu_*$; they differ in the stipulated whole-configuration recurrence mapping. $\square$
+Both scenarios preserve $W_6$ and $\nu_{\ast}$; they differ in the stipulated whole-configuration recurrence mapping. $\square$
 
 This is a **nonuniqueness example for the information supplied so far**, not a declaration that both mappings necessarily satisfy every additional physical R²D recurrence constraint. If the canonical recurrence law and an independent physical closure relation fix or rule out the class-dependent mapping in comparison B, they must be applied before accepting it as a physical realization.
 
@@ -324,7 +324,7 @@ N_{\mathcal D_R}(\mathcal C_{n,a})
 =C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}),
 }
-\tag{125.12}
+\qquad\text{(125.12)}
 $$
 
 with $\Delta A_{n,a,\mathcal C}=\Delta P_{n,a,\mathcal C}-\Delta R_{n,a,\mathcal C}$. Equivalently,
@@ -334,7 +334,7 @@ $$
 =C_{n+1}\lambda_{n+1}\rho_{n+1\mid n,a}.
 $$
 
-These are the canonical cross-boundary recurrence counts, not automatically the $T_k$, $\nu_*(k)$, or $N_m$ of the constructed six-position comparison. A physical application must identify the relevant boundaries, representative closure, enclosing transition, and shared comparison domain. It must also show that the comparison is one of the kind for which Part I postulates Equation (125.12).
+These are the canonical cross-boundary recurrence counts, not automatically the $T_k$, $\nu_{\ast}(k)$, or $N_m$ of the constructed six-position comparison. A physical application must identify the relevant boundaries, representative closure, enclosing transition, and shared comparison domain. It must also show that the comparison is one of the kind for which Part I postulates Equation (125.12).
 
 If two subordinate peers are **equivalent representatives of the same enclosing transition**, Part I permits equating their recurrence-weighted asymmetries. But mutually exclusive closure modes $\alpha$ and $\beta$ are not automatically equivalent representative peers; their modes cannot both be substituted for the same representative closure without proof of the required enclosing equivalence.
 
@@ -343,7 +343,7 @@ Where separate **mode-conditioned** representative comparisons are independently
 $$
 \Delta A_m N_{\mathcal C_m}=Q_m M_m,
 \qquad Q_m=C_m\lambda_m,
-\qquad m\in\{\alpha,\beta\},
+\qquad m\in\lbrace\alpha,\beta\rbrace,
 $$
 
 where $M_m$ is the corresponding enclosing-transition recurrence count in that mode's valid comparison domain. For positive terms, this yields the conditional identity
@@ -355,7 +355,7 @@ $$
 \frac{\Delta A_\beta}{\Delta A_\alpha}
 \frac{M_\alpha}{M_\beta}.
 }
-\tag{125.13}
+\qquad\text{(125.13)}
 $$
 
 This equation does not determine $M_\alpha/M_\beta$ unless the relevant enclosing occurrence classification and realization comparison determine it. Nor does it authorize replacing $M_m$ with a native possible count or assuming the $Q_m/\Delta A_m$ ratios are equal.
@@ -366,27 +366,27 @@ Equations (125.10) and (125.13) are complementary conditions on a claimed physic
 
 ## 125.9. Why structural occupancy is not the same statistic
 
-A further enclosing boundary $B_+$ may determine the compatible extensions of the $B_*$ configuration classes. Let
+A further enclosing boundary $B_+$ may determine the compatible extensions of the $B_{\ast}$ configuration classes. Let
 
 $$
-\Theta_{+\mid *,k}
+\Theta_{+\mid \ast ,k}
 $$
 
 count the distinct native enclosing realizations compatible with class $k$. Under Part I's proportional occurrence and asymmetry-biased occupancy postulates, the relative *structural occupancy* satisfies
 
 $$
 \boxed{
-\frac{c_*(\ell)}{c_*(k)}
+\frac{c_{\ast}(\ell)}{c_{\ast}(k)}
 \approx
-\frac{\Theta_{+\mid *,\ell}}{\Theta_{+\mid *,k}}
+\frac{\Theta_{+\mid \ast ,\ell}}{\Theta_{+\mid \ast ,k}}
  e^{-\Delta R_{k\to\ell}}.
 }
-\tag{125.14}
+\qquad\text{(125.14)}
 $$
 
-The $\Theta$ counts here belong to $B_+$'s enclosing-compatible domain; they are not the native $W_*(k)$ merely because both are possible counts. The retention difference is the productive R²D constraint read, not an engineered cost function assigned after observing the result.
+The $\Theta$ counts here belong to $B_+$'s enclosing-compatible domain; they are not the native $W_{\ast}(k)$ merely because both are possible counts. The retention difference is the productive R²D constraint read, not an engineered cost function assigned after observing the result.
 
-An observed series of visits to a state, durations of occupancy, complete configuration recurrences, and subordinate closure completions may yield different numerical ratios. The R²D canon distinguishes them for this reason. One cannot validate Equation (125.10) by replacing $\nu_*(k)$ with measured $c_*(k)$, nor validate Equation (125.14) by replacing occupancy with $N_{\mathcal C_m}$.
+An observed series of visits to a state, durations of occupancy, complete configuration recurrences, and subordinate closure completions may yield different numerical ratios. The R²D canon distinguishes them for this reason. One cannot validate Equation (125.10) by replacing $\nu_{\ast}(k)$ with measured $c_{\ast}(k)$, nor validate Equation (125.14) by replacing occupancy with $N_{\mathcal C_m}$.
 
 These are distinct quantitative tests of one enclosed recursive organization.
 
@@ -399,7 +399,7 @@ For an observed set of transitions from readable state $i$ to $j$, a normalized 
 $$
 \widehat K_{ij}
 =\frac{N_{i\to j}}{\sum_\ell N_{i\to\ell}}.
-\tag{125.15}
+\qquad\text{(125.15)}
 $$
 
 This definition turns counted realized transitions into normalized conditional frequencies. It does not assert that a Markov property holds for the selected state descriptions, or that $\widehat K_{ij}$ causes an occurrence. It also does not identify a counted leg transition with a completed closure recurrence.
@@ -412,17 +412,17 @@ Similarly, Equation (125.10) derives **aggregate completed-closure support** fro
 
 The following protocol distinguishes the mathematical theorem from its physical mapping.
 
-**First, fix the enclosing count owner.** Identify a physical boundary whose compatible native realizations are complete joint closure configurations, and establish whether its $k$-classification is physically readable. Enumerate $W_*(k)$ without using the observed closure-frequency distribution as a fitting target. If such a boundary cannot be established, the finite construction remains a comparison model rather than a native physical count mapping.
+**First, fix the enclosing count owner.** Identify a physical boundary whose compatible native realizations are complete joint closure configurations, and establish whether its $k$-classification is physically readable. Enumerate $W_{\ast}(k)$ without using the observed closure-frequency distribution as a fitting target. If such a boundary cannot be established, the finite construction remains a comparison model rather than a native physical count mapping.
 
-**Second, distinguish the realization reads.** In separately declared but related domains, measure $\nu_*(k)$, $c_*(k)$, completed full-configuration recurrences $T_k$, and subordinate completed closures $N_\alpha,N_\beta$. Record the correspondence between complete configuration recurrences and their subordinate incidences without duplicating the same physical completion in different presentations.
+**Second, distinguish the realization reads.** In separately declared but related domains, measure $\nu_{\ast}(k)$, $c_{\ast}(k)$, completed full-configuration recurrences $T_k$, and subordinate completed closures $N_\alpha,N_\beta$. Record the correspondence between complete configuration recurrences and their subordinate incidences without duplicating the same physical completion in different presentations.
 
-**Third, test the mapping rather than assume it.** Determine whether a class-independent $b_k=T_k/\nu_*(k)$ is warranted by the physical recurrence comparison. The special prediction $N_\alpha/N_\beta\approx2$ is appropriate for the product-compatible six-position system only when this and the other conditions of Theorem 2 are independently satisfied.
+**Third, test the mapping rather than assume it.** Determine whether a class-independent $b_k=T_k/\nu_{\ast}(k)$ is warranted by the physical recurrence comparison. The special prediction $N_\alpha/N_\beta\approx2$ is appropriate for the product-compatible six-position system only when this and the other conditions of Theorem 2 are independently satisfied.
 
 **Fourth, check the canonical recurrence law.** For every claimed representative closure/enclosing-transition pair, identify the shared $\mathcal D_R$, the actual completed recurrences, and the separately specified $\Delta P,\Delta R,C,\lambda$. Test the recurrence-weighted equality without fitting a new ratio from the measured aggregate closures.
 
 **Fifth, test alternative enclosures.** Hold the one-position native alternatives fixed while changing the complete enclosing compatibility relation. Addendum 124 predicts that full-product and correlated enclosing specifications can have different native recurrence-count landscapes. Their realized count statistics should be compared using the corresponding independently specified occurrence and recurrence mappings, not assumed to follow a universal binomial law.
 
-These are discriminating tests because a failure of the product-compatible native count formula challenges the proposed enclosing compatibility/native-identification specification; a failure of proportional $\nu$-to-$W$ realization challenges the relevant application of Postulate 1; and a class-dependent or incompatible recurrence mapping prevents the simplified aggregate conclusion even when the native combinatorics are correct. The errors should not be absorbed by redefining the count owner or fitting $b_k$ post hoc.
+These are discriminating tests because a failure of the product-compatible native count formula challenges the proposed enclosing compatibility/native-identification specification; a failure of proportional $\nu\text{-to-}W$ realization challenges the relevant application of Postulate 1; and a class-dependent or incompatible recurrence mapping prevents the simplified aggregate conclusion even when the native combinatorics are correct. The errors should not be absorbed by redefining the count owner or fitting $b_k$ post hoc.
 
 ## 125.12. Results, limits, and conclusion
 
@@ -469,10 +469,10 @@ $$
 | Native β incidence | $\sum_k(6-k)W_6(k)=1458$ |
 | Native incidence ratio | $2916/1458=2$ |
 | Common $b_k$, ideal proportional occurrence | Aggregate recurrence ratio $2$ |
-| Alternative $b_6=2$, all other $b_k=1$, with $\nu_*=W_6$ | $N_\alpha=3300,\ N_\beta=1458$ |
+| Alternative $b_6=2$, all other $b_k=1$, with $\nu_{\ast}=W_6$ | $N_\alpha=3300,\ N_\beta=1458$ |
 | Alternative recurrence ratio | $3300/1458=550/243$ |
 | Exact incidence conservation | $N_\alpha+N_\beta=6\sum_k T_k$ |
-| Independent count-type check | $W_*,\nu_*,c_*,T_k,N_m$ remain distinct quantities |
+| Independent count-type check | $W_{\ast},\nu_{\ast},c_{\ast},T_k,N_m$ remain distinct quantities |
 
 The product-count identities can be verified by direct enumeration or generating functions. The two recurrence mappings in the counterexample are deliberately different stipulated mappings; they are not asserted to be two independently verified physical realizations of the same complete R²D recurrence relation.
 

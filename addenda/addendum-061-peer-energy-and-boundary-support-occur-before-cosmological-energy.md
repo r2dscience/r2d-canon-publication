@@ -147,7 +147,7 @@ $$ A_\zeta=4\pi a^2S_k^2(\chi).$$
 
 while the physical volume enclosed by that same comoving boundary is
 
-$$ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\,d\chi'$$
+$$ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\ d\chi'$$
 
 Therefore the support volume scales as
 
@@ -165,7 +165,7 @@ $$ V_\zeta=\eta_{k,\chi}A_\zeta^{3/2}$$
 
 where
 
-$$\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\,d\chi'}{S_k^3(\chi)}$$
+$$\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\ d\chi'}{S_k^3(\chi)}$$
 
 is fixed by the chosen FLRW curvature class and comoving support domain.
 
@@ -273,7 +273,7 @@ $$\epsilon_\zeta^{\mathrm{dust}}\propto a^{-3}$$
 
 Or, because
 
-$$ A_\zeta\propto a^2.$$,
+$$ A_\zeta\propto a^2.$$
 
 $$\epsilon_\zeta^{\mathrm{dust}}\propto A_\zeta^{-3/2}$$
 
@@ -282,7 +282,7 @@ source read occupies a larger projected support volume.
 
 For a general homogeneous adiabatic source, conventional physical work gives
 
-$$ dE_\zeta=-p_\zeta\,dV_\zeta.$$
+$$ dE_\zeta=-p_\zeta\ dV_\zeta.$$
 
 where lower-case
 
@@ -302,11 +302,11 @@ $$ E_\zeta=\epsilon_\zeta V_\zeta$$
 
 one obtains
 
-$$ V_\zeta\,d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,dV_\zeta=0$$
+$$ V_\zeta\ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ dV_\zeta=0$$
 
 or
 
-$$ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,d\ln V_\zeta=0$$
+$$ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ d\ln V_\zeta=0$$
 
 Because
 
@@ -316,7 +316,7 @@ $$ d\ln V_\zeta=\frac32d\ln A_\zeta$$
 
 Therefore,
 
-$$ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\,d\ln A_\zeta=0$$
+$$ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\ d\ln A_\zeta=0$$
 
 Once physical clock calibration supplies
 
@@ -575,7 +575,7 @@ The comoving label remains fixed while the physical area changes with the cosmol
 
 χ
 
-$$ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\,d\chi'$$
+$$ V_\zeta=4\pi a^3\int_0^\chi S_k^2(\chi')\ d\chi'$$
 
 Thus:
 
@@ -585,7 +585,7 @@ $$ V_\zeta\propto a^3.$$
 
 For the same cosmological state,
 
-$$ A_\zeta\propto a^2.$$,
+$$ A_\zeta\propto a^2.$$
 
 <!-- source_pdf_page: 2077 -->
 
@@ -615,7 +615,7 @@ $$ V_\zeta=\eta_{k,\chi}A_\zeta^{3/2}$$
 
 where
 
-$$\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\,d\chi'}{S_k^3(\chi)}$$
+$$\eta_{k,\chi}=\frac{1}{2\sqrt\pi}\frac{\int_0^\chi S_k^2(\chi')\ d\chi'}{S_k^3(\chi)}$$
 
 ## 25. ηk,χ Belongs to the Geometric Projection Class
 
@@ -927,7 +927,7 @@ Physical work can change the energetic read as the support changes.
 
 For a homogeneous comoving source domain,
 
-$$ dE_\zeta=-p_\zeta\,dV_\zeta.$$
+$$ dE_\zeta=-p_\zeta\ dV_\zeta.$$
 
 This is an imported thermodynamic physical relation.
 
@@ -955,21 +955,21 @@ Since
 
 $$ E_\zeta=\epsilon_\zeta V_\zeta$$
 
-$$ dE_\zeta=V_\zeta\,d\epsilon_\zeta+\epsilon_\zeta\,dV_\zeta$$
+$$ dE_\zeta=V_\zeta\ d\epsilon_\zeta+\epsilon_\zeta\ dV_\zeta$$
 
 Using
 
-$$ dE_\zeta=-p_\zeta\,dV_\zeta.$$
+$$ dE_\zeta=-p_\zeta\ dV_\zeta.$$
 
 gives
 
-$$ V_\zeta\,d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,dV_\zeta=0$$
+$$ V_\zeta\ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ dV_\zeta=0$$
 
 ## 55. Divide by Support Volume
 
 Therefore,
 
-$$ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\,d\ln V_\zeta=0$$
+$$ d\epsilon_\zeta+(\epsilon_\zeta+p_\zeta)\ d\ln V_\zeta=0$$
 
 This is the source-support compatibility relation before physical time is introduced.
 
@@ -983,7 +983,7 @@ $$ d\ln V_\zeta=\frac32d\ln A_\zeta$$
 
 Thus:
 
-$$ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\,d\ln A_\zeta=0$$
+$$ d\epsilon_\zeta+\frac32(\epsilon_\zeta+p_\zeta)\ d\ln A_\zeta=0$$
 
 ## 57. Physical Clock Calibration Produces the Continuity Equation
 
@@ -1177,7 +1177,7 @@ $$\epsilon_\zeta=\frac{E_\zeta}{V_\zeta}.$$
 
 Imported Physical Work Relation
 
-$$ dE=-p\,dV$$
+$$ dE=-p\ dV$$
 
 Derived Physical Continuity Relation
 
@@ -1201,7 +1201,7 @@ This addendum does not establish:
 
 Primitive peer boundaries exist first:
 
-$$\{B_{\zeta-1,\alpha}\}$$
+$$\lbrace B_{\zeta-1,\alpha}\rbrace$$
 
 They possess compatible joint realization:
 
@@ -1277,7 +1277,7 @@ $$ E\zeta,i$$
 
 In the simplest pressureless limit, peer coupling acquires mass through
 
-$$ m_\alpha=M_{\mathrm{cal}}\mu_\alpha.$$,
+$$ m_\alpha=M_{\mathrm{cal}}\mu_\alpha.$$
 
 and the comoving source energy becomes
 

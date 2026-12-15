@@ -100,8 +100,7 @@ These are possible counts, not realized occupancies.
 For a compatible representative subordinate closure $\mathcal C_{n,a}$ and enclosing transition $\chi_{n+1}$, the recurrence ratio is
 
 $$
-\rho_{n+1\mid n,a}
-=
+\rho_{n+1\mid n,a} =
 \frac{N_{\mathcal D_R}(\chi_{n+1})}
 {N_{\mathcal D_R}(\mathcal C_{n,a})}.
 $$
@@ -110,8 +109,7 @@ The recurrence-weighted R²D law is
 
 $$
 \boxed{
-\Delta A_{n,a,\mathcal C}
-=
+\Delta A_{n,a,\mathcal C} =
 C_{n+1}\lambda_{n+1}
 \rho_{n+1\mid n,a}.
 }
@@ -250,8 +248,7 @@ Let $J_+$ be the symmetric incidence operation that changes one negative assignm
 Its matrix element is
 
 $$
-\langle k+1|J_+|k\rangle
-=
+\langle k+1|J_+|k\rangle =
 \frac{W_k(L-k)}
 {\sqrt{W_kW_{k+1}}}.
 $$
@@ -260,10 +257,9 @@ Using the incidence identity,
 
 $$
 \boxed{
-J_+|k\rangle
-=
+J_+|k\rangle =
 \sqrt{(L-k)(k+1)}
-\,|k+1\rangle.
+\ |k+1\rangle.
 }
 $$
 
@@ -271,18 +267,16 @@ The reverse operation is
 
 $$
 \boxed{
-J_-|k\rangle
-=
+J_-|k\rangle =
 \sqrt{k(L-k+1)}
-\,|k-1\rangle.
+\ |k-1\rangle.
 }
 $$
 
 Define
 
 $$
-J_z|k\rangle
-=
+J_z|k\rangle =
 \left(k-\frac L2\right)|k\rangle.
 $$
 
@@ -304,8 +298,7 @@ The quadratic relation is
 
 $$
 \boxed{
-J_x^2+J_y^2+J_z^2
-=
+J_x^2+J_y^2+J_z^2 =
 I(I+1)\mathbf1,
 \qquad I=\frac L2.
 }
@@ -326,8 +319,7 @@ We next construct the second-order relation directly from the compatible binary 
 For $k$ positive and $L-k$ negative peers, the number of like-oriented pairs is
 
 $$
-N_\parallel(k)
-=
+N_\parallel(k) =
 \binom{k}{2}+\binom{L-k}{2}.
 $$
 
@@ -370,7 +362,7 @@ Thus the familiar diagonal angular quadrupole factor can be constructed as a cen
 
 For the observed nuclear manifolds:
 
-| Manifold | $|m|$ | $3m^2-I(I+1)$ |
+| Manifold | $\lvert m\rvert$ | $3m^2-I(I+1)$ |
 |---|---:|---:|
 | Ground, $I=5/2$ | $5/2$ | $10$ |
 | Ground | $3/2$ | $-2$ |
@@ -410,10 +402,8 @@ From the count-generated angular operations, construct the symmetric traceless o
 
 $$
 \boxed{
-T_{ab}
-=
-\frac12(J_aJ_b+J_bJ_a)
--
+T_{ab} =
+\frac12(J_aJ_b+J_bJ_a) -
 \frac13\delta_{ab}I(I+1)\mathbf1.
 }
 $$
@@ -424,7 +414,7 @@ Now impose the physical projection condition:
 
 *The leading nuclear interaction that is linear in the electric-field gradient and invariant under a common physical rotation must couple the environmental rank-two tensor to the corresponding nuclear rank-two orientation tensor.*
 
-Within an irreducible spin-$I$ representation with $I\geq1$, the rank-two tensor operator occurs once in the decomposition of the operator space. Consequently, the angular form of this leading linear coupling is unique up to its physical strength.
+Within an irreducible $\text{spin-}I$ representation with $I\geq1$, the rank-two tensor operator occurs once in the decomposition of the operator space. Consequently, the angular form of this leading linear coupling is unique up to its physical strength.
 
 The scalar contraction is
 
@@ -448,12 +438,10 @@ $$
 the contraction becomes
 
 $$
-\mathcal Q_I(V)
-=
+\mathcal Q_I(V) =
 \frac{V_{zz}}2
 \left[
-3J_z^2-I(I+1)\mathbf1
-+
+3J_z^2-I(I+1)\mathbf1 +
 \eta(J_x^2-J_y^2)
 \right].
 $$
@@ -469,12 +457,10 @@ we obtain
 
 $$
 \boxed{
-\mathcal Q_I(V)
-=
+\mathcal Q_I(V) =
 \frac{V_{zz}}2
 \left[
-3J_z^2-I(I+1)\mathbf1
-+
+3J_z^2-I(I+1)\mathbf1 +
 \frac\eta2(J_+^2+J_-^2)
 \right].
 }
@@ -486,12 +472,10 @@ With the conventional spectroscopic-moment normalization,
 
 $$
 \boxed{
-H_Q^{(I)}
-=
+H_Q^{(I)} =
 \frac{Q_IV_{zz}}{4I(2I-1)}
 \left[
-3J_z^2-I(I+1)\mathbf1
-+
+3J_z^2-I(I+1)\mathbf1 +
 \frac\eta2(J_+^2+J_-^2)
 \right].
 }
@@ -514,8 +498,7 @@ $$
 Applying the raising-incidence operation twice gives
 
 $$
-J_+^2|I,m\rangle
-=
+J_+^2|I,m\rangle =
 a_{I,m}|I,m+2\rangle,
 $$
 
@@ -523,8 +506,7 @@ where
 
 $$
 \boxed{
-a_{I,m}
-=
+a_{I,m} =
 \sqrt{
 (I-m)(I+m+1)
 (I-m-1)(I+m+2)
@@ -544,7 +526,7 @@ $$
 \boxed{
 \sqrt{10}\eta,
 \qquad
-3\sqrt2\,\eta.
+3\sqrt2\ \eta.
 }
 $$
 
@@ -552,7 +534,7 @@ For the isomer manifold, the corresponding coefficient is
 
 $$
 \boxed{
-\sqrt3\,\eta.
+\sqrt3\ \eta.
 }
 $$
 
@@ -602,11 +584,11 @@ The numerical angular coefficients were not fitted independently. They follow fr
 For the CaF₂ quadrupole-resolved environment, use the representative spectroscopic parameters
 
 $$
-Q_g=3.10\ e\,\mathrm b,
+Q_g=3.10\ e\ \mathrm b,
 $$
 
 $$
-Q_e=1.77\ e\,\mathrm b,
+Q_e=1.77\ e\ \mathrm b,
 $$
 
 $$
@@ -671,7 +653,7 @@ $$
 The reference physical conversion is
 
 $$
-1\ (e\,\mathrm b)(\mathrm{V/\mathring A^2})
+1\ (e\ \mathrm b)(\mathrm{V/\mathring A^2})
 \longleftrightarrow
 2.417989242\ \mathrm{MHz}.
 $$
@@ -694,8 +676,7 @@ In particular,
 
 $$
 \boxed{
-\frac{s_{d,zz}}{s_{b,zz}}
-=
+\frac{s_{d,zz}}{s_{b,zz}} =
 \frac{1.774144}{-0.895128}
 \approx-1.98200.
 }
@@ -782,8 +763,7 @@ The rank-two quadrupole construction does not, by itself, derive the monopole is
 The recurrence-weighted R²D law is
 
 $$
-\Delta A_{\mathcal C}
-=
+\Delta A_{\mathcal C} =
 C_N\lambda_N\rho.
 $$
 
@@ -798,8 +778,7 @@ If the constrained distinguishability of one enclosing nuclear transition acquir
 
 $$
 \boxed{
-h\,\delta f_\ell
-=
+h\ \delta f_\ell =
 \mathcal E_\ell
 \delta(C_{N,\ell}\lambda_{N,\ell}).
 }
@@ -809,8 +788,7 @@ Equivalently,
 
 $$
 \boxed{
-\delta f_\ell
-=
+\delta f_\ell =
 \frac{\mathcal E_\ell}{h}
 \delta\left(
 \frac{\Delta A_{\mathcal C,\ell}}{\rho_\ell}
@@ -846,7 +824,7 @@ These quantities cannot be substituted for one another.
 Let the receiving environmental read distinguish two spectroscopic crystal-site classes:
 
 $$
-\mathcal R_{\mathrm{site}}=\{Q,U\},
+\mathcal R_{\mathrm{site}}=\lbrace Q,U\rbrace,
 $$
 
 where $Q$ denotes quadrupole-resolved and $U$ quadrupole-unresolved environments.
@@ -862,8 +840,7 @@ Define the normalized compatibility affinity
 
 $$
 \boxed{
-\mathcal B_{\mathrm{comp}}
-=
+\mathcal B_{\mathrm{comp}} =
 \frac{
 \sum_r\sqrt{m_g(r)m_e(r)}
 }{
@@ -892,8 +869,7 @@ Their realized-record affinity is
 
 $$
 \boxed{
-\mathcal B_{\mathrm{real}}(t)
-=
+\mathcal B_{\mathrm{real}}(t) =
 \sum_r
 \sqrt{q_g(r,t)q_e(r,t)}.
 }
@@ -902,8 +878,7 @@ $$
 In a pure-dephasing physical projection with normalized conditional environmental states $|E_g(t)\rangle$ and $|E_e(t)\rangle$, the nuclear coherence is
 
 $$
-\mathcal V_N(t)
-=
+\mathcal V_N(t) =
 |\langle E_g(t)|E_e(t)\rangle|.
 $$
 
@@ -922,8 +897,7 @@ For two pure conditional environmental states, a suitable projective classificat
 $$
 \boxed{
 \inf_{\mathcal R}
-\mathcal B_{\mathcal R}(t)
-=
+\mathcal B_{\mathcal R}(t) =
 \mathcal V_N(t).
 }
 $$
@@ -941,14 +915,12 @@ The count-derived possible-affinity $\mathcal B_{\mathrm{comp}}$ equals the real
 Consider a two-record environment prepared so that its two nuclear-state-conditioned representations are
 
 $$
-|E_g\rangle
-=
+|E_g\rangle =
 \frac{|0\rangle+|1\rangle}{\sqrt2},
 $$
 
 $$
-|E_e\rangle
-=
+|E_e\rangle =
 \frac{|0\rangle+e^{i\delta}|1\rangle}{\sqrt2}.
 $$
 
@@ -997,10 +969,8 @@ Its affinity is
 
 $$
 \boxed{
-\mathcal B_{\mathrm{real}}
-=
-\left|\cos\frac\delta2\right|
-=
+\mathcal B_{\mathrm{real}} =
+\left|\cos\frac\delta2\right| =
 \mathcal V_N.
 }
 $$
@@ -1026,14 +996,12 @@ Let the environment switch symmetrically between these configurations with calib
 For a stationary initial distribution and Markovian switching, the phase-weighted record components satisfy
 
 $$
-\dot z_+
-=
+\dot z_+ =
 (i\Delta-\kappa)z_++\kappa z_-,
 $$
 
 $$
-\dot z_-
-=
+\dot z_- =
 (-i\Delta-\kappa)z_-+\kappa z_+.
 $$
 
@@ -1061,12 +1029,10 @@ the solution is
 
 $$
 \boxed{
-Z(t)
-=
+Z(t) =
 e^{-\kappa t}
 \left[
-\cosh(ut)
-+
+\cosh(ut) +
 \frac{\kappa}{u}\sinh(ut)
 \right].
 }

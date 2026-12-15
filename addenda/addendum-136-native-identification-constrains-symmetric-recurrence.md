@@ -53,7 +53,7 @@ Following Addendum 135, two response presentations $a_{j,n},b_{j,n}\in Q$ determ
 
 $$
 \delta(j,n)=b_{j,n}-a_{j,n}\pmod m.
-\tag{136.1}
+\qquad\text{(136.1)}
 $$
 
 A common presentation-reference change $a_{j,n}\mapsto a_{j,n}+g_{j,n}$, $b_{j,n}\mapsto b_{j,n}+g_{j,n}$ leaves $\delta$ unchanged. The different presentations are not counted as distinct native states unless another boundary specifically distinguishes them.
@@ -62,14 +62,14 @@ The unrestricted *receiving pattern* candidate domain is
 
 $$
 \mathcal P=Q^{X\times T},\qquad |\mathcal P|=m^{LT}.
-\tag{136.2}
+\qquad\text{(136.2)}
 $$
 
 One enclosing owner selects an admitted subset $\mathcal C_J\subseteq\mathcal P$. For a specified pattern class $\mathcal K$, its possible readable-pattern count is
 
 $$
 W_J^{\mathrm{pat}}(\mathcal K)=|\mathcal C_J\cap\mathcal K|.
-\tag{136.3}
+\qquad\text{(136.3)}
 $$
 
 If distinct finer possible realizations belong to the same readable pattern, their multiplicity must be counted separately through the specified identification fibers. Equation (136.3) is *not* automatically the canonical across-boundary logarithmic possibility $P_{B,k}$, and neither possible count supplies realized occurrence or occupancy.
@@ -84,7 +84,7 @@ $$
 H_{j,n}=\delta(j+1,n)-\delta(j,n),
 \qquad
 V_{j,n}=\delta(j,n+1)-\delta(j,n),
-\tag{136.4}
+\qquad\text{(136.4)}
 $$
 
 with cyclic indices. These differences compare *receiving-boundary classifications*. They do not identify subordinate beat realizations at the two addresses or stages.
@@ -93,7 +93,7 @@ Now specify an enclosing owner with the following **cross-stage address-comparis
 
 $$
 \boxed{H_{j,n}=u_j\quad\text{for all }n,}
-\tag{136.5}
+\qquad\text{(136.5)}
 $$
 
 where $u_j\in Q$ may vary with $j$. This is an independently stated rule of the enclosing compatibility: the native address-pair comparison labeled $j\to j+1$ receives the same response-difference label at each recurrence stage.
@@ -102,7 +102,7 @@ The apparently dual **cross-address recurrence-comparison identification** is
 
 $$
 \boxed{V_{j,n}=v_n\quad\text{for all }j.}
-\tag{136.6}
+\qquad\text{(136.6)}
 $$
 
 Neither condition means that the same subordinate object persists from one stage to another. It means that the *enclosing owner* identifies complete comparisons across their respective receiving-boundary presentations.
@@ -120,7 +120,7 @@ Neither condition means that the same subordinate object persists from one stage
 $$
 \boxed{\Delta_j\Delta_n\delta(j,n)
 =\delta(j+1,n+1)-\delta(j+1,n)-\delta(j,n+1)+\delta(j,n)=0.}
-\tag{136.7}
+\qquad\text{(136.7)}
 $$
 
 **Proof.** The difference between $H_{j,n+1}$ and $H_{j,n}$ equals the mixed difference in (136.7). The difference between $V_{j+1,n}$ and $V_{j,n}$ is the same expression. Thus either independence condition is equivalent to vanishing of every mixed difference. $\square$
@@ -135,16 +135,16 @@ Let $\mathcal C_J^{\mathrm{id}}\subseteq\mathcal P$ denote the patterns meeting 
 
 $$
 \boxed{\mathcal C_J^{\mathrm{id}}=
-\left\{\delta(j,n)=c+F(j)+G(n):
- c\in Q,\ F(0)=G(0)=0\right\}.}
-\tag{136.8}
+\left\lbrace\delta(j,n)=c+F(j)+G(n):
+ c\in Q,\ F(0)=G(0)=0\right\rbrace.}
+\qquad\text{(136.8)}
 $$
 
 **Proof.** From the zero mixed difference, $\delta(j,n)-\delta(0,n)$ is independent of $n$ and equals $\delta(j,0)-\delta(0,0)$. Thus
 
 $$
 \delta(j,n)=\delta(j,0)+\delta(0,n)-\delta(0,0).
-\tag{136.9}
+\qquad\text{(136.9)}
 $$
 
 Set $c=\delta(0,0)$, $F(j)=\delta(j,0)-c$, and $G(n)=\delta(0,n)-c$. These determine a unique normalized decomposition. Conversely, every such separable pattern has zero mixed difference. $\square$
@@ -157,7 +157,7 @@ No wave equation, characteristic speed, net direction, or existence of a physica
 
 $$
 \boxed{|\mathcal C_J^{\mathrm{id}}|=m^{L+T-1}.}
-\tag{136.10}
+\qquad\text{(136.10)}
 $$
 
 **Proof.** Choose $c$ in $m$ ways; the $L-1$ nonreference values of $F$ independently in $m^{L-1}$ ways; and the $T-1$ nonreference values of $G$ independently in $m^{T-1}$ ways. Uniqueness in Theorem 2 prevents double counting. $\square$
@@ -166,19 +166,19 @@ For $L=T=m=4$,
 
 $$
 |\mathcal P|=4^{16}=4{,}294{,}967{,}296,
-\tag{136.11}
+\qquad\text{(136.11)}
 $$
 
 $$
 \boxed{|\mathcal C_J^{\mathrm{id}}|=4^7=16{,}384.}
-\tag{136.12}
+\qquad\text{(136.12)}
 $$
 
 Hence the specified owner excludes exactly
 
 $$
 \boxed{4^{16}-4^7=4{,}294{,}950{,}912}
-\tag{136.13}
+\qquad\text{(136.13)}
 $$
 
 *receiving pattern possibilities*. No statement about their frequencies of realization follows. Without the identification premise, the count restriction does not follow from Part I's universal definitions alone.
@@ -188,10 +188,10 @@ $$
 Now specialize to $L=T=m=4$. Classify patterns **after** deriving (136.8), using Addendum 135's definitions:
 
 $$
-\mathcal S=\{\delta(j,n)=F(j)\},
+\mathcal S=\lbrace\delta(j,n)=F(j)\rbrace,
 \quad
-\mathcal W_\pm=\{\delta(j,n)=H(j\mp n)\}.
-\tag{136.14}
+\mathcal W_\pm=\lbrace\delta(j,n)=H(j\mp n)\rbrace.
+\qquad\text{(136.14)}
 $$
 
 The $\mathcal W_\pm$ labels are *unitless diagonal incidence*, not an asserted physical wave or the realized turbine-cycle orientations.
@@ -200,25 +200,25 @@ The $\mathcal W_\pm$ labels are *unitless diagonal incidence*, not an asserted p
 
 $$
 |\mathcal S\cap\mathcal C_J^{\mathrm{id}}|=256,
-\tag{136.15}
+\qquad\text{(136.15)}
 $$
 
 $$
 |\mathcal W_+\cap\mathcal C_J^{\mathrm{id}}|
 =|\mathcal W_-\cap\mathcal C_J^{\mathrm{id}}|=16,
-\tag{136.16}
+\qquad\text{(136.16)}
 $$
 
 $$
 |\mathcal W_+\cap\mathcal W_-\cap\mathcal C_J^{\mathrm{id}}|=8,
-\tag{136.17}
+\qquad\text{(136.17)}
 $$
 
 and therefore
 
 $$
 \boxed{|(\mathcal W_+\cup\mathcal W_-)\cap\mathcal C_J^{\mathrm{id}}|=24.}
-\tag{136.18}
+\qquad\text{(136.18)}
 $$
 
 **Proof.** Every stage-stationary profile is separable, giving $4^4=256$. A diagonal pattern $H(j-n)$ is separable if and only if its cyclic successive difference is constant, so $H(x)=b+\alpha x$ with $b,\alpha\in\mathbb Z_4$. There are $4^2=16$ choices for each orientation. Such a pattern is in both orientations exactly when $\alpha=-\alpha\pmod4$, or $2\alpha=0$, giving $\alpha=0$ or $2$ and therefore $8$ patterns. Inclusion–exclusion gives $16+16-8=24$. $\square$
@@ -243,15 +243,15 @@ $$
 \delta_T(j,n)=j-n\pmod4,
 \qquad
 \delta_X(j,n)=j\mathbin{\mathrm{XOR}}n.
-\tag{136.19}
+\qquad\text{(136.19)}
 $$
 
 They have identical response histograms in every row and every column. Yet $\delta_T$ obeys (136.7), whereas at $j=n=0$ the mixed difference of $\delta_X$ is $0-1-1+0=2\pmod4$. Accordingly, in the native **pattern-class** domain of the declared owner,
 
 $$
-\boxed{W_J^{\mathrm{pat}}(\{\delta_T\})=1,
-\qquad W_J^{\mathrm{pat}}(\{\delta_X\})=0.}
-\tag{136.20}
+\boxed{W_J^{\mathrm{pat}}(\lbrace\delta_T\rbrace)=1,
+\qquad W_J^{\mathrm{pat}}(\lbrace\delta_X\rbrace)=0.}
+\qquad\text{(136.20)}
 $$
 
 This is an exact possible-count exclusion derived from independent comparison-identification conditions, not from a propagation postulate.
@@ -260,7 +260,7 @@ There is a stronger check against overinterpretation. Let $G=(0,2,1,3)$ and defi
 
 $$
 \delta_A(j,n)=j+G(n)\pmod4.
-\tag{136.21}
+\qquad\text{(136.21)}
 $$
 
 Every row and every column of $\delta_A$ contains all four response labels exactly once. It therefore has the same marginal histograms as $\delta_T$. It satisfies the new mixed-difference condition and **is admitted**. Yet its successive stage offsets are not a uniform $\pm1$, so it belongs to neither one-address-per-stage translating class.
@@ -281,7 +281,7 @@ Let $\mathcal H_J$ be the owner's admitted domain of complete possible records, 
 
 $$
 \boxed{q(h)=q(h')\Longrightarrow I(h)=I(h').}
-\tag{136.22}
+\qquad\text{(136.22)}
 $$
 
 This is the established finite factorization criterion of Addenda 120, 122, and 132, applied to the present unitless incidence domain.
@@ -332,7 +332,7 @@ $$
 \Downarrow\\
 |\mathcal C_J^{\mathrm{id}}|=m^{L+T-1}.
 \end{gathered}}
-\tag{136.23}
+\qquad\text{(136.23)}
 $$
 
 The first line remains an independently specified enclosing condition, **not a universally derived primitive R²D requirement**. The subsequent arrows are proved. These are possible classifications only; realization and physical calibration lie downstream.

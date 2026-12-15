@@ -40,7 +40,7 @@ $$A_M=P_M-R_M.$$
 Addendum 5 showed that individual myosin-switch identities and trajectories are replaced by ensemble
 occupancy and multiplicity:
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\},$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace,$$
 
 with
 
@@ -180,7 +180,7 @@ $$M_1\leftrightarrow M_2.$$
 
 At the ensemble boundary:
 
-$i=\#\{\alpha:x_\alpha=M_2\}$.
+$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace$.
 
 At the muscle boundary:
 
@@ -297,7 +297,7 @@ The experiment instead couples to a boundary before its native distinctions have
 
 Addendum 5 established:
 
-$$\pi_N:\{M_1,M_2\}^{N}\longrightarrow\{0,1,\ldots,N\}.$$
+$$\pi_N:\lbrace M_1,M_2\rbrace^{N}\longrightarrow\lbrace0,1,\ldots,N\rbrace.$$
 
 Multiple labeled switch configurations map to one ensemble state i.
 
@@ -738,7 +738,7 @@ $$M_1,\qquad M_2.$$
 
 Their ensemble state is:
 
-$i=\#\{\alpha:x_\alpha=M_2\}$.
+$i=\mathrm{card}\lbrace\alpha:x_\alpha=M_2\rbrace$.
 
 Their multiplicity is:
 

@@ -58,7 +58,7 @@ It is not a source-density term.
 
 For normalized FLRW spatial geometry,
 
-$$ k\in\{-1,0,+1\}.$$
+$$ k\in\lbrace-1,0,+1\rbrace.$$
 
 labels the constant-curvature projection class, whereas
 
@@ -78,7 +78,7 @@ $$ F_k=-c^2K_\zeta.$$
 
 or
 
-$$ F_k=-\frac{c^2}{6}\,{}^{(3)}R_\zeta$$
+$$ F_k=-\frac{c^2}{6}\ {}^{(3)}R_\zeta$$
 
 The curvature term is therefore already a physical geometric read.
 
@@ -154,7 +154,7 @@ Likewise,
 
 <!-- source_pdf_page: 2099 -->
 
-$$\dot{{}^{(3)}R}_\zeta=-2H\,{}^{(3)}R_\zeta$$
+$$\dot{{}^{(3)}R}_\zeta=-2H\ {}^{(3)}R_\zeta$$
 
 The curvature class does not evolve:
 
@@ -256,7 +256,7 @@ That algebraic placement does not make all three quantities the same type of obj
 
 For normalized FLRW curvature label
 
-$$ k\in\{-1,0,+1\}.$$,
+$$ k\in\lbrace-1,0,+1\rbrace.$$
 
 define
 
@@ -300,11 +300,11 @@ $$ K_\zeta\equiv\frac{k}{a^2}$$
 
 we have
 
-$$ F_k=-c^2K_\zeta.$$ .
+$$ F_k=-c^2K_\zeta.$$
 
 Or:
 
-$$ F_k=-\frac{c^2}{6}\,{}^{(3)}R_\zeta$$
+$$ F_k=-\frac{c^2}{6}\ {}^{(3)}R_\zeta$$
 
 ## 6. This Identifies the Physical Ownership of Fk
 
@@ -448,7 +448,7 @@ $${}^{(3)}R_\zeta=6K_\zeta$$
 
 <!-- source_pdf_page: 2106 -->
 
-$$\dot{{}^{(3)}R}_\zeta=-2H\,{}^{(3)}R_\zeta$$
+$$\dot{{}^{(3)}R}_\zeta=-2H\ {}^{(3)}R_\zeta$$
 
 ## 21. Positive Curvature Dilutes Toward Zero Under Expansion
 
@@ -824,11 +824,11 @@ $$|K_\zeta|\propto A_\zeta^{-1}$$
 
 The curvature contribution is
 
-$$ F_k=-c^2K_\zeta.$$ .
+$$ F_k=-c^2K_\zeta.$$
 
 Equivalently,
 
-$$ F_k=-\frac{c^2}{6}\,{}^{(3)}R_\zeta$$
+$$ F_k=-\frac{c^2}{6}\ {}^{(3)}R_\zeta$$
 
 ## 54. Principle — Curvature-Class Preservation Under Expansion
 
@@ -873,7 +873,7 @@ $$ A_\zeta$$
 
 Imported FLRW Curvature Class
 
-$$ k\in\{-1,0,+1\}.$$
+$$ k\in\lbrace-1,0,+1\rbrace.$$
 
 labels the normalized isotropic constant-curvature projection class.
 
@@ -916,7 +916,7 @@ This addendum does not establish:
 
 The primitive cosmological peer organization exists first:
 
-$$\{B_{\zeta-1,\alpha}\}\to\Omega_\zeta\to\mathcal M_\zeta$$
+$$\lbrace B_{\zeta-1,\alpha}\rbrace\to\Omega_\zeta\to\mathcal M_\zeta$$
 
 A physical isotropic constant-curvature projection class is selected:
 
@@ -936,7 +936,7 @@ $${}^{(3)}R_\zeta=6K_\zeta$$
 
 The physical curvature then enters the Friedmann rate partition as
 
-$$ F_k=-c^2K_\zeta.$$ .
+$$ F_k=-c^2K_\zeta.$$
 
 Thus:
 

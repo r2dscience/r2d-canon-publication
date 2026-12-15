@@ -105,7 +105,7 @@ distinguishability.
 
 For one electromagnetic orientation class, a projected boundary element dA⊥ admits
 
-$$ dN_\perp^{(1)}=\frac{f^2}{c^2}\,dA_\perp\,d\Omega $$
+$$ dN_\perp^{(1)}=\frac{f^2}{c^2}\ dA_\perp\ d\Omega $$
 
 distinguishable directional recurrence classes.
 
@@ -113,7 +113,7 @@ Equivalently,
 
 <!-- source_pdf_page: 2326 -->
 
-$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\ d\Omega$$
 
 The factor
 
@@ -136,11 +136,11 @@ are distinguishable.
 
 Therefore:
 
-$$ dN_f=dt\,df. $$
+$$ dN_f=dt\ df. $$
 
 Combining directional, frequency, and electromagnetic orientation counts gives
 
-$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}\,dA_\perp\,d\Omega\,dt\,df. $$
+$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}\ dA_\perp\ d\Omega\ dt\ df. $$
 
 Here
 
@@ -168,7 +168,7 @@ $$ hf$$
 
 Thus the energetic read crossing the boundary is
 
-$$ dE=hf\,\bar m_f\,dN_{\mathrm{BB}}$$
+$$ dE=hf\ \bar m_f\ dN_{\mathrm{BB}}$$
 
 Divide by projected boundary area, solid angle, clock interval, and frequency interval:
 
@@ -505,15 +505,15 @@ It does not require standing waves in a primitive interior cavity.
 
 The transverse angular Jacobian gives
 
-$$ dk_x\,dk_y=k^2\cos\theta\,d\Omega$$
+$$ dk_x\ dk_y=k^2\cos\theta\ d\Omega$$
 
 Therefore the single-orientation class count is
 
-$$ dN_\perp^{(1)}=\frac{dA}{(2\pi)^2}k^2\cos\theta\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{dA}{(2\pi)^2}k^2\cos\theta\ d\Omega$$
 
 ## 28. Use the Projected Area
 
-$$ dN_\perp^{(1)}=\frac{k^2}{(2\pi)^2}dA_\perp\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{k^2}{(2\pi)^2}dA_\perp\ d\Omega$$
 
 <!-- source_pdf_page: 2336 -->
 
@@ -525,7 +525,7 @@ $$ k=\frac{2\pi f}{c}$$
 
 one obtains
 
-$$ dN_\perp^{(1)}=\frac{f^2}{c^2}dA_\perp\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{f^2}{c^2}dA_\perp\ d\Omega$$
 
 ## 30. The Same Relation Is an Area Ratio
 
@@ -533,7 +533,7 @@ Since
 
 $$ A_f=\ell_f^2=\frac{c^2}{f^2}$$
 
-$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\ d\Omega$$
 
 ## 31. The f 2 Factor Is Therefore Areal
 
@@ -568,7 +568,7 @@ $$\Delta f\sim\frac1{dt}$$
 
 ## 34. Therefore
 
-$$ dN_f=dt\,df$$
+$$ dN_f=dt\ df$$
 
 This is a dimensionless frequency-class count.
 
@@ -592,7 +592,7 @@ count independent electromagnetic orientation classes admitted by the radiative 
 
 Then:
 
-$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}dA_\perp\,d\Omega\,dt\,df$$
+$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}dA_\perp\ d\Omega\ dt\ df$$
 
 <!-- source_pdf_page: 2338 -->
 
@@ -628,7 +628,7 @@ It is not yet a photon number.
 
 The mean realized count is
 
-$$ dN_{\mathrm{real}}=\bar m_f\,dN_{\mathrm{BB}}$$
+$$ dN_{\mathrm{real}}=\bar m_f\ dN_{\mathrm{BB}}$$
 
 ## 41. Energetic Calibration Comes After Realization
 
@@ -640,15 +640,15 @@ $$ hf$$
 
 Thus:
 
-$$ dE=hf\,\bar m_f\,dN_{\mathrm{BB}}$$
+$$ dE=hf\ \bar m_f\ dN_{\mathrm{BB}}$$
 
 ## 42. Substitute the Boundary Count
 
-$$ dE=g_{\mathrm{EM}}\frac{hf^3}{c^2}\frac{dA_\perp\,d\Omega\,dt\,df}{e^{hf/(k_BT)}-1}$$
+$$ dE=g_{\mathrm{EM}}\frac{hf^3}{c^2}\frac{dA_\perp\ d\Omega\ dt\ df}{e^{hf/(k_BT)}-1}$$
 
 ## 43. Define Spectral Radiance
 
-$$ B_f\equiv\frac{dE}{dA_\perp\,d\Omega\,dt\,df}$$
+$$ B_f\equiv\frac{dE}{dA_\perp\ d\Omega\ dt\ df}$$
 
 Therefore:
 
@@ -734,11 +734,11 @@ Not:
 
 For an ideal isotropic emitter,
 
-$$ M_f=\int_{\mathrm{hemisphere}}B_f\cos\theta\,d\Omega$$
+$$ M_f=\int_{\mathrm{hemisphere}}B_f\cos\theta\ d\Omega$$
 
 Since
 
-$$\int_{\mathrm{hemisphere}}\cos\theta\,d\Omega=\pi$$
+$$\int_{\mathrm{hemisphere}}\cos\theta\ d\Omega=\pi$$
 
 $$ M_f=\pi B_f$$
 
@@ -758,7 +758,7 @@ The object is therefore naturally described at its emitting boundary.
 
 Integrating over frequency,
 
-$$ M=\int_0^\infty M_f\,df$$
+$$ M=\int_0^\infty M_f\ df$$
 
 For gEM = 2,
 
@@ -955,17 +955,17 @@ New Boundary-Count Result
 
 For one electromagnetic orientation class,
 
-$$ dN_\perp^{(1)}=\frac{f^2}{c^2}dA_\perp\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{f^2}{c^2}dA_\perp\ d\Omega$$
 
 Frequency distinguishability adds
 
-$$ dN_f=dt\,df$$
+$$ dN_f=dt\ df$$
 
 <!-- source_pdf_page: 2347 -->
 
 Thus:
 
-$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}dA_\perp\,d\Omega\,dt\,df$$
+$$ dN_{\mathrm{BB}}=g_{\mathrm{EM}}\frac{f^2}{c^2}dA_\perp\ d\Omega\ dt\ df$$
 
 Empirical Electromagnetic Multiplicity
 
@@ -1040,7 +1040,7 @@ Frequency distinguishability adds:
 
 > ↓
 
-$$ dN_f=dt\,df$$
+$$ dN_f=dt\ df$$
 
 Electromagnetic orientation adds:
 
@@ -1120,7 +1120,7 @@ used to count mutually distinguishable radiative classes across the blackbody bo
 
 For one electromagnetic orientation:
 
-$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\,d\Omega$$
+$$ dN_\perp^{(1)}=\frac{dA_\perp}{A_f}\ d\Omega$$
 
 Thus the familiar
 
@@ -1130,7 +1130,7 @@ prefactor is fundamentally an areal recurrence-class count in the R2D physical p
 
 Frequency resolution supplies
 
-$$ dN_f=dt\,df$$
+$$ dN_f=dt\ df$$
 
 Electromagnetic orientation multiplicity supplies
 

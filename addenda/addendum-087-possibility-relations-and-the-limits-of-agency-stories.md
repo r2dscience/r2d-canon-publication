@@ -124,8 +124,7 @@ $$
 For two alternatives,
 
 $$
-\ln\frac{\Theta_j}{\Theta_i}
-=
+\ln\frac{\Theta_j}{\Theta_i} =
 (S_j-S_i)+(P_j-P_i).
 $$
 

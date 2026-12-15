@@ -52,24 +52,24 @@ The result should count permitted complete relations. It should not introduce a 
 Fix a common enclosing owner $J$. Let $X$, $T$, and $Q$ be three **different kinds of four-element label set**:
 
 $$
-X=\{x_0,x_1,x_2,x_3\},\qquad
-T=\{t_0,t_1,t_2,t_3\},\qquad
-Q=\{q_0,q_1,q_2,q_3\}.
-\tag{137.1}
+X=\lbrace x_0,x_1,x_2,x_3\rbrace,\qquad
+T=\lbrace t_0,t_1,t_2,t_3\rbrace,\qquad
+Q=\lbrace q_0,q_1,q_2,q_3\rbrace.
+\qquad\text{(137.1)}
 $$
 
 They label, respectively, distinguishable receiving-boundary addresses, positions in a complete recurrence comparison, and native relative-response classifications. These labels do not require spatial distance, physical time, a cyclic phase group, or any numerical energy. A complete candidate response-incidence record is a function
 
 $$
 h:X\times T\longrightarrow Q.
-\tag{137.2}
+\qquad\text{(137.2)}
 $$
 
 Without further enclosing restriction the complete candidate domain is
 
 $$
 \mathcal P=Q^{X\times T},\qquad |\mathcal P|=4^{16}=4{,}294{,}967{,}296.
-\tag{137.3}
+\qquad\text{(137.3)}
 $$
 
 We now specify **one enclosing compatibility relation**, prior to any description of cross-stage motion:
@@ -82,8 +82,8 @@ The owner admits exactly the complete patterns satisfying both requirements:
 
 $$
 \boxed{\mathcal C_J^{\mathrm{match}}
-=\{h\in\mathcal P:\ p_t\text{ and }r_x\text{ are bijections for all }t,x\}.}
-\tag{137.4}
+=\lbrace h\in\mathcal P:\ p_t\text{ and }r_x\text{ are bijections for all }t,x\rbrace.}
+\qquad\text{(137.4)}
 $$
 
 These are independent **types** of native matching condition. Neither assumes that a fixed response difference is preserved between stages. Their conjunction is the familiar finite *Latin-square incidence condition*, here used strictly as a count structure, not as a physical square or a history of four persistent objects. The response classes are boundary-owned; a label repeated at different positions denotes a common native **classification**, not one traveling subordinate constituent.
@@ -96,14 +96,14 @@ For two stages $t,t'$, their complete native comparison is the response-class pe
 
 $$
 \boxed{g_{t't}=p_{t'}\circ p_t^{-1}:Q\longrightarrow Q.}
-\tag{137.5}
+\qquad\text{(137.5)}
 $$
 
 **Theorem 1 (cross-stage derangement).** If $h\in\mathcal C_J^{\mathrm{match}}$ and $t\ne t'$, then $g_{t't}$ has no fixed points:
 
 $$
 \boxed{g_{t't}(q)\ne q\quad\text{for every }q\in Q.}
-\tag{137.6}
+\qquad\text{(137.6)}
 $$
 
 **Proof.** Given $q\in Q$, (M1) identifies the unique address $x=p_t^{-1}(q)$ carrying $q$ at stage $t$. Condition (M2) forbids that same address from carrying the same response class at another stage. Therefore $p_{t'}(x)\ne p_t(x)=q$. By (137.5), $g_{t't}(q)\ne q$. $\square$
@@ -117,7 +117,7 @@ A **derangement** is a fixed-point-free permutation. The result is nontrivial: i
 $$
 \boxed{g_{vt}=g_{vu}\circ g_{ut},\qquad
  g_{tt}=\mathrm{id},\qquad g_{tu}=g_{ut}^{-1}.}
-\tag{137.7}
+\qquad\text{(137.7)}
 $$
 
 **Proof.** By (137.5), $g_{vu}g_{ut}=(p_vp_u^{-1})(p_up_t^{-1})=p_vp_t^{-1}=g_{vt}$. Identity and inverse relations follow immediately. $\square$
@@ -131,9 +131,9 @@ Pairwise derangement and the identities (137.7) are necessary consequences of co
 Fix a **labeled** native two-stage record $b=(p_{t_0},p_{t_1})$ with each stage bijective. Let
 
 $$
-\Theta_J(b)=\bigl|\{h\in\mathcal C_J^{\mathrm{match}}:
- h|_{X\times\{t_0,t_1\}}=b\}\bigr|
-\tag{137.8}
+\Theta_J(b)=\bigl|\lbrace h\in\mathcal C_J^{\mathrm{match}}:
+ h|_{X\times\lbrace t_0,t_1\rbrace}=b\rbrace\bigr|
+\qquad\text{(137.8)}
 $$
 
 be its count of compatible complete enclosing extensions.
@@ -148,7 +148,7 @@ $$
 2, & g\text{ is a four-cycle},\\
 4, & g\text{ is a product of two disjoint transpositions}.
 \end{cases}}
-\tag{137.9}
+\qquad\text{(137.9)}
 $$
 
 **Proof.** If $g$ has a fixed point, some address repeats its response label in the two selected stages, contradicting (M2); therefore no complete extension exists.
@@ -176,7 +176,7 @@ The table gives the exact number of two-stage records and their extension counts
 
 $$
 \boxed{|\mathcal C_J^{\mathrm{match}}|=24(6\cdot2+3\cdot4)=576}
-\tag{137.10}
+\qquad\text{(137.10)}
 $$
 
 labeled native response-incidence patterns. Thus the number excluded from the unrestricted complete-pattern domain is
@@ -184,7 +184,7 @@ labeled native response-incidence patterns. Thus the number excluded from the un
 $$
 \boxed{|\mathcal P\setminus\mathcal C_J^{\mathrm{match}}|
 =4^{16}-576=4{,}294{,}966{,}720.}
-\tag{137.11}
+\qquad\text{(137.11)}
 $$
 
 The integer $576$ is the classical count of labeled Latin squares of order four; the contribution here is its enclosing-compatibility interpretation and the derived conditional extension counts, not a claim to a newly discovered combinatorial formula.
@@ -199,7 +199,7 @@ For a chosen two-stage boundary whose *individual labeled record* is one native 
 
 $$
 K_{J\mid B,b}=\frac{\Theta_J(b)}{1}=\Theta_J(b).
-\tag{137.12}
+\qquad\text{(137.12)}
 $$
 
 For the two admitted derangement classes,
@@ -208,7 +208,7 @@ $$
 P_{\mathrm{4cycle}}=\ln2,\qquad
 P_{\mathrm{2+2}}=\ln4,
 \quad\boxed{P_{\mathrm{2+2}}-P_{\mathrm{4cycle}}=\ln2.}
-\tag{137.13}
+\qquad\text{(137.13)}
 $$
 
 If the boundary groups many labeled records into one local macrostate, its $W$ and $\Theta$ must instead be recomputed on that specified class. The resulting across-boundary ratio need not be (137.12). For an incompatible record, $\Theta=0$ is a valid zero **raw possible count**; no finite $\ln0$ or finite $P$ is assigned.
@@ -223,7 +223,7 @@ $$
 \Delta_j\Delta_n\delta=0,
 \quad\text{equivalently}\quad
 \delta(j,n)=c+F(j)+G(n)
-\tag{137.14}
+\qquad\text{(137.14)}
 $$
 
 when the response classes themselves carry the additive structure $Q=\mathbb Z_4$. That condition is not required in (M1)–(M2), which need only four distinguishable response labels.
@@ -233,7 +233,7 @@ To compare the two finite constructions, **now** equip $Q$ with $\mathbb Z_4$ la
 $$
 \boxed{|\mathcal C_J^{\mathrm{match}}\cap
 \mathcal C_J^{\mathrm{id}}|=144.}
-\tag{137.15}
+\qquad\text{(137.15)}
 $$
 
 **Proof.** A zero-mixed-difference pattern has the unique normalized form $c+F(j)+G(n)$ with $F(0)=G(0)=0$. The matching requirements say that $F$ and $G$ must each enumerate all four values, up to their fixed zero origins. There are four choices of $c$, $3!$ choices of $F$, and $3!$ choices of $G$. Thus $4(3!)(3!)=144$. $\square$
@@ -245,8 +245,8 @@ Two concrete admitted patterns are
 $$
 \delta_T(j,n)=j-n\pmod4,
 \qquad
-\delta_X(j,n)=j\operatorname{XOR}n,
-\tag{137.16}
+\delta_X(j,n)=j\ \mathrm{XOR}\ n,
+\qquad\text{(137.16)}
 $$
 
 where XOR is on the two-bit labels. Both meet the matching premises. The first has zero mixed difference and fixed diagonal-translation incidence; the second does not. Their row and column histograms are identical. The distinction between them is one of **complete enclosing incidence**, not marginal response multiplicity.
@@ -256,8 +256,8 @@ where XOR is on the two-bit labels. Both meet the matching premises. The first h
 To compare with Addenda 135–136, regard the four address and stage labels as cyclically ordered and define the unitless one-address-per-stage translation classes
 
 $$
-\mathcal W_\pm=\{\delta:\delta(j,n)=H(j\mp n),\ H:\mathbb Z_4\to Q\}.
-\tag{137.17}
+\mathcal W_\pm=\lbrace\delta:\delta(j,n)=H(j\mp n),\ H:\mathbb Z_4\to Q\rbrace.
+\qquad\text{(137.17)}
 $$
 
 These are *incidence classifications*, not a physical wave law. A translating pattern lies in the matching-admissible domain precisely when $H$ is bijective.
@@ -271,7 +271,7 @@ $$
 |\mathcal C_J^{\mathrm{match}}\cap\mathcal W_+\cap\mathcal W_-|&=0,\\
 |\mathcal C_J^{\mathrm{match}}\cap(\mathcal W_+\cup\mathcal W_-)|&=48.
 \end{aligned}
-\tag{137.18}
+\qquad\text{(137.18)}
 $$
 
 It contains **no stage-stationary patterns**, and **528** of its $576$ admitted patterns lie outside both fixed-translation classes.
@@ -294,7 +294,7 @@ $$
 N_+^{\mathrm{real}}=N_-^{\mathrm{real}},
 \quad\text{a realized travelling wave},
 \quad\text{or a physical clock frequency}.
-\tag{137.19}
+\qquad\text{(137.19)}
 $$
 
 If an admitted class $\mathcal K$ is physically realized, its occurrence and occupancy must be counted in a separate realized domain. Positive possible support is not positive realized occurrence. Likewise, equality of possible orientation counts does not require equal realized populations.
@@ -305,7 +305,7 @@ Let $\mathcal H_J$ be an admitted **complete possible** enclosing domain, which 
 
 $$
 q:\mathcal H_J\longrightarrow\mathcal C_J^{\mathrm{match}}
-\tag{137.20}
+\qquad\text{(137.20)}
 $$
 
 be the enclosing-owned receiving read. A property of complete records is readable after replacement precisely if it is constant on the fibers of $q$, as in Addenda 120, 122, 132, and 136.
@@ -352,10 +352,10 @@ $$
 \Downarrow\\
 \text{cross-stage derangements and coherent compositions}\\
 \Downarrow\\
-\Theta_J(b)\in\{0,2,4\},\qquad
+\Theta_J(b)\in\lbrace0,2,4\rbrace,\qquad
 |\mathcal C_J^{\mathrm{match}}|=576.
 \end{gathered}}
-\tag{137.21}
+\qquad\text{(137.21)}
 $$
 
 The first line is a **declared enclosing possibility condition**, not a universal theorem of Part I. All subsequent arrows are mathematically proved for that condition. The result concerns admitted complete records only. It does not determine which possibility nature realizes.

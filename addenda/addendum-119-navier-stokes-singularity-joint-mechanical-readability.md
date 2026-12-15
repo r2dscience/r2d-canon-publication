@@ -90,9 +90,9 @@ $$
 \qquad
 \ell_z\asymp\tau^{1/2-h},
 \qquad
-0<h<\frac1{100}.
+0< h<\frac1{100}.
 }
-\tag{119.1}
+\qquad\text{(119.1)}
 $$
 
 The core becomes increasingly anisotropic because
@@ -117,7 +117,7 @@ V_{\mathrm{core}}
 \asymp\tau^{3/2-h}
 \longrightarrow0.
 }
-\tag{119.2}
+\qquad\text{(119.2)}
 $$
 
 The characteristic velocity scale behaves as
@@ -128,7 +128,7 @@ U_{\mathrm{core}}
 \asymp\tau^{-1/2-h}
 \longrightarrow\infty.
 }
-\tag{119.3}
+\qquad\text{(119.3)}
 $$
 
 These are properties of the stated mathematical scaling, not independently derived R²D count identities.
@@ -185,7 +185,7 @@ $$
 \boxed{
 \bar q_{\mathrm{support}}=n_0V.
 }
-\tag{119.4}
+\qquad\text{(119.4)}
 $$
 
 The bar is important.
@@ -216,7 +216,7 @@ $$
 \asymp n_0\tau^{3/2-h}
 \longrightarrow0.
 }
-\tag{119.5}
+\qquad\text{(119.5)}
 $$
 
 The projected number of material realizations supporting the core decreases toward zero.
@@ -259,18 +259,18 @@ For a closed internal fluid relation, Addendum 116 gives
 
 $$
 \boxed{
-\Delta\mathbf q=-D\,\Delta\mathbf z_M,
+\Delta\mathbf q=-D\ \Delta\mathbf z_M,
 }
-\tag{119.6}
+\qquad\text{(119.6)}
 $$
 
 and
 
 $$
 \boxed{
-\Delta\mathbf k=-D\,\Delta\mathbf z_P.
+\Delta\mathbf k=-D\ \Delta\mathbf z_P.
 }
-\tag{119.7}
+\qquad\text{(119.7)}
 $$
 
 The interface-incidence relation satisfies
@@ -293,11 +293,10 @@ For a representative completed closure,
 
 $$
 \boxed{
-\Delta A_{\mathcal C}N_{\mathcal C}
-=
+\Delta A_{\mathcal C}N_{\mathcal C} =
 C_J\lambda_JN_\chi.
 }
-\tag{119.8}
+\qquad\text{(119.8)}
 $$
 
 The complete constraint is
@@ -306,18 +305,17 @@ $$
 \boxed{
 C_J=C_J^{out}+C_J^\Phi.
 }
-\tag{119.9}
+\qquad\text{(119.9)}
 $$
 
 The Second Law separately gives
 
 $$
 \boxed{
-\delta_{\mathcal C}\Phi_J
-=
+\delta_{\mathcal C}\Phi_J =
 \ln\frac{\nu_H}{\nu_L}.
 }
-\tag{119.10}
+\qquad\text{(119.10)}
 $$
 
 These relationships do not contain primitive fluid velocity, physical pressure, viscosity, or a spatial Laplacian.
@@ -341,7 +339,7 @@ J
 \longmapsto
 (\rho,\mathbf u,p,\boldsymbol\tau^\Phi,\mathbf f).
 }
-\tag{119.11}
+\qquad\text{(119.11)}
 $$
 
 The map is defined only for physically admissible states of the selected fluid boundary.
@@ -369,7 +367,7 @@ The continuum projection must resolve the core sufficiently well to represent it
 Suppose the selected physical fluid read requires a minimum effective material-support count
 
 $$
-q_*\gg1
+q_{\ast}\gg1
 $$
 
 within the region needed to resolve the core.
@@ -380,9 +378,9 @@ The projected support condition is
 
 $$
 \boxed{
-\bar q_{\mathrm{core}}\geq q_*.
+\bar q_{\mathrm{core}}\geq q_{\ast}.
 }
-\tag{119.12}
+\qquad\text{(119.12)}
 $$
 
 Let the core occupy a reference volume $V_0$ at $\tau_0>0$.
@@ -418,35 +416,35 @@ $$
 The continuum-support threshold is reached when
 
 $$
-q_*=
+q_{\ast}=
 q_0
-\left(\frac{\tau_*}{\tau_0}\right)^\alpha.
+\left(\frac{\tau_{\ast}}{\tau_0}\right)^\alpha.
 $$
 
 Solving,
 
 $$
 \boxed{
-\tau_*=
+\tau_{\ast}=
 \tau_0
 \left(
-\frac{q_*}{q_0}
+\frac{q_{\ast}}{q_0}
 \right)^{1/\alpha}.
 }
-\tag{119.13}
+\qquad\text{(119.13)}
 $$
 
 For
 
 $$
-0<q_*<q_0<\infty,
+0< q_{\ast}< q_0<\infty,
 $$
 
 we have
 
 $$
 \boxed{
-\tau_*>0.
+\tau_{\ast}>0.
 }
 $$
 
@@ -463,7 +461,7 @@ V_{\mathrm{core}}(\tau)
 \alpha>0.
 $$
 
-Suppose the available material-inventory realization density is bounded above by a finite constant and the selected continuum fluid representation requires at least $q_*\gg1$ effective supporting realizations within each relevant resolving region.
+Suppose the available material-inventory realization density is bounded above by a finite constant and the selected continuum fluid representation requires at least $q_{\ast}\gg1$ effective supporting realizations within each relevant resolving region.
 
 Then the same dense-continuum physical representation cannot remain admissible for all $\tau>0$ approaching zero.
 
@@ -488,10 +486,10 @@ $$
 \bar q_{\mathrm{core}}(\tau)\longrightarrow0.
 $$
 
-For every fixed positive threshold $q_*$, there exists a finite positive $\tau_*$ below which
+For every fixed positive threshold $q_{\ast}$, there exists a finite positive $\tau_{\ast}$ below which
 
 $$
-\bar q_{\mathrm{core}}(\tau)<q_*.
+\bar q_{\mathrm{core}}(\tau)< q_{\ast}.
 $$
 
 Therefore the stipulated dense-material-support condition fails before the formal singular time. $\square$
@@ -518,7 +516,7 @@ $$
 \boxed{
 \mathbf u=\frac{\mathbf P^{phys}}{M}.
 }
-\tag{119.14}
+\qquad\text{(119.14)}
 $$
 
 Here $M$ is the calibrated material mass and $\mathbf P^{phys}$ is the calibrated momentum of the same physical water state.
@@ -558,7 +556,7 @@ P_{\mathrm{core}}^{scale}
 \asymp\tau^{1-2h}
 \longrightarrow0.
 }
-\tag{119.15}
+\qquad\text{(119.15)}
 $$
 
 The characteristic kinetic-energy scale is
@@ -578,7 +576,7 @@ E_{\mathrm{core}}
 \tau^{1/2-3h}
 \longrightarrow0.
 }
-\tag{119.16}
+\qquad\text{(119.16)}
 $$
 
 Yet
@@ -586,8 +584,7 @@ Yet
 $$
 \frac{P_{\mathrm{core}}^{scale}}{M_{\mathrm{core}}}
 \asymp
-\frac{\tau^{1-2h}}{\tau^{3/2-h}}
-=
+\frac{\tau^{1-2h}}{\tau^{3/2-h}} =
 \tau^{-1/2-h}.
 $$
 
@@ -615,7 +612,7 @@ $$
 \frac12-3h.
 $$
 
-All are positive for $0<h<1/100$.
+All are positive for $0< h<1/100$.
 
 The extensive scales therefore vanish as $\tau\to0$, while the velocity exponent $-1/2-h$ is negative. $\square$
 
@@ -643,34 +640,34 @@ $$
 \boxed{
 |k|\leq q.
 }
-\tag{119.17}
+\qquad\text{(119.17)}
 $$
 
 Under one fixed low-speed physical calibration,
 
 $$
-M=m_*q,
+M=m_{\ast}q,
 $$
 
 and
 
 $$
-P=p_*k.
+P=p_{\ast}k.
 $$
 
 For $q>0$,
 
 $$
-u=\frac{p_*}{m_*}\frac{k}{q}.
+u=\frac{p_{\ast}}{m_{\ast}}\frac{k}{q}.
 $$
 
 Therefore,
 
 $$
 \boxed{
-|u|\leq\frac{p_*}{m_*}.
+|u|\leq\frac{p_{\ast}}{m_{\ast}}.
 }
-\tag{119.18}
+\qquad\text{(119.18)}
 $$
 
 Within that finite physical realization, the projected velocity remains bounded.
@@ -689,7 +686,7 @@ There is no admissible state in this fixed binary inventory-and-orientation clas
 
 The finite binary model is not a universal relativistic or R²D speed-limit theorem.
 
-More general physical momentum classifications may assign larger directional momentum reads, and their calibrations need not preserve the same fixed $p_*/m_*$.
+More general physical momentum classifications may assign larger directional momentum reads, and their calibrations need not preserve the same fixed $p_{\ast}/m_{\ast}$.
 
 The result is nevertheless revealing.
 
@@ -739,7 +736,7 @@ $$
 \asymp\tau^{1/2-h}
 \longrightarrow0.
 }
-\tag{119.19}
+\qquad\text{(119.19)}
 $$
 
 But the corresponding advective momentum-flux magnitude behaves as
@@ -757,7 +754,7 @@ $$
 \mathcal J_{P,z}^{scale}
 \asymp\tau^{-2h}.
 }
-\tag{119.20}
+\qquad\text{(119.20)}
 $$
 
 For $h>0$, this characteristic rate diverges.
@@ -771,8 +768,7 @@ The characteristic stored momentum can tend to zero while a characteristic insta
 For $2h<1$, even the illustrative divergent rate is integrable over a shrinking time interval:
 
 $$
-\int_0^\epsilon\tau^{-2h}\,d\tau
-=
+\int_0^\epsilon\tau^{-2h}\ d\tau =
 \frac{\epsilon^{1-2h}}{1-2h}
 \longrightarrow0.
 $$
@@ -839,7 +835,7 @@ $$
 \boxed{
 g\asymp\tau^{-1-h}.
 }
-\tag{119.21}
+\qquad\text{(119.21)}
 $$
 
 ### Dissipative constraint projection
@@ -857,7 +853,7 @@ $$
 \tau_{\mathrm{visc}}^{scale}
 \asymp\mu\tau^{-1-h}.
 }
-\tag{119.22}
+\qquad\text{(119.22)}
 $$
 
 A further radial spatial derivative gives the characteristic viscous force-density scale
@@ -870,7 +866,7 @@ $$
 \asymp
 \mu\tau^{-3/2-h}.
 }
-\tag{119.23}
+\qquad\text{(119.23)}
 $$
 
 These are conditional physical scaling relations, not primitive R²D identities.
@@ -901,7 +897,7 @@ $$
 \asymp
 \rho\tau^{-3/2-2h}.
 }
-\tag{119.24}
+\qquad\text{(119.24)}
 $$
 
 Again, the estimate requires the stated physical pressure-scaling assumption. It is not an independently verified pointwise pressure bound for every component of the prescribed blowup solution.
@@ -912,8 +908,7 @@ The ratio of characteristic advective acceleration to characteristic viscous acc
 
 $$
 \frac{U^2/\ell_r}
-{\nu_{\mathrm{kin}}U/\ell_r^2}
-=
+{\nu_{\mathrm{kin}}U/\ell_r^2} =
 \frac{U\ell_r}{\nu_{\mathrm{kin}}}.
 $$
 
@@ -925,7 +920,7 @@ $$
 \asymp\tau^{-h}
 \longrightarrow\infty.
 }
-\tag{119.25}
+\qquad\text{(119.25)}
 $$
 
 This reproduces the characteristic growing Reynolds-number ratio identified in Addendum 1.
@@ -965,8 +960,7 @@ The physical pressure and viscous-stress calibrations depend on the energetic an
 For example, Addendum 117 identified the candidate physical shear calibration
 
 $$
-\tau_{\mathrm{visc}}
-=
+\tau_{\mathrm{visc}} =
 \frac{\mathcal E_s}{\mathcal A_sa_s}
 C_{J,s}^\Phi
 $$
@@ -985,8 +979,7 @@ The recurrence law remains
 
 $$
 \boxed{
-\Delta A_{\mathcal C}N_{\mathcal C}
-=
+\Delta A_{\mathcal C}N_{\mathcal C} =
 C_J\lambda_JN_\chi.
 }
 $$
@@ -1034,7 +1027,7 @@ $$
 \longrightarrow
 \mathcal F_J^{\mathrm{fluid}},
 }
-\tag{119.26}
+\qquad\text{(119.26)}
 $$
 
 where $\mathcal F_J^{\mathrm{fluid}}$ denotes the corresponding family of physically readable continuum fields.
@@ -1076,13 +1069,13 @@ It does not automatically violate the conservation relationships established at 
 For example, Addendum 116 gives
 
 $$
-\Delta\mathbf q=-D\,\Delta\mathbf z_M
+\Delta\mathbf q=-D\ \Delta\mathbf z_M
 $$
 
 and
 
 $$
-\Delta\mathbf k=-D\,\Delta\mathbf z_P.
+\Delta\mathbf k=-D\ \Delta\mathbf z_P.
 $$
 
 These are exact for the stipulated compatible finite count domain.
@@ -1098,8 +1091,7 @@ Its continued conservation properties must be evaluated within the corresponding
 Likewise, the R²D recurrence law remains available for any newly specified compatible complete local closure:
 
 $$
-\Delta A_{\mathcal C'}N_{\mathcal C'}
-=
+\Delta A_{\mathcal C'}N_{\mathcal C'} =
 C_{J'}\lambda_{J'}N_{\chi'}.
 $$
 
@@ -1118,8 +1110,7 @@ $$
 or
 
 $$
-\frac{N_{\chi'}}{N_{\mathcal C'}}
-=
+\frac{N_{\chi'}}{N_{\mathcal C'}} =
 \frac{N_\chi}{N_{\mathcal C}}.
 $$
 
@@ -1133,14 +1124,13 @@ It is the change in state classification required when the former boundary's phy
 
 The distinction can be expressed through two different limiting procedures.
 
-Let $v_*>0$ be the finite physical volume associated with one supporting material-inventory realization under the selected calibration.
+Let $v_{\ast}>0$ be the finite physical volume associated with one supporting material-inventory realization under the selected calibration.
 
 The projected supporting inventory is
 
 $$
-\bar q_{\mathrm{core}}(\tau)
-=
-\frac{V_{\mathrm{core}}(\tau)}{v_*}.
+\bar q_{\mathrm{core}}(\tau) =
+\frac{V_{\mathrm{core}}(\tau)}{v_{\ast}}.
 $$
 
 With
@@ -1155,13 +1145,13 @@ we obtain
 $$
 \bar q_{\mathrm{core}}(\tau)
 \asymp
-\frac{\tau^\alpha}{v_*}.
+\frac{\tau^\alpha}{v_{\ast}}.
 $$
 
 For fixed positive $\tau$, the idealized continuum limit
 
 $$
-v_*\longrightarrow0
+v_{\ast}\longrightarrow0
 $$
 
 gives
@@ -1174,7 +1164,7 @@ At every nonzero resolving volume, the mathematical idealization supplies arbitr
 
 If this limit is imposed first, the continuum can subsequently be continued toward $\tau=0$ while formally retaining an unlimited supporting count.
 
-By contrast, for every fixed finite $v_*>0$,
+By contrast, for every fixed finite $v_{\ast}>0$,
 
 $$
 \lim_{\tau\to0^+}\bar q_{\mathrm{core}}(\tau)=0.
@@ -1186,7 +1176,7 @@ $$
 \boxed{
 \lim_{\tau\to0^+}
 \left[
-\lim_{v_*\to0^+}
+\lim_{v_{\ast}\to0^+}
 \bar q_{\mathrm{core}}(\tau)
 \right]
 =\infty,
@@ -1197,14 +1187,14 @@ whereas
 
 $$
 \boxed{
-\lim_{v_*\to0^+}
+\lim_{v_{\ast}\to0^+}
 \left[
 \lim_{\tau\to0^+}
 \bar q_{\mathrm{core}}(\tau)
 \right]
 =0.
 }
-\tag{119.27}
+\qquad\text{(119.27)}
 $$
 
 These are schematic iterated limits of the projected supporting count, not actual limits through fractional realized inventory states.
@@ -1274,14 +1264,10 @@ The forced Navier–Stokes construction specifies a velocity and pressure field 
 In kinematic units, the forcing can be expressed as the residual
 
 $$
-\mathbf f_{\mathrm{res}}
-=
-\frac{\partial\mathbf u}{\partial t}
-+
-(\mathbf u\cdot\nabla)\mathbf u
--
-\nu_{\mathrm{kin}}\nabla^2\mathbf u
-+
+\mathbf f_{\mathrm{res}} =
+\frac{\partial\mathbf u}{\partial t} +
+(\mathbf u\cdot\nabla)\mathbf u -
+\nu_{\mathrm{kin}}\nabla^2\mathbf u +
 \nabla p.
 $$
 
@@ -1380,7 +1366,7 @@ $$
 \text{for continued physical description}.
 \end{gathered}
 }
-\tag{119.28}
+\qquad\text{(119.28)}
 $$
 
 The formal Navier–Stokes field may continue toward its mathematical singular limit.

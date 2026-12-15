@@ -104,7 +104,7 @@ $$\psi(\mathbf x)=\langle\mathbf x|\psi\rangle$$
 
 An active translation by a acts as
 
-$$ [T(a)\psi](x)=\psi(x-a). $$
+$$ [T(a)\psi] (x)=\psi(x-a). $$
 
 For infinitesimal displacement,
 
@@ -234,7 +234,7 @@ The two operations cannot commute.
 
 The corresponding uncertainty relation,
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 follows afterward from the general operator uncertainty relation.
 
@@ -467,7 +467,7 @@ $$\psi(\mathbf x)=\langle\mathbf x|\psi\rangle$$
 
 An active translation of the physical state by a gives
 
-$$[T(\mathbf a)\psi](\mathbf x)=\psi(\mathbf x-\mathbf a)$$
+$$[T(\mathbf a)\psi] (\mathbf x)=\psi(\mathbf x-\mathbf a)$$
 
 <!-- source_pdf_page: 2486 -->
 
@@ -680,7 +680,7 @@ $$\mathbf K\xrightarrow{\hbar}\mathbf P$$
 
 In both cases,
 
-$$ℏ$$
+$$\hbar$$
 
 converts a phase generator into a physical action-conjugate coordinate.
 
@@ -763,7 +763,7 @@ The algebra comes first from the relation between a coordinate and its continuou
 
 For any pair of self-adjoint operators A and B ,
 
-$$\Delta A\,\Delta B\ge\frac12|\langle[A,B]\rangle|$$
+$$\Delta A\ \Delta B\ge\frac12|\langle[A,B]\rangle|$$
 
 ## 59. Apply It to Position and Momentum
 
@@ -773,7 +773,7 @@ $$[X_i,P_i]=i\hbar$$
 
 one obtains
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 ## 60. Thus Heisenberg Uncertainty Comes After Translation Structure
 
@@ -800,7 +800,7 @@ It does not interpolate a hidden primitive trajectory between them.
 
 The statement
 
-$$[T(\mathbf a)\psi](\mathbf x)=\psi(\mathbf x-\mathbf a)$$
+$$[T(\mathbf a)\psi] (\mathbf x)=\psi(\mathbf x-\mathbf a)$$
 
 is a transformation law on the physical quantum projection.
 
@@ -920,7 +920,7 @@ $$[X_i,P_j]=i\hbar\delta_{ij}$$
 
 ## 82. Principle — Uncertainty Is Downstream
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 This follows after the coordinate-generator relation is established.
 
@@ -941,7 +941,7 @@ $$\mathbf K\xrightarrow{\hbar}\mathbf P$$
 
 $$ E=\hbar\omega$$
 
-$$ p = ℏk$$
+$$ p = \hbar k$$
 
 Both are downstream physical calibrations of recurrence phase.
 
@@ -998,7 +998,7 @@ $$[X_i,P_j]=i\hbar\delta_{ij}$$
 
 Derived Uncertainty Consequence
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 Not Yet Established
 
@@ -1087,7 +1087,7 @@ And finally:
 
 $$\downarrow$$
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 Quantum momentum is therefore downstream of translation.
 
@@ -1133,7 +1133,7 @@ Nothing in this relation yet requires momentum.
 
 In the position representation, translation acts as
 
-$$[T(\mathbf a)\psi](\mathbf x)=\psi(\mathbf x-\mathbf a)$$
+$$[T(\mathbf a)\psi] (\mathbf x)=\psi(\mathbf x-\mathbf a)$$
 
 Infinitesimal comparison then forces
 
@@ -1200,7 +1200,7 @@ follows directly.
 
 The Heisenberg relation
 
-$$\Delta x_i\,\Delta p_i\ge\frac\hbar2$$
+$$\Delta x_i\ \Delta p_i\ge\frac\hbar2$$
 
 comes afterward.
 

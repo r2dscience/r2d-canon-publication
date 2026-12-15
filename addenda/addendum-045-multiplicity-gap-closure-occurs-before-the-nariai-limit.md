@@ -1360,7 +1360,7 @@ $$S=\frac A{4\ell_P^2},$$
 
 we have
 
-$\Delta S_{c\mid b}=0\;\Longleftrightarrow\;A_b=A_c$.
+$\Delta S_{c\mid b}=0\ \Longleftrightarrow\ A_b=A_c$.
 
 Within spherical projection,
 

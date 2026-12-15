@@ -74,7 +74,7 @@ For a local boundary $B_n$ and its specified immediately enclosing boundary $B_{
 
 $$
 \mathcal E_{n+1\mid n,i}
-=\{\mu\in\mathcal U_{n+1}:\mu\sim i_n\},
+=\lbrace\mu\in\mathcal U_{n+1}:\mu\sim i_n\rbrace,
 \qquad
 \Theta_{n+1\mid n,i}=|\mathcal E_{n+1\mid n,i}|.
 $$
@@ -92,7 +92,7 @@ For local alternatives $i\to k$,
 $$
 \boxed{
 \Delta P_{n,i\to k}
-=\ln\!\left(
+=\ln \left(
 \frac{\Theta_{n+1\mid n,k}/W_{n,k}}
 {\Theta_{n+1\mid n,i}/W_{n,i}}
 \right)
@@ -145,11 +145,11 @@ A triple $(a,x,z)$ asserts compatibility of three boundary-specific *reads withi
 Project the admitted relation to its two adjacent descriptions:
 
 $$
-R_{01}=\{(a,x):\exists z\ (a,x,z)\in\Gamma_L\},
+R_{01}=\lbrace(a,x):\exists z\ (a,x,z)\in\Gamma_L\rbrace,
 $$
 
 $$
-R_{12}=\{(x,z):\exists a\ (a,x,z)\in\Gamma_L\}.
+R_{12}=\lbrace(x,z):\exists a\ (a,x,z)\in\Gamma_L\rbrace.
 $$
 
 Ordinary relational composition through $X$ constructs the join
@@ -157,7 +157,7 @@ Ordinary relational composition through $X$ constructs the join
 $$
 \boxed{
 J_X(\Gamma_L)=
-\{(a,x,z):(a,x)\in R_{01},\ (x,z)\in R_{12}\}
+\lbrace(a,x,z):(a,x)\in R_{01},\ (x,z)\in R_{12}\rbrace
 }.
 $$
 
@@ -169,15 +169,15 @@ Every originally admitted triple belongs to this join. The converse does not fol
 For each $x\in X$, define
 
 $$
-A_x=\{a:\exists z\ (a,x,z)\in\Gamma_L\},
+A_x=\lbrace a:\exists z\ (a,x,z)\in\Gamma_L\rbrace,
 \qquad
-Z_x=\{z:\exists a\ (a,x,z)\in\Gamma_L\},
+Z_x=\lbrace z:\exists a\ (a,x,z)\in\Gamma_L\rbrace,
 $$
 
 and
 
 $$
-\Gamma_x=\{(a,z):(a,x,z)\in\Gamma_L\}.
+\Gamma_x=\lbrace(a,z):(a,x,z)\in\Gamma_L\rbrace.
 $$
 
 Then:
@@ -192,7 +192,7 @@ $$
 
 **Proof.** Every complete admitted triple projects to an admitted pair in each adjacent relation, establishing (1). By construction, the join uses exactly the pairs already present in $R_{01}$ and $R_{12}$, so projecting it back onto either adjacent domain reproduces those relations. Every source label in the join comes from $R_{01}$; every target label comes from $R_{12}$. Conversely, each such label occurs in some original triple. This gives (2).
 
-For a fixed $x$, the join contains precisely $A_x\times\{x\}\times Z_x$, while the complete enclosing relation contains precisely $\Gamma_x$ at that label. Equality holds for the entire relation if and only if the two agree at every $x$, giving (3). $\square$
+For a fixed $x$, the join contains precisely $A_x\times\lbrace x\rbrace\times Z_x$, while the complete enclosing relation contains precisely $\Gamma_x$ at that label. Equality holds for the entire relation if and only if the two agree at every $x$, giving (3). $\square$
 
 The theorem does not require the enclosing relation to be rectangular. Rather, it says that *unrestricted composition through the intermediate label is justified only when rectangularity has already been supplied by the enclosing relation*.
 
@@ -201,7 +201,7 @@ Let $\pi_2:Z\to\mathcal M_2$ be the fixed target readable classification. Define
 
 $$
 W_2^{R}(s)=
-|\{z\in\operatorname{pr}_Z(R):\pi_2(z)=s\}|.
+|\lbrace z\in\mathrm{pr}_Z(R):\pi_2(z)=s\rbrace|.
 $$
 
 Then
@@ -219,32 +219,32 @@ These are finite-set relational identities. Their significance for R²D is deter
 Let
 
 $$
-A=\{a,b\},\qquad X=\{x\},\qquad Z=\{u,v\},
+A=\lbrace a,b\rbrace,\qquad X=\lbrace x\rbrace,\qquad Z=\lbrace u,v\rbrace,
 $$
 
 and let the enclosing owner admit only
 
 $$
-\Gamma_L=\{(a,x,u),(b,x,v)\}.
+\Gamma_L=\lbrace(a,x,u),(b,x,v)\rbrace.
 $$
 
 The two adjacent projections are
 
 $$
-R_{01}=\{(a,x),(b,x)\},\qquad
-R_{12}=\{(x,u),(x,v)\}.
+R_{01}=\lbrace(a,x),(b,x)\rbrace,\qquad
+R_{12}=\lbrace(x,u),(x,v)\rbrace.
 $$
 
 Joining on $x$ generates
 
 $$
 J_X(\Gamma_L)=
-\{(a,x,u),(a,x,v),(b,x,u),(b,x,v)\}.
+\lbrace(a,x,u),(a,x,v),(b,x,u),(b,x,v)\rbrace.
 $$
 
 The combinations $(a,x,v)$ and $(b,x,u)$ have no enclosing admission. They arise from recombining true partial comparisons as though agreement on $x$ supplied the entire enclosing relation.
 
-Yet both the correct and erroneous relations have target image $\{u,v\}$. For any fixed $\pi_2$, all represented target-native multiplicities agree. The intermediate boundary still has one native identity $x$; the spurious comparisons are not additional native states of $B_1$ or $B_2$.
+Yet both the correct and erroneous relations have target image $\lbrace u,v\rbrace$. For any fixed $\pi_2$, all represented target-native multiplicities agree. The intermediate boundary still has one native identity $x$; the spurious comparisons are not additional native states of $B_1$ or $B_2$.
 
 The error is therefore **not necessarily a wrong count of target states**. It is the attribution of admissible relationships that the enclosing boundary does not define.
 
@@ -258,8 +258,8 @@ For a supplied comparison relation $R$ and a source readable classification $\pi
 
 $$
 \mathcal E_R(i)=
-\{z\in Z:\exists a\in\pi_A^{-1}(i),\ \exists x\in X,
-\ (a,x,z)\in R\}.
+\lbrace z\in Z:\exists a\in\pi_A^{-1}(i),\ \exists x\in X,
+\ (a,x,z)\in R\rbrace.
 $$
 
 Count distinct enclosing native identities, not the number of triples:
@@ -282,21 +282,21 @@ for every $i$, although the unconditioned global target-native images are equal.
 For a numerical witness, take
 
 $$
-A=\{a,b\},\quad X=\{x\},\quad Z=\{u,v,w\},
+A=\lbrace a,b\rbrace,\quad X=\lbrace x\rbrace,\quad Z=\lbrace u,v,w\rbrace,
 $$
 
 $$
-\Gamma_L=\{(a,x,u),(b,x,v),(b,x,w)\}.
+\Gamma_L=\lbrace(a,x,u),(b,x,v),(b,x,w)\rbrace.
 $$
 
 Let $\pi_A$ distinguish $a$ from $b$. The correct and unrestricted-join counts are:
 
 | Local class | Direct compatible target image | Direct count | Join compatible target image | Join count |
 |---|---|---:|---|---:|
-| $a$ | $\{u\}$ | $1$ | $\{u,v,w\}$ | $3$ |
-| $b$ | $\{v,w\}$ | $2$ | $\{u,v,w\}$ | $3$ |
+| $a$ | $\lbrace u\rbrace$ | $1$ | $\lbrace u,v,w\rbrace$ | $3$ |
+| $b$ | $\lbrace v,w\rbrace$ | $2$ | $\lbrace u,v,w\rbrace$ | $3$ |
 
-Both relations still have the same *global* target image $\{u,v,w\}$. If $u,v,w$ belong to one target readable class, that class has native multiplicity three in both descriptions.
+Both relations still have the same *global* target image $\lbrace u,v,w\rbrace$. If $u,v,w$ belong to one target readable class, that class has native multiplicity three in both descriptions.
 
 To read these numbers as Part I's **adjacent-boundary** possibility, an additional physical count specification is required: $a,b$ must be the locally readable alternatives at $B_n$; $u,v,w$ must be distinct native realizations of its immediately enclosing $B_{n+1}$; and $x$ must serve only as a comparison interface for that one enclosing relation, not as a further intervening native boundary. Under that explicit specification,
 
@@ -398,8 +398,8 @@ Let $\widehat\Gamma$ be a model's represented compatibility relation. Its scenar
 
 $$
 N_{\mathrm{model}}(s)
-=|\{\omega\in\Omega_{\mathrm{model}}:
-\widehat\pi(\omega)=s\}|
+=|\lbrace\omega\in\Omega_{\mathrm{model}}:
+\widehat\pi(\omega)=s\rbrace|
 $$
 
 belongs to that model until a physical boundary mapping justifies some further interpretation. In particular, neither the cardinality of sampled branches nor their normalized weights independently determines $W_B$, $\Theta_{n+1\mid n,i}$, or actual occupancy.
@@ -483,10 +483,10 @@ All calculations in Sections 122.5–122.6 can be reproduced by enumerating fini
 |---|---|
 | Two-target direct comparison | Two admitted triples |
 | Two-target adjacent join | Four triples, two inadmissible |
-| Two-target global native image | $\{u,v\}$ under both relations |
+| Two-target global native image | $\lbrace u,v\rbrace$ under both relations |
 | Three-target direct comparison | Three admitted triples |
 | Three-target adjacent join | Six triples |
-| Three-target global native image | $\{u,v,w\}$ under both relations |
+| Three-target global native image | $\lbrace u,v,w\rbrace$ under both relations |
 | Condition on local $a$ | Direct $1$; unrestricted join $3$ |
 | Condition on local $b$ | Direct $2$; unrestricted join $3$ |
 | With $W_{n,a}=W_{n,b}=1$ at the specified adjacent boundary pair | Direct $\Delta P_{a\to b}=\ln 2$; incorrect join $0$ |

@@ -117,7 +117,7 @@ It is an enclosing organization of compatible possibility, constraint, and occup
 The boundary defines the native multiplicity landscape
 
 $$
-\{W_{B,i}\}.
+\lbrace W_{B,i}\rbrace.
 $$
 
 Compatibility with enclosing realizations determines the available possibilities.
@@ -173,16 +173,14 @@ Part III interprets this distribution as the physical read of an enclosing occup
 For equal native local multiplicities, the relative occupancy of two height classes can be written
 
 $$
-\frac{c(z_2)}{c(z_1)}
-=
+\frac{c(z_2)}{c(z_1)} =
 e^{A_{z_2\mid z_1}},
 $$
 
 with the conventional thermodynamic calibration
 
 $$
-A_{z_2\mid z_1}
-=
+A_{z_2\mid z_1} =
 -\frac{mg(z_2-z_1)}{k_BT}.
 $$
 
@@ -465,14 +463,14 @@ Now consider two enclosing native domains:
 
 $$
 \Gamma_A=
-\mathbb Z_4\times\mathbb Z_4\times\{0,1\},
+\mathbb Z_4\times\mathbb Z_4\times\lbrace0,1\rbrace,
 $$
 
 and
 
 $$
 \Gamma_B=
-\mathbb Z_4\times\mathbb Z_4\times\{0,1,2\}.
+\mathbb Z_4\times\mathbb Z_4\times\lbrace0,1,2\rbrace.
 $$
 
 The final coordinate represents an additional compatible subordinate distinction that the phase read does not resolve.
@@ -529,9 +527,8 @@ Different action values label different recurrent structures.
 For example,
 
 $$
-T_{\mathbf I}^2
-=
-\{(\theta_1,\theta_2):\theta_i\pmod{2\pi}\}
+T_{\mathbf I}^2 =
+\lbrace(\theta_1,\theta_2):\theta_i\pmod{2\pi}\rbrace
 $$
 
 at fixed
@@ -606,8 +603,7 @@ Three distinct objects must therefore remain separate:
 Modern Einstein–Brillouin–Keller quantization includes additional phase corrections:
 
 $$
-\oint_{\gamma_i}p\cdot dq
-=
+\oint_{\gamma_i}p\cdot dq =
 \left(n_i+\frac{\mu_i}{4}\right)h,
 $$
 

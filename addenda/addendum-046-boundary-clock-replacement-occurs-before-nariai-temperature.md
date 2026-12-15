@@ -1145,7 +1145,10 @@ Derived Near-Nariai Scaling
 
 For
 
-$$\begin{aligned}\epsilon&=1-q,\\N_{\mathrm{stat}}&=\epsilon/2+O(\epsilon^2),\\\kappa_b^{(0)}&=(c^2\sqrt\Lambda/2)\epsilon+O(\epsilon^2),\\\kappa_c^{(0)}&=(c^2\sqrt\Lambda/2)\epsilon+O(\epsilon^2).\end{aligned}$$
+$$\begin{aligned}\epsilon&=1-q,\\
+N_{\mathrm{stat}}&=\epsilon/2+O(\epsilon^2),\\
+\kappa_b^{(0)}&=(c^2\sqrt\Lambda/2)\epsilon+O(\epsilon^2),\\
+\kappa_c^{(0)}&=(c^2\sqrt\Lambda/2)\epsilon+O(\epsilon^2).\end{aligned}$$
 
 and
 

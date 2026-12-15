@@ -229,11 +229,11 @@ They occupy different logical positions.
 
 Consider the horizon macrostate landscape
 
-$$\{W_{H,i}\}.$$
+$$\lbrace W_{H,i}\rbrace.$$
 
 Its logarithmic form is
 
-$$\{S_{H,i}\},$$
+$$\lbrace S_{H,i}\rbrace,$$
 
 where
 
@@ -662,7 +662,7 @@ These must remain separate.
 
 Thus
 
-$$P_H=R_H\;\not\Rightarrow\;W_E=W_H.$$
+$$P_H=R_H\ \not\Rightarrow\ W_E=W_H.$$
 
 A Schwarzschild horizon may be completely retained while remaining well below its enclosing multiplicity
 limit.

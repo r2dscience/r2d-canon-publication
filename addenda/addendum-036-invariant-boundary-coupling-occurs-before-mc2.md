@@ -116,7 +116,7 @@ where b > 0 is also unknown.
 
 Mechanical work and momentum satisfy
 
-$$dE=F\,dx,\qquad F=\frac{dp}{dt},$$
+$$dE=F\ dx,\qquad F=\frac{dp}{dt},$$
 
 and therefore
 
@@ -574,7 +574,7 @@ The remaining normalization is b.
 
 For a mechanical displacement,
 
-$$dE=F\,dx.$$
+$$dE=F\ dx.$$
 
 Momentum changes according to
 
@@ -735,9 +735,9 @@ It was not assumed.
 
 The two oriented mechanical coordinates are now
 
-$$\Pi_+=mc\,e^\xi,$$
+$$\Pi_+=mc\ e^\xi,$$
 
-$$\Pi_-=mc\,e^{-\xi}.$$
+$$\Pi_-=mc\ e^{-\xi}.$$
 
 These are not two hidden particles or two independent material momenta.
 
@@ -1088,11 +1088,11 @@ $$m\longrightarrow0,\qquad\xi\longrightarrow+\infty,$$
 
 while
 
-$$mc\,e^\xi$$
+$$mc\ e^\xi$$
 
 remains finite and
 
-$$mc\,e^{-\xi}\longrightarrow0.$$
+$$mc\ e^{-\xi}\longrightarrow0.$$
 
 Thus the massless branch is the one-sided projection limit of the two-sided massive relation.
 
@@ -1497,7 +1497,7 @@ $$E=bcQ;$$
 
 8. force and work satisfy
 
-$$F=\frac{dp}{dt},\qquad dE=F\,dx.$$
+$$F=\frac{dp}{dt},\qquad dE=F\ dx.$$
 
 Then
 
@@ -1558,7 +1558,7 @@ $$m=\left.\frac{dp}{dv}\right|_{v=0};$$
 
      • mechanical work
 
-$$dE=F\,dx.$$
+$$dE=F\ dx.$$
 
 These are independent physical calibrations.
 

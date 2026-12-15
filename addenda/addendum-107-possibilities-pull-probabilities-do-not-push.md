@@ -163,7 +163,7 @@ $$
 Hence $\Theta_i^{(60)}q_i^+=\Theta_{i+1}^{(60)}q_{i+1}^-$. The exchange chain's stationary weights for this specified selection rule are
 
 $$
-p_i^*=\frac{\Theta_i^{(60)}}{\binom{100}{60}}.
+p_i^{\ast}=\frac{\Theta_i^{(60)}}{\binom{100}{60}}.
 $$
 
 At five and six tails,
@@ -171,7 +171,7 @@ At five and six tails,
 $$
 q_5^+=275,\qquad q_6^-=216,
 \qquad
-\boxed{\frac{p_6^*}{p_5^*}
+\boxed{\frac{p_6^{\ast}}{p_5^{\ast}}
 =\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}}
 =\frac{275}{216}.}
 $$
@@ -194,7 +194,7 @@ $$
 K^{(\varepsilon)}=(1-\varepsilon)I+\varepsilon K
 $$
 
-retains the same stationary distribution $p^*$ while changing how often the exchange part of the rule runs. Since $p^*K=p^*$, one has $p^*K^{(\varepsilon)}=p^*$. Thus even the complete stationary state ratio does not specify the next realization or a unique local transition timescale.
+retains the same stationary distribution $p^{\ast}$ while changing how often the exchange part of the rule runs. Since $p^{\ast}K=p^{\ast}$, one has $p^{\ast}K^{(\varepsilon)}=p^{\ast}$. Thus even the complete stationary state ratio does not specify the next realization or a unique local transition timescale.
 
 ## 107.5. What Lumpability Actually Establishes
 

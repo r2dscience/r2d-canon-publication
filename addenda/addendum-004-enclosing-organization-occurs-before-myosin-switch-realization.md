@@ -33,11 +33,11 @@ from an experimental problem in muscle.
 
 Spectroscopic probes attached to myosin resolved two biochemical-mechanical states of the myosin switch,
 
-$M_1\equiv M_1\!\cdot D\!\cdot P_i$
+$M_1\equiv M_1 \cdot D \cdot P_i$
 
 and
 
-$M_2\equiv A\!\cdot M_2\!\cdot D$,
+$M_2\equiv A \cdot M_2 \cdot D$,
 
 and directly measured the distribution of myosin molecules between them.
 
@@ -158,11 +158,11 @@ emerged.
 
 The experiment distinguished two states of the myosin switch:
 
-$M_1\equiv M_1\!\cdot D\!\cdot P_i$
+$M_1\equiv M_1 \cdot D \cdot P_i$
 
 and
 
-$M_2\equiv A\!\cdot M_2\!\cdot D$.
+$M_2\equiv A \cdot M_2 \cdot D$.
 
 The spectroscopic probe reported the orientation and dynamics associated with these states and allowed
 their relative populations to be resolved.
@@ -976,11 +976,11 @@ adjacent scales.
 
 Two states of the myosin switch,
 
-$$M_1\!\cdot D\!\cdot P_i$$
+$$M_1 \cdot D \cdot P_i$$
 
 and
 
-$$A\!\cdot M_2\!\cdot D,$$
+$$A \cdot M_2 \cdot D,$$
 
 were spectroscopically distinguished and their relative occupancies measured directly.
 

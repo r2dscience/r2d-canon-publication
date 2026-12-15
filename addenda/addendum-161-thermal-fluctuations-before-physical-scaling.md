@@ -34,7 +34,7 @@ The R²D law is independent of the particular multiplicity landscape through whi
 Here a complete enclosing replacement relation is shown to preserve the native possible-count measure when its reference realizations have equal extension support. Transitive interchangeability supplies a sufficient condition for that equality. A common normalized measure of distinguishability and realized recurrence, together with an additive enclosing comparison of their products, gives an inverse quadratic concentration as an effective reference multiplicity. For a factorized binary occupancy landscape, this construction yields the candidate muscle scaling coefficient $\alpha_M=[N\sum_k p_k^2]^{-1}$. In the broad Gaussian limit, the native count cancels against the variance of fractional occupancy and the physical prediction is
 
 $$
-\boxed{\frac{a_H}{F_0}\simeq 2\sqrt{\pi}\,\sigma_x.}
+\boxed{\frac{a_H}{F_0}\simeq 2\sqrt{\pi}\ \sigma_x.}
 $$
 
 The coefficient is not fitted. Its value follows from the specified count construction, not from the primitive law alone. The prediction identifies a possible quantitative connection between shortening heat and the enclosing thermal background without importing a physical friction law. Stall binding and thermal fluctuations offer independent candidate reads of the same comparison multiplicity, subject to matched boundaries and mechanical constraints. Empirical evidence establishes condition-dependent Hill curvature but does not yet establish the predicted proportionality. A further conditional thermal calibration connects the fluctuation–scaling relation to the primitive occurrence-nonreciprocity law: the shortening-associated background increment per fixed enclosing mechanical occurrence scales with the Hill coefficient, whereas its rate at zero load is independent of that coefficient when binding, native recurrence and thermal calibration are fixed. This distinguishes directed movement, reciprocal fluctuations, and irreversible realization. The significance of the construction for fundamental constants is a proposed extension, not a numerical derivation of the electromagnetic coupling.
@@ -46,25 +46,25 @@ Addenda 158 and 159 separate bound closure from its downstream force and couplin
 $$
 \Delta A=C_{n+1}\lambda_{n+1}\rho_{n+1|n},
 \qquad
-C_{n+1}=C_{n+1}^{\rm out}+C_{n+1}^{\Phi}.
-\tag{161.1}
+C_{n+1}=C_{n+1}^{\mathrm{out}}+C_{n+1}^{\Phi}.
+\qquad\text{(161.1)}
 $$
 
 The complete constraint enters the recurrence comparison; only the productive component enters local retention. Part II already identifies the physical muscle reads of the productive and background-associated constraints with external force and Hill's shortening-heat coefficient, respectively. Under its mechanical calibration,
 
 $$
 (F_0-F)dr=(F+a_H)V.
-\tag{161.2}
+\qquad\text{(161.2)}
 $$
 
 At unloaded shortening, for consistently normalized native recurrence $r_0$,
 
 $$
 \boxed{\alpha_M=\frac{a_H}{F_0}=\frac{dr_0}{V_0}.}
-\tag{161.3}
+\qquad\text{(161.3)}
 $$
 
-Baker (2022) identifies this ratio with the ergodicity factor $a_e$ through the effective displacement $d_{\rm eff}=d/(a_eN)$ [1]. Baker (2024) separately employs the ergodicity factor in the transient nonergodic force read [2]. Their correspondence under matched conditions is a candidate independent test developed in Addendum 160.
+Baker (2022) identifies this ratio with the ergodicity factor $a_e$ through the effective displacement $d_{\mathrm{eff}}=d/(a_eN)$ [1]. Baker (2024) separately employs the ergodicity factor in the transient nonergodic force read [2]. Their correspondence under matched conditions is a candidate independent test developed in Addendum 160.
 
 The native ATP-supported switch recurrence in the Hill dictionary, the reciprocal thermal-background fluctuation reference, and the encompassing shortening occurrence are distinct. Their proposed correspondence is a physical compatibility mapping, not identification of their clocks. Friction is not a primitive of R²D. Its physical read concerns the background-associated constraint. The ATP-supported asymmetric chemical background sustains recurrence; the thermal background defines the compatibility of reciprocal fluctuations and receives shortening-associated heat. At active stall, the productive mechanical asymmetry vanishes while chemical turnover can persist. The active stall force is a binding–retention read, not a direct read of the full free energy of ATP hydrolysis.
 
@@ -77,7 +77,7 @@ Let $J$ own a finite native reference domain $X$ with $K$ possible records. Its 
 $$
 K_j=|X_j|,\qquad K=\sum_jK_j,
 \qquad p_j=K_j/K.
-\tag{161.4}
+\qquad\text{(161.4)}
 $$
 
 The records are formal compatible realizations, not persistent subordinate protagonists. The classification and the complete replacement relation belong to the enclosing boundary.
@@ -86,15 +86,15 @@ Let $G(x,y)$ count compatible replacement extensions between reference presentat
 
 $$
 s(x)=\sum_{y\in X}G(x,y),\qquad
-w_j^{\rm poss}=\frac{\sum_{x\in X_j}s(x)}{\sum_{x\in X}s(x)}.
-\tag{161.5}
+w_j^{\mathrm{poss}}=\frac{\sum_{x\in X_j}s(x)}{\sum_{x\in X}s(x)}.
+\qquad\text{(161.5)}
 $$
 
 **Proposition 1 (measure preservation).** If the enclosing replacement relation supplies equal positive extension support $s(x)=s_0$ for every native reference record, then the possible recurrence measure equals the native compatibility measure:
 
 $$
-w_j^{\rm poss}=\frac{K_js_0}{Ks_0}=p_j.
-\tag{161.6}
+w_j^{\mathrm{poss}}=\frac{K_js_0}{Ks_0}=p_j.
+\qquad\text{(161.6)}
 $$
 
 Equal support can follow from a transitive symmetry of the complete relation. If a group of permutations of $X$ preserves $G$ and acts transitively on $X$, then $s(gx)=s(x)$ by relabeling the summation. Transitivity makes the support constant.
@@ -109,57 +109,57 @@ The R²D distinction–recurrence product admits a class-resolved realization. N
 
 $$
 \lambda_j=p_j,\qquad \nu_j=\nu w_j.
-\tag{161.7}
+\qquad\text{(161.7)}
 $$
 
 If the encompassing comparison admits an additive read of the class products (rather than the product of their separately summed factors), then
 
 $$
-\frac{c_{\rm resolved}}{\nu}=\sum_j p_jw_j.
-\tag{161.8}
+\frac{c_{\mathrm{resolved}}}{\nu}=\sum_j p_jw_j.
+\qquad\text{(161.8)}
 $$
 
 Under measure-preserving replacement this becomes the quadratic concentration
 
 $$
 L_2=\sum_jp_j^2=\frac{\sum_jK_j^2}{K^2}.
-\tag{161.9}
+\qquad\text{(161.9)}
 $$
 
 Define the effective multiplicity of equally weighted reference classes that would give the same concentration:
 
 $$
-\boxed{M_{\rm eff}=\frac{1}{L_2}.}
-\tag{161.10}
+\boxed{M_{\mathrm{eff}}=\frac{1}{L_2}.}
+\qquad\text{(161.10)}
 $$
 
-For $m$ nonempty classes, $1\le M_{\rm eff}\le m$, with the upper equality at uniform weights. Noninteger effective multiplicities are admissible. The same expression counts the same-class fraction of a Cartesian paired-reference domain, but independent successive physical observations are not required for the class-product construction.
+For $m$ nonempty classes, $1\le M_{\mathrm{eff}}\le m$, with the upper equality at uniform weights. Noninteger effective multiplicities are admissible. The same expression counts the same-class fraction of a Cartesian paired-reference domain, but independent successive physical observations are not required for the class-product construction.
 
 This is a specified realization of the primitive product. The normalized distinguishability assignment, measure-preserving realization, and additive class comparison are substantive conditions; they do not follow from bare multiplicity or reciprocity alone.
 
 In the muscle dictionary, let $N$ be the native switch recurrence multiplicity of the selected mechanical–chemical enclosure and $d$ its native displacement reference. If the class interval is $d_j=dp_j$ and the realized class recurrence weights are $w_j$, the mean effective displacement is
 
 $$
-d_{\rm eff}=\sum_jw_jd_j=d\sum_jp_jw_j.
-\tag{161.11}
+d_{\mathrm{eff}}=\sum_jw_jd_j=d\sum_jp_jw_j.
+\qquad\text{(161.11)}
 $$
 
-Under the published unloaded recurrence mapping $V_0=Nr_0d_{\rm eff}$, equations (161.3) and (161.11) give
+Under the published unloaded recurrence mapping $V_0=Nr_0d_{\mathrm{eff}}$, equations (161.3) and (161.11) give
 
 $$
 \alpha_M=\frac{1}{N\sum_jp_jw_j}.
-\tag{161.12}
+\qquad\text{(161.12)}
 $$
 
 For measure-preserving realization, this reduces to
 
 $$
-\boxed{\alpha_M=\frac{M_{\rm eff}}{N}
+\boxed{\alpha_M=\frac{M_{\mathrm{eff}}}{N}
 =\frac{1}{N\sum_jp_j^2}.}
-\tag{161.13}
+\qquad\text{(161.13)}
 $$
 
-The physical identification of the class interval and its recurrence weighting is a hypothesis. It must be established independently of shortening velocity and heat. The construction does not introduce a friction force to select $M_{\rm eff}$. In particular, adjacent steps in the ordinary binary fractional occupancy coordinate have uniform size $1/N$. The assignment $d_j=dp_j$ is instead a proposed encompassing mechanical reference interval for a class, not the spacing between adjacent occupancy labels. The two classifications must not be conflated. A native count domain, independent mechanical calibration of class-resolved displacement, and the realized recurrence weights would be needed to select this assignment. The fixed Gaussian slope in (161.22) is conditional on that selection; it is not predicted by the occupancy histogram alone.
+The physical identification of the class interval and its recurrence weighting is a hypothesis. It must be established independently of shortening velocity and heat. The construction does not introduce a friction force to select $M_{\mathrm{eff}}$. In particular, adjacent steps in the ordinary binary fractional occupancy coordinate have uniform size $1/N$. The assignment $d_j=dp_j$ is instead a proposed encompassing mechanical reference interval for a class, not the spacing between adjacent occupancy labels. The two classifications must not be conflated. A native count domain, independent mechanical calibration of class-resolved displacement, and the realized recurrence weights would be needed to select this assignment. The fixed Gaussian slope in (161.22) is conditional on that selection; it is not predicted by the occupancy histogram alone.
 
 ## 161.4. Binary compatibility as a particular realization
 
@@ -167,7 +167,7 @@ Let the independently selected native domain admit $N$ binary distinctions with 
 
 $$
 p_k=\binom Nk q^k(1-q)^{N-k}.
-\tag{161.14}
+\qquad\text{(161.14)}
 $$
 
 This is a possible-count landscape of the encompassing binary comparison. It is not a new term in (161.1), nor a claim that all thermodynamic ensembles have independently factorizable states.
@@ -179,10 +179,10 @@ $$
 =4^{-N}\binom{2N}{N},
 \qquad
 \alpha_M=\frac{4^N}{N\binom{2N}{N}}.
-\tag{161.15}
+\qquad\text{(161.15)}
 $$
 
-For large $N$, the central binomial asymptotic gives $M_{\rm eff}\sim\sqrt{\pi N}$ and $\alpha_M\sim\sqrt{\pi/N}$.
+For large $N$, the central binomial asymptotic gives $M_{\mathrm{eff}}\sim\sqrt{\pi N}$ and $\alpha_M\sim\sqrt{\pi/N}$.
 
 | Native comparison multiplicity | Candidate unbiased coefficient |
 |---:|---:|
@@ -204,23 +204,23 @@ For the ideal ergodic stall binding read, let $B^\circ$ denote a favorable bindi
 
 $$
 \frac{W_N(k+1)}{W_N(k)}=\frac{N-k}{k+1}.
-\tag{161.16}
+\qquad\text{(161.16)}
 $$
 
 Away from occupancy endpoints, the large-count binding isotherm in the positive favorable-binding convention is
 
 $$
-F_{\rm iso}(x)d=N\left[B^\circ+k_BT\ln\frac{1-x}{x}\right],
+F_{\mathrm{iso}}(x)d=N\left[B^\circ+k_BT\ln\frac{1-x}{x}\right],
 \qquad x=k/N.
-\tag{161.17}
+\qquad\text{(161.17)}
 $$
 
-Here $F_{\rm iso}(x)$ denotes the force along the specified binding isotherm, not the time-dependent force during an isometric contraction. The selected stall read is a point on this comparison. At fixed chemical activities and temperature,
+Here $F_{\mathrm{iso}}(x)$ denotes the force along the specified binding isotherm, not the time-dependent force during an isometric contraction. The selected stall read is a point on this comparison. At fixed chemical activities and temperature,
 
 $$
-N_{\rm bind}=-\frac{d}{k_BT}x(1-x)
-\frac{\partial F_{\rm iso}}{\partial x}.
-\tag{161.18}
+N_{\mathrm{bind}}=-\frac{d}{k_BT}x(1-x)
+\frac{\partial F_{\mathrm{iso}}}{\partial x}.
+\qquad\text{(161.18)}
 $$
 
 For the factorized ensemble at a fixed conjugate force, $\langle x\rangle=q$ and
@@ -228,16 +228,16 @@ For the factorized ensemble at a fixed conjugate force, $\langle x\rangle=q$ and
 $$
 \sigma_x^2=\frac{q(1-q)}{N},
 \qquad
-N_{\rm fluct}=\frac{q(1-q)}{\sigma_x^2}.
-\tag{161.19}
+N_{\mathrm{fluct}}=\frac{q(1-q)}{\sigma_x^2}.
+\qquad\text{(161.19)}
 $$
 
 Matched binding and fluctuation domains therefore admit the conditional response–variance identity
 
 $$
-\boxed{-\frac{d}{k_BT}\left.\frac{\partial F_{\rm iso}}{\partial x}\right|_{x=q}
+\boxed{-\frac{d}{k_BT}\left.\frac{\partial F_{\mathrm{iso}}}{\partial x}\right|_{x=q}
 \sigma_x^2=1.}
-\tag{161.20}
+\qquad\text{(161.20)}
 $$
 
 This is a consistency relation of the ideal binary model, not a general equilibrium fluctuation theorem for ATP-driven active muscle. The response is evaluated along a matched conjugate-force isotherm; direct fixed-length fluctuations can be altered by mechanical feedback, correlations, and compliance. Measurement averaging across parallel domains also alters the variance. The two expressions cannot identify the native owner unless those differences are resolved.
@@ -250,9 +250,9 @@ For the broad binomial distribution, with $s_k^2=Nq(1-q)\gg1$ and negligible end
 
 $$
 \sum_kp_k^2\simeq\int_{-\infty}^{\infty}
-\frac{e^{-(k-Nq)^2/s_k^2}}{2\pi s_k^2}\,dk
-=\frac{1}{2\sqrt{\pi}\,s_k}.
-\tag{161.21}
+\frac{e^{-(k-Nq)^2/s_k^2}}{2\pi s_k^2}\ dk
+=\frac{1}{2\sqrt{\pi}\ s_k}.
+\qquad\text{(161.21)}
 $$
 
 The native fractional occupancy standard deviation is $\sigma_x=s_k/N$. Substitution into (161.13) eliminates the explicit native count:
@@ -260,9 +260,9 @@ The native fractional occupancy standard deviation is $\sigma_x=s_k/N$. Substitu
 $$
 \boxed{
 \alpha_M=\frac{a_H}{F_0}
-\simeq2\sqrt{\pi}\,\sigma_x.
+\simeq2\sqrt{\pi}\ \sigma_x.
 }
-\tag{161.22}
+\qquad\text{(161.22)}
 $$
 
 The candidate slope $2\sqrt{\pi}\simeq3.54491$ is not fitted. It is the normalization of the squared Gaussian occupancy measure in this specific enclosing comparison.
@@ -271,15 +271,15 @@ Within the matched isotherm and fluctuation conditions of (161.20), this can als
 
 $$
 \frac{a_H}{F_0}\simeq
-2\sqrt{\frac{\pi k_BT}{d|\partial F_{\rm iso}/\partial x|}}.
-\tag{161.23}
+2\sqrt{\frac{\pi k_BT}{d|\partial F_{\mathrm{iso}}/\partial x|}}.
+\qquad\text{(161.23)}
 $$
 
 Thus shortening-associated heat, recurrence scaling, and thermal fluctuation width admit a common candidate physical comparison:
 
 $$
-\frac{a_H}{F_0}=\frac{dr_0}{V_0}\simeq2\sqrt{\pi}\,\sigma_x.
-\tag{161.24}
+\frac{a_H}{F_0}=\frac{dr_0}{V_0}\simeq2\sqrt{\pi}\ \sigma_x.
+\qquad\text{(161.24)}
 $$
 
 The cancellation of $N$ is consistent with the independence of the primitive R²D law from any particular multiplicity landscape. It does not elevate the Gaussian numerical prefactor into the primitive law. In particular, non-Gaussian distributions with equal variance may have different quadratic concentration. The exact candidate prediction is (161.13), evaluated in the independently specified occupancy comparison; the variance relation is its broad Gaussian limit.
@@ -322,7 +322,7 @@ Part I §3.10 defines the occurrence-count efficiency of opposed legs of a compl
 $$
 \eta=\frac{\nu_L}{\nu_H},\qquad
 \delta\Phi=-\ln\eta=\ln\frac{\nu_H}{\nu_L}.
-\tag{161.25}
+\qquad\text{(161.25)}
 $$
 
 The orientation is chosen with the lower return count for the irreversible comparison. Reciprocal realization has $\eta=1$ and $\delta\Phi=0$, while irreversible realization has $0<\eta<1$ and $\delta\Phi>0$. The native multiplicity may close exactly in both cases. This is a count relation, not a definition in terms of mechanical velocity or heat.
@@ -331,7 +331,7 @@ From (161.3) and (161.22), the proposed fluctuation–movement correspondence at
 
 $$
 \boxed{V_0\sigma_x\simeq\frac{dr_0}{2\sqrt{\pi}}.}
-\tag{161.26}
+\qquad\text{(161.26)}
 $$
 
 The reciprocal fluctuation width and directed shortening rate are reciprocal physical reads of the same selected scaling relationship when $d$ and $r_0$ are held fixed. The thermal background is not an independently acting frictional object. Neither a nonzero fluctuation width nor a directed shortening velocity, however, establishes irreversible occurrence realization. A comparison of the opposed occurrence counts is required.
@@ -341,15 +341,15 @@ The reciprocal fluctuation width and directed shortening rate are reciprocal phy
 In the constant-coefficient Hill representation, the shortening-associated heat rate is
 
 $$
-\dot Q_{\rm sh}=a_HV.
-\tag{161.27}
+\dot Q_{\mathrm{sh}}=a_HV.
+\qquad\text{(161.27)}
 $$
 
 For a specified isothermal encompassing comparison in which this energetic read is completely thermalized irreversibly at temperature $T$, with no compensating entropy transfer or storage in the selected accounting, the dimensionless shortening-associated production read is
 
 $$
-\dot\Phi_{\rm sh}=\frac{a_HV}{k_BT}.
-\tag{161.28}
+\dot\Phi_{\mathrm{sh}}=\frac{a_HV}{k_BT}.
+\qquad\text{(161.28)}
 $$
 
 This is a conditional physical calibration of (161.25), not a primitive equality between background-associated constraint and background increment. Heat transfer alone is not entropy production. A reversible thermal exchange may transfer entropy without generating background, as established in Part II §§6.9–6.12 and 7.24. The selected production read must be distinguished from total chemical and mechanical irreversibility.
@@ -357,9 +357,9 @@ This is a conditional physical calibration of (161.25), not a primitive equality
 In the Gaussian realization, the candidate relation becomes
 
 $$
-\boxed{\dot\Phi_{\rm sh}\simeq
+\boxed{\dot\Phi_{\mathrm{sh}}\simeq
 \frac{2\sqrt{\pi}F_0}{k_BT}\sigma_x V.}
-\tag{161.29}
+\qquad\text{(161.29)}
 $$
 
 This connects reciprocal fluctuation width, directed movement, and irreversible realization under the stated calibration. It requires the reference fluctuation measure appropriate to the fitted Hill coefficient and mechanical comparison; a different load can change the native recurrence or the fluctuation landscape.
@@ -369,14 +369,14 @@ At zero external load, the Hill relation yields an exact cancellation independen
 $$
 a_HV_0=(\alpha_MF_0)\frac{dr_0}{\alpha_M}
 =F_0dr_0.
-\tag{161.30}
+\qquad\text{(161.30)}
 $$
 
 Consequently,
 
 $$
-\boxed{\dot\Phi_{{\rm sh},0}=\frac{F_0dr_0}{k_BT}.}
-\tag{161.31}
+\boxed{\dot\Phi_{{\mathrm{sh}},0}=\frac{F_0dr_0}{k_BT}.}
+\qquad\text{(161.31)}
 $$
 
 If the binding reference, native displacement, native recurrence rate, and temperature are unchanged, variations in the scaling coefficient redistribute shortening heat per unit distance and shortening velocity while preserving the shortening-associated production rate. This is a conditional invariant, not a claim that perturbations of real muscle preserve all these reference quantities.
@@ -386,23 +386,23 @@ If the binding reference, native displacement, native recurrence rate, and tempe
 Suppose one independently identified enclosing mechanical occurrence corresponds to a positive shortening interval $D$. In steady shortening, its occurrence rate is $r_D=V/D$. Under the thermal calibration of (161.28), with constant $a_H$ and $T$,
 
 $$
-\delta\Phi_{D,\rm sh}
-=\frac{\dot\Phi_{\rm sh}}{r_D}
+\delta\Phi_{D,\mathrm{sh}}
+=\frac{\dot\Phi_{\mathrm{sh}}}{r_D}
 =\frac{a_HD}{k_BT}
 =\alpha_M\frac{F_0D}{k_BT}.
-\tag{161.32}
+\qquad\text{(161.32)}
 $$
 
 If the selected complete occurrence comparison isolates precisely this shortening-associated irreversible contribution, Part I's logarithmic nonreciprocity law admits the corresponding efficiency read
 
 $$
 \boxed{
--\ln\eta_{D,\rm sh}=\alpha_M\frac{F_0D}{k_BT}
-\simeq 2\sqrt{\pi}\,\sigma_x\frac{F_0D}{k_BT},
+-\ln\eta_{D,\mathrm{sh}}=\alpha_M\frac{F_0D}{k_BT}
+\simeq 2\sqrt{\pi}\ \sigma_x\frac{F_0D}{k_BT},
 \qquad
-\eta_{D,\rm sh}=e^{-\alpha_M F_0D/(k_BT)}.
+\eta_{D,\mathrm{sh}}=e^{-\alpha_M F_0D/(k_BT)}.
 }
-\tag{161.33}
+\qquad\text{(161.33)}
 $$
 
 This is a candidate correspondence with the primitive count efficiency, not an independently measured opposed-leg count ratio. Independent identification of the representative closure, the occurrence interval, and the production attribution is necessary; an arbitrary distance or a reversible heat transfer cannot define the primitive efficiency. If chemical and mechanical contributions cannot be separately resolved in the complete count comparison, only the total background increment can be identified with its actual opposed-leg count ratio.

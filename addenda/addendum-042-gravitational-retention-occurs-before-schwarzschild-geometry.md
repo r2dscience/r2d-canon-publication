@@ -158,7 +158,7 @@ For weak gravity,
 
 <!-- source_pdf_page: 1447 -->
 
-$$q_G=\frac{\mu_G}{c^2r_A}+O\!\left(\frac{\mu_G^2}{c^4r_A^2}\right).$$
+$$q_G=\frac{\mu_G}{c^2r_A}+O \left(\frac{\mu_G^2}{c^4r_A^2}\right).$$
 
 Using the local rest-energy calibration from Addendum 36,
 
@@ -943,17 +943,17 @@ Suppose a local recurrent process completes NC cycles.
 
 Locally,
 
-$$N_C=f_{\mathrm{loc}}\,d\tau.$$
+$$N_C=f_{\mathrm{loc}}\ d\tau.$$
 
 The asymptotic static reference assigns
 
 <!-- source_pdf_page: 1465 -->
 
-$$N_C=f_{\infty}\,dt.$$
+$$N_C=f_{\infty}\ dt.$$
 
 Therefore,
 
-$$f_{\mathrm{loc}}\,d\tau=f_{\infty}\,dt.$$
+$$f_{\mathrm{loc}}\ d\tau=f_{\infty}\ dt.$$
 
 Hence,
 
@@ -997,7 +997,7 @@ $$dt=d\Omega=0.$$
 
 Therefore,
 
-$$d\ell_r=H\,dr_A.$$
+$$d\ell_r=H\ dr_A.$$
 
 Since
 

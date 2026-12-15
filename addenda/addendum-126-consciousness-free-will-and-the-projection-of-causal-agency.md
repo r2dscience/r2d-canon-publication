@@ -73,7 +73,7 @@ That proposed identification is broader than human consciousness and is not prov
 A **recorded experience** is a retained, boundary-specific projection of encountered enclosing organization. Schematically, for an enclosing realization $\omega$ and a local read boundary $A$,
 
 $$
-e_A=\sigma_A(\omega),\qquad h_A=\operatorname{Record}_A(e_A).
+e_A=\sigma_A(\omega),\qquad h_A=\mathrm{Record}_A(e_A).
 $$
 
 The maps are proposed physical comparison relations, not new R²D primitives. A record does not reproduce the complete $\omega$ and cannot acquire causal ownership of the world by representing it.
@@ -90,12 +90,12 @@ This definition adds a recursive relation:
 
 $$
 \boxed{
-\text{enclosing read}\ \longrightarrow\
-\text{retained projection}\ \longrightarrow\
-\text{prospective constraint}\ \longrightarrow\
+\text{enclosing read}\ \longrightarrow\quad
+\text{retained projection}\ \longrightarrow\quad
+\text{prospective constraint}\ \longrightarrow\quad
 \text{locally realized response}.
 }
-\tag{126.1}
+\qquad\text{(126.1)}
 $$
 
 The prospective possibilities are not produced by the representation or projected into physical existence by a forecast. They belong to enclosing compatibility; a model surveys them imperfectly. The controller's own implemented goal can participate in how it constrains its response without becoming the primitive origin of the surrounding situation.
@@ -110,14 +110,14 @@ Fix one complete enclosing compatibility specification $\Gamma_B$. Let $h$ denot
 
 $$
 \Gamma_{B\mid h,u}
-=\{\omega\in\Gamma_B:\omega\text{ is compatible with }h,u\}.
+=\lbrace\omega\in\Gamma_B:\omega\text{ is compatible with }h,u\rbrace.
 $$
 
 **Proposition 1 — Controller-conditioned admission.** For every admitted controller and record,
 
 $$
 \boxed{\Gamma_{B\mid h,u}\subseteq\Gamma_B.}
-\tag{126.2}
+\qquad\text{(126.2)}
 $$
 
 **Proof.** Membership in the conditioned set requires membership in $\Gamma_B$. $\square$
@@ -169,8 +169,8 @@ $$
 Here $u'$ is a subsequent controller configuration, not a new free-standing source of physical possibility. If the revision is realized within an enclosing specification $B$, its complete comparison must admit $u'$:
 
 $$
-\boxed{u'\in\operatorname{pr}_{U'}\Gamma_B.}
-\tag{126.3}
+\boxed{u'\in\mathrm{pr}_{U'}\Gamma_B.}
+\qquad\text{(126.3)}
 $$
 
 The revision mechanism also has its own physically admitted configurations and constraints. Self-modification may increase the range of locally realizable behaviors without producing independence from the enclosing organization in which modification is possible.
@@ -197,11 +197,11 @@ Both cases obey the relevant ordering:
 
 $$
 \boxed{
-\text{enclosing admissibility}\ \longrightarrow\
-\text{generator realization and read}\ \longrightarrow\
+\text{enclosing admissibility}\ \longrightarrow\quad
+\text{generator realization and read}\ \longrightarrow\quad
 \text{controller action}.
 }
-\tag{126.4}
+\qquad\text{(126.4)}
 $$
 
 Randomization can change which action is selected and can alter observed transition frequencies. It does not create those actions, establish their native count identity, or emancipate the controller from enclosing constraint. Addendum 107's distinction applies: **probabilities do not push**. A normalized weight or random draw does not acquire organizing causal priority by being useful for prediction.

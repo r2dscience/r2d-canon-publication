@@ -50,14 +50,14 @@ Part I defines distinguishable native states and their enclosing compatibility b
 $$
 \Delta\mathbf x=-D\Delta\mathbf z,
 \qquad \mathbf 1^{\mathsf T}D=0.
-\tag{153.1}
+\qquad\text{(153.1)}
 $$
 
 For a completed return of the selected regional classification, $\Delta\mathbf x=0$, so the interfacial output is a cycle:
 
 $$
 \boxed{D\Delta\mathbf z=0.}
-\tag{153.2}
+\qquad\text{(153.2)}
 $$
 
 The closed outputs form $Z_1=\ker D$. In Addendum 152, states, one-step processes, and complete processes are separate count domains, and an enclosing owner—not arbitrary composition of adjacent observations—specifies which whole comparisons are admissible.
@@ -76,7 +76,7 @@ Now admit complete oriented two-dimensional closure records, whose boundaries ar
 
 $$
 \boxed{\partial_1\partial_2=0}
-\tag{153.3}
+\qquad\text{(153.3)}
 $$
 
 states that a complete two-dimensional attachment has no unbalanced one-dimensional endpoint incidence.
@@ -98,7 +98,7 @@ Introduce four oriented recurrence classes $a_1,b_1,a_2,b_2$, each with a formal
 
 $$
 \boxed{\mathcal C_J=[a_1,b_1][a_2,b_2]}
-\tag{153.4}
+\qquad\text{(153.4)}
 $$
 
 where $[a,b]=aba^{-1}b^{-1}$ denotes a **word** of compatible oriented occurrences, not a numerical Poisson bracket or quantum commutator.
@@ -109,14 +109,14 @@ $$
 \mathcal C_J=
  a_1b_1a_1^{-1}b_1^{-1}
  a_2b_2a_2^{-1}b_2^{-1}.
-\tag{153.5}
+\qquad\text{(153.5)}
 $$
 
 Represent the ordered boundary by one abstract oriented octagonal two-cell. Identify equally named edge pairs with opposing directed boundary labels. The resulting finite oriented cell complex $X_J$ has one vertex, four one-cells, and one two-cell. The standard edge identification produces a connected closed **orientable surface of genus two**, because its Euler characteristic is
 
 $$
 \chi(X_J)=1-4+1=-2=2-2(2).
-\tag{153.6}
+\qquad\text{(153.6)}
 $$
 
 This cell complex is a mathematical realization of the stipulated complete compatibility. It is **not** a claim that the physical enclosing boundary is literally an embedded genus-two surface, or that physical spatial area precedes the count classification.
@@ -125,14 +125,14 @@ Each generator appears once with each sign; hence
 
 $$
 \boxed{\partial_1=0,\qquad\partial_2=0.}
-\tag{153.7}
+\qquad\text{(153.7)}
 $$
 
 The first-homology group is therefore
 
 $$
 \boxed{H_1(X_J;\mathbb Z)\cong\mathbb Z^4.}
-\tag{153.8}
+\qquad\text{(153.8)}
 $$
 
 The fact that the boundary matrices vanish makes the next step especially informative: the alternating pairing will be determined by the *complete ordered attachment*, which those matrices have forgotten.
@@ -141,7 +141,7 @@ The fact that the boundary matrices vanish makes the next step especially inform
 
 A closed oriented surface admits a signed intersection number of transverse representatives of its one-dimensional homology classes. For the cell presentation (153.5), the two occurrences of each $a_i$ and $b_i$ alternate around their common four-edge block. After a small transverse perturbation, $a_i$ and $b_i$ have one signed intersection. Generators belonging to distinct blocks can be represented without transverse intersections. Opposite orientation reverses the intersection sign.
 
-With orientation chosen so that the $a_i$-to-$b_i$ crossing is positive, the complete cyclic attachment determines
+With orientation chosen so that the $a_i\text{-to-}b_i$ crossing is positive, the complete cyclic attachment determines
 
 $$
 \boxed{\begin{aligned}
@@ -150,7 +150,7 @@ I_J(b_i,a_i)&=-1,\\
 I_J(a_i,a_j)&=I_J(b_i,b_j)=0,\\
 I_J(a_i,b_j)&=0\quad(i\ne j).
 \end{aligned}}
-\tag{153.9}
+\qquad\text{(153.9)}
 $$
 
 The intersection number is a signed count of oriented crossing **classes in the finite cellular presentation**. It is not a physical microscopic collision count. It depends on the enclosing orientation and attachment relation; it does not require identifying a persistent subordinate particle that travels along either cycle.
@@ -168,7 +168,7 @@ bilinearity of algebraic intersection gives
 
 $$
 \boxed{I_J(u,v)=u_1v_2-u_2v_1+u_3v_4-u_4v_3.}
-\tag{153.10}
+\qquad\text{(153.10)}
 $$
 
 Equivalently, with basis $(a_1,b_1,a_2,b_2)$,
@@ -182,7 +182,7 @@ $$
 0&0&0&1\\
 0&0&-1&0
 \end{pmatrix}.}
-\tag{153.11}
+\qquad\text{(153.11)}
 $$
 
 The same bilinear form can be described through the oriented cup-product pairing on $H^1(X_J;\mathbb Z)$, evaluated on the fundamental two-dimensional class. The intersection and cup-product descriptions are related by Poincaré duality. We use the intersection count as the count-native presentation.
@@ -196,7 +196,7 @@ The same bilinear form can be described through the oriented cup-product pairing
 $$
 I_J(u,u)=0,\qquad I_J(u,v)=-I_J(v,u),\qquad
 \boxed{\det\mathbb J=1.}
-\tag{153.12}
+\qquad\text{(153.12)}
 $$
 
 Since $\det\mathbb J$ is a unit in $\mathbb Z$, the induced homomorphism from $H_1$ to its integer dual is an isomorphism. Thus the pairing is nondegenerate and unimodular. $\square$
@@ -212,7 +212,7 @@ For an integer $N\ge2$, reduce the integral homology-label module and its pairin
 $$
 \boxed{V_N=(\mathbb Z/N\mathbb Z)^4,\qquad
 I_N(\bar u,\bar v)=\bar u^{\mathsf T}\mathbb J\bar v\pmod N.}
-\tag{153.13}
+\qquad\text{(153.13)}
 $$
 
 **Theorem.** $I_N$ is alternating and nondegenerate for every integer $N\ge2$, including composite $N$.
@@ -237,7 +237,7 @@ be the induced homology identification. The algebraic intersection number is unc
 
 $$
 \boxed{I'_J(su,sv)=I_J(u,v).}
-\tag{153.14}
+\qquad\text{(153.14)}
 $$
 
 **Proof.** Subdivision gives an orientation-preserving topological identification of the same closed surface. Represent the two homology classes by transverse cycles; their signed intersection number is invariant under the identification, despite changes to their cellular representatives. $\square$
@@ -254,7 +254,7 @@ preserves the pairing **after reduction**:
 
 $$
 \boxed{I_N(r u,r v)=r\bigl(I_{N'}(u,v)\bigr).}
-\tag{153.15}
+\qquad\text{(153.15)}
 $$
 
 There is generally no canonical embedding $V_N\hookrightarrow V_{N'}$ preserving these pairings as literally equal integers. Multiplying representatives by $N'/N$ can multiply the pairing by its square. Accordingly, we claim exact preservation under cellular refinement and compatible residue reduction, not an unjustified identity among all modular presentations.
@@ -265,7 +265,7 @@ An admissible complete recurrence may induce an invertible integer transformatio
 
 $$
 \boxed{M^{\mathsf T}\mathbb JM=\mathbb J.}
-\tag{153.16}
+\qquad\text{(153.16)}
 $$
 
 This is a *test on the enclosingly admitted transformation*, not a consequence of invertibility or count conservation alone.
@@ -274,16 +274,19 @@ For example, take the paired shear
 
 $$
 S=\begin{pmatrix}
-1&1&0&0\\0&1&0&0\\0&0&1&1\\0&0&0&1
+1&1&0&0\\
+0&1&0&0\\
+0&0&1&1\\
+0&0&0&1
 \end{pmatrix}.
-\tag{153.17}
+\qquad\text{(153.17)}
 $$
 
 Direct multiplication gives
 
 $$
 \boxed{S^{\mathsf T}\mathbb JS=\mathbb J.}
-\tag{153.18}
+\qquad\text{(153.18)}
 $$
 
 Thus $S$ induces an alternating-pairing-preserving permutation on $V_N$ for every $N$. If the complete recurrence is realized by an orientation-preserving self-map of the underlying surface, preservation of its intersection numbers supplies (153.16) automatically.
@@ -292,16 +295,19 @@ Contrast the integer transformation
 
 $$
 V=\begin{pmatrix}
-1&0&1&0\\0&1&0&0\\0&0&1&0\\0&0&0&1
+1&0&1&0\\
+0&1&0&0\\
+0&0&1&0\\
+0&0&0&1
 \end{pmatrix}.
-\tag{153.19}
+\qquad\text{(153.19)}
 $$
 
 It has $\det V=1$, is invertible modulo all $N$, and preserves the number of finite labels. Nevertheless,
 
 $$
 \boxed{V^{\mathsf T}\mathbb JV\ne\mathbb J.}
-\tag{153.20}
+\qquad\text{(153.20)}
 $$
 
 Indeed, it changes the pairing between $a_2$ and $b_1$ from zero to one, because $V(a_2)=a_1+a_2$ and $V(b_1)=b_1$.
@@ -318,7 +324,7 @@ Compare the complete oriented surface $X_J$ with the pointed wedge complex
 
 $$
 Y=S^2\vee S^1\vee S^1\vee S^1\vee S^1.
-\tag{153.21}
+\qquad\text{(153.21)}
 $$
 
 Both admit CW presentations with cellular chain groups
@@ -333,7 +339,7 @@ and cellular boundary matrices
 
 $$
 \boxed{\partial_1=0,\qquad\partial_2=0.}
-\tag{153.22}
+\qquad\text{(153.22)}
 $$
 
 Their homology groups are consequently identical in each degree. But their multiplicative cohomology structures are not:
@@ -353,28 +359,28 @@ The integral recurrence-class pairing admits a real vector-space extension:
 
 $$
 \boxed{V_{\mathbb R}=H_1(X_J;\mathbb Z)\otimes_{\mathbb Z}\mathbb R\cong\mathbb R^4.}
-\tag{153.23}
+\qquad\text{(153.23)}
 $$
 
 Extend $I_J$ by real bilinearity. The resulting constant, nondegenerate alternating form may be interpreted on the tangent spaces of this *four-dimensional real vector space*. After introducing physical background scales and selecting canonical physical read coordinates $(q_1,p_1,q_2,p_2)$, choose a calibration that represents the pairings with the canonical normalization:
 
 $$
 \boxed{\omega=dq_1\wedge dp_1+dq_2\wedge dp_2.}
-\tag{153.24}
+\qquad\text{(153.24)}
 $$
 
 This is the standard symplectic form for two classical canonical pairs. Because its coefficients are constant,
 
 $$
 \boxed{d\omega=0,\qquad \omega\wedge\omega\ne0.}
-\tag{153.25}
+\qquad\text{(153.25)}
 $$
 
 Its Liouville volume is, with the chosen orientation,
 
 $$
 \boxed{d\mu_L=\frac{1}{2}\omega\wedge\omega.}
-\tag{153.26}
+\qquad\text{(153.26)}
 $$
 
 The physical *units* and absolute numerical calibration of $q_i,p_i$ do not follow from the integer intersection counts. Neither does a unique physical Hamiltonian. The construction provides a finite integer pairing with an admissible continuum symplectic representation, not a derivation of the real continuum from finite cardinality alone.
@@ -387,14 +393,14 @@ One valid continuum physical read of the paired shear is the time-one map of a H
 
 $$
 H(q_1,p_1,q_2,p_2)=\frac12(p_1^2+p_2^2).
-\tag{153.27}
+\qquad\text{(153.27)}
 $$
 
 With the convention $\iota_{X_H}\omega=dH$, the generator is
 
 $$
-\boxed{X_H=p_1\,\partial_{q_1}+p_2\,\partial_{q_2}.}
-\tag{153.28}
+\boxed{X_H=p_1\ \partial_{q_1}+p_2\ \partial_{q_2}.}
+\qquad\text{(153.28)}
 $$
 
 Thus
@@ -402,7 +408,7 @@ Thus
 $$
 F_t(q_1,p_1,q_2,p_2)
 =(q_1+tp_1,p_1,q_2+tp_2,p_2),
-\tag{153.29}
+\qquad\text{(153.29)}
 $$
 
 and $F_1$ has the same matrix as the integer shear $S$ in the corresponding ordered basis. Units and masses can be included by calibrating the physical time and momentum/position scales.
@@ -417,15 +423,16 @@ For $g\ge1$ oriented pairs $(a_i,b_i)$, let the enclosing owner admit the comple
 
 $$
 \boxed{\mathcal C_J^{(g)}=\prod_{i=1}^{g}[a_i,b_i].}
-\tag{153.30}
+\qquad\text{(153.30)}
 $$
 
 Its oriented closed surface presentation has genus $g$ and an integral first-homology pairing given in the corresponding basis by
 
 $$
-\boxed{\mathbb J_g=\operatorname{diag}(J_2,\ldots,J_2),\qquad
-J_2=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.}
-\tag{153.31}
+\boxed{\mathbb J_g=\mathrm{diag}(J_2,\ldots,J_2),\qquad
+J_2=\begin{pmatrix}0&1\\
+-1&0\end{pmatrix}.}
+\qquad\text{(153.31)}
 $$
 
 This gives a nondegenerate alternating $2g$-dimensional integer pairing, and therefore finite pairings modulo every $N\ge2$. An admissible continuum real extension supports the corresponding $g$-degree-of-freedom canonical symplectic vector space.
@@ -443,7 +450,7 @@ This reconstruction maintains the following distinctions:
 - **Complete comparison:** the cyclic attachment $\mathcal C_J$ is an independently specified enclosing relationship. Its ordered information is not recoverable from net signed interface counts alone.
 - **Recursive replacement:** the native cellular representatives may change while a chosen orientation-preserving homology identification preserves $I_J$; such an identification is a condition, not automatic across arbitrary boundaries.
 - **Physical calibration:** the classical variables, symplectic form, Liouville volume, clock, and Hamiltonian are downstream readings of a selected compatible relation.
-- **Recurrence:** possible oriented loops, realized completed closures, and the canon's recurrence-weighted $\Delta A\,N_{\mathcal C}=C_J\lambda_JN_{\chi_J}$ belong to different count comparisons. The topological intersection number does not determine realized recurrence frequency or override that law.
+- **Recurrence:** possible oriented loops, realized completed closures, and the canon's recurrence-weighted $\Delta A\ N_{\mathcal C}=C_J\lambda_JN_{\chi_J}$ belong to different count comparisons. The topological intersection number does not determine realized recurrence frequency or override that law.
 
 In particular, the genus-two two-cell records a **complete orientational closure classification**, not a positive realized return count. No conclusion about thermodynamic entropy production, viscosity, gravitational mass, or electromagnetic propagation follows from $\det\mathbb J=1$ alone.
 
@@ -474,7 +481,7 @@ $$
 \boxed{\begin{gathered}
 \mathcal C_J=[a_1,b_1][a_2,b_2],\\
 I_J(u,v)=u^{\mathsf T}\mathbb Jv,\qquad \det\mathbb J=1,\\
-I_N:\,(\mathbb Z/N\mathbb Z)^4\times(\mathbb Z/N\mathbb Z)^4\to\mathbb Z/N\mathbb Z,\\
+I_N:\ (\mathbb Z/N\mathbb Z)^4\times(\mathbb Z/N\mathbb Z)^4\to\mathbb Z/N\mathbb Z,\\
 M^{\mathsf T}\mathbb JM=\mathbb J,\\
 \omega=dq_1\wedge dp_1+dq_2\wedge dp_2.
 \end{gathered}}

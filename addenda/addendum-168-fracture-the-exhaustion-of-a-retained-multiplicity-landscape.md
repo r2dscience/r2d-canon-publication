@@ -88,12 +88,12 @@ patterns. The all-detached pattern belongs to the wider binary comparison. It ne
 
 ## 168.4 One landscape, three measurements
 
-For clarity take even $N\geq 4$ and start at the maximum of the unbiased binomial multiplicity, $n_*=N/2$. A chemical binding preference can shift the physical reference occupancy. Half occupancy is a property of this example, not a universal statement about muscle.
+For clarity take even $N\geq 4$ and start at the maximum of the unbiased binomial multiplicity, $n_{\ast}=N/2$. A chemical binding preference can shift the physical reference occupancy. Half occupancy is a property of this example, not a universal statement about muscle.
 
-Measure displacement toward detachment in native count steps, $j=n_*-n$. Define the logarithmic multiplicity deficit
+Measure displacement toward detachment in native count steps, $j=n_{\ast}-n$. Define the logarithmic multiplicity deficit
 
 $$
-D(n)=\ln\frac{W(n_*)}{W(n)}.
+D(n)=\ln\frac{W(n_{\ast})}{W(n)}.
 $$
 
 ### Opposition
@@ -198,7 +198,7 @@ $$
 In ideal brittle cleavage creating two equivalent free surfaces, $G_c=2\gamma$ when $a$ counts the area of one face. In a cohesive description the complete work of separation per area is the integral of traction $t$ over opening $\delta$:
 
 $$
-\Gamma=\int_0^{\delta_f}t(\delta)\,d\delta.
+\Gamma=\int_0^{\delta_f}t(\delta)\ d\delta.
 $$
 
 This second description makes the comparison with the entropic well particularly direct. We can investigate the work of separating an interface by measuring the relationship that resists its separation. We need not first assign the work separately to the two resulting surfaces.

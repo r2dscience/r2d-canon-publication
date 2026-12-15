@@ -83,7 +83,7 @@ $$ \epsilon_{\mathrm{cont}}^{(c)}\equiv\left|\frac{d\ln a}{dN_C^{(c)}}\right|=\l
 
 For a single dominant coherent transition class,
 
-$$ \epsilon_{\mathrm{cont}}^{(c)}=|\delta_{A,\chi}|\,\rho_{\zeta\mid\zeta-1,c}. $$
+$$ \epsilon_{\mathrm{cont}}^{(c)}=|\delta_{A,\chi}|\ \rho_{\zeta\mid\zeta-1,c}. $$
 
 Its reciprocal is
 
@@ -149,7 +149,7 @@ Physical clock calibration makes the same criterion immediately visible.
 
 Addendum 58 gave
 
-$$ dt=T_c\,dN_C^{(c)}$$
+$$ dt=T_c\ dN_C^{(c)}$$
 
 with
 
@@ -184,7 +184,7 @@ $$ H^2=BA_\zeta^{-s},\qquad s>0$$
 
 one has
 
-$$|H|=\sqrt B\,A_\zeta^{-s/2}$$
+$$|H|=\sqrt B\ A_\zeta^{-s/2}$$
 
 If the subordinate clock calibration remains finite over the same count domain,
 
@@ -609,7 +609,7 @@ $$ H^2=BA_\zeta^{-s},\qquad s>0$$
 
 Then:
 
-$$|H|=\sqrt B\,A_\zeta^{-s/2}$$
+$$|H|=\sqrt B\ A_\zeta^{-s/2}$$
 
 <!-- source_pdf_page: 2251 -->
 
@@ -672,7 +672,7 @@ $$ s_r=2$$
 
 Therefore:
 
-$$|H|=\sqrt{B_r}\,A_\zeta^{-1}$$
+$$|H|=\sqrt{B_r}\ A_\zeta^{-1}$$
 
 And:
 

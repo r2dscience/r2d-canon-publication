@@ -59,7 +59,7 @@ $$\Phi'_{\mathrm{EM}}=\Phi_{\mathrm{EM}}-\partial_t\chi$$
 
 The corresponding connection one-form is
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 with transformation
 
@@ -162,7 +162,7 @@ For an infinitesimal oriented loop,
 
 <!-- source_pdf_page: 2596 -->
 
-$$\delta\phi_{\mathrm{loop}}\propto\frac{q}{\hbar}F_{\mu\nu}\,d\Sigma^{\mu\nu}$$
+$$\delta\phi_{\mathrm{loop}}\propto\frac{q}{\hbar}F_{\mu\nu}\ d\Sigma^{\mu\nu}$$
 
 Curvature is therefore the local phase holonomy per oriented area.
 
@@ -205,7 +205,7 @@ $$\mathbf E=-\nabla\Phi_{\mathrm{EM}}-\frac{\partial\mathbf A_{\mathrm{EM}}}{\pa
 
 Thus:
 
-$$ F_{\mu\nu}\longrightarrow\{\mathbf E,\mathbf B\}$$
+$$ F_{\mu\nu}\longrightarrow\lbrace\mathbf E,\mathbf B\rbrace$$
 
 Electric and magnetic fields are therefore not two independent primitive substances.
 
@@ -269,7 +269,7 @@ follows from connection geometry,
 
 whereas
 
-$$ d{*F}\propto J$$
+$$ d{\ast F}\propto J$$
 
 requires source dynamics.
 
@@ -305,7 +305,7 @@ And hence:
 
 The electromagnetic connection is
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 It exists because locally varying phase references require a rule for comparing neighboring quantum phase
 reads.
@@ -485,7 +485,7 @@ be its oriented area element.
 
 Then schematically,
 
-$$\delta\phi_{\mathrm{loop}}=\frac{q}{2\hbar}F_{\mu\nu}\,d\Sigma^{\mu\nu}$$
+$$\delta\phi_{\mathrm{loop}}=\frac{q}{2\hbar}F_{\mu\nu}\ d\Sigma^{\mu\nu}$$
 
 up to the chosen orientation convention for the antisymmetric area element.
 
@@ -515,7 +515,7 @@ relation.
 
 Use
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 Then:
 
@@ -575,11 +575,11 @@ $$\mathcal F_{\mathrm{EM}}$$
 
 > ↓
 
-$$\{\mathbf E,\mathbf B\}$$
+$$\lbrace\mathbf E,\mathbf B\rbrace$$
 
 ## 38. Not
 
-$$\{\mathbf E,\mathbf B\}\to\mathcal F_{\mathrm{EM}}$$
+$$\lbrace\mathbf E,\mathbf B\rbrace\to\mathcal F_{\mathrm{EM}}$$
 
 The field tensor is logically prior to its frame decomposition.
 
@@ -769,7 +769,7 @@ is a structural identity.
 
 ## 64. The Second Requires a Source Law
 
-$$ d{*F}\propto J$$
+$$ d{\ast F}\propto J$$
 
 requires a physical bridge between charge-current structure and curvature.
 
@@ -914,7 +914,7 @@ $$\Delta\phi_C=\frac{q}{\hbar}\int_\Sigma\mathcal F_{\mathrm{EM}}$$
 
 ## 85. Principle — Electric and Magnetic Fields Are Curvature Components
 
-$$ F_{\mu\nu}\longrightarrow\{\mathbf E,\mathbf B\}$$
+$$ F_{\mu\nu}\longrightarrow\lbrace\mathbf E,\mathbf B\rbrace$$
 
 ## 86. Principle — Magnetic Field Is Spatial Translation Curvature
 
@@ -1067,7 +1067,7 @@ A space-time frame decomposes the curvature:
 
 > ↓
 
-$$ F_{\mu\nu}\longrightarrow\{\mathbf E,\mathbf B\}$$
+$$ F_{\mu\nu}\longrightarrow\lbrace\mathbf E,\mathbf B\rbrace$$
 
 Closure of the exterior derivative gives:
 

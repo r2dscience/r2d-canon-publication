@@ -41,21 +41,21 @@ At boundary $J$, let $\mathfrak M_J$ be its domain of compatible formal microsta
 
 $$
 \pi_J:\mathfrak M_J\longrightarrow\mathcal M_J
-\tag{138.1}
+\qquad\text{(138.1)}
 $$
 
 be the *owner's native classification*. For an admitted native macrostate $i$,
 
 $$
 W_{J,i}=|\pi_J^{-1}(i)|
-\tag{138.2}
+\qquad\text{(138.2)}
 $$
 
 is native **possible multiplicity**. A larger owner $L$ supplies compatible enclosing extension count $\Theta_{L\mid J,i}$; where positive, the canon's across-boundary possibility is
 
 $$
 P_{J,i}=\ln\left(\frac{\Theta_{L\mid J,i}}{W_{J,i}}\right).
-\tag{138.3}
+\qquad\text{(138.3)}
 $$
 
 A formal complete recurrence pattern may itself be a candidate realization within such a count domain. Its possible-record component counts will be denoted $k_+,k_-$; these are **not** the observed $N_+,N_-$ of a realized recurrence-comparison record. A pattern in an admitted possible set does not establish physical occurrence, occupancy, or actual cycle frequency. A zero raw compatible-extension count is permitted; it has no finite logarithm.
@@ -64,20 +64,20 @@ Part I defines native identity by the boundary's classification, not by a persis
 
 ## 138.2. Components, complete records, and compatible extensions
 
-Let a subordinate presentation use three distinguishable response classes $Q=\{A,B,C\}$ and two oriented cyclic comparison patterns
+Let a subordinate presentation use three distinguishable response classes $Q=\lbrace A,B,C\rbrace$ and two oriented cyclic comparison patterns
 
 $$
 \gamma_+:A\to B\to C\to A,
 \qquad
 \gamma_-:A\to C\to B\to A.
-\tag{138.4}
+\qquad\text{(138.4)}
 $$
 
 These arrows specify possible ordered comparisons at the subordinate presentation, not physical trajectories. Let the enclosing owner $J$ admit precisely the complete paired class
 
 $$
-\mathcal C_J^{\mathrm{pair}}=\{h=\gamma_+\gamma_-\}
-\tag{138.5}
+\mathcal C_J^{\mathrm{pair}}=\lbrace h=\gamma_+\gamma_-\rbrace
+\qquad\text{(138.5)}
 $$
 
 in a comparison whose completion is defined by the **whole reciprocal pair**. Its possible complete-record signature is $(k_+,k_-)=(1,1)$, hence $k_{\mathrm{even}}=2$ and $k_{\mathrm{odd}}=0$. This is a *possible structural symmetry*, not an equality of realized turbine counts.
@@ -88,7 +88,7 @@ $$
 W_J^{\mathrm{complete}}(\gamma_+)=0,
 \quad W_J^{\mathrm{complete}}(\gamma_-)=0,
 \quad W_J^{\mathrm{complete}}(h)=1.
-\tag{138.6}
+\qquad\text{(138.6)}
 $$
 
 The first two equalities mean **not independently complete at $J$**. They do not say that the shorter patterns are impossible subordinate responses.
@@ -96,8 +96,8 @@ The first two equalities mean **not independently complete at $J$**. They do not
 Let a partial-record extension count be
 
 $$
-\Theta_J(s)=|\{h'\in\mathcal C_J^{\mathrm{pair}}:s\text{ is a specified compatible part of }h'\}|.
-\tag{138.7}
+\Theta_J(s)=|\lbrace h'\in\mathcal C_J^{\mathrm{pair}}:s\text{ is a specified compatible part of }h'\rbrace|.
+\qquad\text{(138.7)}
 $$
 
 When a particular position of $\gamma_+$ or $\gamma_-$ within $h$ is specified, $\Theta_J(\gamma_+)=\Theta_J(\gamma_-)=1$. The same component is therefore **extendable** although not itself a complete $J$-native recurrence.
@@ -113,8 +113,8 @@ The result preserves Part I's distinction between a local possibility, its compa
 To isolate the incidence logic, consider formal nonnegative component multiplicities $m=(k_+,k_-)\in\mathbb N_0^2$. One owner may declare the finite admitted complete-incidence set
 
 $$
-\mathcal Z_J=\{(0,0),(1,1),(2,2)\}.
-\tag{138.8}
+\mathcal Z_J=\lbrace(0,0),(1,1),(2,2)\rbrace.
+\qquad\text{(138.8)}
 $$
 
 The zero vector is a formal null configuration for decomposition comparisons; the nonzero members are complete symmetric possibilities. The set is closed under reversal $(k_+,k_-)\mapsto(k_-,k_+)$, but not every algebraic decomposition has admitted parts.
@@ -123,7 +123,7 @@ In particular,
 
 $$
 (1,1)=(1,0)+(0,1),
-\tag{138.9}
+\qquad\text{(138.9)}
 $$
 
 while neither one-sided component belongs to $\mathcal Z_J$.
@@ -144,7 +144,7 @@ A return to one chosen reference does not forbid repeated intermediate native re
 
 $$
 A\to B\to C\to B\to A
-\tag{138.10}
+\qquad\text{(138.10)}
 $$
 
 first returns to $A$ at its end, yet repeats $B$. Under the full balanced-incidence domain it decomposes into $A\to B\to A$ and $B\to C\to B$. Under a different enclosing owner the two components may not be independently complete, so the larger record may instead be $J$-primitive.
@@ -153,7 +153,7 @@ Likewise, Addendum 137's complete address–stage matching is stronger than a fi
 
 $$
 (3!-1)(3!-2)=5\cdot4=20
-\tag{138.11}
+\qquad\text{(138.11)}
 $$
 
 possible first-return configuration sequences, but only two also assign each response class exactly once to every address over the three comparison stages. The remaining eighteen repeat at least one subordinate address–response pairing.
@@ -166,14 +166,14 @@ Let a specified owner admit the complete balanced aggregate containing all six o
 
 $$
 D_1=(A\to B\to C\to A)+(A\to C\to B\to A)
-\tag{138.12}
+\qquad\text{(138.12)}
 $$
 
 or as
 
 $$
 D_2=(A\to B\to A)+(A\to C\to A)+(B\to C\to B).
-\tag{138.13}
+\qquad\text{(138.13)}
 $$
 
 The aggregate edge-incidence count is equal. The decompositions differ in their complete constituent recurrence structure: two three-stage cycles versus three two-stage cycles.
@@ -183,8 +183,8 @@ The enclosing owner may identify the presentations in one native class or distin
 The correct logical order is
 
 $$
-\boxed{\text{enclosing native classification}\;\longrightarrow\;\text{its compatible subordinate presentations},}
-\tag{138.14}
+\boxed{\text{enclosing native classification}\ \longrightarrow\ \text{its compatible subordinate presentations},}
+\qquad\text{(138.14)}
 $$
 
 where the arrow expresses *definition and compatibility*, not a chronological process or a rule for realized physical transitions.
@@ -195,7 +195,7 @@ Let $D_J$ be a finite set of admitted complete recurrence **presentations** unde
 
 $$
 q_J:D_J\longrightarrow\mathcal M_J
-\tag{138.15}
+\qquad\text{(138.15)}
 $$
 
 be the owner's native recurrence classification. Its meaning is determined by $J$'s readable distinctions.
@@ -204,7 +204,7 @@ Choose a **specified** finite set $\mathcal K_J$ of enclosing contexts and a set
 
 $$
 \rho_J(d)=\big(n_J(d;k,y)\big)_{(k,y)\in\mathcal K_J\times\mathcal Y_J}.
-\tag{138.16}
+\qquad\text{(138.16)}
 $$
 
 An extension profile may contain more information than its sum. It is not automatically the native identity, and the word *complete* means complete for the **declared context family**, not all conceivable future observing boundaries.
@@ -214,7 +214,7 @@ An extension profile may contain more information than its sum. It is not automa
 $$
 \rho_J(d_1)=(1,1)=\rho_J(d_2),
 \qquad q_J(d_1)\ne q_J(d_2).
-\tag{138.17}
+\qquad\text{(138.17)}
 $$
 
 The native distinction is genuine because the owner's read retains ordering; it is not merely a difference in invented label names.
@@ -223,7 +223,7 @@ The native distinction is genuine because the owner's read retains ordering; it 
 
 $$
 \rho_J(d_1)=(1,0),\qquad\rho_J(d_2)=(0,1).
-\tag{138.18}
+\qquad\text{(138.18)}
 $$
 
 The two presentations are distinct compatible microstates of one native recurrence macrostate, while their larger-context extension profiles differ.
@@ -252,14 +252,14 @@ Define
 
 $$
 \boxed{\Xi_J(d)=\big(q_J(d),\rho_J(d)\big).}
-\tag{138.19}
+\qquad\text{(138.19)}
 $$
 
 Its fibers are the intersections of native-identity fibers and compatibility-profile fibers:
 
 $$
 \ker\Xi_J=\ker q_J\cap\ker\rho_J.
-\tag{138.20}
+\qquad\text{(138.20)}
 $$
 
 **Theorem 4 (joint sufficiency).** Relative to the specified native read and context-response family, $\Xi_J$ is the *least discriminating* quotient through which both $q_J$ and $\rho_J$ factor. Any other classification that determines both must refine the $\Xi_J$ partition.
@@ -276,7 +276,7 @@ Let $H$ be a finite complete **possible** comparison domain and
 
 $$
 r:H\longrightarrow Y
-\tag{138.21}
+\qquad\text{(138.21)}
 $$
 
 a specified recursive comparison/read that identifies some differences among its records. This map compares defined classes; it does not assert persistence of microstate identity between physical count domains. Let $K\subseteq H$ be a selected compatible-record property.
@@ -285,7 +285,7 @@ a specified recursive comparison/read that identifies some differences among its
 
 $$
 \boxed{r(h)=r(h')\implies\big(h\in K\iff h'\in K\big),}
-\tag{138.22}
+\qquad\text{(138.22)}
 $$
 
 or, equivalently, $K$ is a union of complete $r$-fibers.
@@ -296,32 +296,32 @@ More generally, a complete compatibility-response profile $\rho:H\to V$ survives
 
 $$
 \boxed{\ker r\subseteq\ker\rho.}
-\tag{138.23}
+\qquad\text{(138.23)}
 $$
 
 This is stronger than preservation of an aggregate count over a compatible class. If $K$ is a union of $r$-fibers and
 
 $$
 \omega(y)=|r^{-1}(y)|,
-\tag{138.24}
+\qquad\text{(138.24)}
 $$
 
 then the original possible-count cardinality satisfies
 
 $$
 \boxed{|K|=\sum_{y\in r(K)}\omega(y).}
-\tag{138.25}
+\qquad\text{(138.25)}
 $$
 
 For any context-specific original count one may similarly retain a *context-conditioned fiber multiplicity*. Such bookkeeping preserves the count of **that original comparison domain**, not necessarily the native multiplicity of a newly defined enclosing boundary. If a selected subset cuts through a fiber, its original aggregate count may still be computed by retaining more detailed conditional weights; membership of an individual record is then not readable from $r$ alone.
 
 ## 138.10. A finite distinction between aggregate counts and complete pairing
 
-Let $H=\{d_1,d_2\}$ and suppose the owner admits exactly two extension pairs
+Let $H=\lbrace d_1,d_2\rbrace$ and suppose the owner admits exactly two extension pairs
 
 $$
-\mathcal E=\{(d_1,u),(d_2,v)\},
-\tag{138.26}
+\mathcal E=\lbrace(d_1,u),(d_2,v)\rbrace,
+\qquad\text{(138.26)}
 $$
 
 excluding $(d_1,v)$ and $(d_2,u)$. Define $r(d_1)=r(d_2)=R$.
@@ -330,7 +330,7 @@ The surviving label $R$ can carry the *aggregate* context counts
 
 $$
 \omega_u(R)=1,\qquad \omega_v(R)=1.
-\tag{138.27}
+\qquad\text{(138.27)}
 $$
 
 But those two numbers alone do not specify which original presentation was paired with which context. If a later calculation treats each forgotten presentation as independently compatible with each context, it introduces the two excluded cross-pairings. This is the spurious-join obstruction of Addendum 122 in a two-record form.
@@ -357,7 +357,7 @@ Suppose one *already specified common comparison owner* supplies maps
 $$
 H_0\overset{r_{01}}{\longrightarrow}H_1
 \overset{r_{12}}{\longrightarrow}H_2.
-\tag{138.28}
+\qquad\text{(138.28)}
 $$
 
 The composite read $r_{02}=r_{12}\circ r_{01}$ is mathematically well defined. A selected invariant $I$ survives through both stages exactly when it is constant on the **composite** fibers; equivalently, $I=\overline I_2\circ r_{12}\circ r_{01}$ for some $\overline I_2$. This is a straightforward consequence of finite factorization, not a new primitive theorem.
@@ -390,7 +390,7 @@ The minimal complete representation required to preserve both is the *owner-rela
 
 $$
 \boxed{\Xi_J=(q_J,\rho_J).}
-\tag{138.29}
+\qquad\text{(138.29)}
 $$
 
 When recursive replacement makes subordinate presentations unreadable, precisely those specified count properties constant on its read fibers remain reconstructable from the surviving label alone. The correct possible counts of a specified earlier domain may still be retained through fiber multiplicities, but they are not automatically the new boundary's native counts. No such operation determines which possibility physically occurs.

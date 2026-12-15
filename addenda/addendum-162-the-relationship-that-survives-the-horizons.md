@@ -47,14 +47,14 @@ Under the published Hill calibration,
 
 $$
 \alpha_M=\frac{a_H}{F_0}=\frac{dr_0}{V_0}.
-\tag{162.1}
+\qquad\text{(162.1)}
 $$
 
 Addendum 161 proposes, within its broad Gaussian occupancy construction,
 
 $$
-\alpha_M\simeq2\sqrt{\pi}\,\sigma_x.
-\tag{162.2}
+\alpha_M\simeq2\sqrt{\pi}\ \sigma_x.
+\qquad\text{(162.2)}
 $$
 
 This physical prediction remains untested. The multiplicity landscape supplies the primitive mathematics; the primitive law is independent of a particular multiplicity. The Gaussian coefficient belongs to the specified realization, not to the definition of closure.
@@ -64,7 +64,7 @@ Thermodynamics also distinguishes occurrence scaling from occurrence nonreciproc
 $$
 \delta\Phi=-\ln\eta,
 \qquad \eta=\frac{\nu_L}{\nu_H}.
-\tag{162.3}
+\qquad\text{(162.3)}
 $$
 
 The selected closure may have positive reciprocal activity with $\eta=1$. Directed movement alone is not irreversible, and chemical irreversibility can persist at mechanical stall. The thermal relation to shortening-associated background production was developed conditionally in Addendum 161. It must not be imposed on conservative quantum or gravitational closure.
@@ -79,7 +79,7 @@ $$
 x=\frac{\lambda_D}{\lambda_\Phi},
 \qquad y=\frac{\nu_D}{\nu_\Phi},
 \qquad \mathcal S=xy.
-\tag{162.4}
+\qquad\text{(162.4)}
 $$
 
 The comparison must specify whether $\nu$ denotes a completed recurrence count or a physically calibrated rate. The two factors must refer to matched enclosing domains. This is a candidate background-relative realization of recurrence-weighted distinguishability, not an identification of every background count with one clock.
@@ -88,7 +88,7 @@ For the reciprocal replacement class
 
 $$
 (x,y)\mapsto(tx,y/t),\qquad t>0,
-\tag{162.5}
+\qquad\text{(162.5)}
 $$
 
 the product is unchanged. On positive pairs it is a complete invariant of this specified replacement class: any two pairs with the same product are related by one such transformation.
@@ -98,15 +98,15 @@ For a comparison in which these factors implement the adjacent-boundary ratios o
 $$
 H=\ln x-\ln y,
 \qquad \ln\mathcal S=\ln x+\ln y.
-\tag{162.6}
+\qquad\text{(162.6)}
 $$
 
 Thus
 
 $$
-x=\sqrt{\mathcal S}\,e^{H/2},
-\qquad y=\sqrt{\mathcal S}\,e^{-H/2}.
-\tag{162.7}
+x=\sqrt{\mathcal S}\ e^{H/2},
+\qquad y=\sqrt{\mathcal S}\ e^{-H/2}.
+\qquad\text{(162.7)}
 $$
 
 When the product is independently preserved, extreme contrast makes one factor small relative to the other. Diverging contrast does not itself establish finite product preservation; nor does numerical dominance by itself establish loss of readability. The operative horizon is a boundary-relative restriction on which complete distinctions remain accessible.
@@ -115,7 +115,7 @@ Addendum 132 supplies the exact criterion. Let $\mathcal H_J$ be one common-owne
 
 $$
 I=I_Q\circ q_Q=I_G\circ q_G,
-\tag{162.8}
+\qquad\text{(162.8)}
 $$
 
 equivalently when $I$ is constant on every fiber of each read map. The maximal common classification is the connected-component quotient of their joint compatibility graph.
@@ -167,14 +167,14 @@ $$
 W_N(k)=\binom Nk,
 \qquad
 \mathcal B_N(u)=\ln\frac{W_N(N/2)}{W_N(N(1/2+u))}.
-\tag{162.9}
+\qquad\text{(162.9)}
 $$
 
 The logarithmic deficit is nonnegative and measures the loss of compatible multiplicity relative to the maximum. It is not yet physical binding energy or a primitive potential. Under uniform compatible-record measure the fractional occupancy variance is exactly
 
 $$
 \sigma_N^2=\frac1{4N}.
-\tag{162.10}
+\qquad\text{(162.10)}
 $$
 
 For broad interior occupancy and small normalized departure,
@@ -183,7 +183,7 @@ $$
 \mathcal B_N(u)\simeq 2Nu^2,
 \qquad
 2\mathcal B_N(u)\sigma_N^2\simeq u^2.
-\tag{162.11}
+\qquad\text{(162.11)}
 $$
 
 Now specify an encompassing replacement that admits the Cartesian compatibility of $m$ equal binary domains and distinguishes their aggregate occupancy rather than their individual occupancies. Vandermonde's convolution gives
@@ -191,7 +191,7 @@ Now specify an encompassing replacement that admits the Cartesian compatibility 
 $$
 \sum_{k_1+\cdots+k_m=k}\prod_{i=1}^m\binom N{k_i}
 =\binom{mN}{k}.
-\tag{162.12}
+\qquad\text{(162.12)}
 $$
 
 At a fixed normalized distinction readable on the respective count grids, the fluctuation variance changes exactly by $1/m$; the leading deficit changes by $m$:
@@ -200,7 +200,7 @@ $$
 \sigma_{mN}^2=\frac{\sigma_N^2}{m},
 \qquad
 \mathcal B_{mN}(u)\simeq m\mathcal B_N(u).
-\tag{162.13}
+\qquad\text{(162.13)}
 $$
 
 This is a derived complementary scaling in one specified enclosing replacement, not a stipulated doubling of occurrence rates. Combining equivalent independent domains while retaining their separate read would instead be an amplitude comparison. The present owner changes the classification to the joint normalized occupancy.
@@ -210,7 +210,7 @@ A more general result follows for fixed interior $u$ as $N$ increases, along adm
 $$
 I(u)=\left(\tfrac12+u\right)\ln(1+2u)
 +\left(\tfrac12-u\right)\ln(1-2u).
-\tag{162.14}
+\qquad\text{(162.14)}
 $$
 
 Stirling's expansion gives $\mathcal B_N(u)=NI(u)+O(1)$, hence
@@ -221,7 +221,7 @@ $$
 =\frac{I(u)}2
 =u^2+\frac23u^4+\frac{16}{15}u^6+\cdots.
 }
-\tag{162.15}
+\qquad\text{(162.15)}
 $$
 
 The quadratic relation is the small-departure limit of a more general multiplicity-independent comparison. It is not exact at finite count or arbitrary departure. This forward aggregation constructs one direction of complementary scaling. A physical reverse or quantum-side replacement must be independently justified; it does not follow solely from reversing the algebra.
@@ -232,7 +232,7 @@ Part II §§2.3–2.6 assigns $k_BT$ as the physical ruler for a dimensionless t
 
 $$
 B_T(u)=k_BT\mathcal B(u).
-\tag{162.16}
+\qquad\text{(162.16)}
 $$
 
 A bare native multiplicity deficit is not automatically the complete free-energy difference when other enclosing possibility or retention terms change. In particular, a departure cost from a maximum need not be the binding energy relative to an unbound state.
@@ -243,7 +243,7 @@ $$
 E_\kappa=\left.\frac{\partial^2B_T}{\partial u^2}\right|_0
 =k_BT\kappa,
 \qquad E_\kappa\sigma_u^2\simeq k_BT.
-\tag{162.17}
+\qquad\text{(162.17)}
 $$
 
 If an independently identified background energetic reference $E_\Phi$ equals this curvature in the same normalized coordinate, then
@@ -254,19 +254,19 @@ $$
 \simeq2\mathcal B(u)\sigma_u^2
 \simeq u^2.
 }
-\tag{162.18}
+\qquad\text{(162.18)}
 $$
 
 The independent reference calibration is essential. Defining $E_\Phi=k_BT/\sigma_u^2$ merely to reproduce (162.18) would not establish its physical identity.
 
-The mechanical response dictionary of Addenda 36 and 143 offers a distinct route to one curvature. For the background-relative motion comparison, use its independently calibrated linear momentum response $m=(dp/dv)_0$ and energetic transfer $dE=v\,dp$. Then
+The mechanical response dictionary of Addenda 36 and 143 offers a distinct route to one curvature. For the background-relative motion comparison, use its independently calibrated linear momentum response $m=(dp/dv)_0$ and energetic transfer $dE=v\ dp$. Then
 
 $$
 \left.\frac{d^2E}{dv^2}\right|_0=m,
 \qquad
 \left.\frac{d^2E}{du^2}\right|_0=mc^2,
 \quad u=v/c.
-\tag{162.19}
+\qquad\text{(162.19)}
 $$
 
 No quadratic kinetic-energy equation was inserted, but the linear response and work calibration are physical premises. This identifies a relative-motion curvature, not the curvature of every gravitational binding comparison. If the same coordinate and equilibrium thermal comparison satisfy (162.17), the classical one-component velocity-variance relationship $m\sigma_v^2\simeq k_BT$ follows.
@@ -275,7 +275,7 @@ For a spectral comparison with $E(u)=h\nu(u)$,
 
 $$
 E_{\kappa,Q}=h\nu''(0).
-\tag{162.20}
+\qquad\text{(162.20)}
 $$
 
 Identifying this with $h\nu_\Phi$ requires $\nu''(0)=\nu_\Phi$ in an independently normalized coordinate. Reciprocal symmetry alone removes a linear term; it does not select the curvature. Temperature in this comparison is the thermodynamic calibration where available, not an assertion that an isolated quantum ground state has classical thermal fluctuations.
@@ -289,7 +289,7 @@ $$
 =\frac{a\Omega}{c},
 \qquad
 \mathcal S_B^2=\frac{2B_K}{m_rc^2}.
-\tag{162.21}
+\qquad\text{(162.21)}
 $$
 
 Here $B_K$ is the positive binding magnitude for the specified ideal two-body Keplerian family. At unit principal action $\mathcal I=\hbar$, $\mathcal S_B$ equals the corresponding dimensionless bound coupling $\alpha_B$; generally $\alpha_B=(\mathcal I/\hbar)\mathcal S_B$.
@@ -298,12 +298,12 @@ For the nonrelativistic hydrogenic family $\mathcal I=n\hbar$,
 
 $$
 \boxed{
-\alpha_{\rm EM}
+\alpha_{\mathrm{EM}}
 =n\frac{a_n}{\ell_C}\frac{\Omega_n}{\Omega_C}
 =n\sqrt{\frac{2B_n}{m_rc^2}}
 =\frac{n^2\ell_C}{a_n}.
 }
-\tag{162.22}
+\qquad\text{(162.22)}
 $$
 
 Here $a_n$ is the characteristic Keplerian scale, not automatically a measured quantum expectation radius; $\Omega_n$ is the semiclassical orbital recurrence calibration, not a literal ground-state orbit or transition frequency. The binding magnitude may be read spectroscopically. These formulae are model-equivalent views of a coupling; they are neither independent derivations of its value nor an identification of atomic spectroscopy with the entire quantum horizon.
@@ -314,11 +314,11 @@ A separate exact consistency witness is stationary Schwarzschild redshift. For a
 
 $$
 \boxed{
-\frac{\nu_\infty}{\nu_{\rm local}}
+\frac{\nu_\infty}{\nu_{\mathrm{local}}}
 =\frac{E_\infty}{mc^2}
 =\sqrt{1-\frac{r_s}{r}}.
 }
-\tag{162.23}
+\qquad\text{(162.23)}
 $$
 
 The second ratio is the conserved energy-at-infinity of a test mass held stationary relative to its local rest-energy calibration, not a change in invariant rest mass. Both reads follow from the same physical geometry; they are not independent derivations of redshift. A static massive observer cannot occupy the horizon itself. The example demonstrates compatible spectral and mass-energy scaling without proving the R²D two-horizon ontology.
@@ -328,15 +328,16 @@ The second ratio is the conserved energy-at-infinity of a test mass held station
 Addenda 153–155 provide a complete oriented attachment with a unimodular alternating intersection pairing $I(a,b)=1$. Its matrix in an oriented native basis is
 
 $$
-J=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
-\tag{162.24}
+J=\begin{pmatrix}0&1\\
+-1&0\end{pmatrix}.
+\qquad\text{(162.24)}
 $$
 
 A selected reciprocal exchange $\mathscr R a=b$, $\mathscr R b=-a$ preserves the pairing and has $\mathscr R^2=-1$. It supplies a positive quadratic form
 
 $$
 Q(xa+yb)=I(xa+yb,\mathscr R(xa+yb))=x^2+y^2.
-\tag{162.25}
+\qquad\text{(162.25)}
 $$
 
 The paired response relative to the native unit $a$ is
@@ -344,7 +345,7 @@ The paired response relative to the native unit $a$ is
 $$
 R(u)=\sqrt{\frac{Q(a+ub)}{Q(a)}}=\sqrt{1+u^2},
 \qquad R''(0)=1.
-\tag{162.26}
+\qquad\text{(162.26)}
 $$
 
 This is an exact count-compatible quadratic construction after a specified real response representation. Intersection preservation alone does not select it: $Q_s(x,y)=sx^2+y^2/s$ has the same determinant for every $s>0$ but gives normalized curvature $1/s^2$. The additional exchange symmetry selects equal complementary magnitudes. Symmetry of the complete reciprocal background and interchangeability of response classes are distinct conditions.
@@ -353,7 +354,7 @@ The three-channel architecture of Addendum 154 illustrates this distinction. Its
 
 $$
 Q_{\triangle}(x,y)=x^2-xy+y^2.
-\tag{162.27}
+\qquad\text{(162.27)}
 $$
 
 The smallest positive integral orthogonal partner to $a$ is $a+2b$, with $Q_{\triangle}(a+2b)=3Q_{\triangle}(a)$. The corresponding native integral comparison yields $R(u)=\sqrt{1+3u^2}$, not unit curvature. Arbitrarily rescaling the perturbation coordinate would conceal the selected relative coefficient.
@@ -367,7 +368,7 @@ Addendum 149 specifies five peers with two native binary realizations in the bal
 $$
 P(1)=\ln32,\quad P(2)=\ln16,
 \qquad d_\Phi=|\Delta P|=\ln2.
-\tag{162.28}
+\qquad\text{(162.28)}
 $$
 
 For the specified reciprocal retention and traveling compatibility, the recurrence-side difference $e_j=-\Delta_nR_j$ equals the adjacent-distinction difference $b_j=\nabla_-R_j$. These are reads of one scalar relation, not independently normalized orthogonal electric and magnetic coordinates. Its complete gradient norm is $\mathcal N_J=2d_\Phi^2$.
@@ -378,7 +379,7 @@ $$
 \frac{\mathcal N_1}{\mathcal N_J}=\frac{5-\sqrt5}{10},
 \qquad
 \frac{\mathcal N_2}{\mathcal N_J}=\frac{5+\sqrt5}{10}.
-\tag{162.29}
+\qquad\text{(162.29)}
 $$
 
 Within either real two-dimensional harmonic representation, uniform full-cycle comparison makes the sine and cosine reads orthogonal and equal in norm. In that specified phase normalization the quadratic response is isotropic and gives (162.26). This result does not require a literal quarter-turn among the five native positions. The real harmonic response representation is not itself an extra native occurrence count.
@@ -393,7 +394,7 @@ Construct a marked retained source unit $z=\pm1$ from the oriented comparison $I
 
 $$
 (z,\omega)\mapsto(z,T^{\pm1}\omega).
-\tag{162.30}
+\qquad\text{(162.30)}
 $$
 
 The background replacement preserves the source classification. This is a declared joint owner, not a claim that a propagating singleton is itself a persistent charge or that its orientation sign determines the direction of propagation.
@@ -412,14 +413,14 @@ $$
 q_j=\frac{L_j}{\sum_iL_i},
 \qquad
 p_j=\frac{K_j}{\sum_iK_i}.
-\tag{162.31}
+\qquad\text{(162.31)}
 $$
 
 Assume $p$ is supported where $q>0$. These are possible-count measures. The local relative compatibility $p_j/q_j$, not either absolute count, distinguishes the source-conditioned relation from the reference. In particular,
 
 $$
 \ln\frac{p_j}{q_j}=\ln\frac{K_j}{L_j}-\ln\frac{\sum_iK_i}{\sum_iL_i}.
-\tag{162.32}
+\qquad\text{(162.32)}
 $$
 
 This normalized extension contrast has the logarithmic architecture of R²D possibility. It is not automatically the full canonical $P=\ln(\Theta/W)$ unless the native denominators and comparison normalization are matched.
@@ -433,7 +434,7 @@ $$
 \mathcal C_\Phi=\mathcal Q_\Phi-1
 =\sum_j\frac{(p_j-q_j)^2}{q_j}.
 }
-\tag{162.33}
+\qquad\text{(162.33)}
 $$
 
 The reference has $\mathcal Q_\Phi=1$ and $\mathcal C_\Phi=0$ when $p=q$. The excess is mathematically the Pearson chi-squared divergence; the proposed R²D application is a particular normalized enclosing response, not a new primitive law.
@@ -443,29 +444,29 @@ The reference has $\mathcal Q_\Phi=1$ and $\mathcal C_\Phi=0$ when $p=q$. The ex
 $$
 p'_{jk}=p_js_{k|j},\quad q'_{jk}=q_js_{k|j},
 \quad \sum_k s_{k|j}=1.
-\tag{162.34}
+\qquad\text{(162.34)}
 $$
 
-Then $p'_{jk}/q'_{jk}=p_j/q_j$ wherever defined, and
+Then $p' _ {jk}/q' _ {jk}=p_j/q_j$ wherever defined, and
 
 $$
 \boxed{\mathcal Q'_\Phi=\mathcal Q_\Phi,
 \qquad\mathcal C'_\Phi=\mathcal C_\Phi.}
-\tag{162.35}
+\qquad\text{(162.35)}
 $$
 
 **Proof.** Substitute (162.34) in the quadratic sum; each group contributes $(p_j^2/q_j)\sum_k s_{k|j}=p_j^2/q_j$. No assumption of a compensating physical recurrence-rate change is required.
 
 For example, $q=(1/2,1/2)$ and $p=(3/4,1/4)$ yield $\mathcal Q_\Phi=5/4$, $\mathcal C_\Phi=1/4$. Refining each class equally into $m$ distinctions changes the unnormalized concentration $\sum_jp_j^2$ by $1/m$, but preserves these two relative measures. The example is not a physical coupling prediction.
 
-**Proposition 162.2 — Additional readable source relationship.** If finer conditional weights differ, $p'_{jk}=p_js_{k|j}$ and $q'_{jk}=q_jt_{k|j}$, with the corresponding support condition, then
+**Proposition 162.2 — Additional readable source relationship.** If finer conditional weights differ, $p' _ {jk}=p_js_{k|j}$ and $q' _ {jk}=q_jt_{k|j}$, with the corresponding support condition, then
 
 $$
 \mathcal Q'_\Phi-\mathcal Q_\Phi
 =\sum_j\frac{p_j^2}{q_j}
 \sum_k\frac{(s_{k|j}-t_{k|j})^2}{t_{k|j}}
 \ge0.
-\tag{162.36}
+\qquad\text{(162.36)}
 $$
 
 Equality holds precisely when the conditional weights agree on every source-supported coarse class. This follows by expanding the squares and using unit normalization. It is the exact loss-of-distinction criterion for this comparison. Coarsening can remove source-sensitive compatibility; mere additional resolution cannot, by itself, decrease the fine quadratic measure.
@@ -474,7 +475,7 @@ If the retained orientation is read through $d_j=z(p_j/q_j-1)$ with the same pro
 
 $$
 Q_z=\sum_jq_jd_j^2=z^2\mathcal C_\Phi.
-\tag{162.37}
+\qquad\text{(162.37)}
 $$
 
 The signed read reverses with $z$ while the quadratic magnitude does not. This is a conditional realization of retained orientation and orientation-even coupling, not a theorem that charge emission has a particular quadratic amplitude.
@@ -491,7 +492,7 @@ $$
 \mathcal C_\Phi(z)=z^2\Gamma_\Phi+O(z^3),
 \qquad
 \boxed{\Gamma_\Phi=\sum_j\frac{s_j^2}{q_j}.}
-\tag{162.38}
+\qquad\text{(162.38)}
 $$
 
 This is mathematically the Fisher information of the specified source-conditioned family at its reference. It inherits shared source-independent refinement invariance from (162.35). A discrete source unit may instead be compared through the finite difference $\mathcal C_\Phi(1)$; the local curvature must not automatically be identified with that finite response.
@@ -502,7 +503,7 @@ $$
 p(z)=\left(\tfrac{1+gz}{2},\tfrac{1-gz}{2}\right),
 \quad |gz|\le1,
 \qquad \Gamma_\Phi=g^2.
-\tag{162.39}
+\qquad\text{(162.39)}
 $$
 
 All these domains admit the same reference and orientation reversal through exchange of the two labels. They have different source susceptibilities. Thus preservation of reciprocal symmetry, intersection, and phase does not select their quantitative source response.
@@ -510,13 +511,13 @@ All these domains admit the same reference and orientation reversal through exch
 In the physical electromagnetic dictionary, the low-energy reference coupling is
 
 $$
-\alpha_{\rm EM}=\frac{e^2}{4\pi\epsilon_0\hbar c}.
-\tag{162.40}
+\alpha_{\mathrm{EM}}=\frac{e^2}{4\pi\epsilon_0\hbar c}.
+\qquad\text{(162.40)}
 $$
 
 The retained orientation calibration, background curvature-support calibration, action reference, propagation calibration, and geometric normalization all enter this dimensionless relationship. Addendum 80 explicitly distinguishes gauge and current conservation from the quantitative curvature-support normalization. Neither propagation compatibility nor source orientation conservation determines that normalization alone.
 
-The proposed next program is to specify the actual electromagnetic source-conditioned extension relation, independently normalize its retained source unit, and establish which relative response survives the relevant horizon maps and maps onto (162.40). It is not justified to equate $\alpha_{\rm EM}$ with $\mathcal C_\Phi$, $\mathcal Q_\Phi^{-1}$ or $\Gamma_\Phi$ merely because a constructed value is close to the observed constant. Effective couplings defined at different physical comparison scales also need not be constant.
+The proposed next program is to specify the actual electromagnetic source-conditioned extension relation, independently normalize its retained source unit, and establish which relative response survives the relevant horizon maps and maps onto (162.40). It is not justified to equate $\alpha_{\mathrm{EM}}$ with $\mathcal C_\Phi$, $\mathcal Q_\Phi^{-1}$ or $\Gamma_\Phi$ merely because a constructed value is close to the observed constant. Effective couplings defined at different physical comparison scales also need not be constant.
 
 No measured electromagnetic coupling is used to select any count domain in this addendum. No numerical derivation is attempted here.
 

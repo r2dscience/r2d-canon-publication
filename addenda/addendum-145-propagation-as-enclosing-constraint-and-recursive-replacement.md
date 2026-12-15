@@ -92,7 +92,7 @@ $$
 \boxed{
 W_B(i)=|\pi_B^{-1}(i)|.
 }
-\tag{145.1}
+\qquad\text{(145.1)}
 $$
 
 For a specified enclosing boundary $J$, let $\Theta_{J\mid B,i}$ count compatible enclosing extensions of that local classification.
@@ -101,11 +101,10 @@ The canonical possibility coordinate is
 
 $$
 \boxed{
-P_{B,i}
-=
+P_{B,i} =
 \ln\frac{\Theta_{J\mid B,i}}{W_B(i)}.
 }
-\tag{145.2}
+\qquad\text{(145.2)}
 $$
 
 The directional asymmetry of a local transition is
@@ -114,7 +113,7 @@ $$
 \boxed{
 \Delta A=\Delta P-\Delta R.
 }
-\tag{145.3}
+\qquad\text{(145.3)}
 $$
 
 The enclosing relation therefore determines the directional support of compatible realization, including the effect of retained constraint.
@@ -133,7 +132,7 @@ $$
 \Longrightarrow
 \text{compatible subordinate realization}.
 }
-\tag{145.4}
+\qquad\text{(145.4)}
 $$
 
 The corresponding recursive readout proceeds from local completion to enclosing occurrence.
@@ -162,9 +161,9 @@ For two distinguishable participants belonging to one enclosing comparison, the 
 
 $$
 \boxed{
-s_{i\mid O}\in\{-1,+1\}.
+s_{i\mid O}\in\lbrace-1,+1\rbrace.
 }
-\tag{145.5}
+\qquad\text{(145.5)}
 $$
 
 The positive and negative labels specify opposite orientations relative to the observer.
@@ -205,7 +204,7 @@ $$
 \boxed{
 W_N(k)=\binom Nk.
 }
-\tag{145.6}
+\qquad\text{(145.6)}
 $$
 
 Its logarithmic entropic coordinate is
@@ -214,7 +213,7 @@ $$
 \boxed{
 S_N(k)=\ln\binom Nk.
 }
-\tag{145.7}
+\qquad\text{(145.7)}
 $$
 
 At the two endpoints,
@@ -223,14 +222,13 @@ $$
 \boxed{
 W_N(0)=W_N(N)=1.
 }
-\tag{145.8}
+\qquad\text{(145.8)}
 $$
 
 The maximum multiplicity is
 
 $$
-W_{\max}
-=
+W_{\max} =
 \binom N{\lfloor N/2\rfloor}.
 $$
 
@@ -240,7 +238,7 @@ $$
 \boxed{
 d_N(k)=\frac{2k-N}{N}.
 }
-\tag{145.9}
+\qquad\text{(145.9)}
 $$
 
 Then
@@ -263,11 +261,10 @@ The exact native entropic increment is
 
 $$
 \boxed{
-S_N(k+1)-S_N(k)
-=
+S_N(k+1)-S_N(k) =
 \ln\frac{N-k}{k+1}.
 }
-\tag{145.10}
+\qquad\text{(145.10)}
 $$
 
 This is a dimensionless relationship between neighboring classifications.
@@ -280,11 +277,10 @@ For the selected binary landscape, define
 
 $$
 \boxed{
-D_N(k)=S_{\max}-S_N(k)
-=
+D_N(k)=S_{\max}-S_N(k) =
 \ln\frac{W_{\max}}{W_N(k)}.
 }
-\tag{145.11}
+\qquad\text{(145.11)}
 $$
 
 At a singleton endpoint,
@@ -305,7 +301,7 @@ $$
 \boxed{
 W=1\longrightarrow W_{\max}
 }
-\tag{145.12}
+\qquad\text{(145.12)}
 $$
 
 is also a progression from maximum multiplicity deficit to zero deficit.
@@ -336,7 +332,7 @@ $$
 \boxed{
 \Delta S_{B,\mathcal C}=0.
 }
-\tag{145.13}
+\qquad\text{(145.13)}
 $$
 
 The native multiplicity returns exactly.
@@ -347,14 +343,12 @@ Thus a completed local closure can satisfy
 
 $$
 \boxed{
-\Delta A_{\mathcal C}
-=
-\Delta P_{\mathcal C}
--
+\Delta A_{\mathcal C} =
+\Delta P_{\mathcal C} -
 \Delta R_{\mathcal C}
 \ne0.
 }
-\tag{145.14}
+\qquad\text{(145.14)}
 $$
 
 The two local directional states do not, by themselves, define the orientation of propagation. That orientation belongs to a larger comparison.
@@ -371,7 +365,7 @@ $$
 \Longrightarrow
 \mathcal C_{n,a}.
 }
-\tag{145.15}
+\qquad\text{(145.15)}
 $$
 
 The corresponding recursive carry is
@@ -382,7 +376,7 @@ $$
 \overset{\kappa_n}{\mapsto}
 \chi_{n+1}^{(r)}.
 }
-\tag{145.16}
+\qquad\text{(145.16)}
 $$
 
 These expressions distinguish causal ownership from count reclassification.
@@ -396,12 +390,11 @@ Over a common recurrence-comparison domain $\mathcal D_R$, the canonical R²D la
 $$
 \boxed{
 \Delta A_{\mathcal C}
-N_{\mathcal D_R}(\mathcal C)
-=
+N_{\mathcal D_R}(\mathcal C) =
 C_J\lambda_J
 N_{\mathcal D_R}(\chi_J).
 }
-\tag{145.17}
+\qquad\text{(145.17)}
 $$
 
 The local completed recurrence and the enclosing occurrence recurrence are different count types.
@@ -410,12 +403,11 @@ Their ratio is
 
 $$
 \boxed{
-\rho_{J\mid B}
-=
+\rho_{J\mid B} =
 \frac{N_{\mathcal D_R}(\chi_J)}
 {N_{\mathcal D_R}(\mathcal C_B)}.
 }
-\tag{145.18}
+\qquad\text{(145.18)}
 $$
 
 The local closure can recur even when a selected enclosing transition class has zero recurrence.
@@ -463,7 +455,7 @@ $$
 \times
 \mathcal C^{next}.
 }
-\tag{145.19}
+\qquad\text{(145.19)}
 $$
 
 A member of this relation specifies a compatible input, local completion, output, and subsequent receiving classification.
@@ -480,7 +472,7 @@ $$
 \sim_J
 C_{j+1}^{in}.
 }
-\tag{145.20}
+\qquad\text{(145.20)}
 $$
 
 The symbol $\sim_J$ denotes enclosing compatibility. It does not assert numerical equality between an occurrence count and a constraint coordinate.
@@ -515,7 +507,7 @@ F_+=a_+b_-,
 \qquad
 F_-=a_-b_+.
 }
-\tag{145.21}
+\qquad\text{(145.21)}
 $$
 
 For inventories
@@ -538,11 +530,10 @@ the exact imbalance is
 
 $$
 \boxed{
-F_+-F_-
-=
+F_+-F_- =
 \frac{q_Bk_A-q_Ak_B}{2}.
 }
-\tag{145.22}
+\qquad\text{(145.22)}
 $$
 
 These are possible pairing counts, not completed interface-occurrence counts.
@@ -589,7 +580,7 @@ $$
 \boxed{
 (2,1)\longrightarrow(1,2).
 }
-\tag{145.23}
+\qquad\text{(145.23)}
 $$
 
 At region $A$,
@@ -610,7 +601,7 @@ $$
 \boxed{
 W_AW_B=2.
 }
-\tag{145.24}
+\qquad\text{(145.24)}
 $$
 
 The asymmetric classification has changed its spatial location without creating or destroying the complete product multiplicity.
@@ -634,7 +625,7 @@ Extend the preceding construction to $m\ge3$ regions arranged in a periodic spat
 Let each region possess the selected local classification
 
 $$
-x_j\in\{1,2\}.
+x_j\in\lbrace1,2\rbrace.
 $$
 
 Require the enclosing conservation relation
@@ -643,7 +634,7 @@ $$
 \boxed{
 \sum_{j=1}^{m}x_j=m+1.
 }
-\tag{145.25}
+\qquad\text{(145.25)}
 $$
 
 Exactly one region therefore occupies the asymmetric singleton classification $x_j=2$. All other regions occupy $x_j=1$.
@@ -666,7 +657,7 @@ $$
 \boxed{
 W_{\mathrm{complete}}=2^{m-1}.
 }
-\tag{145.26}
+\qquad\text{(145.26)}
 $$
 
 ### Compatible continuation
@@ -685,7 +676,7 @@ $$
 &\longrightarrow(1,1,1,2)\\
 &\longrightarrow(2,1,1,1).
 \end{aligned}
-\tag{145.27}
+\qquad\text{(145.27)}
 $$
 
 The regional classification returns exactly after four comparisons.
@@ -717,7 +708,7 @@ Therefore binary compatibility alone does not require one-sided propagation.
 To determine the structure of the possible complete propagation records, select a comparison containing $N$ successive admitted binary advances,
 
 $$
-\delta_j\in\{-\lambda,+\lambda\},
+\delta_j\in\lbrace-\lambda,+\lambda\rbrace,
 \qquad \lambda>0.
 $$
 
@@ -725,11 +716,10 @@ For the explicitly unrestricted comparison domain,
 
 $$
 \boxed{
-\mathcal H_J^{prop}
-=
-\{-\lambda,+\lambda\}^N.
+\mathcal H_J^{prop} =
+\lbrace-\lambda,+\lambda\rbrace^N.
 }
-\tag{145.28}
+\qquad\text{(145.28)}
 $$
 
 Each member is a possible complete propagation record, not a realized history.
@@ -742,19 +732,18 @@ $$
 \boxed{
 W_{\mathrm{prop}}(k)=\binom Nk.
 }
-\tag{145.29}
+\qquad\text{(145.29)}
 $$
 
 The two coherent one-sided classes have
 
 $$
 \boxed{
-W_{\mathrm{prop}}(0)
-=
+W_{\mathrm{prop}}(0) =
 W_{\mathrm{prop}}(N)
 =1.
 }
-\tag{145.30}
+\qquad\text{(145.30)}
 $$
 
 These singleton extrema are dimensionless and independent of the number of comparison intervals.
@@ -777,11 +766,10 @@ Following Addendum 141, the dimensionless spatial–recurrence ratio is
 
 $$
 \boxed{
-r_J=\frac{\ell_J}{n_J}
-=
+r_J=\frac{\ell_J}{n_J} =
 \lambda\frac{2k-N}{N}.
 }
-\tag{145.31}
+\qquad\text{(145.31)}
 $$
 
 Consequently,
@@ -790,7 +778,7 @@ $$
 \boxed{
 -\lambda\le r_J\le\lambda.
 }
-\tag{145.32}
+\qquad\text{(145.32)}
 $$
 
 ### Theorem 145.2 — Singleton extrema of bounded propagation
@@ -804,7 +792,7 @@ $$
 r_{\max}=\lambda,\qquad
 r_{\min}=-\lambda.
 }
-\tag{145.33}
+\qquad\text{(145.33)}
 $$
 
 Each extremal propagation macrostate has native multiplicity one in the explicitly unrestricted binary history domain.
@@ -834,7 +822,7 @@ W_{\mathrm{loc}}
 W_{\mathrm{prop}}
 \quad\text{as count classifications}.
 }
-\tag{145.34}
+\qquad\text{(145.34)}
 $$
 
 A singleton propagation class does not imply a singleton local thermal background.
@@ -917,7 +905,7 @@ $$
 \boxed{
 q_j(n)=F(j-n)
 }
-\tag{145.35}
+\qquad\text{(145.35)}
 $$
 
 is one representation of the admitted coherent traveling class.
@@ -928,7 +916,7 @@ $$
 \boxed{
 q_j(n+8)=q_j(n).
 }
-\tag{145.36}
+\qquad\text{(145.36)}
 $$
 
 Every spatial position has returned to its original local readable state.
@@ -941,7 +929,7 @@ $$
 \boxed{
 X_{n+8}-X_n=8.
 }
-\tag{145.37}
+\qquad\text{(145.37)}
 $$
 
 The result distinguishes two count identities.
@@ -989,7 +977,7 @@ $$
 \boxed{
 \rho_{J\mid B}=0
 }
-\tag{145.38}
+\qquad\text{(145.38)}
 $$
 
 even when the local closure recurrence count remains positive.
@@ -1032,22 +1020,20 @@ Define
 
 $$
 \boxed{
-N_{\mathrm{even}}^{out}
-=
+N_{\mathrm{even}}^{out} =
 N_+^{out}+N_-^{out},
 }
-\tag{145.39}
+\qquad\text{(145.39)}
 $$
 
 and
 
 $$
 \boxed{
-N_{\mathrm{odd}}^{out}
-=
+N_{\mathrm{odd}}^{out} =
 N_+^{out}-N_-^{out}.
 }
-\tag{145.40}
+\qquad\text{(145.40)}
 $$
 
 An enclosingly compatible reciprocal standing response can satisfy
@@ -1058,7 +1044,7 @@ N_{\mathrm{even}}^{out}>0,
 \qquad
 N_{\mathrm{odd}}^{out}=0.
 }
-\tag{145.41}
+\qquad\text{(145.41)}
 $$
 
 There is positive completed interfacial activity but no net orientation over the complete comparison.
@@ -1070,7 +1056,7 @@ The existence of equal positive and negative counts does not alone prove a stand
 Let the enclosing owner define a fixed spatial participation pattern
 
 $$
-a_j\in\{0,1\}.
+a_j\in\lbrace0,1\rbrace.
 $$
 
 At participating positions, let the local binary response alternate:
@@ -1085,7 +1071,7 @@ $$
 \boxed{
 u_j(n)=a_js(n).
 }
-\tag{145.42}
+\qquad\text{(145.42)}
 $$
 
 The value $a_j=0$ indicates a position at which the selected response is absent or unreadable; it is not a third primitive direction.
@@ -1119,7 +1105,7 @@ $$
 &\text{and zero net outward propagation}.
 \end{aligned}
 }
-\tag{145.43}
+\qquad\text{(145.43)}
 $$
 
 When an outward continuation is prevented and the enclosing boundary retains a compatible recurring response, the resulting physical wave class may be standing.
@@ -1142,11 +1128,10 @@ For each compatible enclosing comparison,
 
 $$
 \boxed{
-\mathbf k(n+1)-\mathbf k(n)
-=
+\mathbf k(n+1)-\mathbf k(n) =
 -D\mathbf z(n).
 }
-\tag{145.44}
+\qquad\text{(145.44)}
 $$
 
 Suppose the complete spatial classification returns after $T$ comparisons:
@@ -1173,7 +1158,7 @@ $$
 \boxed{
 D\mathbf Z=0.
 }
-\tag{145.45}
+\qquad\text{(145.45)}
 $$
 
 ### Theorem 145.4 — Local return permits nonzero enclosing circulation
@@ -1210,7 +1195,7 @@ $$
 \boxed{
 C_J=C_J^{out}+C_J^\Phi.
 }
-\tag{145.46}
+\qquad\text{(145.46)}
 $$
 
 The retained component enters local retention through
@@ -1219,7 +1204,7 @@ $$
 \boxed{
 \Delta R=C_J^{out}\lambda.
 }
-\tag{145.47}
+\qquad\text{(145.47)}
 $$
 
 The complete recurrence-weighted R²D law relates local closure asymmetry to enclosing constrained distinguishability.
@@ -1376,11 +1361,10 @@ If a receiving background supplies spatial scale $L_\Phi$ and recurrence duratio
 
 $$
 \boxed{
-v_{\mathrm{wave}\mid\Phi}
-=
+v_{\mathrm{wave}\mid\Phi} =
 \frac{L_\Phi}{\tau_\Phi}r_J.
 }
-\tag{145.48}
+\qquad\text{(145.48)}
 $$
 
 The physical interpretation depends on which wave class the receiving background identifies.

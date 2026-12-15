@@ -38,7 +38,7 @@ At every R²D boundary, a formal microstate is one compatible joint peer realiza
 
 $$
 W_J(i)=|\pi_J^{-1}(i)|,\qquad S_J(i)=\ln W_J(i).
-\tag{142.1}
+\qquad\text{(142.1)}
 $$
 
 This entropic landscape is scale-free. Addendum 141 establishes that the enclosing background owns the spatial scale $L_\Phi$, the reference interval $\tau_\Phi$, and the complete spatial–recurrence relations. Neither the spatial nor the temporal scale originates in the turbine or the molecule.
@@ -52,15 +52,15 @@ Consider one enclosing comparison containing molecule $a$ and observer $b$, over
 $$
 d_{ab}=\ell_a-\ell_b,
 \qquad
-s_{ab}=\operatorname{sgn}(d_{ab})\in\{-1,+1\}
-\tag{142.2}
+s_{ab}=\mathrm{sgn}(d_{ab})\in\lbrace-1,+1\rbrace
+\qquad\text{(142.2)}
 $$
 
 for a nonzero resolved distinction. Then
 
 $$
 \boxed{s_{ba}=-s_{ab}.}
-\tag{142.3}
+\qquad\text{(142.3)}
 $$
 
 **Theorem 142.1 — Reciprocal peer comparison.** Reversing the order of a nonzero two-peer comparison reverses its directional classification.
@@ -79,7 +79,7 @@ $$
 k_a=\sum_{b\ne a}\mathbf1(d_{ab}>0),
 \qquad
 \boxed{r_a=\frac{k_a}{N-1}.}
-\tag{142.4}
+\qquad\text{(142.4)}
 $$
 
 The integer $k_a$ counts the peers below $a$ in that directional ordering. An extreme positive rank denotes the highest relative component; a median rank supplies an ordinal reference. These are enclosing classifications, not properties originating within the isolated molecule.
@@ -90,7 +90,7 @@ Suppose the enclosing owner admits all $N!$ strict labeled orderings as distinct
 
 $$
 \boxed{\Theta_J(k)=(N-1)!,\qquad k=0,\ldots,N-1.}
-\tag{142.5}
+\qquad\text{(142.5)}
 $$
 
 **Proof.** Fix $a$ in the $(k+1)$-st ordered position. The remaining $N-1$ labels have $(N-1)!$ permutations, independent of $k$. $\square$
@@ -102,18 +102,18 @@ Consequently the normalized possible-count rank distribution in this explicit fu
 Let $\mathcal H_J$ contain the enclosing owner's complete compatible records. Following Addendum 141, a tagged peer $a$ in a complete record $h$ has a dimensionless joint spatial–recurrence read
 
 $$
-u_{J,a}(h)=\frac{\ell_{J,a}(h)}{n_J(h)},\qquad n_J(h)>0.\tag{142.6}$$
+u_{J,a}(h)=\frac{\ell_{J,a}(h)}{n_J(h)},\qquad n_J(h)>0.\qquad\text{(142.6)}$$
 
 For a multi-peer system, possible motion classes must count **tagged peer incidences**, not merely complete configurations. Define
 
 $$
-\mathcal I_J=\{(h,a):h\in\mathcal H_J,\ a\text{ is a readable peer in }h\},
+\mathcal I_J=\lbrace(h,a):h\in\mathcal H_J,\ a\text{ is a readable peer in }h\rbrace,
 $$
 
 $$
 \Theta_J^{\mathrm{mot}}(u)
-=|\{(h,a)\in\mathcal I_J:u_{J,a}(h)=u\}|.
-\tag{142.7}
+=|\lbrace(h,a)\in\mathcal I_J:u_{J,a}(h)=u\rbrace|.
+\qquad\text{(142.7)}
 $$
 
 Let the normalized cumulative enclosing possible count be
@@ -122,14 +122,14 @@ $$
 F_J(u)=
 \frac{\sum_{w\le u}\Theta_J^{\mathrm{mot}}(w)}
 {\sum_w\Theta_J^{\mathrm{mot}}(w)}.
-\tag{142.8}
+\qquad\text{(142.8)}
 $$
 
 Then the count-quantile relation is
 
 $$
-\boxed{g_\Phi(r)=\inf\{u:F_J(u)\ge r\},\qquad 0<r<1.}
-\tag{142.9}
+\boxed{g_\Phi(r)=\inf\lbrace u:F_J(u)\ge r\rbrace,\qquad 0< r<1.}
+\qquad\text{(142.9)}
 $$
 
 **Theorem 142.3 — Count-quantile motion mapping.** Given the complete enclosing-compatible motion-class counts, Equation (142.9) uniquely supplies the nondecreasing percentile-to-dimensionless-motion mapping with the standard generalized-inverse convention.
@@ -144,14 +144,14 @@ The essential result is already available: the two-peer signs define the orderin
 
 Let the enclosing background supply $L_\Phi$, $\tau_\Phi$, and a physical reference velocity $u_\Phi^{\mathrm{ref}}$. Define
 
-$$U_\Phi=\frac{L_\Phi}{\tau_\Phi}.\tag{142.10}$$
+$$U_\Phi=\frac{L_\Phi}{\tau_\Phi}.\qquad\text{(142.10)}$$
 
 Then the physical motion component read corresponding to compatible percentile rank $r$ is
 
 $$
 \boxed{v_{a|\Phi}(r)
 =u_\Phi^{\mathrm{ref}}+\frac{L_\Phi}{\tau_\Phi}g_\Phi(r).}
-\tag{142.11}
+\qquad\text{(142.11)}
 $$
 
 This equation separates the ordinarily conflated contributions:
@@ -176,7 +176,7 @@ $$
 \langle v-u_\Phi^{\mathrm{ref}}\rangle=0,
 \qquad
 \langle(v-u_\Phi^{\mathrm{ref}})^2\rangle>0
-\tag{142.12}
+\qquad\text{(142.12)}
 $$
 
 whenever nonzero reciprocal motion classes occur. Thus positive motion fluctuations coexist with zero net direction, as developed for symmetric turbine recurrence in Addendum 131.
@@ -186,7 +186,7 @@ In the conventional ideal-gas Maxwell–Boltzmann regime, a Cartesian velocity c
 $$
 \frac{v-u_\Phi^{\mathrm{ref}}}{U_\Phi}
 =\frac{\sigma_\Phi}{U_\Phi}\Phi_{\mathrm G}^{-1}(r),
-\tag{142.13}
+\qquad\text{(142.13)}
 $$
 
 where $\Phi_{\mathrm G}$ is the standard Gaussian cumulative distribution and $\sigma_\Phi$ is the measured component width. Equation (142.13) is a conventional-physics correspondence, not a claim that pairwise ordering alone derives the Gaussian law.
@@ -212,7 +212,7 @@ $$
 \Downarrow\\
 \text{Measured velocity}.
 \end{gathered}}
-\tag{142.14}
+\qquad\text{(142.14)}
 $$
 
 **Velocity is an enclosing-defined relationship, not a property originating in the object that moves.** This is the R²D mapping onto the conventional physical concept of velocity. The framework does not require every application of dynamics to be re-derived in order to establish which boundary owns that concept.

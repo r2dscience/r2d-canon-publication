@@ -206,7 +206,7 @@ $$\Pi=P_{\mathrm{can}}-q\mathbf A_{\mathrm{EM}}$$
 
 Thus:
 
-$$\text{local phase-reference freedom}\to\text{connection}\to\{q\Phi_{\mathrm{EM}},q\mathbf A_{\mathrm{EM}}\}$$
+$$\text{local phase-reference freedom}\to\text{connection}\to\lbrace q\Phi_{\mathrm{EM}},q\mathbf A_{\mathrm{EM}}\rbrace$$
 
 The phase itself makes the invariant structure particularly clear.
 
@@ -250,7 +250,7 @@ is invariant.
 
 The most compact expression uses the electromagnetic connection one-form
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 Under local rephasing,
 
@@ -582,7 +582,7 @@ reverses the phase rotation.
 
 ## 30. Thus
 
-$$\operatorname{sgn}(q)=\text{orientation of connection coupling}$$
+$$\mathrm{sgn}(q)=\text{orientation of connection coupling}$$
 
 ## 31. Charge Magnitude Controls Coupling Strength
 
@@ -733,7 +733,7 @@ developed in Addendum 77.
 
 Define
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 ## 50. Under Local Gauge Transformation
 
@@ -747,7 +747,7 @@ $$\phi'=\phi+\frac{q}{\hbar}\chi$$
 
 Thus:
 
-$$ d\phi'=d\phi+\frac{q}{\hbar}\,d\chi$$
+$$ d\phi'=d\phi+\frac{q}{\hbar}\ d\chi$$
 
 ## 52. Define the Relational Phase Differential
 
@@ -971,7 +971,7 @@ is the consequence of requiring local phase comparison to remain physically mean
 
 ## 78. Principle — Temporal and Spatial Coupling Are One Connection
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 ## 79. Principle — Relational Phase Is Gauge Invariant
 
@@ -1231,7 +1231,7 @@ $$ d\phi_{\mathrm{rel}}=d\phi-\frac{q}{\hbar}\mathcal A_{\mathrm{EM}}$$
 
 where
 
-$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\,dt$$
+$$\mathcal A_{\mathrm{EM}}=\mathbf A_{\mathrm{EM}}\cdot d\mathbf x-\Phi_{\mathrm{EM}}\ dt$$
 
 The coordinate phase
 

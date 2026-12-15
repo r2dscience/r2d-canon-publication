@@ -88,7 +88,7 @@ $$
 \text{Physical electromagnetic readings}.
 \end{gathered}
 }
-\tag{147.1}
+\qquad\text{(147.1)}
 $$
 
 The physical readings describe realized relationships. They do not retrospectively define the primitive possibilities.
@@ -103,9 +103,9 @@ For a nonzero relative-motion classification,
 
 $$
 \boxed{
-\sigma_{Q\mid O}\in\{-1,+1\}.
+\sigma_{Q\mid O}\in\lbrace-1,+1\rbrace.
 }
-\tag{147.2}
+\qquad\text{(147.2)}
 $$
 
 The signs distinguish opposing orientations relative to a selected enclosing reference.
@@ -122,7 +122,7 @@ $$
 \boxed{
 d_N(k)=\frac{2k-N}{N}.
 }
-\tag{147.3}
+\qquad\text{(147.3)}
 $$
 
 The singleton endpoints satisfy
@@ -145,11 +145,10 @@ Write the dimensionless native velocity relation as
 
 $$
 \boxed{
-u_{Q\mid O}
-=
+u_{Q\mid O} =
 \sigma_{Q\mid O}g_Q,
 }
-\tag{147.4}
+\qquad\text{(147.4)}
 $$
 
 where $g_Q\geq0$ is the magnitude assigned by the complete quantum-background compatibility.
@@ -158,11 +157,10 @@ An equivalent joint comparison may use Addendum 141's native ratio
 
 $$
 \boxed{
-u_{Q\mid O}
-=
+u_{Q\mid O} =
 \frac{\ell_{Q\mid O}}{n_Q},
 }
-\tag{147.5}
+\qquad\text{(147.5)}
 $$
 
 where $\ell_{Q\mid O}$ is an oriented distinction count and $n_Q>0$ is a recurrence-comparison count.
@@ -179,11 +177,10 @@ Write
 
 $$
 \boxed{
-v_{Q\mid O}
-=
-\mathcal V_{Q\mid O}\,u_{Q\mid O},
+v_{Q\mid O} =
+\mathcal V_{Q\mid O}\ u_{Q\mid O},
 }
-\tag{147.6}
+\qquad\text{(147.6)}
 $$
 
 where $\mathcal V_{Q\mid O}$ is the appropriate velocity-scale calibration.
@@ -191,8 +188,7 @@ where $\mathcal V_{Q\mid O}$ is the appropriate velocity-scale calibration.
 When the background supplies separate physical ruler and clock calibrations, this becomes Addendum 141's representation
 
 $$
-v_{Q\mid O}
-=
+v_{Q\mid O} =
 \frac{L_{Q\mid O}}{\tau_{Q\mid O}}u_{Q\mid O}.
 $$
 
@@ -218,12 +214,11 @@ Its coherent one-sided endpoints are singleton classes:
 
 $$
 \boxed{
-W_{\mathrm{prop}}(0)
-=
+W_{\mathrm{prop}}(0) =
 W_{\mathrm{prop}}(N)
 =1.
 }
-\tag{147.7}
+\qquad\text{(147.7)}
 $$
 
 The singleton result concerns the selected propagation-history count domain.
@@ -238,11 +233,10 @@ The downstream vacuum electromagnetic speed is
 
 $$
 \boxed{
-c_Q
-=
+c_Q =
 \mathcal V_Qg_Q^{\mathrm{EM}}.
 }
-\tag{147.8}
+\qquad\text{(147.8)}
 $$
 
 The identification of $c_Q$ with the observed vacuum $c$ is a physical calibration of this selected propagation class.
@@ -305,7 +299,7 @@ $$
 \Longrightarrow
 \text{compatible source, background, and receiver realizations}.
 }
-\tag{147.9}
+\qquad\text{(147.9)}
 $$
 
 The corresponding observational sequence can be described as emission, propagation, and detection.
@@ -328,7 +322,7 @@ $$
 \boxed{
 \Delta A_{\mathcal C_S}=0,
 }
-\tag{147.10}
+\qquad\text{(147.10)}
 $$
 
 while positive recurrence remains compatible.
@@ -361,7 +355,7 @@ $$
 \boxed{
 \theta_S(n)=n\pmod m.
 }
-\tag{147.11}
+\qquad\text{(147.11)}
 $$
 
 Now suppose the quantum background admits a coherent directional propagation relation.
@@ -370,12 +364,11 @@ For a selected positive propagation class, let the incoming recurrence at native
 
 $$
 \boxed{
-\theta_Q(\ell,n)
-=
+\theta_Q(\ell,n) =
 \theta_S(n-\ell)
 \pmod m.
 }
-\tag{147.12}
+\qquad\text{(147.12)}
 $$
 
 The coordinate $\ell$ counts native propagation comparisons, not meters.
@@ -388,24 +381,22 @@ The common enclosing compatibility may admit a fixed relative phase $\delta$:
 
 $$
 \boxed{
-\theta_D(n)
-=
+\theta_D(n) =
 \theta_Q(\ell,n)+\delta
 \pmod m.
 }
-\tag{147.13}
+\qquad\text{(147.13)}
 $$
 
 Substitution gives
 
 $$
 \boxed{
-\theta_D(n)
-=
+\theta_D(n) =
 \theta_S(n-\ell)+\delta
 \pmod m.
 }
-\tag{147.14}
+\qquad\text{(147.14)}
 $$
 
 The source and receiver now possess a definite compatible phase relation.
@@ -456,7 +447,7 @@ $$
 \boxed{
 u_Q=\text{constant}.
 }
-\tag{147.15}
+\qquad\text{(147.15)}
 $$
 
 The difference between the source and receiver recurrence readings is not automatically a change in propagation velocity.
@@ -471,11 +462,10 @@ For a conventional longitudinal inertial reference change,
 
 $$
 \boxed{
-\omega'
-=
+\omega' =
 \gamma(\omega-vk),
 }
-\tag{147.16}
+\qquad\text{(147.16)}
 $$
 
 where $v$ is the signed relative velocity of the receiving reference and $\gamma=(1-v^2/c^2)^{-1/2}$.
@@ -524,7 +514,7 @@ q_O(h)=q_O(h')
 \Longrightarrow
 u_Q(h)=u_Q(h')
 }
-\tag{147.17}
+\qquad\text{(147.17)}
 $$
 
 and
@@ -535,7 +525,7 @@ q_{O'}(h)=q_{O'}(h')
 \Longrightarrow
 u_Q(h)=u_Q(h').
 }
-\tag{147.18}
+\qquad\text{(147.18)}
 $$
 
 The observer-relative source and receiver phases may change without violating these conditions.
@@ -546,24 +536,21 @@ For two calibrated observing backgrounds, the physical propagation magnitude is 
 
 $$
 \boxed{
-\mathcal V_Ou_O
-=
+\mathcal V_Ou_O =
 \mathcal V_{O'}u_{O'}.
 }
-\tag{147.19}
+\qquad\text{(147.19)}
 $$
 
 For the electromagnetic null class, the physical identification is
 
 $$
 \boxed{
-\mathcal V_O|u_O|
-=
-\mathcal V_{O'}|u_{O'}|
-=
+\mathcal V_O|u_O| =
+\mathcal V_{O'}|u_{O'}| =
 c.
 }
-\tag{147.20}
+\qquad\text{(147.20)}
 $$
 
 This is the background-calibrated preservation condition of Addendum 141 applied to electromagnetic propagation.
@@ -579,7 +566,7 @@ $$
 \omega'&=\gamma(\omega-vk),\\
 k'&=\gamma\left(k-\frac{v\omega}{c^2}\right).
 \end{aligned}
-\tag{147.21}
+\qquad\text{(147.21)}
 $$
 
 For a positive vacuum null mode satisfying
@@ -594,7 +581,7 @@ $$
 \boxed{
 \omega'=ck'.
 }
-\tag{147.22}
+\qquad\text{(147.22)}
 $$
 
 More generally, the null classification satisfies
@@ -603,7 +590,7 @@ $$
 \boxed{
 K_\mu K^\mu=0
 }
-\tag{147.23}
+\qquad\text{(147.23)}
 $$
 
 and is preserved under Lorentz transformations.
@@ -646,7 +633,7 @@ $$
 \boxed{
 \lambda_{\mathrm{EM}}f_{\mathrm{EM}}=c.
 }
-\tag{147.24}
+\qquad\text{(147.24)}
 $$
 
 This equation is not used to create the primitive propagation velocity.
@@ -667,7 +654,7 @@ $$
 \boxed{
 \omega^2=c^2k^2.
 }
-\tag{147.25}
+\qquad\text{(147.25)}
 $$
 
 The physical spatial wave representation follows only after the recurring propagation relation has acquired these calibrations.
@@ -688,7 +675,7 @@ $$
 \boxed{
 z_r=e^{2\pi ir/m}.
 }
-\tag{147.26}
+\qquad\text{(147.26)}
 $$
 
 The representation describes recurrence. It is not a primitive oscillating substance.
@@ -707,11 +694,10 @@ A local phase-reference change gives
 
 $$
 \boxed{
-\mathcal A'_{\mathrm{EM}}
-=
+\mathcal A'_{\mathrm{EM}} =
 \mathcal A_{\mathrm{EM}}+d\chi.
 }
-\tag{147.27}
+\qquad\text{(147.27)}
 $$
 
 The connection is reference dependent.
@@ -720,29 +706,27 @@ Its curvature is
 
 $$
 \boxed{
-\mathcal F_{\mathrm{EM}}
-=
+\mathcal F_{\mathrm{EM}} =
 d\mathcal A_{\mathrm{EM}}.
 }
-\tag{147.28}
+\qquad\text{(147.28)}
 $$
 
 Because $d^2=0$,
 
 $$
 \boxed{
-\mathcal F'_{\mathrm{EM}}
-=
+\mathcal F'_{\mathrm{EM}} =
 \mathcal F_{\mathrm{EM}}.
 }
-\tag{147.29}
+\qquad\text{(147.29)}
 $$
 
 Thus the closed phase-comparison relationship is independent of arbitrary local phase-reference choices.
 
 This is the reference-invariant curvature structure established in Addendum 79.
 
-### Curvature is not the local $P$–$R$ cycle
+### Curvature is not the local $P\text{–}R$ cycle
 
 The reciprocal possibility–retention cycle of Addendum 146 belongs to one entropic landscape.
 
@@ -786,11 +770,10 @@ A compatible electromagnetic connection can be represented as
 
 $$
 \boxed{
-\mathcal A_{\mathrm{EM}}
-=
-a\cos(kx-\omega t)\,dy.
+\mathcal A_{\mathrm{EM}} =
+a\cos(kx-\omega t)\ dy.
 }
-\tag{147.30}
+\qquad\text{(147.30)}
 $$
 
 The symbols $x,t,k,\omega$ and the amplitude $a$ are downstream physical coordinates.
@@ -801,20 +784,18 @@ The resulting physical electric and magnetic readings are
 
 $$
 \boxed{
-\mathbf E
-=
--a\omega\sin(kx-\omega t)\,\hat{\mathbf y},
+\mathbf E =
+-a\omega\sin(kx-\omega t)\ \hat{\mathbf y},
 }
-\tag{147.31}
+\qquad\text{(147.31)}
 $$
 
 $$
 \boxed{
-\mathbf B
-=
--ak\sin(kx-\omega t)\,\hat{\mathbf z}.
+\mathbf B =
+-ak\sin(kx-\omega t)\ \hat{\mathbf z}.
 }
-\tag{147.32}
+\qquad\text{(147.32)}
 $$
 
 For the vacuum electromagnetic propagation class,
@@ -829,7 +810,7 @@ $$
 \boxed{
 |\mathbf E|=c|\mathbf B|
 }
-\tag{147.33}
+\qquad\text{(147.33)}
 $$
 
 and
@@ -842,18 +823,17 @@ $$
 \mathbf B\cdot\mathbf k&=0.
 \end{aligned}
 }
-\tag{147.34}
+\qquad\text{(147.34)}
 $$
 
 The magnetic reading is related to the electric reading by
 
 $$
 \boxed{
-\mathbf B
-=
+\mathbf B =
 \frac1c\hat{\mathbf k}\times\mathbf E.
 }
-\tag{147.35}
+\qquad\text{(147.35)}
 $$
 
 ### Interpretation
@@ -902,7 +882,7 @@ $$
 \boxed{
 d\mathcal F_{\mathrm{EM}}=0.
 }
-\tag{147.36}
+\qquad\text{(147.36)}
 $$
 
 Under the usual physical space–time decomposition, this gives
@@ -911,7 +891,7 @@ $$
 \boxed{
 \nabla\cdot\mathbf B=0
 }
-\tag{147.37}
+\qquad\text{(147.37)}
 $$
 
 and
@@ -921,7 +901,7 @@ $$
 \nabla\times\mathbf E+
 \frac{\partial\mathbf B}{\partial t}=0.
 }
-\tag{147.38}
+\qquad\text{(147.38)}
 $$
 
 These are the homogeneous Maxwell equations developed in Addendum 79.
@@ -932,18 +912,17 @@ $$
 \boxed{
 \nabla\cdot\mathbf E=0,
 }
-\tag{147.39}
+\qquad\text{(147.39)}
 $$
 
 $$
 \boxed{
-\nabla\times\mathbf B
--
+\nabla\times\mathbf B -
 \frac1{c^2}
 \frac{\partial\mathbf E}{\partial t}
 =0.
 }
-\tag{147.40}
+\qquad\text{(147.40)}
 $$
 
 Together, these support the transverse dispersionless vacuum plane-wave representation.
@@ -1002,26 +981,23 @@ The conditional detector possibility difference is
 
 $$
 \boxed{
-\Delta P_{D\mid q}
-=
+\Delta P_{D\mid q} =
 \ln
 \frac{\Theta_{J\mid D_1,q}/W_D(D_1)}
 {\Theta_{J\mid D_0,q}/W_D(D_0)}.
 }
-\tag{147.41}
+\qquad\text{(147.41)}
 $$
 
 The detector's retained response gives
 
 $$
 \boxed{
-\Delta A_{D\mid q}
-=
-\Delta P_{D\mid q}
--
+\Delta A_{D\mid q} =
+\Delta P_{D\mid q} -
 \Delta R_{D\mid q}.
 }
-\tag{147.42}
+\qquad\text{(147.42)}
 $$
 
 This defines the conditional asymmetry of the detector's readable alternatives.
@@ -1030,11 +1006,10 @@ Under the binary detector-occupancy specialization of Addendum 83, its response 
 
 $$
 \boxed{
-\frac{c_{D_1\mid q}}{c_{D_0\mid q}}
-=
+\frac{c_{D_1\mid q}}{c_{D_0\mid q}} =
 e^{\Delta A_{D\mid q}}.
 }
-\tag{147.43}
+\qquad\text{(147.43)}
 $$
 
 The more general count relationship must also respect the state-occurrence factors specified by Part I.
@@ -1067,7 +1042,7 @@ $$
 \boxed{
 E_f=hf.
 }
-\tag{147.44}
+\qquad\text{(147.44)}
 $$
 
 This does not make $h$ a primitive definition of recurrence.
@@ -1086,11 +1061,10 @@ Under the corresponding thermal physical conditions, the mean occupancy is
 
 $$
 \boxed{
-\bar n_f
-=
+\bar n_f =
 \frac1{e^{hf/(k_BT)}-1}.
 }
-\tag{147.45}
+\qquad\text{(147.45)}
 $$
 
 This is a downstream radiation-occupancy relationship.
@@ -1103,11 +1077,10 @@ For the physical electromagnetic field representation, the energy flux is
 
 $$
 \boxed{
-\mathbf S_{\mathrm{EM}}
-=
+\mathbf S_{\mathrm{EM}} =
 \frac1{\mu_0}\mathbf E\times\mathbf B.
 }
-\tag{147.46}
+\qquad\text{(147.46)}
 $$
 
 For the transverse traveling vacuum mode,
@@ -1137,20 +1110,18 @@ One source-free standing-mode representation is
 
 $$
 \boxed{
-E_y(x,t)
-=
+E_y(x,t) =
 E_0\cos(kx)\cos(\omega t),
 }
-\tag{147.47}
+\qquad\text{(147.47)}
 $$
 
 $$
 \boxed{
-B_z(x,t)
-=
+B_z(x,t) =
 \frac{E_0}{c}\sin(kx)\sin(\omega t),
 }
-\tag{147.48}
+\qquad\text{(147.48)}
 $$
 
 with
@@ -1165,7 +1136,7 @@ $$
 \boxed{
 \langle\mathbf S_{\mathrm{EM}}\rangle_t=0.
 }
-\tag{147.49}
+\qquad\text{(147.49)}
 $$
 
 In R²D language, the enclosing boundary admits sustained reciprocal recurrence without net outward propagation through the selected boundary.
@@ -1243,16 +1214,14 @@ $$
 Let the electromagnetic phase-comparison mapping admit the nontrivial connection
 
 $$
-\mathcal A_{\mathrm{EM}}
-=
-a\cos\phi\,dy.
+\mathcal A_{\mathrm{EM}} =
+a\cos\phi\ dy.
 $$
 
 Its curvature is
 
 $$
-\mathcal F_{\mathrm{EM}}
-=
+\mathcal F_{\mathrm{EM}} =
 d\mathcal A_{\mathrm{EM}}.
 $$
 
@@ -1267,7 +1236,7 @@ $$
 and, under the source-free vacuum electromagnetic metric and response mapping,
 
 $$
-d{*}\mathcal F_{\mathrm{EM}}=0.
+d{\ast }\mathcal F_{\mathrm{EM}}=0.
 $$
 
 Consequently, it possesses mutually transverse electric and magnetic readings and a null propagation classification.
@@ -1354,8 +1323,7 @@ The zero net asymmetry of a reciprocal source closure must not be confused with 
 For a specified corresponding transition,
 
 $$
-\Delta A_{\mathcal C_S}N_{\mathcal C_S}
-=
+\Delta A_{\mathcal C_S}N_{\mathcal C_S} =
 C_J\lambda_JN_{\chi_J}.
 $$
 

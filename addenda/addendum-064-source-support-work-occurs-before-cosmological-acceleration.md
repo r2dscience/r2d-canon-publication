@@ -44,7 +44,8 @@ $$ H^2=F_\varepsilon+F_k+F_\Lambda, $$
 
 where
 
-$$ \begin{aligned}F_\varepsilon&=\frac{8\pi G}{3c^2}\varepsilon,\\F_k&=-\frac{kc^2}{a^2},\end{aligned} $$
+$$ \begin{aligned}F_\varepsilon&=\frac{8\pi G}{3c^2}\varepsilon,\\
+F_k&=-\frac{kc^2}{a^2},\end{aligned} $$
 
 and
 
@@ -76,7 +77,7 @@ Thus it occurs after the physical rate has already been defined.
 
 For a homogeneous source, Addendum 61 gave the physical source-support relation
 
-$$ dE=-p\,dV, $$
+$$ dE=-p\ dV, $$
 
 with
 
@@ -295,7 +296,7 @@ evolution.
 
 For a homogeneous adiabatic source,
 
-$$ dE=-p\,dV$$
+$$ dE=-p\ dV$$
 
 This is a physical source-support relation.
 
@@ -307,11 +308,11 @@ Since
 
 $$ E=\epsilon V$$
 
-$$ dE=V\,d\epsilon+\epsilon\,dV$$
+$$ dE=V\ d\epsilon+\epsilon\ dV$$
 
 Thus:
 
-$$ V\,d\epsilon+(\epsilon+p)\,dV=0$$
+$$ V\ d\epsilon+(\epsilon+p)\ dV=0$$
 
 <!-- source_pdf_page: 2157 -->
 
@@ -319,7 +320,7 @@ $$ V\,d\epsilon+(\epsilon+p)\,dV=0$$
 
 Therefore:
 
-$$ d\epsilon+(\epsilon+p)\,d\ln V=0$$
+$$ d\epsilon+(\epsilon+p)\ d\ln V=0$$
 
 This relation exists before the physical clock is introduced.
 
@@ -331,7 +332,7 @@ $$ V\propto a^3$$
 
 Therefore:
 
-$$ d\ln V=3\,d\ln a$$
+$$ d\ln V=3\ d\ln a$$
 
 ## 17. Or, in Area Coordinates
 
@@ -339,7 +340,7 @@ Since
 
 $$ V\propto A_\zeta^{3/2}$$
 
-$$ d\ln V=\frac32\,d\ln A_\zeta$$
+$$ d\ln V=\frac32\ d\ln A_\zeta$$
 
 The factor three originates in the three-dimensional physical support read.
 
@@ -383,7 +384,7 @@ Thus pressure is part of the dynamical source read.
 
 The source relation is
 
-$$ dE=-p\,dV$$
+$$ dE=-p\ dV$$
 
 Pressure specifies how source energy responds to support deformation.
 
@@ -994,7 +995,7 @@ Addendum 61
 
 Source continuity follows from
 
-$$ dE=-p\,dV$$
+$$ dE=-p\ dV$$
 
 with
 
@@ -1037,7 +1038,7 @@ This addendum does not establish:
 - $w=-1/3$ as an R²D stall condition;
 - positive acceleration determining branch direction;
 - $\Lambda$ as primitive causal orientation;
-- a primitive derivation of $dE=-p\,dV$;
+- a primitive derivation of $dE=-p\ dV$;
 - the complete Einstein equations following from FLRW alone.
 
 ## 78. The Complete Acceleration Architecture
@@ -1134,7 +1135,7 @@ Their derivatives therefore differ.
 
 Source energy changes because the physical source does work against changing support:
 
-$$ dE=-p\,dV$$
+$$ dE=-p\ dV$$
 
 For three-dimensional homogeneous support,
 

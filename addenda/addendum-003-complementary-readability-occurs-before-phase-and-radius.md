@@ -201,7 +201,8 @@ The central R²D classification is:
 $$
 \boxed{
 \begin{array}{c|cc}
- & \lambda & \nu \\ \hline
+ & \lambda & \nu \\
+ \hline
 \text{Thermodynamic} & \text{readable} & \text{readable} \\
 \text{Quantum} & \text{unreadable} & \text{readable} \\
 \text{Gravitational} & \text{readable} & \text{unreadable}
@@ -493,7 +494,8 @@ Thus:
 $$
 \boxed{
 \begin{array}{c|c}
-\text{Quantum} & \text{Gravity} \\ \hline
+\text{Quantum} & \text{Gravity} \\
+ \hline
 \text{recurrence} & \text{spatial distinction} \\
 \downarrow & \downarrow \\
 \phi & \mathcal A\rightarrow r

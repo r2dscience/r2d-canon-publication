@@ -268,11 +268,11 @@ macrostates at BB .
 
 Suppose several radiative classes map to a single background class
 
-$$β$$
+$$\beta$$
 
 Then:
 
-$$\{\chi_R^{(\alpha)}\}_{\alpha\in\pi_{B\mid R}^{-1}(\beta)}\longrightarrow\beta$$
+$$\lbrace\chi_R^{(\alpha)}\rbrace_{\alpha\in\pi_{B\mid R}^{-1}(\beta)}\longrightarrow\beta$$
 
 The transformation is many-to-one.
 
@@ -373,7 +373,7 @@ $$\Phi_{B,\beta}=\ln b_{B,\beta}.$$
 
 Therefore,
 
-$$\ln\!\left(\sum_\alpha N_\alpha\right)\ne\sum_\alpha\ln N_\alpha$$
+$$\ln \left(\sum_\alpha N_\alpha\right)\ne\sum_\alpha\ln N_\alpha$$
 
 in general.
 
@@ -491,7 +491,7 @@ $$N$$
 
 Then
 
-$$(s,\phi,\mathbf n,p,f)\longmapsto(N,f)$$.
+$$(s,\phi,\mathbf n,p,f)\longmapsto(N,f).$$
 
 The background remains anisotropic at the larger scale.
 

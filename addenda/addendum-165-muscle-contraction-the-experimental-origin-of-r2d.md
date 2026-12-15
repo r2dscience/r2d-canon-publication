@@ -61,7 +61,7 @@ The historical preprint argues that evidence for discrete ligand-coupled switche
 
 The molecular power-stroke model is a mechanical hypothesis originating in 1957, not stochastic thermodynamics. A molecular model may later be formulated using stochastic kinetics or made thermodynamically consistent, but that does not make these two descriptions identical. Equally, the use of stochastic transition simulations in [4] does not make the chemical thermodynamic model a stochastic-thermodynamic theory of entropy production. None of Baker's chemical thermodynamic formulations summarized here adopts that latter framework. Addendum 164 makes the separate R²D comparison with stochastic thermodynamics; the present addendum concerns the experimental and conceptual lineage of Baker's model.
 
-The 2022 comparison of chemical-$Fx$, separated molecular power-stroke and chemical thermodynamic models [1] addresses an additional question about the physical location of a mechanical potential. That paper's particular chemical-$Fx$ model is not a synonym for all stochastic thermodynamics.
+The 2022 comparison of $\text{chemical-}Fx$, separated molecular power-stroke and chemical thermodynamic models [1] addresses an additional question about the physical location of a mechanical potential. That paper's particular $\text{chemical-}Fx$ model is not a synonym for all stochastic thermodynamics.
 
 ### 165.1.3. Development of the chemical thermodynamic program, 1998–2024
 
@@ -75,7 +75,7 @@ The motivating question was how a reversible molecular switch can be compatible 
 | Baker and Thomas, *Biophysical Journal* (2000) [17] | Generalizes ensemble chemical thermodynamics to motor proteins; derives the stall and energy-output relationships and introduces the paddle-wheel analogy | Equation of state, kinetic model and comparison with EPR–force measurements |
 | Baker et al., *Biophysical Journal* (2002) [9] | Compares the biochemical kinetics of motion by one and many skeletal myosin molecules | Single-molecule optical trapping and ensemble motility experiments |
 | Stewart et al., *Journal of Biological Chemistry* (2021) [18] | Relates motor-number-dependent velocity, actin-activated ATPase and force to saturation of binding sites on actin | Correlated motility, ATPase and mechanical measurements; comparison of mechanochemical models |
-| Baker, *Biophysical Journal* (2022) [1] | Separates reversible elastic work from cumulative mechanical work; compares chemical-$Fx$, molecular power-stroke and chemical thermodynamic models | Formal analysis of force-clamp and other published experiments |
+| Baker, *Biophysical Journal* (2022) [1] | Separates reversible elastic work from cumulative mechanical work; compares $\text{chemical-}Fx$, molecular power-stroke and chemical thermodynamic models | Formal analysis of force-clamp and other published experiments |
 | Baker, *Langmuir* (2022) [2] | Explicitly counts binary multiplicity; develops binding isotherm, effective system spring, Hill relation and work-loop simulations | Derivations and simulations grounded in earlier measurements |
 | Baker, *Journal of Muscle Research and Cell Motility* (2024) [3] | Uses the same binding relationship in multiphase force transients after length and phosphate perturbations | Comparisons with published transient data |
 | Murthy and Baker, *Journal of General Physiology* (2024) [4] | Constructs stochastic isometric force loops and describes periodic and irregular realizations | Stochastic simulations and comparisons with reported force behaviors |
@@ -87,7 +87,7 @@ The studies contain different combinations of direct measurements, formal deduct
 
 ## 165.2. The experimentally readable molecular switch
 
-The structural investigation of muscle established two distinguishable conformational classes of myosin. Using electron paramagnetic resonance (EPR) in 1998, Baker and colleagues resolved two orientations of a regulatory-light-chain probe in scallop muscle, separated by $36^\circ\pm5^\circ$ of axial rotation [7]. The orientations themselves did not change on activation, but the distribution between them did. The authors estimated that $17\%\pm2\%$ of myosin heads underwent the large axial rotation associated with activation and force generation in that preparation. This is evidence for a discrete structural distinction and an ensemble occupancy read, not a measurement of a continuous molecular power-delivering rotation. Subsequent structural and mechanical work associated the switch with actin binding and phosphate release. The two-state classification used in the chemical thermodynamic program concerns this reversible working transition, not a choice of independent molecular power strokes.
+The structural investigation of muscle established two distinguishable conformational classes of myosin. Using electron paramagnetic resonance (EPR) in 1998, Baker and colleagues resolved two orientations of a regulatory-light-chain probe in scallop muscle, separated by $36^\circ\pm5^\circ$ of axial rotation [7]. The orientations themselves did not change on activation, but the distribution between them did. The authors estimated that 17% $\pm$ 2% of myosin heads underwent the large axial rotation associated with activation and force generation in that preparation. This is evidence for a discrete structural distinction and an ensemble occupancy read, not a measurement of a continuous molecular power-delivering rotation. Subsequent structural and mechanical work associated the switch with actin binding and phosphate release. The two-state classification used in the chemical thermodynamic program concerns this reversible working transition, not a choice of independent molecular power strokes.
 
 A minimal representation distinguishes a detached or pre-working class $D$ and an attached or post-working class $A$. In the biochemical shorthand used in [2–4], the two classes are represented as MDP and AMD, respectively, where M denotes myosin, D denotes ADP, P denotes inorganic phosphate, and A denotes actin. These biochemical symbols should not be confused with the two readable class labels $D$ and $A$ used here. The full enzymatic cycle has more biochemical intermediates. The two-state notation is a selected mechanically readable classification, not an assertion that all intermediates have ceased to exist.
 
@@ -95,7 +95,7 @@ The representative reversible working transition is
 
 $$
 D\rightleftharpoons A.
-\tag{165.1}
+\qquad\text{(165.1)}
 $$
 
 Its mechanical read has a characteristic displacement $d$. The cited models use values of roughly 8–9 nm under the relevant preparations. This is a calibration of a resolved working step, not a universal primitive distance and not the shortening of an entire half-sarcomere.
@@ -114,7 +114,7 @@ The early R²D Addendum 004 expresses the experimentally motivated structure as
 
 $$
 A_M=P_M-R_M.
-\tag{165.2}
+\qquad\text{(165.2)}
 $$
 
 Here $P_M$ is the chemical possibility comparison, $R_M$ is the mechanical retention comparison, and $A_M$ is their remaining bias. The chemical and mechanical logarithmic coordinates require matched orientations, standard states and normalizations. A change in phosphate activity, for example, can be read as a change in the favorable available binding free energy, with the sign determined by the chosen reaction direction.
@@ -160,7 +160,7 @@ The *Langmuir* paper [2] explicitly develops the multiplicity of the actin–myo
 $$
 W_N(n)=\binom{N}{n},
 \qquad S_N(n)=\ln W_N(n).
-\tag{165.3}
+\qquad\text{(165.3)}
 $$
 
 The total admitted binary possible count is $2^N$. At the molecular level, different identities and trajectories may be distinguished. At the ensemble boundary, the readable occupancy classification does not preserve those identities. The legitimate native count is what the enclosing compatibility admits, not a sum of independently acting forces or a construction of the owner from its components (Addenda 005, 120 and 122).
@@ -177,7 +177,7 @@ $$
 \Delta S_N(n\to n+1)
 =\ln\frac{W_N(n+1)}{W_N(n)}
 =\ln\frac{N-n}{n+1}.
-\tag{165.4}
+\qquad\text{(165.4)}
 $$
 
 The 2022 paper [2] already obtains this finite logarithmic multiplicity difference (with the occupied and unoccupied labels expressed in its own notation), then takes the large-count limit. The logarithmic concentration-ratio term in the 1999–2000 Gibbs binding relations [8,10,17] is the corresponding large-count physical read. R²D's advance is to define the possible count before the physical calibration; it does not replace an earlier stochastic-thermodynamic account.
@@ -188,7 +188,7 @@ $$
 \Delta g_b(n,F)
 =-B^\circ-k_BT\ln\frac{N-n}{n+1}
 +\frac{Fd}{N}.
-\tag{165.5}
+\qquad\text{(165.5)}
 $$
 
 This is a physical dictionary for the specified binary model, not a definition of native multiplicity in terms of energy. The selected binding–retention balance gives
@@ -198,7 +198,7 @@ $$
 \frac{F_{\mathrm{iso}}(n)d}{N}
 =B^\circ+k_BT\ln\frac{N-n}{n+1}.
 }
-\tag{165.6}
+\qquad\text{(165.6)}
 $$
 
 Away from the endpoints and at large counts, write $q=n/N$. Then
@@ -206,7 +206,7 @@ Away from the endpoints and at large counts, write $q=n/N$. Then
 $$
 F_{\mathrm{iso}}(q)d
 \simeq N\left[B^\circ+k_BT\ln\frac{1-q}{q}\right].
-\tag{165.7}
+\qquad\text{(165.7)}
 $$
 
 This is the ideal binary binding isotherm developed in [2–4], with the finite count retained in (165.6). The equilibrium comparison is of neighboring classifications at the conjugate constraint; it is not a claim that the complete ATPase cycle is at equilibrium.
@@ -219,13 +219,13 @@ The isotherm is the thermodynamic read of a boundary-defined entropic well under
 
 ### 165.5.1. The physical distinction in the 2022 force-clamp analysis
 
-The *Biophysical Journal* paper [1] revisits the mechanical localization question already posed in 1999–2000. It compares three specific energetic descriptions: the separated molecular spring-relaxation power-stroke model, a chemical-$Fx$ potential description, and the chemical thermodynamic model in which binding generates reversible elastic work in a common equilibrated compliant system. This is a comparison of the paper's explicit formulations, not an identification of the molecular power stroke with stochastic thermodynamics or of every stochastic thermodynamic formulation with chemical-$Fx$. The switch that generates force is distinct from the spring relaxation that delivers power.
+The *Biophysical Journal* paper [1] revisits the mechanical localization question already posed in 1999–2000. It compares three specific energetic descriptions: the separated molecular spring-relaxation power-stroke model, a $\text{chemical-}Fx$ potential description, and the chemical thermodynamic model in which binding generates reversible elastic work in a common equilibrated compliant system. This is a comparison of the paper's explicit formulations, not an identification of the molecular power stroke with stochastic thermodynamics or of every stochastic thermodynamic formulation with $\text{chemical-}Fx$. The switch that generates force is distinct from the spring relaxation that delivers power.
 
 In an optical trap with stiffness $\kappa_{\mathrm{trap}}$, a working step of size $d$ at initial force $F$ stretches the spring. For a linear spring, its signed elastic-energy change is
 
 $$
 w_+=Fd+\frac12\kappa_{\mathrm{trap}}d^2.
-\tag{165.8}
+\qquad\text{(165.8)}
 $$
 
 The feedback apparatus can subsequently move the trap to restore its initial force. The working-step displacement and the feedback displacement can be numerically equal, but they are not the same mechanically readable quantity. The elastic energy associated with the step and the work done on a receiving apparatus must be located separately.
@@ -246,7 +246,7 @@ The shared mechanical potential in [8,10,17] preceded the explicit system-spring
 
 $$
 \Delta F=\kappa_{\mathrm{sys}}d_{\mathrm{eff}}.
-\tag{165.9}
+\qquad\text{(165.9)}
 $$
 
 In the fully equilibrated parallel-switch model, $d_{\mathrm{eff}}=d/N$. This is the displacement normalization adopted by the earlier model; it requires the independently specified mechanical compatibility of the participating assembly. A physical compliant element may be within or outside a particular protein. The term *system spring* does not require one anatomically isolated spring, nor deny the existence of molecular elasticity.
@@ -273,7 +273,7 @@ $$
 J_b=(N-n)k_+-nk_-,
 \qquad
 \dot n=J_b-J_c.
-\tag{165.10}
+\qquad\text{(165.10)}
 $$
 
 Here $k_+$ and $k_-$ refer to the relevant local physical kinetics. The explicit conditions for the reverse of a finite occupancy transition must be matched to its other endpoint; a same-occupancy rate ratio is not substituted for a complete inverse-cycle ratio. The earlier papers employ several rate conventions; (165.10) is a unified notation, not an additional microscopic kinetic law.
@@ -282,7 +282,7 @@ At steady occupancy, $J_b=J_c$ even if both are positive. The ensemble does not 
 
 $$
 J_{\mathrm{ATP}}=N r_{\mathrm{ATP}}.
-\tag{165.11}
+\qquad\text{(165.11)}
 $$
 
 The normalization assumes the chemical rate is measured for the same participating units. Neither $J_{\mathrm{ATP}}$ nor the net binding flux is automatically the gross forward working-transition count. The two 2000 models [10,17] distinguish the rate of reversible working steps (including repeated working transitions associated with one chemical renewal) from chemical turnover. The later binary model [2] uses an effective active renewal rate. In the R²D recurrence-weighted relation below, $r$ denotes the compatible representative recurrence appropriate to the selected physical comparison, which can equal $r_{\mathrm{ATP}}$ when an independently established completed-cycle correspondence justifies it. This distinction is essential to testing the scaling law, rather than defining mechanical recurrence from ATP consumption.
@@ -305,7 +305,7 @@ k_BT P_M=F_0d,
 k_BT R_M=Fd,
 \qquad
 k_BT A_M=(F_0-F)d.
-\tag{165.12}
+\qquad\text{(165.12)}
 $$
 
 The normalization here is the common Hill comparison, not the per-switch energy in (165.5). For a single-switch comparison the corresponding force factor is $F/N$ when that mechanical calibration is valid. One must not multiply an already ensemble-normalized energy by the number of switches twice.
@@ -314,7 +314,7 @@ At the selected active stall,
 
 $$
 \boxed{P_M=R_M,\qquad A_M=0,\qquad F=F_0.}
-\tag{165.13}
+\qquad\text{(165.13)}
 $$
 
 The enclosing mechanical consequence is zero shortening velocity. Continued chemical recurrence, force fluctuations and maintenance heat are compatible with this condition.
@@ -332,7 +332,7 @@ For a specified representative closure $\mathcal C$ and associated enclosing occ
 $$
 \Delta A_{\mathcal C} N_{\mathcal D}(\mathcal C)
 =C_J\lambda_J N_{\mathcal D}(\chi).
-\tag{165.14}
+\qquad\text{(165.14)}
 $$
 
 The local and enclosing recurrence counts use the same comparison domain. With compatible physical time calibrations, and splitting the total enclosing constraint into its productive and background-associated components, this relationship admits the muscle read
@@ -341,7 +341,7 @@ $$
 \boxed{
 (F_0-F)dr=(F+a_H)V.
 }
-\tag{165.15}
+\qquad\text{(165.15)}
 $$
 
 Here $V$ is enclosing shortening velocity, $r$ is the correctly normalized local recurrence rate, and $a_H$ is Hill's dimensional shortening-heat coefficient. The two reads on the right are
@@ -350,7 +350,7 @@ $$
 \dot W_{\mathrm{out}}=FV,
 \qquad
 \dot Q_{\mathrm{short}}=a_HV.
-\tag{165.16}
+\qquad\text{(165.16)}
 $$
 
 The calibration is consistent with the earlier binary thermodynamic model. It does not mean that a molecule supplies a primitive packet of work to a larger object. For example, in the fully equilibrated model the per-switch available mechanical energy is $(F_0-F)d/N$; multiplying by the $Nr$ compatible representative recurrences per unit time gives the same normalized left side in (165.15). As in [10,17], the working-transition comparison and the ATPase comparison must be identified separately; the rate $r$ is not stipulated to be one working transition per ATP. The multiplicity cancels in this particular rate read, consistent with the independence of the primitive law from any particular native multiplicity.
@@ -363,7 +363,7 @@ $$
 V=b_H\frac{F_0-F}{F+a_H},
 \qquad
 (F+a_H)(V+b_H)=(F_0+a_H)b_H.
-\tag{165.17}
+\qquad\text{(165.17)}
 $$
 
 This is the familiar Hill hyperbola. Across preparations or background conditions, neither $a_H$ nor $b_H$ need be constant. Variation in native recurrence, physical calibration or mechanical compatibility can change the fitted relationship.
@@ -380,7 +380,7 @@ The R²D Second Law separately gives
 
 $$
 \delta_{\mathcal C}\Phi=-\ln\eta_{\mathcal C},
-\tag{165.18}
+\qquad\text{(165.18)}
 $$
 
 the enclosing background increment corresponding to nonreciprocal occurrence realization. In general, the background-associated constraint component $C_J^\Phi\lambda_J$ is not identical to $\delta_{\mathcal C}\Phi$. A thermal calibration may identify an isolated irreversible heat contribution with $k_BT\delta\Phi$; this applies only under the stated thermodynamic accounting. Reversible heat exchange and directed movement do not, by themselves, establish nonreciprocity.
@@ -399,7 +399,7 @@ for the unloaded comparison with $a_e$ its published ergodicity factor. In this 
 
 $$
 V_0=Nr_0d_{\mathrm{eff}}=\frac{r_0d}{a_e}.
-\tag{165.19}
+\qquad\text{(165.19)}
 $$
 
 Combining this with the Hill relation at zero external load gives
@@ -408,7 +408,7 @@ $$
 \boxed{
 \alpha_M=\frac{a_H}{F_0}=\frac{r_0d}{V_0}=a_e.
 }
-\tag{165.20}
+\qquad\text{(165.20)}
 $$
 
 Here $r_0$ is the compatible normalized recurrence at the unloaded condition. These are the published model correspondences reconstructed in Addendum 160. In [2], the author reports representative unloaded shortening rates roughly five to ten times the characteristic local $r_0d$ scale and discusses normalized Hill coefficients typically of order a few tenths. These comparisons are model- and preparation-dependent; neither supplies a numerical universal constant.
@@ -416,8 +416,8 @@ Here $r_0$ is the compatible normalized recurrence at the unloaded condition. Th
 The relation can be expressed by an effective native comparison multiplicity $M=a_eN$. This is not necessarily a fixed subset of motors with preserved identities. In R²D it concerns the effective enclosing compatibility that compares distinguishability and recurrence. Addendum 161 provides a particular candidate construction using paired compatibility measures and independently observed occupancy fluctuations. Under its factorized, sufficiently broad Gaussian comparison, the result is
 
 $$
-\alpha_M\simeq2\sqrt{\pi}\,\sigma_q,
-\tag{165.21}
+\alpha_M\simeq2\sqrt{\pi}\ \sigma_q,
+\qquad\text{(165.21)}
 $$
 
 where $\sigma_q$ is the relevant fractional occupancy standard deviation in a matched native comparison. The quadratic paired measure, the mechanical interval assignment and the matching of stall and unloaded conditions are substantive conditions of that construction; the prefactor is not a theorem of the primitive law alone.
@@ -434,17 +434,17 @@ In the model, a length perturbation changes the mechanical energy relative to th
 
 $$
 \delta g_{\mathrm{mech}}\simeq
-\delta F\,d/N,
+\delta F\ d/N,
 \qquad
 \delta F=\kappa_{\mathrm{sys}}\delta L
-\tag{165.22}
+\qquad\text{(165.22)}
 $$
 
 with the signs chosen consistently with lengthening or shortening. A phosphate activity jump has the ideal chemical read
 
 $$
 \delta g_{\mathrm{chem}}=k_BT\ln\frac{a_{\mathrm{Pi},f}}{a_{\mathrm{Pi},i}}.
-\tag{165.23}
+\qquad\text{(165.23)}
 $$
 
 The experiment uses concentration as the relevant activity approximation. A phosphate jump changes binding compatibility, while a length jump changes mechanical retention. Either can alter the bias that organizes the same reversible binding reaction. They need not produce the same immediate force jump, nor have identical effects on kinetic barriers.
@@ -453,7 +453,7 @@ The paper uses coupled binding and force equations and an empirical relaxation o
 
 $$
 \frac{d(1-a_t)}{dt}=-b(1-a_t).
-\tag{165.24}
+\qquad\text{(165.24)}
 $$
 
 The rate $b$ is a system-specific reference-relaxation parameter, not a primitive R²D frequency. If it approaches zero, that equilibration pathway may be blocked. If it is comparable to rapid binding relaxation, distinct apparent phases can merge. The R²D interpretation is that an initially incomplete encompassing mechanical comparison can become more fully realized on another recurrence time scale. The particular exponential in (165.24) is a model choice, not a necessary consequence of recursive closure.
@@ -478,14 +478,14 @@ Murthy and Baker [4] address a different question: what happens when the binary 
 Their stochastic simulations use discrete binding events, a force-dependent binding free energy, ATP-supported chemical detachment and an effective system-spring relation. For a specified force-generating branch starting from its reference occupancy, the model adopts
 
 $$
-F=\frac{\kappa_{\mathrm{sys}}d\,n}{a_eN},
+F=\frac{\kappa_{\mathrm{sys}}d\ n}{a_eN},
 $$
 
 with the branch-dependent ergodicity ratio $a_e=F/F_{\mathrm{iso}}$. On the positive-force branch this leads to the model relation
 
 $$
-F^2=\frac{\kappa_{\mathrm{sys}}d\,nF_{\mathrm{iso}}}{N}.
-\tag{165.25}
+F^2=\frac{\kappa_{\mathrm{sys}}d\ nF_{\mathrm{iso}}}{N}.
+\qquad\text{(165.25)}
 $$
 
 This is Eq. 1 of [4] written in squared form, with the zero-force singular limit handled by the model's chosen reference and cutoff. $F_{\mathrm{iso}}$ itself depends on occupancy and chemical conditions; (165.25) is not a universal constant-coefficient dynamical equation for active muscle.
@@ -532,8 +532,8 @@ Muscle's power stroke is the third, encompassing shortening read. The same rever
 The cardiac pressure–volume loop offers a compelling higher-scale comparison. During valve-closed phases, a changing mechanical constraint can support pressure generation or relaxation without net chamber-volume change. When the opening of the appropriate pathway admits flow, the mechanical relationship is read as ejection or filling. For a closed cavity-volume loop with chamber pressure $p$ and volume $\mathcal V$, the usual oriented pressure–volume work read is
 
 $$
-W_{\mathrm{cardiac,out}}=-\oint p\,d\mathcal V,
-\tag{165.26}
+W_{\mathrm{cardiac,out}}=-\oint p\ d\mathcal V,
+\qquad\text{(165.26)}
 $$
 
 where the orientation is chosen with ejection giving positive output. The actual physiological accounting is more extensive than a binary spring: chamber geometry, load, fluid flow, activation, valve dynamics and other constraints matter.
@@ -590,7 +590,7 @@ N_{\mathrm{bind}}
 =-\frac{d}{k_BT}q(1-q)\frac{\partial F_{\mathrm{iso}}}{\partial q},
 \qquad
 N_{\mathrm{fluct}}=\frac{q(1-q)}{\sigma_q^2}.
-\tag{165.27}
+\qquad\text{(165.27)}
 $$
 
 Agreement would support identification of a common native comparison domain before its dimensionless Hill coefficient is evaluated. The variance must be that of the relevant native occupancy comparison, not an arbitrarily averaged signal. A difference may expose mechanical feedback, inter-switch correlations or an incorrectly matched comparison.

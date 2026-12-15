@@ -35,7 +35,7 @@ The first projection error is the promotion of $M_{\mathrm{DM}}^{\mathrm{app}}$,
 
 The gravitational observation is a relation among physical reads. In a simple approximately spherical, weak-field presentation, let $g_{\mathrm{obs}}(r)$ be the acceleration read, $r$ the selected radial coordinate, and $M_b(r)$ the baryonic source read. These quantities are not interchangeable. The observed acceleration is not itself a measurement of the composition of every compatible realization of the gravitating system.
 
-Rotation measurements established persistent gravitational discrepancies across galaxies. Lensing of the merging cluster 1E0657-558 established a spatial separation between a gravitational lensing reconstruction and the dominant X-ray-emitting plasma. CMB temperature, polarization, and lensing measurements support a precisely fitted nonbaryonic component within the base-$\Lambda$CDM model. These are distinct gravitational and cosmological reads; none is made into a direct inventory of particle identities by calling its fitted term “matter.” [6–8]
+Rotation measurements established persistent gravitational discrepancies across galaxies. Lensing of the merging cluster 1E0657-558 established a spatial separation between a gravitational lensing reconstruction and the dominant X-ray-emitting plasma. CMB temperature, polarization, and lensing measurements support a precisely fitted nonbaryonic component within the $\text{base-}\Lambda\text{CDM}$ model. These are distinct gravitational and cosmological reads; none is made into a direct inventory of particle identities by calling its fitted term “matter.” [6–8]
 
 The question here is exact: **What has been established when a successful gravitational representation contains an extra source term, and at what point is that term made into an occupied object?** The term *object* in the title includes a hypothesized matter component, field, or particle population. No particle hypothesis is needed for the first source-identity error.
 
@@ -117,9 +117,9 @@ Once the additional source has been assigned material identity, the source can b
 
 $$
 \text{observed gravitational relation}
-\;\longrightarrow\;
+\ \longrightarrow\ 
 \text{inferred source coordinate}
-\;\longrightarrow\;
+\ \longrightarrow\ 
 \text{independent material cause}.
 $$
 
@@ -167,7 +167,7 @@ $$
 
 when the positive quantities and Canon's stated range apply. If $\rho^\Phi$ is defined this way from the very mass discrepancy to be explained, the agreement in that system is algebraic, not a new independent prediction. A physical R²D mapping would assign the background relation through specified boundary conditions, then carry that assignment through the gravitational, geometric, lensing, and cosmological reads without merely choosing a new $\rho^\Phi$ for each result. This is a demand on the *physical application*, not a demand for an experiment to prove what an inferred coordinate means by definition.
 
-The range also constrains the proposed assignment. Under the Canon's $0<\rho^\Phi<1$ and invariant-$\gamma_G$ premises, the relation predicts $M_{\mathrm{dyn}}/M_b>1$ for the comparison being made. A specified system and boundary assignment that require the opposite ratio do not fit this particular calibration bridge. Renaming the fitted mass ratio as $\rho^\Phi$ would conceal rather than resolve that failure.
+The range also constrains the proposed assignment. Under the Canon's $0<\rho^\Phi<1$ and $\text{invariant-}\gamma_G$ premises, the relation predicts $M_{\mathrm{dyn}}/M_b>1$ for the comparison being made. A specified system and boundary assignment that require the opposite ratio do not fit this particular calibration bridge. Renaming the fitted mass ratio as $\rho^\Phi$ would conceal rather than resolve that failure.
 
 The same discipline applies to an occupied-matter model: its source distribution, dynamics, and observational reads must be supplied as physical premises. A successful fit does not retroactively turn the fitted source coordinate into a direct observation of its constituents. This is a symmetric distinction between mathematical representation and physical identity.
 
@@ -209,5 +209,5 @@ The cases do not share one physical horizon or one equation. They share a logica
 5. R²D Addendum 105, “The Observational Inversion”: enclosing classification, occupied state identity, and the inversion produced by reconstructing an enclosing state from subordinate reads.
 6. Vera C. Rubin, N. Thonnard, and W. Kent Ford Jr., [“Rotational Properties of 21 Sc Galaxies with a Large Range of Luminosities and Radii,”](https://articles.adsabs.harvard.edu/pdf/1980ApJ...238..471R) *The Astrophysical Journal* **238** (1980), 471–487.
 7. Douglas Clowe et al., [“A Direct Empirical Proof of the Existence of Dark Matter,”](https://arxiv.org/abs/astro-ph/0608407) *The Astrophysical Journal Letters* **648** (2006), L109–L113. The paper reports the lensing–plasma offset and interprets it as evidence of unseen matter; this addendum distinguishes the reported gravitational read from the further identity claim.
-8. Planck Collaboration, [“Planck 2018 Results. VI. Cosmological Parameters,”](https://arxiv.org/abs/1807.06209) *Astronomy & Astrophysics* **641** (2020), A6. Its dark-matter parameter is inferred under the stated base-$\Lambda$CDM model.
+8. Planck Collaboration, [“Planck 2018 Results. VI. Cosmological Parameters,”](https://arxiv.org/abs/1807.06209) *Astronomy & Astrophysics* **641** (2020), A6. Its dark-matter parameter is inferred under the stated $\text{base-}\Lambda\text{CDM}$ model.
 9. R²D Addenda 102, 108, and 109: the corresponding quantum-particle, Everettian-branch, and string-state projection arguments. Addenda 108 and 109 are included in this canon update.

@@ -122,8 +122,7 @@ For an incompressible fluid of constant density, Navier–Stokes may be written
 
 $$
 \frac{\partial\mathbf u}{\partial t}
-+(\mathbf u\cdot\nabla)\mathbf u
-=
++(\mathbf u\cdot\nabla)\mathbf u =
 -\nabla p+\nu\nabla^2\mathbf u+\mathbf f,
 $$
 
@@ -136,7 +135,7 @@ $$
 after the appropriate normalization of density. The variables
 
 $$
-\mathbf x,\;t,\;\mathbf u,\;p
+\mathbf x,\ t,\ \mathbf u,\ p
 $$
 
 form a continuous field representation.
@@ -214,8 +213,7 @@ It is occupancy represented per projected spatial volume.
 Likewise, a continuum velocity can arise as a local averaged read over many subordinate realizations. Schematically,
 
 $$
-\mathbf u_B
-=
+\mathbf u_B =
 \frac{1}{c_B}
 \sum_{\alpha=1}^{c_B}\mathbf v_\alpha,
 $$
@@ -427,7 +425,7 @@ Substitution gives
 $$
 V_{\mathrm{core}}
 \asymp
-\tau\,\tau^{1/2-h},
+\tau\ \tau^{1/2-h},
 $$
 
 and hence
@@ -660,8 +658,7 @@ The value of $c_\ast$ can depend on the physical system and on how accurately a 
 Write
 
 $$
-c_{\mathrm{core}}
-=
+c_{\mathrm{core}} =
 c_0
 \left(
 \frac{\tau}{\tau_0}
@@ -683,8 +680,7 @@ $$
 Therefore,
 
 $$
-c_\ast
-=
+c_\ast =
 c_0
 \left(
 \frac{\tau_\ast}{\tau_0}
@@ -694,8 +690,7 @@ $$
 Solving,
 
 $$
-\frac{\tau_\ast}{\tau_0}
-=
+\frac{\tau_\ast}{\tau_0} =
 \left(
 \frac{c_\ast}{c_0}
 \right)^{1/(3/2-h)}.
@@ -750,8 +745,7 @@ $$
 Thus, for fixed finite mean free path,
 
 $$
-Kn_r
-=
+Kn_r =
 \frac{\ell_{\mathrm{mfp}}}{\ell_r}
 \asymp
 \ell_{\mathrm{mfp}}\tau^{-1/2}.
@@ -842,7 +836,7 @@ Eventually the projected field would require spatial differences finer than thos
 The mathematical field can continue:
 
 $$
-0.1,\;0.01,\;0.001,\;0.0001,\ldots
+0.1,\ 0.01,\ 0.001,\ 0.0001,\ldots
 $$
 
 of an arbitrarily defined continuum element.
@@ -850,7 +844,7 @@ of an arbitrarily defined continuum element.
 The physical count cannot continue through
 
 $$
-1,\;0.1,\;0.01
+1,\ 0.1,\ 0.01
 $$
 
 realizations.
@@ -945,8 +939,7 @@ giving
 $$
 E_{\mathrm{core}}
 \sim
-\tau^{3/2-h}\tau^{-1-2h}
-=
+\tau^{3/2-h}\tau^{-1-2h} =
 \tau^{1/2-3h}.
 $$
 
@@ -987,8 +980,7 @@ This suggests a broader R²D interpretation.
 A velocity is a ratio:
 
 $$
-u
-=
+u =
 \frac{\text{projected spatial change}}
 {\text{projected temporal change}}.
 $$
@@ -1014,8 +1006,7 @@ That question cannot be answered by renaming Navier–Stokes parameters. It requ
 The singular solution contains another remarkable relation. The angular Reynolds number satisfies
 
 $$
-Re_\theta
-=
+Re_\theta =
 \frac{|u_\theta|\ell_r}{\nu}
 \asymp
 \tau^{-h}
@@ -1201,8 +1192,7 @@ $$
 \left[
 \lim_{v_\ast\to0}
 c_{\mathrm{core}}
-\right]
-=
+\right] =
 \infty
 $$
 
@@ -1227,8 +1217,7 @@ $$
 \left[
 \lim_{\tau\to0}
 c_{\mathrm{core}}
-\right]
-=
+\right] =
 0.
 $$
 
@@ -1355,8 +1344,7 @@ This result provides an unusually useful analogue for the R²D interpretation of
 The Einstein field equations are written
 
 $$
-G_{\mu\nu}
-=
+G_{\mu\nu} =
 \frac{8\pi G}{c^4}T_{\mu\nu}.
 $$
 
@@ -1494,7 +1482,7 @@ It should be derivation of Navier–Stokes from R²D.
 Specifically, future development should seek a primitive boundary transport law constructed only from the established R²D architecture:
 
 $$
-P,\;R,\;C,\;W,\;c,\;\lambda,\;\nu,
+P,\ R,\ C,\ W,\ c,\ \lambda,\ \nu,
 $$
 
 and their across-boundary relations.

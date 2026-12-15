@@ -59,7 +59,7 @@ $$\mathcal E^{\hat i}{}_{\hat j}=-c^2R^{\hat i}{}_{\hat0\hat j\hat0}.$$
 
 Its weak-field trace in the presence of matter satisfies
 
-$$\operatorname{Tr}\mathcal E=-4\pi G\rho,$$
+$$\mathrm{Tr}\ \mathcal E=-4\pi G\rho,$$
 
 and therefore
 
@@ -92,11 +92,9 @@ Assume that the mature gravitational projection is:
 1. four-dimensional and metric;
 2. torsion free;
 3. represented geometrically by the Levi-Civita connection;
-4. sourced locally by a symmetric total stress-energy tensor $T_{\mu
-u}$;
+4. sourced locally by a symmetric total stress-energy tensor $T_{\mu\nu}$;
 5. locally covariantly conserved;
-6. algebraic and linear in $T_{\mu
-u}$ within the selected projection class;
+6. algebraic and linear in $T_{\mu\nu}$ within the selected projection class;
 7. free of additional independent source tensors;
 8. governed by a constant source-curvature coupling within the selected gravitational boundary;
 9. allowed to contain a constant source-independent metric term.
@@ -170,7 +168,7 @@ Thus curvature entered only after the differential gravitational relation alread
 
 In the weak-field limit,
 
-$$\operatorname{Tr}\mathcal E=\nabla\cdot\mathbf g.$$
+$$\mathrm{Tr}\ \mathcal E=\nabla\cdot\mathbf g.$$
 
 For matter density ρ,
 
@@ -178,11 +176,11 @@ $$\nabla\cdot\mathbf g=-4\pi G\rho.$$
 
 Therefore,
 
-$$\operatorname{Tr}\mathcal E=-4\pi G\rho.$$
+$$\mathrm{Tr}\ \mathcal E=-4\pi G\rho.$$
 
 Since
 
-$$\operatorname{Tr}\mathcal E=-c^2R_{\hat0\hat0},$$
+$$\mathrm{Tr}\ \mathcal E=-c^2R_{\hat0\hat0},$$
 
 we obtained
 
@@ -1057,8 +1055,7 @@ It is not the whole boundary.
 
 1. four-dimensional metric geometry;
 2. Levi-Civita connection;
-3. a symmetric total stress-energy tensor $T_{\mu
-u}$;
+3. a symmetric total stress-energy tensor $T_{\mu\nu}$;
 4. local source conservation,
 
 <!-- source_pdf_page: 1379 -->
@@ -1116,7 +1113,7 @@ Their minimal local covariant relation therefore takes Einstein form.
 
 Thus:
 
-> gravitational organization $\longrightarrow$ {$T_{\mu\nu}$, $G_{\mu\nu}$} $\longrightarrow$ covariant compatibility.
+> gravitational organization $\longrightarrow$ $\lbrace T_{\mu\nu}, G_{\mu\nu}\rbrace$ $\longrightarrow$ covariant compatibility.
 
 The Einstein tensor is not the primitive source of gravitational organization.
 

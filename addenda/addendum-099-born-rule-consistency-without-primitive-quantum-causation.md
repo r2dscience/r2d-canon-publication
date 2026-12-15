@@ -78,8 +78,7 @@ $$
 For macrostate $i$, native multiplicity is
 
 $$
-W_{n,i}
-=
+W_{n,i} =
 \left|\pi_n^{-1}(i)\right|.
 $$
 
@@ -93,7 +92,7 @@ B_n
 \longrightarrow
 \pi_n
 \longrightarrow
-\{W_{n,i}\}.
+\lbrace W_{n,i}\rbrace.
 }
 $$
 
@@ -182,7 +181,7 @@ $$
 For a binary detector,
 
 $$
-\mathcal D_M=\{D_+,D_-\}.
+\mathcal D_M=\lbrace D_+,D_-\rbrace.
 $$
 
 The compatible realization domain belongs to $B_{P,M}$.
@@ -226,8 +225,7 @@ An enclosing record-ensemble boundary $B_{R,\kappa}$ defines compatible joint re
 A realized record configuration may be represented by
 
 $$
-\mathbf r_\kappa
-=
+\mathbf r_\kappa =
 (r_1,r_2,\ldots,r_{N_\kappa}),
 $$
 
@@ -236,8 +234,7 @@ where each $r_s$ is a readable record label.
 The observed count associated with outcome $i$ is
 
 $$
-c^{R}_{\kappa,i}
-=
+c^{R}_{\kappa,i} =
 \sum_{s=1}^{N_\kappa}
 \mathbf 1(r_s=i).
 $$
@@ -245,8 +242,7 @@ $$
 Therefore,
 
 $$
-\sum_i c^{R}_{\kappa,i}
-=
+\sum_i c^{R}_{\kappa,i} =
 N_\kappa.
 $$
 
@@ -256,8 +252,7 @@ Its normalized observable read is
 
 $$
 \boxed{
-\widehat\mu_\kappa(i)
-=
+\widehat\mu_\kappa(i) =
 \frac{c^{R}_{\kappa,i}}{N_\kappa}.
 }
 $$
@@ -398,7 +393,7 @@ where $\sigma_P$ denotes a positive, normalized density operator.
 Let
 
 $$
-\{E_{M,i}\}
+\lbrace E_{M,i}\rbrace
 $$
 
 represent the experimentally calibrated measurement effects.
@@ -407,9 +402,8 @@ The Born representation is
 
 $$
 \boxed{
-b(i\mid P,M)
-=
-\operatorname{Tr}(\sigma_PE_{M,i}).
+b(i\mid P,M) =
+\mathrm{Tr}(\sigma_PE_{M,i}).
 }
 $$
 
@@ -457,8 +451,7 @@ The experimentally calibrated Born response for a two-outcome equatorial measure
 
 $$
 \boxed{
-b_\pm(\theta,\alpha)
-=
+b_\pm(\theta,\alpha) =
 \frac{
 1\pm V\cos(\theta-\alpha)
 }{2},
@@ -516,8 +509,7 @@ For the corresponding observable response,
 
 $$
 \boxed{
-b(i\mid P_{\mathrm{mix}},M)
-=
+b(i\mid P_{\mathrm{mix}},M) =
 \sum_at_ab(i\mid P_a,M).
 }
 $$
@@ -525,18 +517,16 @@ $$
 The fitted quantum representation expresses the same relation through
 
 $$
-\sigma_{\mathrm{mix}}
-=
+\sigma_{\mathrm{mix}} =
 \sum_at_a\sigma_{P_a}.
 $$
 
 Consequently,
 
 $$
-\operatorname{Tr}(\sigma_{\mathrm{mix}}E_{M,i})
-=
+\mathrm{Tr}(\sigma_{\mathrm{mix}}E_{M,i}) =
 \sum_at_a
-\operatorname{Tr}(\sigma_{P_a}E_{M,i}).
+\mathrm{Tr}(\sigma_{P_a}E_{M,i}).
 $$
 
 The equality reflects one readable mixture protocol and its observable consequences.
@@ -548,8 +538,7 @@ It does not establish that the distinct subordinate preparation histories posses
 Two preparation procedures are operationally equivalent over a specified family of measurements when
 
 $$
-b(i\mid P,M)
-=
+b(i\mid P,M) =
 b(i\mid P',M)
 $$
 
@@ -620,9 +609,8 @@ The fitted quantum representation expresses the joint outcome relationship as
 
 $$
 \boxed{
-b(i,j\mid P,M_1,M_2)
-=
-\operatorname{Tr}
+b(i,j\mid P,M_1,M_2) =
+\mathrm{Tr}
 \left[
 \mathcal I_{M_2,j}
 \left(
@@ -638,8 +626,7 @@ For a normalized subsequent instrument,
 
 $$
 \boxed{
-\sum_j b(i,j\mid P,M_1,M_2)
-=
+\sum_j b(i,j\mid P,M_1,M_2) =
 b(i\mid P,M_1).
 }
 $$
@@ -678,9 +665,8 @@ For measurement settings $x$ and $y$, the fitted Born distribution is
 
 $$
 \boxed{
-b(a,b\mid x,y)
-=
-\operatorname{Tr}
+b(a,b\mid x,y) =
+\mathrm{Tr}
 \left[
 \sigma_{AB}
 (E_{a\mid x}\otimes F_{b\mid y})
@@ -699,9 +685,8 @@ $$
 so
 
 $$
-\sum_b b(a,b\mid x,y)
-=
-\operatorname{Tr}
+\sum_b b(a,b\mid x,y) =
+\mathrm{Tr}
 \left[
 \sigma_{AB}(E_{a\mid x}\otimes I_B)
 \right].
@@ -743,12 +728,9 @@ at a fixed boundary $B_n$, the canonical occupancy-realization postulate states
 
 $$
 \boxed{
-\Delta G_{n,i\rightarrow k}
-=
-\Delta\tau_{n,i\rightarrow k}
-+
-\Delta P_{n,i\rightarrow k}
--
+\Delta G_{n,i\rightarrow k} =
+\Delta\tau_{n,i\rightarrow k} +
+\Delta P_{n,i\rightarrow k} -
 \Delta R_{n,i\rightarrow k}.
 }
 $$
@@ -756,8 +738,7 @@ $$
 The possibility difference depends on enclosing compatible extension multiplicity:
 
 $$
-\Delta P_{n,i\rightarrow k}
-=
+\Delta P_{n,i\rightarrow k} =
 \ln
 \frac{K_{n+1\mid n,k}}
 {K_{n+1\mid n,i}}.
@@ -766,8 +747,7 @@ $$
 Retention is
 
 $$
-\Delta R_{n,i\rightarrow k}
-=
+\Delta R_{n,i\rightarrow k} =
 C_{n+1}^{out}\lambda_{n,i\rightarrow k}.
 $$
 
@@ -792,8 +772,7 @@ The canonical recurrence-weighted law is
 $$
 \boxed{
 \Delta A_{n,a,\mathcal C}
-N_{\mathcal D_R}(\mathcal C_{n,a})
-=
+N_{\mathcal D_R}(\mathcal C_{n,a}) =
 C_{n+1}\lambda_{n+1}
 N_{\mathcal D_R}(\chi_{n+1}).
 }
@@ -838,8 +817,7 @@ The quantum horizon restricts the complementary subordinate structure recoverabl
 Different complete realizations may therefore share the same readable projection:
 
 $$
-\mathcal O_{B_O}(\mathcal R_1)
-=
+\mathcal O_{B_O}(\mathcal R_1) =
 \mathcal O_{B_O}(\mathcal R_2)
 $$
 
@@ -1086,9 +1064,8 @@ $$
 $$
 \widehat\mu_i
 \quad\longleftrightarrow\quad
-b_i
-=
-\operatorname{Tr}(\sigma_P E_{M,i}).
+b_i =
+\mathrm{Tr}(\sigma_P E_{M,i}).
 $$
 
 **Coherent observable family**

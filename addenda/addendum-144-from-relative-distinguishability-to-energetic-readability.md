@@ -72,7 +72,7 @@ $$
 \text{Thermodynamic and mechanical energetic reads}.
 \end{gathered}
 }
-\tag{144.1}
+\qquad\text{(144.1)}
 $$
 
 Nothing in the primitive construction requires molecules, masses, temperatures, physical velocities, or energy units.
@@ -105,13 +105,13 @@ W_B(i)=|\pi_B^{-1}(i)|,
 \qquad
 S_B(i)=\ln W_B(i).
 }
-\tag{144.2}
+\qquad\text{(144.2)}
 $$
 
 The native multiplicity landscape is
 
 $$
-\mathcal W_B=\{W_B(i)\}_{i\in\mathcal M_B}.
+\mathcal W_B=\lbrace W_B(i)\rbrace_{i\in\mathcal M_B}.
 $$
 
 These counts specify the compatible realizations of the system before any particular realization occurs.
@@ -165,7 +165,7 @@ Nevertheless, the container's selected internal boundary and its larger observer
 Consider a specified observer-inclusive comparison that admits $N$ distinguishable binary directional alternatives:
 
 $$
-s_a\in\{+1,-1\},
+s_a\in\lbrace+1,-1\rbrace,
 \qquad a=1,\ldots,N.
 $$
 
@@ -174,7 +174,7 @@ Here $+$ and $-$ represent orientations of relative distinctions. They are not n
 For the unrestricted binary comparison, define
 
 $$
-\mathfrak M_O^{\mathrm{bin}}=\{+1,-1\}^{N}.
+\mathfrak M_O^{\mathrm{bin}}=\lbrace+1,-1\rbrace^{N}.
 $$
 
 Its readable macrostate is the number of positive distinctions:
@@ -191,7 +191,7 @@ $$
 \boxed{
 W_O^{\mathrm{bin}}(k)=\binom Nk.
 }
-\tag{144.3}
+\qquad\text{(144.3)}
 $$
 
 Its logarithmic entropic coordinate is
@@ -200,7 +200,7 @@ $$
 \boxed{
 S_O^{\mathrm{bin}}(k)=\ln\binom Nk.
 }
-\tag{144.4}
+\qquad\text{(144.4)}
 $$
 
 Define the normalized directional distinction:
@@ -211,7 +211,7 @@ D_O(k)=
 \frac{N_+-N_-}{N}
 =\frac{2k-N}{N}.
 }
-\tag{144.5}
+\qquad\text{(144.5)}
 $$
 
 The balanced macrostate, when $N$ is even, has
@@ -229,7 +229,7 @@ k=0 &: \quad W_O^{\mathrm{bin}}=1,\quad D_O=-1,\\
 k=N &: \quad W_O^{\mathrm{bin}}=1,\quad D_O=+1.
 \end{aligned}
 }
-\tag{144.6}
+\qquad\text{(144.6)}
 $$
 
 The singleton endpoints are independent of $N$.
@@ -279,21 +279,21 @@ s_t(a)=
 \begin{cases}
 +1,&u_a>t,\\
 0,&u_a=t,\\
--1,&u_a<t.
+-1,&u_a< t.
 \end{cases}
-\tag{144.7}
+\qquad\text{(144.7)}
 $$
 
 The possible comparison-incidence counts are
 
 $$
 \Theta_+(t)=
-|\{a\in\mathcal I_J:u_a>t\}|,
+|\lbrace a\in\mathcal I_J:u_a>t\rbrace|,
 $$
 
 $$
 \Theta_-(t)=
-|\{a\in\mathcal I_J:u_a<t\}|,
+|\lbrace a\in\mathcal I_J:u_a< t\rbrace|,
 $$
 
 with a separate tie count $\Theta_0(t)$.
@@ -302,18 +302,17 @@ These incidence counts are not automatically the native multiplicities $W_O^{\ma
 
 ### Theorem 144.1 — Monotone observer-relative reclassification
 
-Let $t'<t$ be two ordered observer references applied to the same complete admitted comparison-incidence domain.
+Let $t'< t$ be two ordered observer references applied to the same complete admitted comparison-incidence domain.
 
 Then
 
 $$
 \boxed{
-\Theta_+(t')-\Theta_+(t)
-=
-|\{a\in\mathcal I_J:t'<u_a\le t\}|
+\Theta_+(t')-\Theta_+(t) =
+|\lbrace a\in\mathcal I_J:t'< u_a\le t\rbrace|
 \ge0.
 }
-\tag{144.8}
+\qquad\text{(144.8)}
 $$
 
 Similarly,
@@ -322,7 +321,7 @@ $$
 \boxed{
 \Theta_-(t')\le\Theta_-(t).
 }
-\tag{144.9}
+\qquad\text{(144.9)}
 $$
 
 **Proof.** Every comparison satisfying $u_a>t$ also satisfies $u_a>t'$. Therefore the positive comparison set at $t$ is contained in the positive comparison set at $t'$. The newly positive incidences are exactly those whose labels lie in $(t',t]$. Their cardinality gives Equation (144.8). The negative-set inclusion is reversed, establishing Equation (144.9). $\square$
@@ -469,7 +468,7 @@ $$
 \boxed{
 r_J(h)=\frac{\ell_J(h)}{n_J(h)}.
 }
-\tag{144.10}
+\qquad\text{(144.10)}
 $$
 
 The signed spatial count $\ell_J$ and recurrence comparison count $n_J$ belong to the same admitted complete relation.
@@ -479,7 +478,7 @@ They are not independent possibilities that can be combined at will.
 A sign classification may be obtained by projecting this finer relationship:
 
 $$
-s_J(h)=\operatorname{sgn}r_J(h).
+s_J(h)=\mathrm{sgn}\ r_J(h).
 $$
 
 But the reverse operation is generally impossible.
@@ -522,7 +521,7 @@ q_{\pm}(h)=q_{\pm}(h')
 \Longrightarrow
 r_B(h)=r_B(h')
 }
-\tag{144.11}
+\qquad\text{(144.11)}
 $$
 
 for all $h,h'\in\mathcal H_J$.
@@ -539,7 +538,7 @@ $$
 \quad\not\Rightarrow\quad
 \text{unique whole-boundary motion magnitude}
 }
-\tag{144.12}
+\qquad\text{(144.12)}
 $$
 
 without the necessary enclosing compatibility.
@@ -559,9 +558,9 @@ For an admitted complete motion relationship,
 $$
 \boxed{
 v_{B|\Phi}=
-\frac{L_\Phi}{\tau_\Phi}\,r_B.
+\frac{L_\Phi}{\tau_\Phi}\ r_B.
 }
-\tag{144.13}
+\qquad\text{(144.13)}
 $$
 
 This is a physical projection.
@@ -614,9 +613,9 @@ Where a thermodynamic mapping is valid, Part II introduces the dimensional read 
 
 $$
 \boxed{
-d\mathcal E_B[X]=k_BT_B\,dX.
+d\mathcal E_B[X]=k_BT_B\ dX.
 }
-\tag{144.14}
+\qquad\text{(144.14)}
 $$
 
 For entropy,
@@ -628,7 +627,7 @@ $$
 The familiar energetic contribution is therefore
 
 $$
-T_B\,d\Sigma_B=k_BT_B\,dS_B.
+T_B\ d\Sigma_B=k_BT_B\ dS_B.
 $$
 
 But $k_BT_B$ is a physical energetic calibration, not a primitive count.
@@ -653,7 +652,7 @@ If the container's complete internal thermodynamic state remains unchanged while
 
 $$
 \boxed{\Delta U_B=0.}
-\tag{144.15}
+\qquad\text{(144.15)}
 $$
 
 The observer's changing directional count classification does not contradict this result.
@@ -702,7 +701,7 @@ $$
 \boxed{
 Q_O^2-P_O^2=I_B^2.
 }
-\tag{144.16}
+\qquad\text{(144.16)}
 $$
 
 The geometric mean is invariant:
@@ -723,13 +722,12 @@ For positive reciprocal responses with fixed product $I_B^2$,
 
 $$
 \boxed{
-Q_O-I_B
-=
+Q_O-I_B =
 \frac12
 \left(\sqrt{\Pi_+}-\sqrt{\Pi_-}\right)^2
 \ge0.
 }
-\tag{144.17}
+\qquad\text{(144.17)}
 $$
 
 **Proof.** Expand the square:
@@ -788,19 +786,18 @@ $$
 K_{B|O}=E_{B|O}-E_{0,B}
 =c(Q_O-I_B).
 }
-\tag{144.18}
+\qquad\text{(144.18)}
 $$
 
 Using Equation (144.17),
 
 $$
 \boxed{
-K_{B|O}
-=
+K_{B|O} =
 \frac c2
 \left(\sqrt{\Pi_+}-\sqrt{\Pi_-}\right)^2.
 }
-\tag{144.19}
+\qquad\text{(144.19)}
 $$
 
 This is a physical reading of the reciprocal representation, not an independent derivation of that representation from raw directional multiplicity.
@@ -808,7 +805,7 @@ This is a physical reading of the reciprocal representation, not an independent 
 Under its established rapidity calibration,
 
 $$
-\Pi_\pm=M_Bc\,e^{\pm\xi_O},
+\Pi_\pm=M_Bc\ e^{\pm\xi_O},
 $$
 
 so
@@ -824,7 +821,7 @@ $$
 K_{B|O}
 =M_Bc^2(\cosh\xi_O-1).
 }
-\tag{144.20}
+\qquad\text{(144.20)}
 $$
 
 The important distinction is now visible.
@@ -849,7 +846,7 @@ We can now classify the energetic readings without treating any of them as a pri
 | $E_{0,B}=M_Bc^2$, invariant rest energy | Complete orientation-even mass-bearing coupling | Complete physical state and relativistic calibration |
 | $E_{B\vert O}$, observer-relative total energy | Calibrated complete response relative to observer $O$ | Physical state and observing reference |
 | $K_{B\vert O}=E_{B\vert O}-E_{0,B}$, kinetic energy | Relative energetic excess | Observer-relative motion at fixed invariant state |
-| $k_BT_B\,dS_B$, entropy-associated energetic read | Thermodynamic multiplicity difference | Thermodynamic mapping and specified controls |
+| $k_BT_B\ dS_B$, entropy-associated energetic read | Thermodynamic multiplicity difference | Thermodynamic mapping and specified controls |
 | $-k_BT_B(\Delta S+\Delta P)$, Gibbs read | Pre-constraint count direction | Restricted Gibbs mapping at specified $T,p$ |
 
 The entries are related but not interchangeable.
@@ -864,7 +861,7 @@ $$
 \boxed{
 Z_B=E_{0,B}-U_B.
 }
-\tag{144.21}
+\qquad\text{(144.21)}
 $$
 
 Here $Z_B$ is an accounting difference between two specified physical energy conventions. It is not a primitive R²D variable or an additional physical energy substance.
@@ -887,11 +884,10 @@ we obtain
 
 $$
 \boxed{
-c^2\Delta M_B
-=
+c^2\Delta M_B =
 \Delta U_B+\Delta Z_B.
 }
-\tag{144.22}
+\qquad\text{(144.22)}
 $$
 
 Consequently,
@@ -902,7 +898,7 @@ $$
 \quad\Longleftrightarrow\quad
 \Delta Z_B=0.
 }
-\tag{144.23}
+\qquad\text{(144.23)}
 $$
 
 This identifies the exact accounting condition under which a thermodynamic internal-energy change determines an invariant mass change.
@@ -939,7 +935,7 @@ q_T(h)=q_T(h')
 \Longrightarrow
 E_{0,B}(h)=E_{0,B}(h')
 }
-\tag{144.24}
+\qquad\text{(144.24)}
 $$
 
 for every pair of admitted complete records.
@@ -1109,7 +1105,7 @@ $$
 \end{cases}
 \end{gathered}
 }
-\tag{144.25}
+\qquad\text{(144.25)}
 $$
 
 The three energetic quantities are not three primitive substances.

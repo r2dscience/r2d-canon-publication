@@ -273,7 +273,7 @@ $$Q:\Gamma_G\to\mathcal Q$$
 
 The composite
 
-$$Q ∘ \Pi_G$$
+$$Q \circ  \Pi_G$$
 
 assigns a physical observable to every formal cosmological microstate.
 
@@ -312,7 +312,9 @@ This is the factorization condition.
 
 The required relation is
 
-$$\begin{array}{ccc}\Omega_\zeta&\xrightarrow{\Pi_G}&\Gamma_G\\\pi_\zeta\downarrow&&\downarrow Q\\\mathcal M_\zeta&\xrightarrow{\bar Q_\zeta}&\mathcal Q\end{array}$$
+$$\begin{array}{ccc}\Omega_\zeta&\xrightarrow{\Pi_G}&\Gamma_G\\
+\pi_\zeta\downarrow&&\downarrow Q\\
+\mathcal M_\zeta&\xrightarrow{\bar Q_\zeta}&\mathcal Q\end{array}$$
 
 Both routes must give the same physical read.
 

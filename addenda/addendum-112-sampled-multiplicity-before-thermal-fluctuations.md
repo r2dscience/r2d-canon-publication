@@ -100,7 +100,7 @@ Thus:
 $$
 \boxed{
 \text{difference between samples}
-\;\not\Rightarrow\;
+\ \not\Rightarrow\ 
 \text{persistent subordinate trajectory at }B.
 }
 $$
@@ -203,7 +203,7 @@ $$
 
 The second arrow is not a bottom-up causal push. Radiation requires recurrence of the enclosing occurrence. Physical radiative energy transfer, where measured, is an energetic read within the specified electromagnetic process; formal recursive carry is a change of count meaning, not the upward shipment of an internal-energy packet.
 
-Consequently, the productive R²D inversion is **not** to substitute a new primitive arrow “$U_B$ pushes radiation outward” for the old arrow “radiation or temperature pushes energy inward.” The enclosing compatibility defines the realizable relation; $U_B$, $T_B$, and recurrent radiation are distinct physical reads at their stated boundaries. The phrase “internal energy becomes radiation” names the relation between such reads during emission, not a substance leaping over the count boundary.
+Consequently, the productive R²D inversion is **not** to substitute a new primitive arrow $\text{“}U_B$ pushes radiation outward” for the old arrow “radiation or temperature pushes energy inward.” The enclosing compatibility defines the realizable relation; $U_B$, $T_B$, and recurrent radiation are distinct physical reads at their stated boundaries. The phrase “internal energy becomes radiation” names the relation between such reads during emission, not a substance leaping over the count boundary.
 
 ## 112.8. The Complete EP Projection
 

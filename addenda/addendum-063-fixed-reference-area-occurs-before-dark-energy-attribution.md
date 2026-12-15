@@ -490,7 +490,7 @@ $$\Lambda\to |H|$$
 
 does not imply
 
-$$\Lambda\not\Rightarrow\operatorname{sgn}H$$
+$$\Lambda\not\Rightarrow\mathrm{sgn}\ H$$
 
 The sign belongs to a separate directional relation.
 
@@ -607,7 +607,7 @@ $$|H|$$
 
 from
 
-$$\operatorname{sgn}H$$
+$$\mathrm{sgn}\ H$$
 
 The pure-Λ limit provides an exact physical example of that separation.
 

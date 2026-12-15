@@ -86,10 +86,8 @@ $$
 Its native multiplicity ratio is
 
 $$
-\frac{W_{n,6}}{W_{n,5}}
-=
-\frac{\binom{10}{6}}{\binom{10}{5}}
-=
+\frac{W_{n,6}}{W_{n,5}} =
+\frac{\binom{10}{6}}{\binom{10}{5}} =
 \frac56.
 $$
 
@@ -97,8 +95,7 @@ Therefore,
 
 $$
 \boxed{
-\Delta S_{n,5\rightarrow6}
-=
+\Delta S_{n,5\rightarrow6} =
 \ln\frac56<0.
 }
 $$
@@ -134,8 +131,7 @@ It is not a restoration of one hundred individually readable coin states at $B_{
 Their compatible multiplicities compose through
 
 $$
-W_{n+1,J}
-=
+W_{n+1,J} =
 \sum_{\sum_a i_a=J}
 \prod_{a=1}^{10}W_{n,a,i_a}.
 $$
@@ -160,8 +156,7 @@ Their compatible extension multiplicity is
 
 $$
 \boxed{
-K_{n+1\mid n,g,i}^{(J)}
-=
+K_{n+1\mid n,g,i}^{(J)} =
 \binom{90}{J-i}.
 }
 $$
@@ -170,8 +165,7 @@ Consequently, the complete enclosing-compatible multiplicity associated with loc
 
 $$
 \boxed{
-\Theta_{n+1\mid n,g,i}^{(J)}
-=
+\Theta_{n+1\mid n,g,i}^{(J)} =
 \binom{10}{i}\binom{90}{J-i}.
 }
 $$
@@ -191,8 +185,7 @@ Compare local macrostates 5 and 6 under a fixed enclosing state $J$.
 The exact ratio of compatible multiplicities is
 
 $$
-\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}}
-=
+\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}} =
 \frac{\binom{10}{6}}{\binom{10}{5}}
 \frac{\binom{90}{J-6}}{\binom{90}{J-5}}.
 $$
@@ -201,8 +194,7 @@ Evaluating the two ratios gives
 
 $$
 \boxed{
-\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}}
-=
+\frac{\Theta_6^{(J)}}{\Theta_5^{(J)}} =
 \frac56\frac{J-5}{96-J}.
 }
 $$
@@ -216,10 +208,8 @@ Consider two enclosing states.
 **First enclosing state: $J=50$.**
 
 $$
-\frac{\Theta_6^{(50)}}{\Theta_5^{(50)}}
-=
-\frac56\frac{45}{46}
-=
+\frac{\Theta_6^{(50)}}{\Theta_5^{(50)}} =
+\frac56\frac{45}{46} =
 \frac{225}{276}<1.
 $$
 
@@ -228,10 +218,8 @@ The enclosing-compatible multiplicity favors macrostate 5.
 **Second enclosing state: $J=60$.**
 
 $$
-\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}}
-=
-\frac56\frac{55}{36}
-=
+\frac{\Theta_6^{(60)}}{\Theta_5^{(60)}} =
+\frac56\frac{55}{36} =
 \frac{275}{216}>1.
 $$
 
@@ -336,8 +324,7 @@ $$
 Supply MaxEnt with the reference distribution
 
 $$
-q(\mathbf i)
-=
+q(\mathbf i) =
 \frac{1}{2^{100}}
 \prod_{a=1}^{10}\binom{10}{i_a}.
 $$
@@ -353,19 +340,17 @@ $$
 Maximize relative entropy,
 
 $$
-H(p\mid q)
-=
+H(p\mid q) =
 -\sum_{\mathbf i}
 p(\mathbf i)\ln\frac{p(\mathbf i)}{q(\mathbf i)},
 $$
 
-over distributions supported on that fixed-$J$ domain.
+over distributions supported on that $\text{fixed-}J$ domain.
 
 The solution is the normalized conditional reference distribution:
 
 $$
-p^*(\mathbf i\mid J)
-=
+p^{\ast}(\mathbf i\mid J) =
 \frac{
 \displaystyle\prod_{a=1}^{10}\binom{10}{i_a}
 }{
@@ -379,8 +364,7 @@ Marginalizing over the other nine peer macrostates gives
 
 $$
 \boxed{
-p^*(i\mid J)
-=
+p^{\ast}(i\mid J) =
 \frac{\binom{10}{i}\binom{90}{J-i}}
 {\binom{100}{J}}.
 }
@@ -390,8 +374,7 @@ Consequently,
 
 $$
 \boxed{
-\frac{p^*(6\mid J)}{p^*(5\mid J)}
-=
+\frac{p^{\ast}(6\mid J)}{p^{\ast}(5\mid J)} =
 \frac56\frac{J-5}{96-J}.
 }
 $$
@@ -518,7 +501,7 @@ MaxX is a valid statistical projection.
 It maps a specified state domain, reference distribution, and constraints into a distribution of compatible statistical realization:
 
 $$
-(\Omega,q,\mathcal C)\longrightarrow p^*.
+(\Omega,q,\mathcal C)\longrightarrow p^{\ast}.
 $$
 
 The projected distribution may agree exactly with observation.
@@ -640,7 +623,8 @@ Therefore:
 $$
 \boxed{
 \begin{gathered}
-\text{Enclosing compatibility defines statistical support.}\\[4pt]
+\text{Enclosing compatibility defines statistical support.}\\
+[4pt]
 \text{Subordinate statistical realization does not define}\\
 \text{the enclosing compatibility on which it depends.}
 \end{gathered}

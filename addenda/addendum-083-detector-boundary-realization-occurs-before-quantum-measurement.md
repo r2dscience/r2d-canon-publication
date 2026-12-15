@@ -110,11 +110,11 @@ $$\rho_Q$$
 
 and detector measurement operators
 
-$$\{E_i\}$$
+$$\lbrace E_i\rbrace$$
 
 The conventional outcome weighting is
 
-$$ p(i)=\operatorname{Tr}(\rho_Q E_i). $$
+$$ p(i)=\mathrm{Tr}(\rho_Q E_i). $$
 
 <!-- source_pdf_page: 2722 -->
 
@@ -198,7 +198,7 @@ $$ B_M$$
 
 Thus:
 
-$$ B_M\Longrightarrow\{B_Q,B_D\}. $$
+$$ B_M\Longrightarrow\lbrace B_Q,B_D\rbrace. $$
 
 ## 3. This Is the Same Causal Architecture Used Elsewhere in R2D
 
@@ -470,7 +470,7 @@ $$\rho_Q$$
 
 Let the measurement be represented by positive operators
 
-$$\{E_i\}$$
+$$\lbrace E_i\rbrace$$
 
 satisfying
 
@@ -478,7 +478,7 @@ $$\sum_i E_i=I$$
 
 ## 29. Quantum Theory Assigns Outcome Weight
 
-$$ p(i)=\operatorname{Tr}(\rho_Q E_i). $$
+$$ p(i)=\mathrm{Tr}(\rho_Q E_i). $$
 
 ## 30. This Is the Projected Quantum Realization Measure
 
@@ -515,7 +515,7 @@ $$ p_1$$
 
 then a detector asymmetry consistent with the same occupancy ratio satisfies
 
-$$ A_{D|q}=\ln\!\left(\frac{p_1}{p_0}\right) $$
+$$ A_{D|q}=\ln \left(\frac{p_1}{p_0}\right) $$
 
 when both weights are nonzero and equal native multiplicity is assumed.
 
@@ -539,7 +539,7 @@ $$ A_{D\mid q}\longrightarrow c_{D,i}$$
 
 Measurement requires
 
-$$ \frac{c_{D,i}}{\sum_j c_{D,j}}\;\widehat{=}\;p_i. $$
+$$ \frac{c_{D,i}}{\sum_j c_{D,j}}\ \widehat{=}\ p_i. $$
 
 The hat denotes physical calibration between the two representations.
 
@@ -653,7 +653,7 @@ outcome i.
 
 For a projective measurement,
 
-$$ \rho_Q\to\rho_{Q|i}=\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. $$
+$$ \rho_Q\to\rho_{Q|i}=\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. $$
 
 <!-- source_pdf_page: 2735 -->
 
@@ -747,7 +747,7 @@ Then the joint quantum description may be conditioned on that local result.
 
 For a bipartite state,
 
-$$ \rho_{B|i,a}=\frac{\operatorname{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i|a)}. $$
+$$ \rho_{B|i,a}=\frac{\mathrm{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i|a)}. $$
 
 This is the conditional read of the existing joint relation.
 
@@ -769,7 +769,7 @@ This preserves the distinction established in Addendum 82.
 
 When Alice's outcome is not communicated, Bob's unconditioned state remains
 
-$$ \rho_B=\operatorname{Tr}_A\rho_{AB}. $$
+$$ \rho_B=\mathrm{Tr}_A\rho_{AB}. $$
 
 No locally readable superluminal message appears.
 
@@ -1040,13 +1040,13 @@ $$ \frac{c_{D1|q}}{c_{D0|q}}=e^{A_{D|q}}. $$
 
 Conventional Quantum Measurement Projection
 
-$$ p(i)=\operatorname{Tr}(\rho_Q E_i). $$
+$$ p(i)=\mathrm{Tr}(\rho_Q E_i). $$
 
 Conditional Consistency Mapping
 
 For binary outcomes with nonzero projected weights,
 
-$$ A_{D|q}\;\widehat{=}\;\ln\!\left(\frac{p_1}{p_0}\right) $$
+$$ A_{D|q}\ \widehat{=}\ \ln \left(\frac{p_1}{p_0}\right) $$
 
 when the detector realization and quantum outcome weighting are calibrated to the same measurement
 boundary.
@@ -1055,7 +1055,7 @@ Conventional Conditional State Update
 
 For a projective measurement,
 
-$$ \rho_Q\to\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. $$
+$$ \rho_Q\to\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. $$
 
 R2D Interpretation
 
@@ -1098,13 +1098,13 @@ A detector with readable macrostates exists:
 
 > ↓
 
-$$\{D_i\}$$
+$$\lbrace D_i\rbrace$$
 
 An enclosing measurement boundary defines compatibility:
 
 > ↓
 
-$$ B_M\Longrightarrow\{B_Q,B_D\}$$
+$$ B_M\Longrightarrow\lbrace B_Q,B_D\rbrace$$
 
 The quantum relation induces conditional detector asymmetry:
 
@@ -1199,7 +1199,7 @@ $$ q\longmapsto A_{D\mid q}$$
 
 The mature quantum formalism represents the same measurement relation through
 
-$$ p(i)=\operatorname{Tr}(\rho_Q E_i). $$
+$$ p(i)=\mathrm{Tr}(\rho_Q E_i). $$
 
 The R2D detector law and the quantum realization measure must agree after physical calibration because
 both describe the same realized measurement boundary.
@@ -1210,7 +1210,7 @@ Once outcome $D_i$ becomes readable, the quantum representation may be condition
 
 For a projective measurement,
 
-$$ \rho_Q\to\frac{P_i\rho_QP_i}{\operatorname{Tr}(P_i\rho_Q)}. $$
+$$ \rho_Q\to\frac{P_i\rho_QP_i}{\mathrm{Tr}(P_i\rho_Q)}. $$
 
 R2D therefore places the collapse update after the physical event.
 

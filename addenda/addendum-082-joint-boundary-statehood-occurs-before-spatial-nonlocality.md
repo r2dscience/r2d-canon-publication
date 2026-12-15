@@ -71,7 +71,7 @@ Schematically,
 
 <!-- source_pdf_page: 2688 -->
 
-$$ B_{AB}\Longrightarrow\{B_A,B_B\}$$
+$$ B_{AB}\Longrightarrow\lbrace B_A,B_B\rbrace$$
 
 This causal arrow does not mean that a physical signal is transmitted from an enclosing object to two
 distant locations.
@@ -103,7 +103,7 @@ joint count relation → recursive peer realization → local physical statehood
 
 Thus,
 
-$$ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}. $$
+$$ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}. $$
 
 The statement is not that spatial distance is unreal.
 
@@ -154,9 +154,9 @@ independently complete local quantum states.
 
 The local reduced states appear only afterward:
 
-$$\rho_A=\operatorname{Tr}_B\rho_{AB}$$
+$$\rho_A=\mathrm{Tr}_B\rho_{AB}$$
 
-$$\rho_B=\operatorname{Tr}_A\rho_{AB}$$
+$$\rho_B=\mathrm{Tr}_A\rho_{AB}$$
 
 The mathematical ordering therefore mirrors the R2D ordering:
 
@@ -194,7 +194,7 @@ the detector boundaries define which local distinctions become readable.
 
 The standard quantum joint realization law is
 
-$$ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
+$$ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
 
 The local marginals follow from the joint measure:
 
@@ -316,7 +316,7 @@ $$ B_{AB}$$
 
 Thus:
 
-$$ B_{AB}\longrightarrow\{B_A,B_B\}$$
+$$ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace$$
 
 The local peer realizations instantiate the joint relation.
 
@@ -494,11 +494,11 @@ Quantum entanglement is the stronger condition that the projected joint quantum 
 
 The local state of A is
 
-$$\rho_A=\operatorname{Tr}_B\rho_{AB}$$
+$$\rho_A=\mathrm{Tr}_B\rho_{AB}$$
 
 The local state of B is
 
-$$\rho_B=\operatorname{Tr}_A\rho_{AB}$$
+$$\rho_B=\mathrm{Tr}_A\rho_{AB}$$
 
 ## 24. The Mathematical Ordering Is Therefore
 
@@ -580,7 +580,7 @@ The metric separation is defined only after spatially readable local boundaries 
 
 Thus:
 
-$$ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}$$
+$$ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}$$
 
 ## 33. Metric Separation Need Not Be Primitive at BAB
 
@@ -716,7 +716,7 @@ $$ F_j^{(b)}$$
 
 ## 46. Quantum Mechanics Gives the Joint Read
 
-$$ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
+$$ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
 
 ## 47. This Is a Joint Realization Measure
 
@@ -770,7 +770,7 @@ jointly while neither local marginal supplies information about the remote choic
 
 The architecture is
 
-$$ B_{AB}\longrightarrow\{B_A,B_B\}$$
+$$ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace$$
 
 not
 
@@ -792,7 +792,7 @@ If Alice obtains outcome i, the conventional conditional state assigned to Bob i
 
 <!-- source_pdf_page: 2705 -->
 
-$$\rho_{B\mid i,a}=\frac{\operatorname{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i\mid a)}$$
+$$\rho_{B\mid i,a}=\frac{\mathrm{Tr}_A[(E_i^{(a)}\otimes I)\rho_{AB}]}{p(i\mid a)}$$
 
 ## 55. This Is a Conditional Read of the Joint Relation
 
@@ -1069,7 +1069,7 @@ Entanglement disappears when subsystem statehood becomes separably readable.
 
 ## 87. Principle — Joint Compatibility Precedes Peer Correlation
 
-$$ B_{AB}\longrightarrow\{B_A,B_B\}$$
+$$ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace$$
 
 Peer correlation need not arise from direct peer causation.
 
@@ -1089,13 +1089,13 @@ For general states, no separable decomposition exists.
 
 ## 90. Principle — Local States Are Derived Reads
 
-$$\rho_A=\operatorname{Tr}_B\rho_{AB}$$
+$$\rho_A=\mathrm{Tr}_B\rho_{AB}$$
 
-$$\rho_B=\operatorname{Tr}_A\rho_{AB}$$
+$$\rho_B=\mathrm{Tr}_A\rho_{AB}$$
 
 ## 91. Principle — Metric Separation Comes After Local State Projection
 
-$$ B_{AB}\to\{B_A,B_B\}\to\{x_A,x_B\}\to r_{AB}$$
+$$ B_{AB}\to\lbrace B_A,B_B\rbrace\to\lbrace x_A,x_B\rbrace\to r_{AB}$$
 
 ## 92. Principle — Spatial Separation Does Not Imply State Separation
 
@@ -1105,7 +1105,7 @@ $$ r_{AB}>0\not\Rightarrow\rho_{AB}\text{ separable}$$
 
 ## 93. Principle — Joint Correlation Is Not Peer-to-Peer Signaling
 
-$$ B_{AB}\longrightarrow\{B_A,B_B\}$$
+$$ B_{AB}\longrightarrow\lbrace B_A,B_B\rbrace$$
 
 does not imply
 
@@ -1167,7 +1167,7 @@ $$\sum_kp_k\rho_A^{(k)}\otimes\rho_B^{(k)}$$
 
 Conventional Measurement Projection
 
-$$ p(i,j\mid a,b)=\operatorname{Tr}\!\left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
+$$ p(i,j\mid a,b)=\mathrm{Tr} \left[\rho_{AB}\left(E_i^{(a)}\otimes F_j^{(b)}\right)\right]$$
 
 Conventional No-Signaling Result
 
@@ -1227,7 +1227,7 @@ Subordinate peer realization occurs:
 
 > ↓
 
-$$\{B_A,B_B\}$$
+$$\lbrace B_A,B_B\rbrace$$
 
 At the quantum readability horizon, subordinate local geometric completeness is not primitive:
 
@@ -1334,11 +1334,11 @@ Thus:
 
 The local states appear afterward:
 
-$$\rho_A=\operatorname{Tr}_B\rho_{AB}$$
+$$\rho_A=\mathrm{Tr}_B\rho_{AB}$$
 
 <!-- source_pdf_page: 2718 -->
 
-$$\rho_B=\operatorname{Tr}_A\rho_{AB}$$
+$$\rho_B=\mathrm{Tr}_A\rho_{AB}$$
 
 Their detector boundaries can then acquire physical spatial coordinates
 
@@ -1387,7 +1387,7 @@ The more primitive relation is
 
 <!-- source_pdf_page: 2719 -->
 
-$$ B_{AB}\to\{B_A,B_B\}$$
+$$ B_{AB}\to\lbrace B_A,B_B\rbrace$$
 
 The peer outcomes are local reads of one joint state relation.
 

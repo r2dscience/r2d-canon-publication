@@ -255,7 +255,7 @@ The distinction is:
 $$
 \boxed{
 \text{local action participates in enclosing realization}
-\ \not\Rightarrow\
+\ \not\Rightarrow\quad
 \text{local command of the enclosing organization}.
 }
 $$

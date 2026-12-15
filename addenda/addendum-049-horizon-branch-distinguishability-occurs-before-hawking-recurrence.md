@@ -110,7 +110,7 @@ this becomes
 
 <!-- source_pdf_page: 1680 -->
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
 
 Equivalently,
 
@@ -289,7 +289,7 @@ $$\Delta_{\mathrm{KN}} = 0$$
 
 Therefore,
 
-> stationary differential stall $\\ne$ extremality.
+> stationary differential stall $\ne$ extremality.
 
 This distinction is essential.
 
@@ -507,7 +507,7 @@ The loss of outer–inner branch distinction is not disappearance of the horizon
 
 Thus,
 
-> branch closure $\\ne$ horizon boundary collapse
+> branch closure $\ne$ horizon boundary collapse
 
 ## 14. Retained Rotational and/or Charge Organization Also Remains
 
@@ -523,7 +523,7 @@ $$\Delta S_{\mathrm{br}} = 0$$
 
 and
 
-> retained horizon organization $\\ne$ 0.
+> retained horizon organization $\ne$ 0.
 
 <!-- source_pdf_page: 1689 -->
 
@@ -560,7 +560,7 @@ $$\Delta r_{\mathrm{br}} = r_+ - r_-$$
 
 we obtain
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\pi(r_+^2+a^2)}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\pi(r_+^2+a^2)}$$
 
 The branch separation is already explicit before temperature is assigned.
 
@@ -578,7 +578,7 @@ $$r_+^2+a^2=\frac{\ell_P^2S_+}{\pi}$$
 
 Substituting gives
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
 
 This is a direct physical branch-gap representation of the Hawking clock.
 
@@ -586,7 +586,7 @@ This is a direct physical branch-gap representation of the Hawking clock.
 
 The equation
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
 
 contains both
 
@@ -904,7 +904,7 @@ That separation then appears in surface gravity.
 
 Thus the explanatory ordering is
 
-> branch distinction → $\\kappa_H$ → $\\omega_H$ → $T_H$ .
+> branch distinction → $\kappa_H$ → $\omega_H$ → $T_H$ .
 
 Not the reverse.
 
@@ -1117,7 +1117,7 @@ Physical calibration and count category remain separate.
 
 The present analysis supports the narrower statement:
 
-> $\\omega_H$ = thermal phase-frequency read conditioned by horizon-branch distinguishability.
+> $\omega_H$ = thermal phase-frequency read conditioned by horizon-branch distinguishability.
 
 This says exactly what the Kerr–Newman equations support.
 
@@ -1323,7 +1323,7 @@ $$\omega_H=\frac{\kappa_H}{2\pi c}$$
 
 Derived Thermal Bridge
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
 
 and
 
@@ -1358,14 +1358,13 @@ Not Established Here
 
 This addendum does not establish:
 
-     • a primitive R²D derivation of Hawking radiation;
-     • a microscopic emission mechanism;
-     • that $\Delta S_{\mathrm{br}}$ is primitive $\lambda$;
-     • that $\Delta r_{\mathrm{br}}$ is primitive $\lambda$;
-     • that every vanishing physical clock implies closure of a count distinction;
-     • that inner-horizon multiplicity is an independent thermodynamic reservoir;
-     • or that the semiclassical Hawking calibration remains complete under all quantum-gravitational
-> extremal corrections.
+- a primitive R²D derivation of Hawking radiation;
+- a microscopic emission mechanism;
+- that $\Delta S_{\mathrm{br}}$ is primitive $\lambda$;
+- that $\Delta r_{\mathrm{br}}$ is primitive $\lambda$;
+- that every vanishing physical clock implies closure of a count distinction;
+- that inner-horizon multiplicity is an independent thermodynamic reservoir;
+- or that the semiclassical Hawking calibration remains complete under all quantum-gravitational extremal corrections.
 
 ## 54. The Central R²D Inversion
 
@@ -1445,7 +1444,7 @@ $$\Delta S_{\mathrm{br}}=\frac{2\pi Mc}{\hbar}\Delta r_{\mathrm{br}}$$
 
 The Hawking phase-frequency read is
 
-$$\omega_H=\frac{c\,\Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
+$$\omega_H=\frac{c\ \Delta r_{\mathrm{br}}}{4\ell_P^2S_+}$$
 
 Equivalently,
 

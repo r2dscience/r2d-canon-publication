@@ -98,7 +98,7 @@ $$
 \boxed{
 Q_J=\sum_{a=1}^{m}q_a.
 }
-\tag{116.1}
+\qquad\text{(116.1)}
 $$
 
 For a closed water-inventory boundary, specify that its admissible completed occurrences satisfy
@@ -107,7 +107,7 @@ $$
 \boxed{
 \Delta Q_J=0.
 }
-\tag{116.2}
+\qquad\text{(116.2)}
 $$
 
 This is the selected enclosing conservation condition.
@@ -136,7 +136,7 @@ q_a=a_++a_-,
 \qquad
 k_a=a_+-a_-.
 }
-\tag{116.3}
+\qquad\text{(116.3)}
 $$
 
 Thus $q_a$ is orientation-even and $k_a$ is orientation-odd.
@@ -151,7 +151,7 @@ $$
 \qquad
 q_a\equiv k_a\pmod 2.
 }
-\tag{116.4}
+\qquad\text{(116.4)}
 $$
 
 These conditions follow because
@@ -168,7 +168,7 @@ $$
 \boxed{
 K_J=\sum_a k_a.
 }
-\tag{116.5}
+\qquad\text{(116.5)}
 $$
 
 A selected closed directional-momentum compatibility relation may require
@@ -177,7 +177,7 @@ $$
 \boxed{
 \Delta K_J=0.
 }
-\tag{116.6}
+\qquad\text{(116.6)}
 $$
 
 For three-dimensional mechanics, the enclosing boundary may distinguish a jointly admissible vector of directional counts,
@@ -192,7 +192,7 @@ $$
 \boxed{
 \mathbf K_J=\sum_a\mathbf k_a.
 }
-\tag{116.7}
+\qquad\text{(116.7)}
 $$
 
 The three-dimensional joint orientation domain must itself be specified; three independent binary classifications are not automatically a complete physical orientation model.
@@ -222,11 +222,10 @@ A complete enclosing occurrence may therefore possess a paired output
 $$
 \boxed{
 \chi_e:
-(\Delta z_e^M,\Delta z_e^P)
-=
+(\Delta z_e^M,\Delta z_e^P) =
 (h_M,h_P).
 }
-\tag{116.8}
+\qquad\text{(116.8)}
 $$
 
 Both outputs belong to the same enclosing occurrence.
@@ -244,7 +243,7 @@ $$
 \Delta k_B&=+h_P.
 \end{aligned}
 }
-\tag{116.9}
+\qquad\text{(116.9)}
 $$
 
 Immediately,
@@ -261,7 +260,7 @@ $$
 \boxed{
 \Delta(k_A+k_B)=0.
 }
-\tag{116.10}
+\qquad\text{(116.10)}
 $$
 
 The equal-and-opposite readings are part of the joint enclosing occurrence.
@@ -337,7 +336,7 @@ $$
 \chi_M:
 (4,0;2,2)\longrightarrow(3,0;3,2).
 }
-\tag{116.11}
+\qquad\text{(116.11)}
 $$
 
 The completed regional changes are
@@ -358,7 +357,7 @@ $$
 \boxed{
 (h_M,h_P)=(1,1).
 }
-\tag{116.12}
+\qquad\text{(116.12)}
 $$
 
 The enclosing state has registered one unit of material inventory and one unit of directional momentum output across the interface.
@@ -378,7 +377,7 @@ $$
 \chi_S:
 (4,0;2,2)\longrightarrow(3,1;3,1).
 }
-\tag{116.13}
+\qquad\text{(116.13)}
 $$
 
 The regional inventory changes are
@@ -399,7 +398,7 @@ $$
 \boxed{
 (h_M,h_P)=(0,2).
 }
-\tag{116.14}
+\qquad\text{(116.14)}
 $$
 
 The water inventory remains unchanged on both sides, yet directional momentum is redistributed.
@@ -475,7 +474,7 @@ $$
 \boxed{
 W_2=6,\qquad W_3=16,\qquad W_4=6.
 }
-\tag{116.15}
+\qquad\text{(116.15)}
 $$
 
 These are possible counts.
@@ -500,7 +499,7 @@ $$
 \boxed{
 F_++F_-+F_0=q_Aq_B.
 }
-\tag{116.16}
+\qquad\text{(116.16)}
 $$
 
 Their possible pair counts are:
@@ -516,16 +515,14 @@ For these fixed-region classifications, the native possible pairing relation is 
 For example,
 
 $$
-W_4F_{4\rightarrow3}
-=
+W_4F_{4\rightarrow3} =
 6(8)=48,
 $$
 
 while
 
 $$
-W_3F_{3\rightarrow4}
-=
+W_3F_{3\rightarrow4} =
 16(3)=48.
 $$
 
@@ -535,7 +532,7 @@ It counts possible pairings under the defined classification.
 
 The number of times a complete enclosing occurrence actually recurs must be counted separately.
 
-Moreover, the earlier mass-bearing example changes regional inventory capacities from $(4,4)$ to $(3,5)$. It therefore cannot be analyzed by blindly applying the same fixed-$(4,4)$ native multiplicity landscape.
+Moreover, the earlier mass-bearing example changes regional inventory capacities from $(4,4)$ to $(3,5)$. It therefore cannot be analyzed by blindly applying the same $\text{fixed-}(4,4)$ native multiplicity landscape.
 
 Changing the regional inventory classification changes the relevant local possibility domain.
 
@@ -544,8 +541,7 @@ Changing the regional inventory classification changes the relevant local possib
 From the definitions,
 
 $$
-F_+-F_-
-=
+F_+-F_- =
 a_+b_--a_-b_+.
 $$
 
@@ -564,23 +560,21 @@ $$
 F_+-F_-=
 \frac{q_Bk_A-q_Ak_B}{2}.
 }
-\tag{116.17}
+\qquad\text{(116.17)}
 $$
 
 Therefore, for positive inventories,
 
 $$
 \boxed{
-\frac{F_+-F_-}{q_Aq_B}
-=
+\frac{F_+-F_-}{q_Aq_B} =
 \frac12
 \left(
-\frac{k_A}{q_A}
--
+\frac{k_A}{q_A} -
 \frac{k_B}{q_B}
 \right).
 }
-\tag{116.18}
+\qquad\text{(116.18)}
 $$
 
 This is an exact linear relationship between possible interfacial orientation imbalance and regional directional-count contrast.
@@ -600,7 +594,7 @@ Let the boundary distinguish $m$ regions and $E$ oriented interfaces.
 Define the incidence matrix
 
 $$
-D\in\{-1,0,1\}^{m\times E},
+D\in\lbrace-1,0,1\rbrace^{m\times E},
 $$
 
 with a positive entry at the source region of each oriented interface and a negative entry at its receiving region.
@@ -623,9 +617,9 @@ Specify the admissible enclosing inventory change as
 
 $$
 \boxed{
-\Delta\mathbf q=-D\,\Delta\mathbf z_M.
+\Delta\mathbf q=-D\ \Delta\mathbf z_M.
 }
-\tag{116.19}
+\qquad\text{(116.19)}
 $$
 
 Because every internal interface has one source and one receiver,
@@ -639,9 +633,8 @@ $$
 Hence
 
 $$
-\mathbf1^{\mathsf T}\Delta\mathbf q
-=
--\mathbf1^{\mathsf T}D\,\Delta\mathbf z_M=0.
+\mathbf1^{\mathsf T}\Delta\mathbf q =
+-\mathbf1^{\mathsf T}D\ \Delta\mathbf z_M=0.
 $$
 
 Therefore,
@@ -650,16 +643,16 @@ $$
 \boxed{
 \Delta Q_J=0.
 }
-\tag{116.20}
+\qquad\text{(116.20)}
 $$
 
 For the directional-momentum count vector and its completed interface-output records,
 
 $$
 \boxed{
-\Delta\mathbf k=-D\,\Delta\mathbf z_P.
+\Delta\mathbf k=-D\ \Delta\mathbf z_P.
 }
-\tag{116.21}
+\qquad\text{(116.21)}
 $$
 
 The same identity gives
@@ -668,7 +661,7 @@ $$
 \boxed{
 \Delta K_J=0.
 }
-\tag{116.22}
+\qquad\text{(116.22)}
 $$
 
 ### Theorem 116.1 — Enclosing Joint Conservation
@@ -742,7 +735,7 @@ $$
 \Delta x_L&=j_{BL}.
 \end{aligned}
 }
-\tag{116.23}
+\qquad\text{(116.23)}
 $$
 
 Suppose the intermediate water regions preserve their readable inventory or momentum classifications:
@@ -769,7 +762,7 @@ $$
 \boxed{
 j_{UA}=j_{AB}=j_{BL}=h.
 }
-\tag{116.24}
+\qquad\text{(116.24)}
 $$
 
 The common throughput $h$ need not vanish.
@@ -822,7 +815,7 @@ $$
 \boxed{
 \mathbf k'=(2,4,4,2).
 }
-\tag{116.25}
+\qquad\text{(116.25)}
 $$
 
 The total inventory remains
@@ -887,7 +880,7 @@ $$
 \boxed{
 \mathbf k'=(2,4,0,2).
 }
-\tag{116.26}
+\qquad\text{(116.26)}
 $$
 
 The intermediate momentum classifications remain
@@ -922,15 +915,14 @@ For an enclosing occurrence class $\chi$, define
 
 $$
 \boxed{
-\mathfrak D_{J,\chi}
-=
-\left\{
+\mathfrak D_{J,\chi} =
+\left\lbrace
 (\mathcal C_a)_{a\in I},
 \mathbf h_M,\mathbf h_P,\gamma_\Phi:
 \text{the complete joint record is compatible with }\chi
-\right\}.
+\right\rbrace.
 }
-\tag{116.27}
+\qquad\text{(116.27)}
 $$
 
 The admissibility condition includes:
@@ -952,7 +944,7 @@ $$
 (\mathcal C_a)_{a\in I}\in
 \mathfrak D_{J,\chi}.
 }
-\tag{116.28}
+\qquad\text{(116.28)}
 $$
 
 Completed subordinate realization is reclassified at the enclosing boundary through recursive carry,
@@ -993,10 +985,8 @@ Part I's R²D law connects a completed representative local closure with an encl
 For each selected enclosing class $\chi$, define the completed local closure asymmetry
 
 $$
-\Delta A_{\mathcal C_\chi}
-=
-\Delta P_{\mathcal C_\chi}
--
+\Delta A_{\mathcal C_\chi} =
+\Delta P_{\mathcal C_\chi} -
 \Delta R_{\mathcal C_\chi}.
 $$
 
@@ -1004,11 +994,10 @@ In a common recurrence-comparison domain, the canonical law gives
 
 $$
 \boxed{
-\Delta A_{\mathcal C_\chi}N_{\mathcal C_\chi}
-=
+\Delta A_{\mathcal C_\chi}N_{\mathcal C_\chi} =
 C_{J,\chi}\lambda_{J,\chi}N_\chi.
 }
-\tag{116.29}
+\qquad\text{(116.29)}
 $$
 
 For nonzero $C_{J,\chi}\lambda_{J,\chi}$,
@@ -1020,14 +1009,13 @@ N_\chi=
 {C_{J,\chi}\lambda_{J,\chi}}
 N_{\mathcal C_\chi}.
 }
-\tag{116.30}
+\qquad\text{(116.30)}
 $$
 
 The complete enclosing constraint is
 
 $$
-C_{J,\chi}
-=
+C_{J,\chi} =
 C_{J,\chi}^{out}+C_{J,\chi}^{\Phi}.
 $$
 
@@ -1038,16 +1026,14 @@ Suppose the enclosing class $\chi$ carries a signed material-output record $h_{M
 Over the comparison domain,
 
 $$
-\Delta z_M
-=
+\Delta z_M =
 \sum_\chi h_{M,\chi}N_\chi,
 $$
 
 and
 
 $$
-\Delta z_P
-=
+\Delta z_P =
 \sum_\chi h_{P,\chi}N_\chi.
 $$
 
@@ -1055,30 +1041,28 @@ Substitution of the recurrence law gives
 
 $$
 \boxed{
-\Delta z_M
-=
+\Delta z_M =
 \sum_\chi
 h_{M,\chi}
 \frac{\Delta A_{\mathcal C_\chi}}
 {C_{J,\chi}\lambda_{J,\chi}}
 N_{\mathcal C_\chi}.
 }
-\tag{116.31}
+\qquad\text{(116.31)}
 $$
 
 Likewise,
 
 $$
 \boxed{
-\Delta z_P
-=
+\Delta z_P =
 \sum_\chi
 h_{P,\chi}
 \frac{\Delta A_{\mathcal C_\chi}}
 {C_{J,\chi}\lambda_{J,\chi}}
 N_{\mathcal C_\chi}.
 }
-\tag{116.32}
+\qquad\text{(116.32)}
 $$
 
 These are the recurrence-weighted count expressions for the complete material and directional-momentum output records.
@@ -1105,21 +1089,21 @@ For a low-speed physical water realization, assign
 
 $$
 \boxed{
-M_a=m_*q_a
+M_a=m_{\ast}q_a
 }
-\tag{116.33}
+\qquad\text{(116.33)}
 $$
 
 and
 
 $$
 \boxed{
-P_a=p_*k_a,
+P_a=p_{\ast}k_a,
 }
-\tag{116.34}
+\qquad\text{(116.34)}
 $$
 
-where $m_*$ and $p_*$ are independently specified mass and signed-momentum calibrations.
+where $m_{\ast}$ and $p_{\ast}$ are independently specified mass and signed-momentum calibrations.
 
 These are boundary-specific physical mappings, not primitive R²D identities.
 
@@ -1127,11 +1111,10 @@ The resulting bulk momentum-to-mass velocity coordinate is
 
 $$
 \boxed{
-u_a=\frac{P_a}{M_a}
-=
-\frac{p_*}{m_*}\frac{k_a}{q_a}.
+u_a=\frac{P_a}{M_a} =
+\frac{p_{\ast}}{m_{\ast}}\frac{k_a}{q_a}.
 }
-\tag{116.35}
+\qquad\text{(116.35)}
 $$
 
 This velocity is read relative to the enclosing mechanical reference.
@@ -1147,22 +1130,20 @@ $$
 Its physical material output is
 
 $$
-\Delta M_e=m_*h_M,
+\Delta M_e=m_{\ast}h_M,
 $$
 
 and its directional-momentum output is
 
 $$
-\Delta P_e=p_*h_P.
+\Delta P_e=p_{\ast}h_P.
 $$
 
 The complete momentum output can always be written as
 
 $$
-\Delta P_e
-=
-u_a\Delta M_e
-+
+\Delta P_e =
+u_a\Delta M_e +
 \left(
 \Delta P_e-u_a\Delta M_e
 \right).
@@ -1172,16 +1153,14 @@ Therefore,
 
 $$
 \boxed{
-p_*h_P
-=
-u_am_*h_M
-+
-p_*
+p_{\ast}h_P =
+u_am_{\ast}h_M +
+p_{\ast}
 \left(
 h_P-\frac{k_a}{q_a}h_M
 \right).
 }
-\tag{116.36}
+\qquad\text{(116.36)}
 $$
 
 The first term is the bulk advective momentum read associated with the selected regional velocity.
@@ -1192,11 +1171,10 @@ Define
 
 $$
 \boxed{
-h_{\mathrm{rel}}
-=
+h_{\mathrm{rel}} =
 h_P-\frac{k_a}{q_a}h_M.
 }
-\tag{116.37}
+\qquad\text{(116.37)}
 $$
 
 This is an algebraic contrast of the complete output records. It need not be an integer or represent another primitive occurrence.
@@ -1264,7 +1242,7 @@ $$
 Its bulk velocity is
 
 $$
-u_A=\frac{p_*}{2m_*}.
+u_A=\frac{p_{\ast}}{2m_{\ast}}.
 $$
 
 A compatible material-output occurrence may have
@@ -1276,10 +1254,8 @@ $$
 Then
 
 $$
-h_{\mathrm{rel}}
-=
-1-\frac12
-=
+h_{\mathrm{rel}} =
+1-\frac12 =
 \frac12.
 $$
 
@@ -1326,11 +1302,10 @@ Hence
 
 $$
 \boxed{
-\Delta P_{\mathrm{rel},e}'
-=
+\Delta P_{\mathrm{rel},e}' =
 \Delta P_{\mathrm{rel},e}.
 }
-\tag{116.38}
+\qquad\text{(116.38)}
 $$
 
 The relative momentum-output read is invariant under this common Galilean mechanical-reference shift.
@@ -1345,13 +1320,11 @@ In three-dimensional mechanics, the corresponding expression is
 
 $$
 \boxed{
-\Delta\mathbf P_e
-=
-\mathbf u_a\Delta M_e
-+
+\Delta\mathbf P_e =
+\mathbf u_a\Delta M_e +
 \Delta\mathbf P_{\mathrm{rel},e}.
 }
-\tag{116.39}
+\qquad\text{(116.39)}
 $$
 
 A full physical vector calibration must preserve the joint admissibility of the relevant directional count coordinates.
@@ -1377,13 +1350,11 @@ The finite count conservation relation implies the corresponding physical integr
 $$
 \boxed{
 \frac{d}{dt}
-\int_\Omega\rho\,dV
-=
--
+\int_\Omega\rho\ dV = -
 \int_{\partial\Omega}
-\mathbf j_m\cdot\mathbf n\,dA.
+\mathbf j_m\cdot\mathbf n\ dA.
 }
-\tag{116.40}
+\qquad\text{(116.40)}
 $$
 
 The conversion from finite count to the integral expression requires physical inventory, surface, and clock calibrations.
@@ -1394,13 +1365,11 @@ Where the physical representation is sufficiently smooth, the divergence theorem
 
 $$
 \boxed{
-\frac{\partial\rho}{\partial t}
-+
-\nabla\cdot\mathbf j_m
-=
+\frac{\partial\rho}{\partial t} +
+\nabla\cdot\mathbf j_m =
 0.
 }
-\tag{116.41}
+\qquad\text{(116.41)}
 $$
 
 This is the continuity equation in general physical mass-flux form.
@@ -1411,20 +1380,18 @@ $$
 \boxed{
 \mathbf j_m=\rho\mathbf u.
 }
-\tag{116.42}
+\qquad\text{(116.42)}
 $$
 
 Then
 
 $$
 \boxed{
-\frac{\partial\rho}{\partial t}
-+
-\nabla\cdot(\rho\mathbf u)
-=
+\frac{\partial\rho}{\partial t} +
+\nabla\cdot(\rho\mathbf u) =
 0.
 }
-\tag{116.43}
+\qquad\text{(116.43)}
 $$
 
 For constant physical density,
@@ -1433,7 +1400,7 @@ $$
 \boxed{
 \nabla\cdot\mathbf u=0.
 }
-\tag{116.44}
+\qquad\text{(116.44)}
 $$
 
 The important logical distinction is that equation (116.41) follows from the physical projection of inventory conservation, while equation (116.42) is an additional identification of the material-flux and bulk-velocity readings.
@@ -1469,38 +1436,34 @@ $$
 If the bulk advective momentum read per unit transferred mass is $\mathbf u$, then its vector flux is
 
 $$
-\mathbf j_{P,\mathrm{adv}}(\mathbf n)
-=
-\mathbf u\,j_m(\mathbf n).
+\mathbf j_{P,\mathrm{adv}}(\mathbf n) =
+\mathbf u\ j_m(\mathbf n).
 $$
 
 Therefore,
 
 $$
 \boxed{
-\mathbf j_{P,\mathrm{adv}}(\mathbf n)
-=
+\mathbf j_{P,\mathrm{adv}}(\mathbf n) =
 \rho\mathbf u(\mathbf u\cdot\mathbf n).
 }
-\tag{116.45}
+\qquad\text{(116.45)}
 $$
 
 This is represented by the tensor
 
 $$
 \boxed{
-\mathbf F_{\mathrm{adv}}
-=
+\mathbf F_{\mathrm{adv}} =
 \rho\mathbf u\otimes\mathbf u,
 }
-\tag{116.46}
+\qquad\text{(116.46)}
 $$
 
 because
 
 $$
-\mathbf F_{\mathrm{adv}}\mathbf n
-=
+\mathbf F_{\mathrm{adv}}\mathbf n =
 \rho\mathbf u(\mathbf u\cdot\mathbf n).
 $$
 
@@ -1516,13 +1479,11 @@ The total momentum flux may also contain a residual mechanical contribution,
 
 $$
 \boxed{
-\mathbf F_{\mathrm{total}}
-=
-\rho\mathbf u\otimes\mathbf u
-+
+\mathbf F_{\mathrm{total}} =
+\rho\mathbf u\otimes\mathbf u +
 \mathbf F_{\mathrm{rel}}.
 }
-\tag{116.47}
+\qquad\text{(116.47)}
 $$
 
 The physical normal and tangential stress readings of $\mathbf F_{\mathrm{rel}}$ are developed in the subsequent constraint addendum.

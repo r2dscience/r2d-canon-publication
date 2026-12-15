@@ -44,7 +44,8 @@ The general result is:
 $$
 \boxed{
 \begin{gathered}
-\text{Local return}\not\Rightarrow\text{enclosing return},\\[4pt]
+\text{Local return}\not\Rightarrow\text{enclosing return},\\
+[4pt]
 \text{Enclosing record}\not\Rightarrow
 \text{unique subordinate realization}.
 \end{gathered}
@@ -137,9 +138,8 @@ Yet the loop can enclose a nonzero area:
 
 $$
 \boxed{
-W_{\mathrm{cycle}}
-=
-\left|\oint P\,dV\right|>0.
+W_{\mathrm{cycle}} =
+\left|\oint P\ dV\right|>0.
 }
 $$
 
@@ -148,8 +148,7 @@ Under the conventional pressure–volume calibration, this area represents mecha
 During ejection, the ventricle also transfers blood into the circulation. In the standard idealized description,
 
 $$
-V_{\mathrm{stroke}}
-=
+V_{\mathrm{stroke}} =
 V_{\mathrm{ED}}-V_{\mathrm{ES}}.
 $$
 
@@ -184,8 +183,7 @@ $$
 After a complete revolution,
 
 $$
-\phi_{\mathrm{final}}
-=
+\phi_{\mathrm{final}} =
 \phi_{\mathrm{initial}}
 \pmod{2\pi}.
 $$
@@ -195,17 +193,15 @@ The local orientation has returned.
 Yet an enclosing revolution counter may register
 
 $$
-N_{\mathrm{final}}
-=
+N_{\mathrm{final}} =
 N_{\mathrm{initial}}+1.
 $$
 
 Alternatively, an external mechanical load may receive work:
 
 $$
-W_{\mathrm{cycle}}
-=
-\oint\tau\,d\phi,
+W_{\mathrm{cycle}} =
+\oint\tau\ d\phi,
 $$
 
 where $\tau$ is shaft torque.
@@ -404,8 +400,7 @@ denote the realized number of detections in class $i$.
 The accumulated detector distribution is read through
 
 $$
-\widehat p_i
-=
+\widehat p_i =
 \frac{c_i}{\sum_jc_j}.
 $$
 
@@ -500,7 +495,7 @@ The same interpretive distinction applies to Fermi–Dirac and Bose–Einstein s
 Part III establishes that the Fermi–Dirac form follows from an admitted binary occupancy domain:
 
 $$
-m\in\{0,1\}.
+m\in\lbrace0,1\rbrace.
 $$
 
 With the appropriate occupancy asymmetry $A$,
@@ -520,7 +515,7 @@ The statistical structure follows from the admissible count relation before intr
 For repeatable occupancy,
 
 $$
-m\in\{0,1,2,\ldots\},
+m\in\lbrace0,1,2,\ldots\rbrace,
 $$
 
 the corresponding Bose–Einstein form is
@@ -573,7 +568,8 @@ The common R²D result is
 $$
 \boxed{
 \begin{gathered}
-\text{Local return does not erase enclosing occurrence.}\\[4pt]
+\text{Local return does not erase enclosing occurrence.}\\
+[4pt]
 \text{Enclosing occurrence does not restore subordinate identity.}
 \end{gathered}
 }
