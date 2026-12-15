@@ -49,7 +49,7 @@ Now write
 
 $$
 3(2+3)=3\cdot 2+3\cdot 3.
-\tag{172.1}
+\qquad\text{(172.1)}
 $$
 
 The arithmetic is exact. Which passage have we described?
@@ -68,7 +68,7 @@ Divide the enclosing record into two disjoint parts $U$ and $V$. Keep the assign
 
 $$
 \pi^{-1}(U\sqcup V)=\pi^{-1}(U)\sqcup\pi^{-1}(V).
-\tag{172.2}
+\qquad\text{(172.2)}
 $$
 
 Every completion on the left is present once on the right, assigned to the very same occurrence. We could erase the numbers from our table and still establish this correspondence. If a completion is shared or still in progress at the cut, we must first decide how the enclosing comparison carries it.
@@ -79,14 +79,14 @@ Let $U$ contain $b$ occurrences and $V$ contain $c$. Suppose any part containing
 
 $$
 F(b+c)=F(b)+F(c).
-\tag{172.3}
+\qquad\text{(172.3)}
 $$
 
 If each occurrence can be read separately, put $a=F(1)$. The empty part contributes zero. Each additional occurrence contributes $a$. By induction, $F(k)=ak$ for every available count. Substitution gives
 
 $$
 a(b+c)=ab+ac.
-\tag{172.4}
+\qquad\text{(172.4)}
 $$
 
 Conversely, if the same multiplier measures every whole part, applying it to each occurrence separately shows that each carries exactly $a$ subordinate completions.
@@ -99,7 +99,7 @@ Return to the two passages. Both satisfy (172.2). Only the first permits us to u
 
 $$
 L=\sum_{j=1}^{E}d_j.
-\tag{172.5}
+\qquad\text{(172.5)}
 $$
 
 Now change the question. How many elementary changes belong to the replacement of C **across all permissible passages**?
@@ -118,7 +118,7 @@ Count every passage once. Keep each elementary change identified with its passag
 
 $$
 576(2+3)=1{,}152+1{,}728=2{,}880.
-\tag{172.6}
+\qquad\text{(172.6)}
 $$
 
 Only now divide by 192. We recover (172.1) exactly. The same conversion holds at every cut in this comparison of the complete family. No assumption about how frequently a passage occurs entered the count.
@@ -155,7 +155,7 @@ Count the elementary changes across these three passages. Here the common factor
 
 $$
 3(6+9)=3\cdot 6+3\cdot 9=45.
-\tag{172.7}
+\qquad\text{(172.7)}
 $$
 
 Move the endings up one row, giving the last row the ending of the first. We still count eighteen changes on the left of the cut and twenty-seven on the right. We have lost **every permissible passage**.
@@ -182,7 +182,7 @@ Let one enclosing occurrence carry $b$ intermediate replacements, each carrying 
 
 $$
 F_a(F_b(k))=a(bk)=(ab)k.
-\tag{172.8}
+\qquad\text{(172.8)}
 $$
 
 For a prime multiplier there is no intervening uniform whole-number conversion with both factors greater than one. A composite multiplier admits a numerical factorization. Whether the intermediate replacements are permissible remains a question for the enclosure. In §171.4 two families have fifteen changes per passage. Only one admits a division into five equal groups with one net reversal apiece.

@@ -61,7 +61,7 @@ Write $d_{ij}$ for answer $j$ in row $i$, and let $\oplus$ denote addition modul
 
 $$
 b_i=d_{i1}\oplus d_{i2}\oplus d_{i3}\oplus d_{i4}.
-\tag{170.1}
+\qquad\text{(170.1)}
 $$
 
 Compare the two ends of each row. If both rows change color between their ends, or if neither does, their relationship is preserved. If just one changes color, their relationship reverses. Our enclosing rule is therefore equivalent to $b_1=b_2$.
@@ -91,7 +91,7 @@ We can count directly. Choose the upper left mark as the color reference. The lo
 
 $$
 2\cdot 2^6\cdot 2=256.
-\tag{170.2}
+\qquad\text{(170.2)}
 $$
 
 An observer who takes the eight separate yes-or-no comparisons to be independent also obtains $2^8=256$.
@@ -109,7 +109,7 @@ $$
 =
 \left(\frac{1}{|Y|}\sum_{y\in Y}|\pi^{-1}(y)|\right)
 \cdot \frac{|Y|}{|C|}.
-\tag{170.3}
+\qquad\text{(170.3)}
 $$
 
 The first factor is the average number of realizations behind an admitted record. The second is the fraction of proposed combinations the enclosure permits. In logarithmic units the two contributions enter with opposite signs whenever both effects are present. In this example they are $\ln 2$ and $-\ln 2$.
@@ -134,7 +134,7 @@ The complete counts at every finite enlargement are
 $$
 |C_r|=16^r,\qquad |Y_r|=16\cdot8^{r-1},\qquad
 |\pi_r^{-1}(y)|=2^{r-1}\quad(y\in Y_r).
-\tag{170.4}
+\qquad\text{(170.4)}
 $$
 
 Consequently,
@@ -142,7 +142,7 @@ Consequently,
 $$
 \boxed{\frac{|Y_r|}{|C_r|}\,|\pi_r^{-1}(y)|
        =2^{1-r}\,2^{r-1}=1.}
-\tag{170.5}
+\qquad\text{(170.5)}
 $$
 
 At eleven rows, only one in 1,024 proposed combinations is admissible. Each admissible combination has 1,024 native realizations. The observer who ignores both facts still predicts the exact native total. Even the factor by which the total grows at the next enlargement is correct.
@@ -161,7 +161,7 @@ Let $g_i$ record the relationship between the left ends of rows $i$ and 1. Let $
 
 $$
 h_i=g_i\oplus b_i\oplus b_1.
-\tag{170.6}
+\qquad\text{(170.6)}
 $$
 
 Within the preserving enclosure, $h_i=g_i$. A comparison supplied at the right recovers the missing distinction at the left. Once the $r-1$ relationships to the first row are known, the horizontal readings recover every mark relative to one common reference.
@@ -175,7 +175,7 @@ We can apply the recovery criterion of Addenda 122 and 132 to the continuation i
 $$
 \pi(x)=\pi(x')\quad\Longrightarrow\quad
 \mathcal E(x)=\mathcal E(x').
-\tag{170.7}
+\qquad\text{(170.7)}
 $$
 
 Necessity follows because a decision made from one reading must give the same answer for every realization producing it. For sufficiency, assign the common continuation set to the reading. If the comparison asks how many ways each continuation can occur, the corresponding multiplicities must agree as well.
@@ -192,7 +192,7 @@ There is a direct test. In a collection of intact pairs let $p$ be the fraction 
 
 $$
 p(1-p)+(1-p)p=2p(1-p).
-\tag{170.8}
+\qquad\text{(170.8)}
 $$
 
 At $p=1/2$ half the newly paired records violate the original rule. The sampling law preserves each individual row distribution. When $p=0$ or $1$ the test has no power. The enclosing relationship can be present even when the sample supplies no opportunity to distinguish it.

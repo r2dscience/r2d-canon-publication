@@ -47,14 +47,14 @@ At boundary $B$, let $\mathfrak M_B$ denote the finite domain of compatible join
 
 $$
 \pi_B:\mathfrak M_B\longrightarrow\mathcal M_B
-\tag{167.1}
+\qquad\text{(167.1)}
 $$
 
 be its native classification. For a readable state $i$, the corresponding possible multiplicity is
 
 $$
 W_{B,i}=\left|\pi_B^{-1}(i)\right|.
-\tag{167.2}
+\qquad\text{(167.2)}
 $$
 
 The count of possible compatible realizations is not the count of realized occurrences. For a realized record $x\in\mathfrak M_B$, its native read is $\pi_B(x)$. A sequence of realized records may subsequently define an occurrence count at the appropriate boundary.
@@ -79,7 +79,7 @@ Ten distinguishable binary positions define $2^{10}=1024$ possible arrangements 
 $$
 W_i=\binom{10}{i},
 \qquad 0\leq i\leq10.
-\tag{167.3}
+\qquad\text{(167.3)}
 $$
 
 The familiar geometry of the binomial multiplicity landscape is obtained by plotting these multiplicities, or an appropriate monotone read such as $\ln W_i$, against the native classification $i$.
@@ -88,7 +88,7 @@ The actual realization may contain six heads. Its read is six. The native multip
 
 $$
 W_6=\binom{10}{6}=210.
-\tag{167.4}
+\qquad\text{(167.4)}
 $$
 
 The ensemble does not contain 210 simultaneously realized copies of six heads. Nor is an independently existing geometric hill required to produce the six-head observation.
@@ -107,21 +107,21 @@ Let $n$ be the number of replacements and $l_0$ the initial segment length. The 
 
 $$
 N_n=4^n,\qquad l_n=l_0\,3^{-n}.
-\tag{167.5}
+\qquad\text{(167.5)}
 $$
 
 The polygonal length at that level is
 
 $$
 L_n=N_nl_n=l_0\left(\frac{4}{3}\right)^n.
-\tag{167.6}
+\qquad\text{(167.6)}
 $$
 
 Under the prescribed similarity construction, the dimension of the limiting Koch curve is
 
 $$
 D=\frac{\ln 4}{\ln 3}.
-\tag{167.7}
+\qquad\text{(167.7)}
 $$
 
 The derivation is exact for the ideal construction. It is not necessary for a physical machine to execute infinitely many replacements. The mathematical limit is a property of the specified recursive family.
@@ -148,7 +148,7 @@ For a fixed observation protocol, let $N(\ell)$ denote the number of resolving e
 
 $$
 N(\ell)\simeq C\left(\frac{\ell_0}{\ell}\right)^D,
-\tag{167.8}
+\qquad\text{(167.8)}
 $$
 
 where $C$ is dimensionless and $\ell_0$ is a reference length, then a length proxy (for an appropriate divider or cover convention) scales as
@@ -156,7 +156,7 @@ where $C$ is dimensionless and $\ell_0$ is a reference length, then a length pro
 $$
 L_{\mathrm{read}}(\ell)=\ell N(\ell)
 \simeq C\ell_0^D\ell^{1-D}.
-\tag{167.9}
+\qquad\text{(167.9)}
 $$
 
 For $D>1$ this proxy increases with decreasing resolving scale within the scaling regime. The exact measurement of a physical coastline requires specifying the observation method, boundary, conditions, and range of resolutions over which the relationship applies. A real coast need not be an exact self-similar fractal over all scales; neither equation establishes a physically infinite length.
@@ -187,7 +187,7 @@ $$
 \mathcal P_0=\{\{a,b\},\{c,d\}\},
 \qquad
 \mathcal P_1=\{\{a,c\},\{b,d\}\}.
-\tag{167.10}
+\qquad\text{(167.10)}
 $$
 
 At the coarse level, both define two classes. Each class has two subordinate labels, and both refine to four singleton labels. The recursive count sequence is identical, but the actual relationships differ: $a$ and $b$ share a class in $\mathcal P_0$ and not in $\mathcal P_1$.
@@ -210,7 +210,7 @@ Consider two finite owners with the same observable domain
 
 $$
 \mathcal M=\{-1,0,1\}.
-\tag{167.11}
+\qquad\text{(167.11)}
 $$
 
 Assign both the same metric on the observable labels, $d(i,j)=|i-j|$. Their visible geometric and topological structures are identical.
@@ -221,7 +221,7 @@ $$
 \mathfrak M_A=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{A,i}\},
 \qquad
 \mathfrak M_B=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{B,i}\},
-\tag{167.12}
+\qquad\text{(167.12)}
 $$
 
 with the same native read $\pi(i,r)=i$ but the following admitted multiplicities:
@@ -239,7 +239,7 @@ Nevertheless,
 
 $$
 W_{A,0}=4,\qquad W_{B,0}=2.
-\tag{167.13}
+\qquad\text{(167.13)}
 $$
 
 Even if a uniform possible-record reference is selected for each complete domain, the resulting central-class reference measures differ:
@@ -248,7 +248,7 @@ $$
 p_A(0)=\frac{2}{3},
 \qquad
 p_B(0)=\frac{1}{3}.
-\tag{167.14}
+\qquad\text{(167.14)}
 $$
 
 This establishes the exact non-identifiability statement:
@@ -330,12 +330,12 @@ In a pure mathematical investigation, *enclosing priority* denotes the logical a
 For an elliptic curve $E$ over $\mathbb Q$, the Birch and Swinnerton-Dyer conjecture proposes an equality between the algebraic rank and the order of vanishing of its $L$-function at $s=1$ [7]:
 
 $$
-r_{\mathrm{alg}}=\operatorname{rank}E(\mathbb Q),
+r_{\mathrm{alg}}=\mathrm{rank}\,E(\mathbb Q),
 \qquad
-r_{\mathrm{an}}=\operatorname{ord}_{s=1}L(E,s),
+r_{\mathrm{an}}=\mathrm{ord}_{s=1}\,L(E,s),
 \qquad
 r_{\mathrm{alg}}\overset{?}{=}r_{\mathrm{an}}.
-\tag{167.15}
+\qquad\text{(167.15)}
 $$
 
 Its refined form also relates the leading analytic coefficient to global and local arithmetic invariants, including the regulator, real period, local factors, rational torsion, and the order of the Tate–Shafarevich group. Those are native mathematical quantities, not physical observables.

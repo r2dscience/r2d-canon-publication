@@ -53,7 +53,7 @@ For $N$ marks, let $n_i$ count the changes of mark $i$ in a passage to complete 
 
 $$
 n_i=1+2e_i,\qquad L=N+2\sum_i e_i,\qquad e_i\geq 0.
-\tag{171.1}
+\qquad\text{(171.1)}
 $$
 
 Here the $e_i$ are integers. A passage of length $N$ changes each mark exactly once. If a passage of that length must reach complete reversal from **every** starting point, every consecutive group of $N$ changes contains each name once. Move the starting point forward by one change. The name that enters must be the name that left. The order repeats.
@@ -64,14 +64,14 @@ We can now test a different enclosing condition. Read the following fifteen chan
 
 $$
 \mathrm{ACA}\quad\mathrm{BDB}\quad\mathrm{CEC}\quad\mathrm{DAD}\quad\mathrm{EBE}
-\tag{171.2}
+\qquad\text{(171.2)}
 $$
 
 Each mark changes three times. To record the complete relationship, give A, B, C and D the weights 1, 2, 4 and 8. Add the weights of the marks that differ from E. This labels every possible agreement pattern exactly once. Beginning with the five marks alike, we read
 
 $$
 0,\ 1,\ 5,\ 4,\ 6,\ 14,\ 12,\ 8,\ 7,\ 3,\ 11,\ 10,\ 2,\ 13,\ 15,\ 0.
-\tag{171.3}
+\qquad\text{(171.3)}
 $$
 
 The first fifteen readings are distinct. Every mark is reversed at the end. A returned to its original value as early as the third change. The complete relationship first returns at the fifteenth.
@@ -94,7 +94,7 @@ Changing the starting cut permutes the family. For any family of $M$ passages wi
 
 $$
 W(0)=M,\qquad W(q)=14M/15\quad(q\ne 0).
-\tag{171.4}
+\qquad\text{(171.4)}
 $$
 
 For the full family we read 4,320 at the reference and 4,032 at every interior cut. Following those counts along a repeated passage gives one maximum in every fifteen changes.
@@ -151,7 +151,7 @@ Now require that the cut itself, within this same oriented record, determine whe
 
 $$
 S^5(i)=i
-\tag{171.5}
+\qquad\text{(171.5)}
 $$
 
 after one complete traversal in five nonempty groups. We return to the same agreement cut with all five colors reversed.
@@ -178,7 +178,7 @@ Call the lone single mark in the third cycle E. Name its neighbors AE and BE. Th
 
 $$
 \mathrm{E}\ \longrightarrow\ \mathrm{AE}\ \longrightarrow\ \mathrm{BC}\ \longrightarrow\ \mathrm{AD}\ \longrightarrow\ \mathrm{BE}\ \longrightarrow\ \mathrm{E}
-\tag{171.6}
+\qquad\text{(171.6)}
 $$
 
 Remove that cycle. The six pairs left are AB, AC, BD, CD, CE and DE.
@@ -212,7 +212,7 @@ The enclosing comparison can settle the matter by distinguishing what preceded c
 
 $$
 4\cdot 5=20.
-\tag{171.7}
+\qquad\text{(171.7)}
 $$
 
 The twenty states are positions in four alternative cycles. One realization follows five of them. If we require every one of the sixteen permissible divisions to remain separately realizable under the same deterministic return condition, we need sixteen cycles and eighty states. Each cycle realizes just one division.
@@ -229,7 +229,7 @@ The outside name cannot be the middle name of either neighboring group. Otherwis
 
 $$
 X_i=p_{i+2}\qquad\text{or}\qquad X_i=p_{i-2}.
-\tag{171.8}
+\qquad\text{(171.8)}
 $$
 
 If group $i$ chooses $p_{i+2}$, group $i+4$ cannot make the minus choice. It would use the very same outside name. Repeating this argument visits every group. All five must make the plus choice, or all five must make the minus choice.
@@ -258,7 +258,7 @@ With independently marked integer units the conversion at those cuts is $3k\maps
 
 $$
 3f(1)=f(3)=1.
-\tag{171.9}
+\qquad\text{(171.9)}
 $$
 
 There is no integer answer. We could introduce thirds, retain the position within a group or restrict the comparison to the selected cuts. Each choice specifies what the receiving comparison can distinguish. Section 171.6 shows why even variable group lengths cannot give the required five-step return on the fifteen cuts alone.
@@ -267,7 +267,7 @@ Now let a physical background assign a common length $\ell$ and duration $\tau$ 
 
 $$
 \frac{3\ell}{3\tau}=\frac{\ell}{\tau}.
-\tag{171.10}
+\qquad\text{(171.10)}
 $$
 
 Addendum 163 asks when independently marked references preserve a common unit. We have constructed synchronized returns before introducing an electromagnetic field or a three-dimensional geometry. To identify the ratio of length to duration with the speed of light, we would still have to establish which physical ruler and clock the background supplies.

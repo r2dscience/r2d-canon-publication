@@ -68,7 +68,7 @@ Suppose the enclosure admits every joint combination of $N$ labeled comparisons 
 $$
 W_N(q)=[z^q](z^{-1}+g+z)^N,
 \qquad -N\le q\le N.
-\tag{169.1}
+\qquad\text{(169.1)}
 $$
 
 Here $[z^q]$ selects the coefficient of $z^q$. The complete multiplicity is $(g+2)^N$. The boundary has already specified which distinctions are to be added and which subordinate identities are to be omitted from their sum.
@@ -97,7 +97,7 @@ $$
 C_N(q)=\ln\frac{W_N(q)}{W_N(q+1)},
 \qquad
 \kappa_N(q)=\ln\frac{W_N(q)^2}{W_N(q-1)W_N(q+1)}.
-\tag{169.2}
+\qquad\text{(169.2)}
 $$
 
 These are exact finite comparisons wherever the indicated classes are present. No force, spring constant, or atomic trajectory enters their evaluation.
@@ -113,7 +113,7 @@ For one comparison,
 $$
 Z(t)=g+2\cosh t,\qquad
 x(t)=\frac{d\ln Z}{dt}=\frac{2\sinh t}{g+2\cosh t}.
-\tag{169.3}
+\qquad\text{(169.3)}
 $$
 
 To see why this gives the curvature of the count landscape, let $p_-,p_0,p_+$ denote the fractions of the three classes. At fixed $x=p_+-p_-$ their joint count is the multinomial coefficient multiplied by $g^{Np_0}$. In the large-$N$ limit its logarithm per comparison is maximized at
@@ -134,7 +134,7 @@ Thus $I'(x)=t$. Its curvature is
 $$
 K(t)=I''(x(t))=\left(\frac{dx}{dt}\right)^{-1}
 =\frac{(g+2\cosh t)^2}{2g\cosh t+4}.
-\tag{169.4}
+\qquad\text{(169.4)}
 $$
 
 $K$ is the curvature of the limiting deficit per comparison in the fractional coordinate $x$. The finite curvature in (169.2) uses unit steps of $q$. Their corresponding scales are $K$ and $N\kappa_N$, not $K$ and $\kappa_N$.
@@ -144,7 +144,7 @@ Set $u=2\cosh t\ge 2$. Then
 $$
 \frac{dK}{du}
 =\frac{(g+u)(gu+8-g^2)}{(gu+4)^2}.
-\tag{169.5}
+\qquad\text{(169.5)}
 $$
 
 At the symmetric reference, the factor deciding the initial sign is $2g+8-g^2=(4-g)(g+2)$. This gives three cases.
@@ -175,16 +175,16 @@ $$
 s^2=\frac{2}{g+2},\qquad
 K(0)=\frac{1}{s^2},\qquad
 g=\frac{2}{s^2}-2.
-\tag{169.6}
+\qquad\text{(169.6)}
 $$
 
-For the admitted product measure the same $s^2$ is obtained from $\operatorname{Var}_0(q)/N$. In particular,
+For the admitted product measure the same $s^2$ is obtained from $\mathrm{Var}_0(q)/N$. In particular,
 
 $$
 \boxed{\text{Initial softening}\quad\Longleftrightarrow\quad
 s^2<\frac13\quad\Longleftrightarrow\quad
 \Pr_0(y=0)>\frac23.}
-\tag{169.7}
+\qquad\text{(169.7)}
 $$
 
 Here the probability is the fraction of equally weighted native realizations in the specified class. Using a measured time fraction in its place requires the corresponding sampling condition. The fraction of observations with $q=0$ is **not** the fraction with $y=0$.
@@ -211,7 +211,7 @@ $$
 K_0=\frac{g+2}{2},\qquad
 K_{\min}=4\left(1-\frac{4}{g^2}\right),\qquad
 \frac{K_{\min}}{K_0}=\frac{8(g-2)}{g^2}.
-\tag{169.8}
+\qquad\text{(169.8)}
 $$
 
 The five-distinction example yields
@@ -251,7 +251,7 @@ Let a physical calibration assign an energy $\epsilon$ per unit logarithmic defi
 $$
 F=\frac{\epsilon}{d}I'(x),\qquad
 k=\frac{dF}{dL}=\frac{\epsilon}{Nd^2}K(x).
-\tag{169.9}
+\qquad\text{(169.9)}
 $$
 
 Here $K(x)$ denotes (169.4) evaluated at the bias giving $x$. The physical stiffness ratio equals the curvature ratio only for matched calibrations. In a purely entropic isothermal comparison $\epsilon=k_{\mathrm B}T$. Buehler's undamped mechanical chain does not itself establish that thermal identification.
@@ -295,7 +295,7 @@ with $w>0$ in sites per unit time. Then
 
 $$
 \boxed{u_{i+1}(t_{\mathrm{phys}}+1/w)=u_i(t_{\mathrm{phys}}).}
-\tag{169.10}
+\qquad\text{(169.10)}
 $$
 
 After one site interval and the corresponding time interval, the same profile is readable relative to the new tip. The attachment left behind has not reformed.
@@ -323,7 +323,7 @@ For a proposed fracture read, let $\ell_F$ denote the length per counted front a
 $$
 \boxed{\mathcal S_F=\frac{v_f}{c_R}
 =\frac{\ell_F}{\ell_R}\frac{r_F}{r_R}.}
-\tag{169.11}
+\qquad\text{(169.11)}
 $$
 
 For the long-wave speed the acoustic product is taken in the long-wavelength limit. In a dispersive medium a phase reference must not be silently exchanged for a pulse or group velocity.
@@ -345,7 +345,7 @@ The count construction can supply a candidate ratio of the two acoustic referenc
 The numerical comparison with Buehler is the least independent part of the construction. The stronger test starts with the material at rest.
 
 1. **Establish the classification.** Identify the positive, negative, and neutral reads without using mechanical stiffness to choose them. Check whether neighboring comparisons admit the joint combinations assumed in (169.1).
-2. **Measure reciprocal fluctuations.** From the reference distribution estimate $s^2$. Test the predicted direction of the first nonlinear change against (169.7). If only the total $q$ is accessible, establish $N$ and test for correlations before substituting $\operatorname{Var}(q)/N$.
+2. **Measure reciprocal fluctuations.** From the reference distribution estimate $s^2$. Test the predicted direction of the first nonlinear change against (169.7). If only the total $q$ is accessible, establish $N$ and test for correlations before substituting $\mathrm{Var}(q)/N$.
 3. **Locate the minimum.** If $s^2<1/3$, use (169.6) to fix $g$. Predict both the minimum stiffness ratio and its location. Measure them on the reversible branch with no advancing crack. For small ensembles use the exact counts.
 4. **Time the two relationships independently.** Measure the relevant acoustic references at the actual strains, then time the front across known intervals. Test whether the translating profile returns while the attachments it has passed remain broken.
 

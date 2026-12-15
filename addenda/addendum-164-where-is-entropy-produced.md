@@ -53,7 +53,7 @@ At a specified native boundary, let $X_i$ be the set of distinct compatible poss
 
 $$
 W_i=|X_i|,qquad S_i=\ln W_i.
-\tag{164.1}
+\qquad\text{(164.1)}
 $$
 
 The entropy landscape is defined by the enclosing compatibility and native identification, not by the history of individual distinguishable objects. It is a dimensionless possible-count landscape. Its value may change as a different native state or a different boundary is selected; it is not a quantity carried through a trajectory.
@@ -62,7 +62,7 @@ A stochastic thermodynamic description of observed states with probabilities $p_
 
 $$
 s_i(t)=-\ln p_i(t).
-\tag{164.2}
+\qquad\text{(164.2)}
 $$
 
 The observed state may also have intrinsic entropy accounting for internal degrees of freedom. Stochastic thermodynamics expressly distinguishes these contributions [1–3]. The difference between (164.1) and (164.2) is therefore not a claim that stochastic thermodynamics omits multiplicity.
@@ -77,7 +77,7 @@ Then
 
 $$
 \boxed{s_i=\ln\Theta-S_i.}
-\tag{164.3}
+\qquad\text{(164.3)}
 $$
 
 For ten binary distinctions, $\Theta=2^{10}$. Some native classes have the following values:
@@ -102,7 +102,7 @@ $$
 =\frac{\Delta S_{\mathrm{tot}}[\gamma]}{k_B}
 =\ln\frac{\mathbb P_F[\gamma]}
 {\mathbb P_R[\widetilde{\gamma}]}.
-\tag{164.4}
+\qquad\text{(164.4)}
 $$
 
 The reverse experiment, its preparation and the reversal of the relevant variables must be specified. For general continuous paths, this ratio is understood in terms of path measures or their densities [1–3].
@@ -111,7 +111,7 @@ With a simple thermal reservoir, and no additional intrinsic or chemical entropy
 
 $$
 \Delta S_{\mathrm{tot}}=\Delta S_{\mathrm{sys}}+\frac{Q_{\mathrm{bath}}}{T},
-\tag{164.5}
+\qquad\text{(164.5)}
 $$
 
 where heat delivered to the bath is positive. In the case of enzyme chemistry, the intrinsic entropy and exchange with chemical reservoirs must also be accounted for [3]. These terms should not be counted twice by using a heat definition that already incorporates the same transfers.
@@ -139,7 +139,7 @@ The net displacement of the filament between these snapshots is zero. Its accumu
 
 $$
 x=25(2\pi r).
-\tag{164.6}
+\qquad\text{(164.6)}
 $$
 
 Where in the two configurations is the number twenty-five readable?
@@ -169,7 +169,7 @@ Suppose the intact filament and the nonmotile fragments realize the same net num
 $$
 \frac{S_{\mathrm{gen}}^{\mathrm{th}}}{k_B}
 =\frac{M B_{\mathrm{ATP}}}{k_BT}
-\tag{164.7}
+\qquad\text{(164.7)}
 $$
 
 in either preparation. If the activities change appreciably during an experiment, the chemical free-energy losses must instead be integrated over the reaction extent. Equality of the total calorimetric heat also requires corresponding enthalpy changes, no other uncompensated inputs or outputs, and complete energetic accounting. Heat and free energy are not interchangeable.
@@ -221,7 +221,7 @@ $$
 \frac{\dot S_{\mathrm{tot}}}{k_B}
 =(a-b)\ln\frac{a}{b}.
 }
-\tag{164.8}
+\qquad\text{(164.8)}
 $$
 
 This follows either by multiplying the cycle current and cycle affinity or by summing the two channel flux–affinity products. The rates are thermodynamically admissible when the independently specified affinity corresponds to their ratio. Different ratios $a/b$ may require different chemical reservoir driving; the construction does not claim that fixed chemical activities allow arbitrary changes of affinity.
@@ -244,7 +244,7 @@ $$
 \Delta x_{\mathrm{filament}}=d_{\mathrm{eff}}m,
 \qquad
 \Delta x_{\mathrm{fragment}}=0,
-\tag{164.9}
+\qquad\text{(164.9)}
 $$
 
 where $m$ is the net signed completed cycle count and $d_{\mathrm{eff}}$ is an independently assigned encompassing displacement interval. In the first representation the displacement may be accumulated on an unwrapped circular track. In the second there is no corresponding sustained transport. Here the mechanical assignments are deliberately explicit: they are two different enclosing correspondences, not deductions from the native transition kernel.
@@ -276,7 +276,7 @@ $$
 =\ln\frac{\nu_H}{\nu_L}
 =-\ln\eta_{\mathcal C}.
 }
-\tag{164.10}
+\qquad\text{(164.10)}
 $$
 
 Here $\Phi=\ln b$ is the enclosing logarithmic background count. The two counts are occurrences of complete oriented realization classes in a specified realization domain. They are not sums of state occupancies, raw possible-count cardinalities or necessarily the counts of one-to-one paired attachment and detachment steps. Background is nondirectional relative to the boundary at which it is background; it may distinguish a relation when compared from another boundary.
@@ -287,7 +287,7 @@ $$
 \ln\frac{\nu_H}{\nu_L}
 \ \,\longleftrightarrow\,
 \ln\frac{P_F(H)}{P_R(\widetilde H)}.
-\tag{164.11}
+\qquad\text{(164.11)}
 $$
 
 This is a conditional read, not an identity of the framework definitions. The opposed R²D legs need not be exact time inverses. A stochastic trajectory contribution is signed and may be negative on particular fluctuations; the R²D representative closure comparison is oriented so that the loss is nonnegative. A probability ratio for a whole class also need not reproduce the individual ratios within that class. These differences prohibit identifying the two expressions merely because their logarithms have a similar form.
@@ -298,7 +298,7 @@ $$
 D(P\Vert Q)
 =D(P_y\Vert Q_y)
 +\sum_y P_y(y)D(P(\cdot\mid y)\Vert Q(\cdot\mid y)).
-\tag{164.12}
+\qquad\text{(164.12)}
 $$
 
 This is obtained by factoring each joint probability into its marginal probability and conditional probability on the read fiber. Both terms on the right are nonnegative. Coarse observation therefore gives at most the full relative-entropy read. It preserves it exactly when the forward and reverse conditional measures agree on the retained fibers (up to zero-weight classes).
@@ -309,7 +309,7 @@ Part II's thermodynamic calibration gives
 
 $$
 S_{\mathrm{gen},\mathcal C}^{\mathrm{th}}=k_B\delta_{\mathcal C}\Phi.
-\tag{164.13}
+\qquad\text{(164.13)}
 $$
 
 When (164.11) has been independently established for the same complete physical comparison, the stochastic and R²D irreversibility coordinates can have the same value. This equality would establish a mapping between count reads, not a common primitive ontology.
@@ -321,7 +321,7 @@ At active isometric stall, the selected productive binding–retention relations
 $$
 P_M=R_M,\qquad A_M=0,
 \qquad F_0d_M=B_M.
-\tag{164.14}
+\qquad\text{(164.14)}
 $$
 
 Here $B_M$ is the favorable actin–myosin binding free-energy read and $d_M$ its conjugate mechanical interval under the selected ensemble normalization (Addendum 158). The ATP-supported asymmetric chemical background sustains native recurrence. Its free energy is not substituted for the binding free energy that calibrates the stall relation.
@@ -335,7 +335,7 @@ $$
 \dot S_{\mathrm{gen},V}^{\mathrm{th}}
 &=(J_V B_{\mathrm{ATP}}-FV)/T.
 \end{aligned}
-\tag{164.15}
+\qquad\text{(164.15)}
 $$
 
 Other chemical reservoirs, work ports and storage must be included if present. These are total free-energy dissipation reads, not a direct identification of all calorimetric heat with entropy generated.
@@ -344,7 +344,7 @@ Muscle energetics distinguishes heat associated with force maintenance from shor
 
 $$
 \dot Q_H=a_H V.
-\tag{164.16}
+\qquad\text{(164.16)}
 $$
 
 It vanishes at mechanical stall while maintenance heat can persist. An experimentally meaningful shortening-associated contribution requires a matched comparison accounting for changes in force, chemical turnover, activation and internal work. At equal ATP consumption without output, a possible change of dissipation partition cannot be added as an extra total energetic loss.
@@ -378,7 +378,7 @@ $$
 w_++w_-=U(z+d)+U(z-d)-2U(z)
 =\kappa_{\mathrm{trap}}d^2.
 }
-\tag{164.17}
+\qquad\text{(164.17)}
 $$
 
 The motor and reference force can return while the apparatus has received a net energetic contribution. The derivation identifies **where** the contribution is read: the enclosing apparatus that restores the reference. If it is fully irreversibly thermalized in that apparatus at temperature $T$, its generated-entropy read is $\kappa_{\mathrm{trap}}d^2/T$. If instead it is stored or recoverable elsewhere, that additional relationship must be included. The energy transfer alone does not prove irreversible thermalization.
@@ -412,7 +412,7 @@ $$
 \kappa_S(n)=-\ln\eta
 =2S(n)-S(n+1)-S(n-1).
 }
-\tag{164.18}
+\qquad\text{(164.18)}
 $$
 
 Thus the finite-count expression is the negative discrete curvature of a native log-multiplicity landscape. The identity is a combinatorial result. Applying it to realized opposed-leg occurrence efficiency is the additional finite-count postulate, not a deduction from curvature alone.
@@ -448,14 +448,14 @@ Their difference equals $\kappa_S$. A complete comparison with detachment $n\to 
 
 $$
 -\oint n\, da=a_n-a_{n-1}=\kappa_S.
-\tag{164.19}
+\qquad\text{(164.19)}
 $$
 
 The integration is over the declared reference-renewal rectangle; the native state and bias both return. Under the conjugate-energy calibration the area reads as $k_BT\kappa_S$. If the selected contribution is entirely irreversibly thermalized at the corresponding temperature, without an unaccounted retained or recovered contribution, the Part II mapping reads it as
 
 $$
 \delta\Phi_{\mathrm{renewal}}=\kappa_S.
-\tag{164.20}
+\qquad\text{(164.20)}
 $$
 
 This is the entropic counterpart of (164.17). It supplies a sufficient candidate architecture that locates a curvature-defined contribution at an enclosing background receiver. It does not establish that ATP in actual muscle supplies these two references, that phosphate production counts this particular enclosing renewal, or that all chemical free-energy loss equals this curvature. Asymmetry, native replacement and irreversibility remain distinct.
@@ -486,7 +486,7 @@ $$
 \dot Q_{\mathrm{renewal}}
 =k_BT\,r_{\mathrm{renewal}}\kappa_S.
 }
-\tag{164.21}
+\qquad\text{(164.21)}
 $$
 
 Here $r_{\mathrm{renewal}}$ is an independently identified completed reference-renewal rate, and $\dot Q_{\mathrm{renewal}}$ is the corresponding isolated irreversible thermal contribution. This is not a prediction that all ATPase-associated heat equals curvature times ATPase rate. Measuring the total heat and dividing by it to choose the recurrence normalization would make the comparison circular.
@@ -498,10 +498,10 @@ $$
 =\ln\left(1+\frac{1}{Nq}\right)
 +\ln\left(1+\frac{1}{N(1-q)}\right)
 \simeq\frac{1}{Nq(1-q)}.
-\tag{164.22}
+\qquad\text{(164.22)}
 $$
 
-When the independent matched occupancy variance has the binomial read $\operatorname{Var}(n)=Nq(1-q)$, the curvature is approximately its reciprocal. This provides a candidate link to Addendum 161's response and fluctuation measurements without fitting a friction law. It is not a general fluctuation theorem for active muscle.
+When the independent matched occupancy variance has the binomial read $\mathrm{Var}(n)=Nq(1-q)$, the curvature is approximately its reciprocal. This provides a candidate link to Addendum 161's response and fluctuation measurements without fitting a friction law. It is not a general fluctuation theorem for active muscle.
 
 In particular, a change of sustained chemical activity above the ATP saturation regime could leave the native force, occupancy curvature and turnover rate approximately unchanged while changing the chemical driving free energy. At fixed other relevant activities and temperature, a ratio $f$ of free ATP activity changes the free energy available per hydrolysis by $k_BT\ln f$. With matched turnover and no additional output or storage, the difference in the complete background-generation rate read is then $J_{\mathrm{ATP}}\ln f$. Persistence of the native curvature at the same time would distinguish the proposed renewal contribution from the total chemical background. Saturation of force or turnover alone does not establish persistence of the complete native comparison measure.
 

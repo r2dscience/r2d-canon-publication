@@ -57,21 +57,21 @@ $$
 k_B\mathcal T P_M=B_M,\qquad
 k_B\mathcal T R_M=F d_M,\qquad
 k_B\mathcal T A_M=B_M-Fd_M.
-\tag{158.T1}
+\qquad\text{(158.T1)}
 $$
 
 Here $\mathcal T$ denotes temperature; $A_M$ is the selected productive mechanical asymmetry. At the symmetric stall classification,
 
 $$
 \boxed{P_M=R_M,\qquad A_M=0,\qquad F_0d_M=B_M.}
-\tag{158.T2}
+\qquad\text{(158.T2)}
 $$
 
 The available binding free energy, not the entire ATP-hydrolysis free energy, defines this stall calibration [9]. Independent work relating actomyosin binding strength to isometric force and mechanical energy supports the distinction [7]. The ATP-supported chemical background sustains the cycling of the ensemble toward detached classifications; re-equilibration toward attached classifications realizes the binding–retention relationship. The ATP chemical asymmetry is not eliminated by the vanishing of the selected mechanical asymmetry. Active stall is not global thermodynamic equilibrium.
 
 In the author's reported saturation regime (approximately above 1 mM ATP in the relevant preparations), the stall relationship is sustained while enlargement of the myosin ensemble increases its force and ATPase reads without requiring a greater ATP concentration for saturation. At lower ATP the active relationship can depart from this calibration; at zero ATP the ATP-supported cycle is not sustained, even though actomyosin binding and rigor tension can persist. Historical force–velocity measurements show plateaus around 1 mM ATP and nonmonotone low-ATP force behavior [8]. The specific concentration at which the complete phosphate–force–occupancy relationship fails and its independence from ensemble size remain experimental conditions to document, not universal numerical thresholds.
 
-This distinction is important: an intensive sustaining condition is not the same quantity as the total throughput required to maintain it. At saturation an extensive ATPase read of the form $J_{\rm ATP}=N_{\rm sw}r_*$ can increase with the participating ensemble count while the normalized rate and background concentration remain unchanged. The ATP-supported chemical turnover is also distinct from a faster reciprocal thermal background recurrence. Neither rate is automatically the period of a larger completed closure.
+This distinction is important: an intensive sustaining condition is not the same quantity as the total throughput required to maintain it. At saturation an extensive ATPase read of the form $J_{\mathrm{ATP}}=N_{\mathrm{sw}}r_*$ can increase with the participating ensemble count while the normalized rate and background concentration remain unchanged. The ATP-supported chemical turnover is also distinct from a faster reciprocal thermal background recurrence. Neither rate is automatically the period of a larger completed closure.
 
 The experimental implication is that binding compatibility and the background sustaining its realization are independently distinguishable. The ATP relation does not manufacture the enclosing stall relationship by summing local motor forces. Rather, the chemical background sustains realization of an enclosingly defined thermodynamic relationship.
 
@@ -103,7 +103,7 @@ Let an enclosing owner admit an ordered cyclic comparison. A finite phase domain
 
 $$
 w(\phi)=u\cos\phi+i v\sin\phi,\qquad u\ge v>0.
-\tag{158.1}
+\qquad\text{(158.1)}
 $$
 
 The symbols $u,v$ are dimensionless scale parameters of this representation. Their physical amplitudes require background calibration. The complex notation does not presuppose a wavefunction.
@@ -112,7 +112,7 @@ If the enclosing owner assigns equal recurrence weight to equal phase intervals,
 
 $$
 T_H=\frac{2\pi}{\omega_H}.
-\tag{158.2}
+\qquad\text{(158.2)}
 $$
 
 For one family with common $\omega_H$, changing $u,v$ does not change the period. The geometric read is a center-referenced ellipse. Upon assigning a common spatial unit, differentiation of the resulting coordinates yields the isotropic harmonic acceleration read $\ddot{\mathbf x}=-\omega_H^2\mathbf x$. No restoring force is an input.
@@ -127,14 +127,14 @@ $$
 z=w^2=f+a_*\cos 2\phi+i b_*\sin 2\phi,
 \quad
 a_*=\frac{u^2+v^2}{2},\quad b_*=uv,\quad f=\frac{u^2-v^2}{2}.
-\tag{158.3}
+\qquad\text{(158.3)}
 $$
 
 Since
 
 $$
 a_*^2-b_*^2=f^2,
-\tag{158.4}
+\qquad\text{(158.4)}
 $$
 
 the original reference $z=0$ is a focus of the receiving ellipse. The half-cycle $\phi\mapsto\phi+\pi$ closes the quadratic read, even though the original phase read has not returned.
@@ -149,7 +149,7 @@ The two owners need not use the same recurrence measure. For the quadratic owner
 
 $$
 d\mathcal N_K=\gamma |w|^2d\phi,\qquad \gamma>0.
-\tag{158.5}
+\qquad\text{(158.5)}
 $$
 
 This is a dimensionless continuum comparison measure. It is not automatically a realized count or physical duration. Finite versions can be obtained by partitioning phase and assigning nonnegative integer incidence weights approximating the measure after normalization.
@@ -157,17 +157,17 @@ This is a dimensionless continuum comparison measure. It is not automatically a 
 The oriented area identity
 
 $$
-\operatorname{Im}(\bar z\,dz)
-=2|w|^2\operatorname{Im}(\bar w\,dw)
+\mathrm{Im}(\bar z\,dz)
+=2|w|^2\,\mathrm{Im}(\bar w\,dw)
 $$
 
-and $\operatorname{Im}(\bar w\,dw)=uv\,d\phi$ give
+and $\mathrm{Im}(\bar w\,dw)=uv\,d\phi$ give
 
 $$
 dA_K=uv|w|^2d\phi,
 \qquad
 \frac{dA_K}{d\mathcal N_K}=\frac{uv}{\gamma}.
-\tag{158.6}
+\qquad\text{(158.6)}
 $$
 
 Thus equal receiving recurrence counts read equal swept areas about a focus.
@@ -182,14 +182,14 @@ $$
 $$
 \frac{d\mathcal N_K}{\mathcal N_{K,\mathrm{total}}}
 =\frac{1-e\cos E}{2\pi}dE.
-\tag{158.7}
+\qquad\text{(158.7)}
 $$
 
 Here $a$ is the calibrated semimajor axis. Under a clock that assigns equal durations to equal receiving recurrence counts,
 
 $$
 \boxed{\frac{2\pi(t-t_0)}{T}=E-e\sin E.}
-\tag{158.8}
+\qquad\text{(158.8)}
 $$
 
 Kepler I and II are thereby reproduced for every $0\le e<1$. Equations (158.3)–(158.8) specify both geometry and within-cycle timing, not merely a period exponent. The measure (158.5) is the additional enclosing specification; quadratic identification alone would not establish Kepler II.
@@ -202,17 +202,17 @@ Let $X$ be an admitted finite domain with reciprocal recurrence permutation $F$.
 
 $$
 G=F^L|_Q.
-\tag{158.9}
+\qquad\text{(158.9)}
 $$
 
-**Theorem 158.1 — Recursive return.** For $x\in Q$, let $\operatorname{per}_G(x)$ be the least positive integer $k$ such that $G^k x=x$. Then
+**Theorem 158.1 — Recursive return.** For $x\in Q$, let $\mathrm{per}_G(x)$ be the least positive integer $k$ such that $G^k x=x$. Then
 
 $$
-\boxed{\operatorname{per}_F(x)=L\operatorname{per}_G(x).}
-\tag{158.10}
+\boxed{\mathrm{per}_F(x)=L\,\mathrm{per}_G(x).}
+\qquad\text{(158.10)}
 $$
 
-**Proof.** Every complete return must first return its phase, so its length is a multiple of $L$. At $kL$, the native return is $G^k x$. The least such positive $k$ is exactly $\operatorname{per}_G(x)$. $\square$
+**Proof.** Every complete return must first return its phase, so its length is a multiple of $L$. At $kL$, the native return is $G^k x$. The least such positive $k$ is exactly $\mathrm{per}_G(x)$. $\square$
 
 A harmonic return class can retain amplitude distinctions while admitting $G=\mathrm{id}$ and a common $L$ across amplitude classes. A relational return class instead admits nontrivial $G$. If $G$ is a single cycle on $W$ retained classes, the complete return length is $LW$.
 
@@ -224,7 +224,7 @@ Let $n$ be a positive native scale label, not automatically a recursive boundary
 
 $$
 Q_n=\{1,\ldots,n\}^2,\qquad |Q_n|=n^2.
-\tag{158.11}
+\qquad\text{(158.11)}
 $$
 
 An enclosing ordered square-cell attachment is an additional compatible structure on this domain. Its four sides contain exactly $4n$ oriented unit boundary incidences. This linear count is a consequence of the specified attachment; bare cardinality does not determine attachment, as emphasized by Addenda 153–154.
@@ -237,13 +237,13 @@ F_n(p,q)=
 (p+1,q),&p<4n-1,\\
 (0,q+1\bmod n^2),&p=4n-1.
 \end{cases}
-\tag{158.12}
+\qquad\text{(158.12)}
 $$
 
 This is an enclosing specification of complete reciprocal comparisons. It is not a bottom-up counter mechanism. The phase return sends $q$ to $q+1$ and has order $n^2$ on every retained class. Theorem 158.1 consequently gives
 
 $$
-\operatorname{per}_{F_n}=4n^3.
+\mathrm{per}_{F_n}=4n^3.
 $$
 
 Normalizing the common factor four yields
@@ -251,7 +251,7 @@ Normalizing the common factor four yields
 $$
 W_n=n^2,\qquad N_n=n^3,\qquad
 \boxed{N_n^2=W_n^3.}
-\tag{158.13}
+\qquad\text{(158.13)}
 $$
 
 For a physical family with fixed ruler and clock calibrations,
@@ -265,7 +265,7 @@ so
 $$
 \boxed{\frac{T_n^2}{a_n^3}=\frac{t_B^2}{\ell_B^3},\qquad
 \mu_B=\frac{4\pi^2\ell_B^3}{t_B^2}.}
-\tag{158.14}
+\qquad\text{(158.14)}
 $$
 
 The cubic count is not primitive three-dimensional physical space. Nor is the quadratic count automatically a physical area: in this mapping it reads a semimajor axis; at fixed eccentricity the physical ellipse area scales as $n^4$.
@@ -278,7 +278,7 @@ The proposed distinction is between recurrence independent of retained amplitude
 
 Retention across a subordinate return need not be permanent accumulation. A receiving class can remain different at an intermediate return and recover its initial identity at a larger complete return. This is a relational read of what survives recursive replacement, not an identification with the canonical energetic retention coordinate $R$.
 
-The muscle stall relationship in (158.T2) illustrates sustained retention without net productive displacement. It does not identify an exhaustive enclosing return. Neither the general definition of retention nor the possible multiplicity $W$ alone requires an exhaustive return. For example, on the same product domain, a permutation that advances both cyclic indices simultaneously may have order only $\operatorname{lcm}(4n,n^2)$, not $4n^3$. A return map with several disjoint cycles can give further periods. Likewise, the identity return map does not imply harmonic isochrony if $L$ changes with amplitude.
+The muscle stall relationship in (158.T2) illustrates sustained retention without net productive displacement. It does not identify an exhaustive enclosing return. Neither the general definition of retention nor the possible multiplicity $W$ alone requires an exhaustive return. For example, on the same product domain, a permutation that advances both cyclic indices simultaneously may have order only $\mathrm{lcm}(4n,n^2)$, not $4n^3$. A return map with several disjoint cycles can give further periods. Likewise, the identity return map does not imply harmonic isochrony if $L$ changes with amplitude.
 
 The decisive compatibility specifications are therefore invariant phase count for the harmonic family and complete cyclic return through retained classes for the Keplerian construction. R²D authorizes both without replacing the common primitive closure ontology. Their selection by particular physical backgrounds remains a mapping question. In particular, background saturation may preserve the relative binding–retention relation while leaving the absolute enclosing multiplicity and complete recurrence count undetermined.
 
@@ -288,14 +288,14 @@ Introduce an auxiliary dimensionless comparison coordinate $s$ with $\phi=\omega
 
 $$
 \mathcal T_K=\frac{\pi a_*}{\omega_*}.
-\tag{158.15}
+\qquad\text{(158.15)}
 $$
 
 With $\mu_*=4a_*\omega_*^2$,
 
 $$
 \mathcal T_K^2=\frac{4\pi^2a_*^3}{\mu_*}.
-\tag{158.16}
+\qquad\text{(158.16)}
 $$
 
 The harmonic family preserves $\omega_*$ under amplitude changes; the Keplerian family preserves $a_*\omega_*^2$. Equation (158.13) supplies one consistent scaling realization of the latter: $a_*\propto n^2$, $\omega_*\propto n^{-1}$. The auxiliary comparison coordinate is not the physical harmonic clock of every member of the Keplerian family.
@@ -309,7 +309,7 @@ Choose the static, spherically symmetric metric projection
 $$
 ds^2=-N^2(r_A)c^2dt^2+H^2(r_A)dr_A^2+r_A^2d\Omega_2^2,
 \quad r_A=\sqrt{\frac{\mathcal A}{4\pi}}.
-\tag{158.17}
+\qquad\text{(158.17)}
 $$
 
 For a circular equatorial geodesic, the radial equation yields
@@ -317,19 +317,19 @@ For a circular equatorial geodesic, the radial equation yields
 $$
 \Omega^2=\left(\frac{d\phi}{dt}\right)^2
 =\frac{c^2}{2r_A}\frac{dN^2}{dr_A}.
-\tag{158.18}
+\qquad\text{(158.18)}
 $$
 
 Impose the observed Keplerian circular recurrence relationship $\Omega^2=\mu_G/r_A^3$. Integrating and using asymptotic time normalization gives
 
 $$
 \boxed{N^2=1-\frac{2\mu_G}{c^2r_A}.}
-\tag{158.19}
+\qquad\text{(158.19)}
 $$
 
 This establishes a necessary and sufficient temporal-coefficient condition for Keplerian circular angular frequency within the specified metric class, where timelike circular geodesics exist. It does not determine $H$ or derive the field equation. Addendum 42 supplies the additional vacuum compatibility $H=N^{-1}$.
 
-Conversely, the exact Schwarzschild solution yields (158.18) and (158.19), recovering Kepler's third law for circular timelike orbits with areal radius and asymptotically normalized coordinate time. Its exactness is not restricted to the weak field. Timelike circular orbits require $r_A>3\mu_G/c^2$ and stable ones $r_A>6\mu_G/c^2$; eccentric relativistic orbits need not close after one azimuthal turn. Proper time along the circular orbit is $T_{\rm proper}=T_\infty\sqrt{1-3\mu_G/(c^2r_A)}$. The clock read is part of the correspondence [3].
+Conversely, the exact Schwarzschild solution yields (158.18) and (158.19), recovering Kepler's third law for circular timelike orbits with areal radius and asymptotically normalized coordinate time. Its exactness is not restricted to the weak field. Timelike circular orbits require $r_A>3\mu_G/c^2$ and stable ones $r_A>6\mu_G/c^2$; eccentric relativistic orbits need not close after one azimuthal turn. Proper time along the circular orbit is $T_{\mathrm{proper}}=T_\infty\sqrt{1-3\mu_G/(c^2r_A)}$. The clock read is part of the correspondence [3].
 
 ## 158.10. Kerr: orientation-even and orientation-odd recurrence
 
@@ -345,7 +345,7 @@ With asymptotically normalized coordinate time and azimuth, its Kerr solutions g
 $$
 T_\pm=2\pi\sqrt{\frac{r^3}{\mu_G}}
 \pm\frac{2\pi J}{Mc^2}.
-\tag{158.20}
+\qquad\text{(158.20)}
 $$
 
 The expressions apply where both corresponding circular timelike geodesics exist and run with opposite azimuthal senses; stable comparisons may be chosen outside both stability limits.
@@ -362,7 +362,7 @@ Then exactly
 $$
 \boxed{T_e^2=\frac{4\pi^2r^3}{\mu_G},\qquad
 T_o=\frac{2\pi J}{Mc^2}.}
-\tag{158.21}
+\qquad\text{(158.21)}
 $$
 
 Reversal of rotation exchanges the two periods. The even read retains the Keplerian relationship; the odd read retains the rotation distinction and is independent of $r$. This is the gravitomagnetic coordinate-clock effect [4], not a difference of proper times at a mutual meeting. It develops the orientation classification of Addendum 48.
@@ -383,7 +383,7 @@ $$
 \mathcal A_K(r;m,\alpha)=2\pi\int_0^\pi
 \sin\theta\sqrt{(r^2+\alpha^2)^2-\alpha^2\Delta\sin^2\theta}\,d\theta .
 }
-\tag{158.22}
+\qquad\text{(158.22)}
 $$
 
 For $r\ge r_+=m+\sqrt{m^2-\alpha^2}$, $|\alpha|\le m$, the radicand is positive and its derivative is
@@ -398,9 +398,9 @@ If desired, let $B=\alpha^2\Delta$ and $C=(r^2+\alpha^2)^2-B$. The integral for 
 
 $$
 \mathcal A_K=2\pi\left[
-\sqrt{C+B}+\frac{C}{\sqrt B}\operatorname{arsinh}\sqrt{\frac BC}
+\sqrt{C+B}+\frac{C}{\sqrt B}\,\mathrm{arsinh}\,\sqrt{\frac BC}
 \right],
-\tag{158.23}
+\qquad\text{(158.23)}
 $$
 
 with its continuous $B=0$ limit.
@@ -412,7 +412,7 @@ $$
 T_e^2=\frac{4\pi^2}{\mu_G}
 \left[\mathcal R_K(\mathcal A_K;m,\alpha^2)\right]^3 .
 }
-\tag{158.24}
+\qquad\text{(158.24)}
 $$
 
 Thus the orbital radial coordinate is reconstructed from an enclosing area with the retained mass and orientation-even rotation calibrations. The orientation-odd period requires the sign of $J$. This mapping is specific to the canonical Kerr surface family; it neither selects that foliation from bare area nor identifies all possible enclosing surfaces with it.

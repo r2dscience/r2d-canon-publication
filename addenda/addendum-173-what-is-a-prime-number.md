@@ -56,8 +56,8 @@ Keep one common succession. The enclosing relationship specifies which marks can
 Let the original counts run from 2 through $N$. A position in a count of length $d$ is the remainder on division by $d$. A mark appears at position zero. The first positive number of occurrences that returns all the counts together is
 
 $$
-R_N=\operatorname{lcm}(2,3,\ldots,N).
-\tag{173.1}
+R_N=\mathrm{lcm}(2,3,\ldots,N).
+\qquad\text{(173.1)}
 $$
 
 The least common multiple measures one return of the relationship we have already specified.
@@ -92,7 +92,7 @@ Take any two original counts $a$ and $b$. At a place $u$, write $D_{a,b}(u)=1$ i
 
 $$
 \sum_{k=0}^{P-1} D_{aP,bP}(u+kR_N)=D_{a,b}(u).
-\tag{173.2}
+\qquad\text{(173.2)}
 $$
 
 Why? Exactly once, $u+kR_N$ is a multiple of $P$. At that visit, $aP$ is marked if and only if $a$ is marked, and the same holds for $bP$ and $b$. At all the other visits both larger counts are unmarked.
@@ -155,7 +155,7 @@ For the comparison defined in §173.2,
 
 $$
 T(N)=\min\{p>N:p\text{ is prime}\},\qquad N\ge8.
-\tag{173.3}
+\qquad\text{(173.3)}
 $$
 
 | Original counts through | Occurrences in one return | Visits required for recovery |
@@ -171,7 +171,7 @@ Include eleven among the original counts. The eleven visits that allowed us to r
 
 $$
 R_{11}=11R_{10}.
-\tag{173.4}
+\qquad\text{(173.4)}
 $$
 
 Visit the same place again after 27,720 occurrences. Where is eleven? Exactly where we left it. Begin at twelve or at thirty-four. Twenty-two and forty-four will now agree on every visit. We can wait as long as we like.
@@ -182,7 +182,7 @@ This gives us two readings of one number. For every prime $p\ge11$,
 
 $$
 T(p-1)=p=\frac{R_p}{R_{p-1}}.
-\tag{173.5}
+\qquad\text{(173.5)}
 $$
 
 Read from the smaller boundary, $p$ counts visits. Read from the larger boundary, $p$ counts the complete returns of the smaller relationship carried in one return of the larger.
@@ -209,7 +209,7 @@ Here compatibility asks whether the two positions occur together somewhere in th
 
 $$
 n\text{ is prime}\quad\Longleftrightarrow\quad R_n=nR_{n-1},\qquad n\ge2.
-\tag{173.6}
+\qquad\text{(173.6)}
 $$
 
 Why must we keep the *complete* preceding relationship? Compare four with three alone. Every position of four occurs with every position of three. Restore two. We now distinguish six positions in the preceding relationship. At each of the six, only two positions of four are possible. Four cannot be prime merely because we have forgotten two.
@@ -218,7 +218,7 @@ To prove the equivalence, return to any one position of the preceding count. Eac
 
 $$
 \frac{R_n}{R_{n-1}}=\frac{n}{\gcd(n,R_{n-1})}.
-\tag{173.7}
+\qquad\text{(173.7)}
 $$
 
 If $n$ has a proper divisor greater than one, that divisor is already among the preceding counts. Both positions must agree on the remainder it assigns. If $n$ is prime, no earlier length contains that factor. All $n$ positions are visited before any repeats. This proves (173.6), including the small primes.
@@ -250,7 +250,7 @@ Let $p$ be a prime and let $g(p)$ be the distance to the following prime. Begin 
 
 $$
 g(p)=\min\{k\ge1:\gcd(p+k,R_p)=1\}.
-\tag{173.8}
+\qquad\text{(173.8)}
 $$
 
 The first such length must be prime. If it were composite, one of its prime factors would itself be greater than $p$ and would have met the condition sooner. Conversely, the next prime shares no factor with $R_p$. This gives a count of the gap for every prime.
@@ -259,7 +259,7 @@ In the recovery experiment we can read the same gap a second way. By (173.3) and
 
 $$
 g(p)=T(p)-p=T(p)-T(p-1).
-\tag{173.9}
+\qquad\text{(173.9)}
 $$
 
 We needed thirteen visits through twelve. Include thirteen and we need seventeen visits. Thus $g(13)=17-13=4$. Seventeen remains the required count through thirteen, fourteen, fifteen and sixteen. The gap also counts those four consecutive boundaries.
@@ -283,7 +283,7 @@ This record occurs exactly 32 times in one return through ten. The middle place 
 
 $$
 2\cdot2\cdot2\cdot4=32.
-\tag{173.10}
+\qquad\text{(173.10)}
 $$
 
 Each of the 32 places has a different distance to the next joint return. That return is readable from agreements alone. On two successive occasions of unanimous agreement, one place must be even. At that place 2 is marked, so every count is marked. Immediately before and after a joint return all counts are unmarked. Two places before it, 2 and 3 differ. The sequence *divided, unanimous, unanimous* therefore identifies the arrival at the joint return.
@@ -306,7 +306,7 @@ Let $J(x)$ count these increases as the original boundary advances from 8 throug
 
 $$
 J(x)+4=\pi(x).
-\tag{173.11}
+\qquad\text{(173.11)}
 $$
 
 Through thirty we see six increases, at 11, 13, 17, 19, 23 and 29. Six plus four gives ten primes.
@@ -315,7 +315,7 @@ Riemann related the count of primes to the zeros of the zeta function. His hypot
 
 $$
 J(x)=\int_2^x\frac{dt}{\log t}-4+O(\sqrt{x}\log x).
-\tag{173.12}
+\qquad\text{(173.12)}
 $$
 
 The estimate concerns the accumulated number of changes in the recovery requirement. It allows an error bounded, for sufficiently large $x$, by a fixed multiple of the square root of $x$ times its logarithm.
