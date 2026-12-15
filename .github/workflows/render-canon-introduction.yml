@@ -1,0 +1,65 @@
+name: Render the canon with We Got Counting Backward
+on:
+  push:
+    branches: [canon-build-introduction]
+permissions:
+  contents: write
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [html, pdf]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.10.18'
+          tinytex: ${{ matrix.edition == 'pdf' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          QUARTO_GITHUB_TOKEN: ${{ github.token }}
+      - name: Check source and prepare TeX fonts for print
+        run: |
+          set -eu
+          python3 scripts/build_github_reading.py --check
+          if [ "${{ matrix.edition }}" = pdf ]; then
+            texbin=$(find "$HOME" -name tlmgr -print -quit 2>/dev/null || true)
+            if [ -n "$texbin" ]; then
+              export PATH="$(dirname "$texbin"):$PATH"
+              tlmgr install lm-math luacolor lua-ul
+              luaotfload-tool --update --force
+            fi
+          fi
+      - name: Render the public book
+        run: quarto render --to ${{ matrix.edition }}
+      - name: Check outputs and stage the edition for review
+        run: |
+          set -eu
+          git fetch --depth=1 origin gh-pages
+          git worktree add --detach "$RUNNER_TEMP/public" FETCH_HEAD
+          site="$RUNNER_TEMP/public"
+          if [ "${{ matrix.edition }}" = html ]; then
+            test -s _book/index.html
+            grep -q 'introduction/we-got-counting-backward.html' _book/index.html
+            grep -q 'introduction/we-got-counting-backward.html' _book/canon/part-i.html
+            grep -q 'We Got Counting Backward' _book/search.json
+            grep -q 'How many ways are there to be one' _book/introduction/we-got-counting-backward.html
+            for n in 171 172 173; do grep -q "addendum-${n}-" _book/index.html; done
+            cmp introduction/index.html _book/introduction/index.html
+            cmp introduction/We-Got-Counting-Backward.pdf _book/introduction/We-Got-Counting-Backward.pdf
+            rsync -a --exclude=.git --exclude=r2d-canon-and-addenda.pdf _book/ "$site/"
+            touch "$site/.nojekyll"
+          else
+            test -s _book/r2d-canon-and-addenda.pdf
+            cp _book/r2d-canon-and-addenda.pdf "$site/"
+          fi
+          git -C "$site" config user.name "github-actions[bot]"
+          git -C "$site" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$site" add -A
+          git -C "$site" commit -m "Render canon ${{ matrix.edition }} with the introduction and addenda through 173"
+          git -C "$site" push origin HEAD:refs/heads/canon-rendered-${{ matrix.edition }}-introduction
