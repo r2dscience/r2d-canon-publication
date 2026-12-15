@@ -47,7 +47,7 @@ def build():
     index = [
         "# R²D Canon · GitHub reading edition",
         "",
-        "**[We Got Counting Backward](../introduction/we-got-counting-backward.md)** · [Read with audio](https://r2dscience.github.io/r2d-canon-publication/introduction/) · [PDF](https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf)",
+        "**[We've been counting backward](../introduction/we-got-counting-backward.md)** · [Listen to the duet and explore the spectrum](https://r2dscience.github.io/r2d-canon-publication/introduction/) · [PDF](https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf)",
         "",
         "GitHub can stop rendering equations in long Markdown files. These shorter pages reproduce the text of Parts I–IV in order. Each Part links to its authoritative source.",
     ]
