@@ -1,5 +1,8 @@
 project:
   type: book
+  resources:
+    - introduction/index.html
+    - introduction/We-Got-Counting-Backward.pdf
 
 number-sections: false
 
@@ -11,6 +14,7 @@ book:
     - "Julie A. Ellsworth, Ph.D."
   chapters:
     - index.qmd
+    - introduction/we-got-counting-backward.md
     - canon/part-i.md
     - canon/part-ii.md
     - canon/part-iii.md
