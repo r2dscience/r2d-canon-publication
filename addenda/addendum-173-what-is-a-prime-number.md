@@ -154,7 +154,7 @@ For any finite exterior we can conceal the distinction for $P-1$ visits. By (173
 For the comparison defined in §173.2,
 
 $$
-T(N)=\min\{p>N:p\text{ is prime}\},\qquad N\ge8.
+T(N)=\min\lbrace p>N:p\text{ is prime}\rbrace,\qquad N\ge8.
 \qquad\text{(173.3)}
 $$
 
@@ -249,7 +249,7 @@ Fourteen and fifteen return to the same place. Sixteen alternates between two pl
 Let $p$ be a prime and let $g(p)$ be the distance to the following prime. Begin with the count through $p$. How far must we go before every position of a larger count can again occur with every position through $p$?
 
 $$
-g(p)=\min\{k\ge1:\gcd(p+k,R_p)=1\}.
+g(p)=\min\lbrace k\ge1:\gcd(p+k,R_p)=1\rbrace.
 \qquad\text{(173.8)}
 $$
 

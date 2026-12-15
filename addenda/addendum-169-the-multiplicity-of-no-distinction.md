@@ -66,7 +66,7 @@ Take $g$ to be a positive integer. The choice of one realization for each orient
 Suppose the enclosure admits every joint combination of $N$ labeled comparisons and reads their signed sum $q$. This admission rule, not the mere presence of $N$ comparisons, licenses the product
 
 $$
-W_N(q)=[z^q](z^{-1}+g+z)^N,
+W_N(q)=[z^q] (z^{-1}+g+z)^N,
 \qquad -N\le q\le N.
 \qquad\text{(169.1)}
 $$
@@ -116,7 +116,7 @@ x(t)=\frac{d\ln Z}{dt}=\frac{2\sinh t}{g+2\cosh t}.
 \qquad\text{(169.3)}
 $$
 
-To see why this gives the curvature of the count landscape, let $p_-,p_0,p_+$ denote the fractions of the three classes. At fixed $x=p_+-p_-$ their joint count is the multinomial coefficient multiplied by $g^{Np_0}$. In the large-$N$ limit its logarithm per comparison is maximized at
+To see why this gives the curvature of the count landscape, let $p_-,p_0,p_+$ denote the fractions of the three classes. At fixed $x=p_+-p_-$ their joint count is the multinomial coefficient multiplied by $g^{Np_0}$. In the $\text{large-}N$ limit its logarithm per comparison is maximized at
 
 $$
 (p_-,p_0,p_+)=\frac{(e^{-t},g,e^t)}{Z(t)}.
@@ -155,7 +155,7 @@ At the symmetric reference, the factor deciding the initial sign is $2g+8-g^2=(4
 | $g=4$ | The quadratic change vanishes; curvature increases at fourth order. |
 | $g>4$ | Curvature decreases to a minimum, then increases toward exhaustion. |
 
-For $g=4$, the exact difference is $K-3=(u-2)^2/(4u+4)$. For $g>4$, the minimum lies at $u_*=g-8/g$. The reversal occurs before the endpoint, not at a prescribed breaking extension.
+For $g=4$, the exact difference is $K-3=(u-2)^2/(4u+4)$. For $g>4$, the minimum lies at $u_{\ast}=g-8/g$. The reversal occurs before the endpoint, not at a prescribed breaking extension.
 
 **The same count rule admits initial stiffening and initial softening. What changes is how many subordinate realizations resolve no direction.**
 
@@ -220,7 +220,7 @@ $$
 s^2=\frac1{16},\qquad
 \frac{K_{\min}}{K_0}=\frac{56}{225}=0.248889\ldots,
 \qquad
-|x_*|=\frac12\sqrt{\frac{g^2-16}{g^2-4}}\simeq0.497.
+|x_{\ast}|=\frac12\sqrt{\frac{g^2-16}{g^2-4}}\simeq0.497.
 $$
 
 These are three linked predictions: reference variance, relative minimum curvature, and the location of the minimum. A match to one does not establish the other two.
@@ -238,7 +238,7 @@ Applying (169.2) to the integer coefficients gives the following results. The mi
 | 40 | 20 | 5.228 |
 | 200 | 99 | 4.179 |
 | 1,000 | 497 | 4.048 |
-| Large-$N$ limit | $q/N\simeq0.497$ | 4.018 |
+| $\text{Large-}N$ limit | $q/N\simeq0.497$ | 4.018 |
 
 Buehler's principal supersonic existence results use the longitudinal stiffness ratio $k_1/k_0=1/4$. The five-distinction example differs from that ratio by about 0.44 percent. **The comparison was made with the target ratio already known.** Neither the choice of five nor the unanimity rule has been independently identified in the chain.
 

@@ -71,7 +71,7 @@ The available binding free energy, not the entire ATP-hydrolysis free energy, de
 
 In the author's reported saturation regime (approximately above 1 mM ATP in the relevant preparations), the stall relationship is sustained while enlargement of the myosin ensemble increases its force and ATPase reads without requiring a greater ATP concentration for saturation. At lower ATP the active relationship can depart from this calibration; at zero ATP the ATP-supported cycle is not sustained, even though actomyosin binding and rigor tension can persist. Historical force–velocity measurements show plateaus around 1 mM ATP and nonmonotone low-ATP force behavior [8]. The specific concentration at which the complete phosphate–force–occupancy relationship fails and its independence from ensemble size remain experimental conditions to document, not universal numerical thresholds.
 
-This distinction is important: an intensive sustaining condition is not the same quantity as the total throughput required to maintain it. At saturation an extensive ATPase read of the form $J_{\mathrm{ATP}}=N_{\mathrm{sw}}r_*$ can increase with the participating ensemble count while the normalized rate and background concentration remain unchanged. The ATP-supported chemical turnover is also distinct from a faster reciprocal thermal background recurrence. Neither rate is automatically the period of a larger completed closure.
+This distinction is important: an intensive sustaining condition is not the same quantity as the total throughput required to maintain it. At saturation an extensive ATPase read of the form $J_{\mathrm{ATP}}=N_{\mathrm{sw}}r_{\ast}$ can increase with the participating ensemble count while the normalized rate and background concentration remain unchanged. The ATP-supported chemical turnover is also distinct from a faster reciprocal thermal background recurrence. Neither rate is automatically the period of a larger completed closure.
 
 The experimental implication is that binding compatibility and the background sustaining its realization are independently distinguishable. The ATP relation does not manufacture the enclosing stall relationship by summing local motor forces. Rather, the chemical background sustains realization of an enclosingly defined thermodynamic relationship.
 
@@ -124,16 +124,16 @@ The oriented area read about the center satisfies $dA_H=(uv/2)d\phi$ in dimensio
 Consider a receiving owner whose complete phase read identifies opposite presentations, $w\sim-w$. A compatible quadratic representation is
 
 $$
-z=w^2=f+a_*\cos 2\phi+i b_*\sin 2\phi,
+z=w^2=f+a_{\ast}\cos 2\phi+i b_{\ast}\sin 2\phi,
 \quad
-a_*=\frac{u^2+v^2}{2},\quad b_*=uv,\quad f=\frac{u^2-v^2}{2}.
+a_{\ast}=\frac{u^2+v^2}{2},\quad b_{\ast}=uv,\quad f=\frac{u^2-v^2}{2}.
 \qquad\text{(158.3)}
 $$
 
 Since
 
 $$
-a_*^2-b_*^2=f^2,
+a_{\ast}^2-b_{\ast}^2=f^2,
 \qquad\text{(158.4)}
 $$
 
@@ -157,11 +157,11 @@ This is a dimensionless continuum comparison measure. It is not automatically a 
 The oriented area identity
 
 $$
-\mathrm{Im}(\bar z\,dz)
-=2|w|^2\,\mathrm{Im}(\bar w\,dw)
+\mathrm{Im}(\bar z\ dz)
+=2|w|^2\ \mathrm{Im}(\bar w\ dw)
 $$
 
-and $\mathrm{Im}(\bar w\,dw)=uv\,d\phi$ give
+and $\mathrm{Im}(\bar w\ dw)=uv\ d\phi$ give
 
 $$
 dA_K=uv|w|^2d\phi,
@@ -172,7 +172,7 @@ $$
 
 Thus equal receiving recurrence counts read equal swept areas about a focus.
 
-With $E=2\phi-\pi$ (modulo $2\pi$), $e=f/a_*$, and a harmless rotation of the spatial axes, the ellipse and normalized measure have standard Keplerian form:
+With $E=2\phi-\pi$ (modulo $2\pi$), $e=f/a_{\ast}$, and a harmless rotation of the spatial axes, the ellipse and normalized measure have standard Keplerian form:
 
 $$
 x=a(\cos E-e),\qquad
@@ -208,7 +208,7 @@ $$
 **Theorem 158.1 — Recursive return.** For $x\in Q$, let $\mathrm{per}_G(x)$ be the least positive integer $k$ such that $G^k x=x$. Then
 
 $$
-\boxed{\mathrm{per}_F(x)=L\,\mathrm{per}_G(x).}
+\boxed{\mathrm{per}_F(x)=L\ \mathrm{per}_G(x).}
 \qquad\text{(158.10)}
 $$
 
@@ -223,7 +223,7 @@ This is a mathematical distinction between enclosing recurrence compatibility cl
 Let $n$ be a positive native scale label, not automatically a recursive boundary index or physical radius. Following Addendum 148, specify the complete square compatibility domain
 
 $$
-Q_n=\{1,\ldots,n\}^2,\qquad |Q_n|=n^2.
+Q_n=\lbrace 1,\ldots,n\rbrace^2,\qquad |Q_n|=n^2.
 \qquad\text{(158.11)}
 $$
 
@@ -284,23 +284,23 @@ The decisive compatibility specifications are therefore invariant phase count fo
 
 ## 158.8. One auxiliary phase representation, two invariants
 
-Introduce an auxiliary dimensionless comparison coordinate $s$ with $\phi=\omega_*s$. Put $a_*$ as in (158.3) and define $d\tau=|w|^2ds$. The complete quadratic return is a half-cycle of $w$, hence
+Introduce an auxiliary dimensionless comparison coordinate $s$ with $\phi=\omega_{\ast}s$. Put $a_{\ast}$ as in (158.3) and define $d\tau=|w|^2ds$. The complete quadratic return is a half-cycle of $w$, hence
 
 $$
-\mathcal T_K=\frac{\pi a_*}{\omega_*}.
+\mathcal T_K=\frac{\pi a_{\ast}}{\omega_{\ast}}.
 \qquad\text{(158.15)}
 $$
 
-With $\mu_*=4a_*\omega_*^2$,
+With $\mu_{\ast}=4a_{\ast}\omega_{\ast}^2$,
 
 $$
-\mathcal T_K^2=\frac{4\pi^2a_*^3}{\mu_*}.
+\mathcal T_K^2=\frac{4\pi^2a_{\ast}^3}{\mu_{\ast}}.
 \qquad\text{(158.16)}
 $$
 
-The harmonic family preserves $\omega_*$ under amplitude changes; the Keplerian family preserves $a_*\omega_*^2$. Equation (158.13) supplies one consistent scaling realization of the latter: $a_*\propto n^2$, $\omega_*\propto n^{-1}$. The auxiliary comparison coordinate is not the physical harmonic clock of every member of the Keplerian family.
+The harmonic family preserves $\omega_{\ast}$ under amplitude changes; the Keplerian family preserves $a_{\ast}\omega_{\ast}^2$. Equation (158.13) supplies one consistent scaling realization of the latter: $a_{\ast}\propto n^2$, $\omega_{\ast}\propto n^{-1}$. The auxiliary comparison coordinate is not the physical harmonic clock of every member of the Keplerian family.
 
-Physical units enter only afterward through $a=\ell a_*$, $T=t_0\mathcal T_K$, and $\mu_B=(\ell^3/t_0^2)\mu_*$. For a fixed $\mu_B$, closure geometry and uniform swept area reproduce the inverse-square relative acceleration as shown in Addendum 40. The force law is a subsequent mass-calibrated read.
+Physical units enter only afterward through $a=\ell a_{\ast}$, $T=t_0\mathcal T_K$, and $\mu_B=(\ell^3/t_0^2)\mu_{\ast}$. For a fixed $\mu_B$, closure geometry and uniform swept area reproduce the inverse-square relative acceleration as shown in Addendum 40. The force law is a subsequent mass-calibrated read.
 
 ## 158.9. Keplerian compatibility selects the Schwarzschild clock coefficient
 
@@ -369,7 +369,7 @@ Reversal of rotation exchanges the two periods. The even read retains the Kepler
 
 ## 158.11. Area-first reconstruction in Kerr
 
-The Kerr radial coordinate is not the Schwarzschild areal radius. To identify its area-first read, restrict to the canonical constant-$t$, constant-$r$ Boyer–Lindquist two-surfaces in the exterior of a stationary Kerr metric. With
+The Kerr radial coordinate is not the Schwarzschild areal radius. To identify its area-first read, restrict to the canonical $\text{constant-}t$, $\text{constant-}r$ Boyer–Lindquist two-surfaces in the exterior of a stationary Kerr metric. With
 
 $$
 \Sigma=r^2+\alpha^2\cos^2\theta,\qquad
@@ -381,7 +381,7 @@ their induced two-metric has determinant $\sin^2\theta[(r^2+\alpha^2)^2-\alpha^2
 $$
 \boxed{
 \mathcal A_K(r;m,\alpha)=2\pi\int_0^\pi
-\sin\theta\sqrt{(r^2+\alpha^2)^2-\alpha^2\Delta\sin^2\theta}\,d\theta .
+\sin\theta\sqrt{(r^2+\alpha^2)^2-\alpha^2\Delta\sin^2\theta}\ d\theta .
 }
 \qquad\text{(158.22)}
 $$
@@ -398,7 +398,7 @@ If desired, let $B=\alpha^2\Delta$ and $C=(r^2+\alpha^2)^2-B$. The integral for 
 
 $$
 \mathcal A_K=2\pi\left[
-\sqrt{C+B}+\frac{C}{\sqrt B}\,\mathrm{arsinh}\,\sqrt{\frac BC}
+\sqrt{C+B}+\frac{C}{\sqrt B}\ \mathrm{arsinh}\ \sqrt{\frac BC}
 \right],
 \qquad\text{(158.23)}
 $$
@@ -429,7 +429,7 @@ The relevant universality is structural: physical force and geometric coordinate
 
 Addendum 148 constructs a square-shell count architecture compatible with hydrogenic orbital-state multiplicity $n^2$ and cyclic phase characters. The present cubic recurrence construction admits the semiclassical hydrogenic scale $T_n\propto n^3$ together with $a_n\propto n^2$. The harmonic counterpart has excitation-independent adjacent spectral spacing.
 
-These are compatible classical and quantum reads, not an identification of quantum states with persistent classical trajectories. In the thermodynamic window the binding–retention relation, its state occupancies, and sustaining recurrence can be examined together, as in (158.T1)–(158.T2). Quantum spectral calibration distinguishes recurrence without uniquely reconstructing such subordinate mechanical relations. In the gravitational representation the bound geometry and its local recurrence are readable without an independent read of the larger organizing background. Neither side requires an additional primitive closure law. Exact finite-$n$ transition frequencies in the Coulomb spectrum are not identical to the classical orbital frequency. Addendum 159 develops the action and physical coupling calibration without changing the primitive architecture.
+These are compatible classical and quantum reads, not an identification of quantum states with persistent classical trajectories. In the thermodynamic window the binding–retention relation, its state occupancies, and sustaining recurrence can be examined together, as in (158.T1)–(158.T2). Quantum spectral calibration distinguishes recurrence without uniquely reconstructing such subordinate mechanical relations. In the gravitational representation the bound geometry and its local recurrence are readable without an independent read of the larger organizing background. Neither side requires an additional primitive closure law. Exact $\text{finite-}n$ transition frequencies in the Coulomb spectrum are not identical to the classical orbital frequency. Addendum 159 develops the action and physical coupling calibration without changing the primitive architecture.
 
 ## 158.14. Results and remaining mapping conditions
 

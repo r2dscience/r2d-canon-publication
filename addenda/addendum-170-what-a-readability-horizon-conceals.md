@@ -44,8 +44,8 @@ Here are two arrangements. In the first two columns we use 0 for light and 1 for
 
 | Upper marks | Lower marks | Upper read | Lower read |
 |:---:|:---:|:---:|:---:|
-| $\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}$ | $\begin{array}{c}\circ\,\circ\,\bullet\,\circ\,\circ\\ \mathtt{00100}\end{array}$ | `1010` | `0110` |
-| $\begin{array}{c}\circ\,\bullet\,\bullet\,\circ\,\circ\\ \mathtt{01100}\end{array}$ | $\begin{array}{c}\bullet\,\bullet\,\circ\,\bullet\,\bullet\\ \mathtt{11011}\end{array}$ | `1010` | `0110` |
+| $\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}$ | $\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}$ | `1010` | `0110` |
+| $\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{0}}{\circ}$ | $\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{0}}{\circ}\underset{\mathtt{1}}{\bullet}\underset{\mathtt{1}}{\bullet}$ | `1010` | `0110` |
 
 In the first arrangement the two rows agree at both ends. In the second they differ at both ends. The observer receives exactly the same answers.
 
@@ -105,8 +105,7 @@ Of the 256 proposed answer records, 128 violate the enclosing rule. Each of the 
 The two effects can be counted separately on any nonempty finite domain. In the notation of Addendum 167, let $\mathfrak M_B$ be the native realizations admitted at boundary $B$. Let $Y$ be the set of distinct joint records actually obtained by the specified read $\pi$. Let $C$ be the candidate records made by recombining the separately readable parts, with $Y\subseteq C$. Then
 
 $$
-\frac{|\mathfrak M_B|}{|C|}
-=
+\frac{|\mathfrak M_B|}{|C|} =
 \left(\frac{1}{|Y|}\sum_{y\in Y}|\pi^{-1}(y)|\right)
 \cdot \frac{|Y|}{|C|}.
 \qquad\text{(170.3)}
@@ -140,8 +139,8 @@ $$
 Consequently,
 
 $$
-\boxed{\frac{|Y_r|}{|C_r|}\,|\pi_r^{-1}(y)|
-       =2^{1-r}\,2^{r-1}=1.}
+\boxed{\frac{|Y_r|}{|C_r|}\ |\pi_r^{-1}(y)|
+       =2^{1-r}\ 2^{r-1}=1.}
 \qquad\text{(170.5)}
 $$
 

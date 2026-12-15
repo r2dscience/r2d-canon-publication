@@ -106,7 +106,7 @@ A machine instructed to draw a Koch curve begins with a segment and a specified 
 Let $n$ be the number of replacements and $l_0$ the initial segment length. The imposed rule specifies
 
 $$
-N_n=4^n,\qquad l_n=l_0\,3^{-n}.
+N_n=4^n,\qquad l_n=l_0\ 3^{-n}.
 \qquad\text{(167.5)}
 $$
 
@@ -184,9 +184,9 @@ A classification or complete incidence relation can specify which distinctions b
 An elementary finite example makes the distinction among counts, relations, and geometry explicit. Let four readable labels be $a,b,c,d$. Two possible enclosing classifications into pairs are
 
 $$
-\mathcal P_0=\{\{a,b\},\{c,d\}\},
+\mathcal P_0=\lbrace \lbrace a,b\rbrace,\lbrace c,d\rbrace\rbrace,
 \qquad
-\mathcal P_1=\{\{a,c\},\{b,d\}\}.
+\mathcal P_1=\lbrace \lbrace a,c\rbrace,\lbrace b,d\rbrace\rbrace.
 \qquad\text{(167.10)}
 $$
 
@@ -209,7 +209,7 @@ The converse question is equally important: does the geometry of a set of readab
 Consider two finite owners with the same observable domain
 
 $$
-\mathcal M=\{-1,0,1\}.
+\mathcal M=\lbrace -1,0,1\rbrace.
 \qquad\text{(167.11)}
 $$
 
@@ -218,9 +218,9 @@ Assign both the same metric on the observable labels, $d(i,j)=|i-j|$. Their visi
 Define their complete realization domains by
 
 $$
-\mathfrak M_A=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{A,i}\},
+\mathfrak M_A=\lbrace (i,r):i\in\mathcal M,\ 1\leq r\leq W_{A,i}\rbrace,
 \qquad
-\mathfrak M_B=\{(i,r):i\in\mathcal M,\ 1\leq r\leq W_{B,i}\},
+\mathfrak M_B=\lbrace (i,r):i\in\mathcal M,\ 1\leq r\leq W_{B,i}\rbrace,
 \qquad\text{(167.12)}
 $$
 
@@ -330,9 +330,9 @@ In a pure mathematical investigation, *enclosing priority* denotes the logical a
 For an elliptic curve $E$ over $\mathbb Q$, the Birch and Swinnerton-Dyer conjecture proposes an equality between the algebraic rank and the order of vanishing of its $L$-function at $s=1$ [7]:
 
 $$
-r_{\mathrm{alg}}=\mathrm{rank}\,E(\mathbb Q),
+r_{\mathrm{alg}}=\mathrm{rank}\ E(\mathbb Q),
 \qquad
-r_{\mathrm{an}}=\mathrm{ord}_{s=1}\,L(E,s),
+r_{\mathrm{an}}=\mathrm{ord}_{s=1}\ L(E,s),
 \qquad
 r_{\mathrm{alg}}\overset{?}{=}r_{\mathrm{an}}.
 \qquad\text{(167.15)}

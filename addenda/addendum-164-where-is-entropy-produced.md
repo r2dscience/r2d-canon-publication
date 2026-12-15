@@ -285,7 +285,7 @@ The logarithmic ratio in (164.10) resembles (164.4). To relate them, the two pat
 
 $$
 \ln\frac{\nu_H}{\nu_L}
-\ \,\longleftrightarrow\,
+\quad\longleftrightarrow\quad
 \ln\frac{P_F(H)}{P_R(\widetilde H)}.
 \qquad\text{(164.11)}
 $$
@@ -383,7 +383,7 @@ $$
 
 The motor and reference force can return while the apparatus has received a net energetic contribution. The derivation identifies **where** the contribution is read: the enclosing apparatus that restores the reference. If it is fully irreversibly thermalized in that apparatus at temperature $T$, its generated-entropy read is $\kappa_{\mathrm{trap}}d^2/T$. If instead it is stored or recoverable elsewhere, that additional relationship must be included. The energy transfer alone does not prove irreversible thermalization.
 
-The earlier paper's critique of conserved chemical-$Fx$ potentials is relevant to the location of the accumulated read. A genuine retained mechanical potential must have a physically identifiable receiver; cumulative work need not be a potential within the returning enzyme. This addendum does not equate all stochastic thermodynamics with the particular chemical-$Fx$ model. A thermodynamically complete stochastic model can include the feedback controller, elastic variable and dissipative receiver explicitly.
+The earlier paper's critique of conserved $\text{chemical-}Fx$ potentials is relevant to the location of the accumulated read. A genuine retained mechanical potential must have a physically identifiable receiver; cumulative work need not be a potential within the returning enzyme. This addendum does not equate all stochastic thermodynamics with the particular $\text{chemical-}Fx$ model. A thermodynamically complete stochastic model can include the feedback controller, elastic variable and dissipative receiver explicitly.
 
 ### 164.9.2. The finite-count entropic analogue
 
@@ -447,7 +447,7 @@ $$
 Their difference equals $\kappa_S$. A complete comparison with detachment $n\to n-1$ at $a_{n-1}$, renewal to $a_n$, reattachment $n-1\to n$ at $a_n$ and restoration of the first reference encloses the dimensionless area
 
 $$
--\oint n\, da=a_n-a_{n-1}=\kappa_S.
+-\oint n\ da=a_n-a_{n-1}=\kappa_S.
 \qquad\text{(164.19)}
 $$
 
@@ -484,7 +484,7 @@ Under the specific reference-renewal correspondence of §164.9 and a common recu
 $$
 \boxed{
 \dot Q_{\mathrm{renewal}}
-=k_BT\,r_{\mathrm{renewal}}\kappa_S.
+=k_BT\ r_{\mathrm{renewal}}\kappa_S.
 }
 \qquad\text{(164.21)}
 $$
