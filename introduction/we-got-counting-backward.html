@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -911,38 +940,46 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#what-do-two-musicians-share" id="toc-what-do-two-musicians-share" class="nav-link active" data-scroll-target="#what-do-two-musicians-share">What do two musicians share?</a></li>
-  <li><a href="#what-is-a-prime-number" id="toc-what-is-a-prime-number" class="nav-link" data-scroll-target="#what-is-a-prime-number">What is a prime number?</a></li>
   <li><a href="#where-did-the-geometry-come-from" id="toc-where-did-the-geometry-come-from" class="nav-link" data-scroll-target="#where-did-the-geometry-come-from">Where did the geometry come from?</a></li>
-  <li><a href="#does-a-rule-create-a-spectrum" id="toc-does-a-rule-create-a-spectrum" class="nav-link" data-scroll-target="#does-a-rule-create-a-spectrum">Does a rule create a spectrum?</a></li>
+  <li><a href="#what-is-in-the-number-twelve" id="toc-what-is-in-the-number-twelve" class="nav-link" data-scroll-target="#what-is-in-the-number-twelve">What is in the number twelve?</a></li>
+  <li><a href="#what-is-a-prime-number" id="toc-what-is-a-prime-number" class="nav-link" data-scroll-target="#what-is-a-prime-number">What is a prime number?</a></li>
+  <li><a href="#how-many-twos-are-in-a-number" id="toc-how-many-twos-are-in-a-number" class="nav-link" data-scroll-target="#how-many-twos-are-in-a-number">How many twos are in a number?</a></li>
+  <li><a href="#how-did-bose-and-fermi-get-in" id="toc-how-did-bose-and-fermi-get-in" class="nav-link" data-scroll-target="#how-did-bose-and-fermi-get-in">How did Bose and Fermi get in?</a></li>
+  <li><a href="#can-one-count-contain-the-other" id="toc-can-one-count-contain-the-other" class="nav-link" data-scroll-target="#can-one-count-contain-the-other">Can one count contain the other?</a></li>
+  <li><a href="#which-part-of-light-is-in-the-numbers" id="toc-which-part-of-light-is-in-the-numbers" class="nav-link" data-scroll-target="#which-part-of-light-is-in-the-numbers">Which part of light is in the numbers?</a></li>
   <li><a href="#what-occupies-the-mathematics" id="toc-what-occupies-the-mathematics" class="nav-link" data-scroll-target="#what-occupies-the-mathematics">What occupies the mathematics?</a>
   <ul class="collapse">
   <li><a href="#what-happened-to-the-other-counts" id="toc-what-happened-to-the-other-counts" class="nav-link" data-scroll-target="#what-happened-to-the-other-counts">What happened to the other counts?</a></li>
-  </ul></li>
   <li><a href="#how-many-wheels-within-wheels" id="toc-how-many-wheels-within-wheels" class="nav-link" data-scroll-target="#how-many-wheels-within-wheels">How many wheels within wheels?</a></li>
+  </ul></li>
+  <li><a href="#can-entropy-tell-us-which-way-to-go" id="toc-can-entropy-tell-us-which-way-to-go" class="nav-link" data-scroll-target="#can-entropy-tell-us-which-way-to-go">Can entropy tell us which way to go?</a></li>
+  <li><a href="#which-way-will-the-wheel-turn" id="toc-which-way-will-the-wheel-turn" class="nav-link" data-scroll-target="#which-way-will-the-wheel-turn">Which way will the wheel turn?</a></li>
+  <li><a href="#what-is-the-thing-we-counted" id="toc-what-is-the-thing-we-counted" class="nav-link" data-scroll-target="#what-is-the-thing-we-counted">What is the thing we counted?</a>
+  <ul class="collapse">
+  <li><a href="#now-put-the-molecule-in-an-isolated-cavity" id="toc-now-put-the-molecule-in-an-isolated-cavity" class="nav-link" data-scroll-target="#now-put-the-molecule-in-an-isolated-cavity">Now put the molecule in an isolated cavity</a></li>
+  </ul></li>
   <li><a href="#five-innovations-in-r²d" id="toc-five-innovations-in-r²d" class="nav-link" data-scroll-target="#five-innovations-in-r²d">Five innovations in R²D</a>
   <ul class="collapse">
-  <li><a href="#begin-before-one" id="toc-begin-before-one" class="nav-link" data-scroll-target="#begin-before-one">1. Begin before one</a></li>
-  <li><a href="#count-what-can-happen-together" id="toc-count-what-can-happen-together" class="nav-link" data-scroll-target="#count-what-can-happen-together">2. Count what can happen together</a></li>
-  <li><a href="#locate-the-source-of-direction" id="toc-locate-the-source-of-direction" class="nav-link" data-scroll-target="#locate-the-source-of-direction">3. Locate the source of direction</a></li>
-  <li><a href="#count-a-return-again-at-the-next-scale" id="toc-count-a-return-again-at-the-next-scale" class="nav-link" data-scroll-target="#count-a-return-again-at-the-next-scale">4. Count a return again at the next scale</a></li>
-  <li><a href="#account-for-the-distinctions-a-count-leaves-behind" id="toc-account-for-the-distinctions-a-count-leaves-behind" class="nav-link" data-scroll-target="#account-for-the-distinctions-a-count-leaves-behind">5. Account for the distinctions a count leaves behind</a></li>
+  <li><a href="#begin-before-the-unit" id="toc-begin-before-the-unit" class="nav-link" data-scroll-target="#begin-before-the-unit">1. Begin before the unit</a></li>
+  <li><a href="#define-a-microstate-through-the-whole" id="toc-define-a-microstate-through-the-whole" class="nav-link" data-scroll-target="#define-a-microstate-through-the-whole">2. Define a microstate through the whole</a></li>
+  <li><a href="#separate-what-is-possible-from-what-occurs" id="toc-separate-what-is-possible-from-what-occurs" class="nav-link" data-scroll-target="#separate-what-is-possible-from-what-occurs">3. Separate what is possible from what occurs</a></li>
+  <li><a href="#define-the-unit-again-at-every-scale" id="toc-define-the-unit-again-at-every-scale" class="nav-link" data-scroll-target="#define-the-unit-again-at-every-scale">4. Define the unit again at every scale</a></li>
+  <li><a href="#say-exactly-what-a-horizon-conceals" id="toc-say-exactly-what-a-horizon-conceals" class="nav-link" data-scroll-target="#say-exactly-what-a-horizon-conceals">5. Say exactly what a horizon conceals</a></li>
   </ul></li>
-  <li><a href="#what-i-was-counting-in-muscle" id="toc-what-i-was-counting-in-muscle" class="nav-link" data-scroll-target="#what-i-was-counting-in-muscle">What I was counting in muscle</a></li>
-  <li><a href="#where-else-can-we-try-it" id="toc-where-else-can-we-try-it" class="nav-link" data-scroll-target="#where-else-can-we-try-it">Where else can we try it?</a>
+  <li><a href="#five-implications-for-science" id="toc-five-implications-for-science" class="nav-link" data-scroll-target="#five-implications-for-science">Five implications for science</a>
   <ul class="collapse">
-  <li><a href="#what-keeps-a-protein-folded" id="toc-what-keeps-a-protein-folded" class="nav-link" data-scroll-target="#what-keeps-a-protein-folded">What keeps a protein folded?</a></li>
-  <li><a href="#what-can-an-ai-decide" id="toc-what-can-an-ai-decide" class="nav-link" data-scroll-target="#what-can-an-ai-decide">What can an AI decide?</a></li>
-  <li><a href="#when-has-a-neutron-completed-a-turn" id="toc-when-has-a-neutron-completed-a-turn" class="nav-link" data-scroll-target="#when-has-a-neutron-completed-a-turn">When has a neutron completed a turn?</a></li>
-  <li><a href="#what-does-a-planets-year-count" id="toc-what-does-a-planets-year-count" class="nav-link" data-scroll-target="#what-does-a-planets-year-count">What does a planet’s year count?</a></li>
-  <li><a href="#what-does-the-speed-of-light-measure" id="toc-what-does-the-speed-of-light-measure" class="nav-link" data-scroll-target="#what-does-the-speed-of-light-measure">What does the speed of light measure?</a></li>
+  <li><a href="#a-distribution-can-outlive-its-physical-interpretation" id="toc-a-distribution-can-outlive-its-physical-interpretation" class="nav-link" data-scroll-target="#a-distribution-can-outlive-its-physical-interpretation">1. A distribution can outlive its physical interpretation</a></li>
+  <li><a href="#the-source-of-direction-may-be-outside-the-mechanism" id="toc-the-source-of-direction-may-be-outside-the-mechanism" class="nav-link" data-scroll-target="#the-source-of-direction-may-be-outside-the-mechanism">2. The source of direction may be outside the mechanism</a></li>
+  <li><a href="#a-cycle-can-end-with-its-entropy-restored" id="toc-a-cycle-can-end-with-its-entropy-restored" class="nav-link" data-scroll-target="#a-cycle-can-end-with-its-entropy-restored">3. A cycle can end with its entropy restored</a></li>
+  <li><a href="#the-units-of-matter-depend-on-what-can-be-read" id="toc-the-units-of-matter-depend-on-what-can-be-read" class="nav-link" data-scroll-target="#the-units-of-matter-depend-on-what-can-be-read">4. The units of matter depend on what can be read</a></li>
+  <li><a href="#the-decisive-experiment-may-require-two-measurements" id="toc-the-decisive-experiment-may-require-two-measurements" class="nav-link" data-scroll-target="#the-decisive-experiment-may-require-two-measurements">5. The decisive experiment may require two measurements</a></li>
   </ul></li>
-  <li><a href="#five-implications-of-the-inversion" id="toc-five-implications-of-the-inversion" class="nav-link" data-scroll-target="#five-implications-of-the-inversion">Five implications of the inversion</a>
+  <li><a href="#a-note-on-the-new-arithmetic-papers" id="toc-a-note-on-the-new-arithmetic-papers" class="nav-link" data-scroll-target="#a-note-on-the-new-arithmetic-papers">A note on the new arithmetic papers</a>
   <ul class="collapse">
-  <li><a href="#primes-can-be-counted-by-what-we-can-recover" id="toc-primes-can-be-counted-by-what-we-can-recover" class="nav-link" data-scroll-target="#primes-can-be-counted-by-what-we-can-recover">1. Primes can be counted by what we can recover</a></li>
-  <li><a href="#reproducing-a-result-can-leave-its-cause-open" id="toc-reproducing-a-result-can-leave-its-cause-open" class="nav-link" data-scroll-target="#reproducing-a-result-can-leave-its-cause-open">2. Reproducing a result can leave its cause open</a></li>
-  <li><a href="#motion-and-irreversibility-can-come-apart" id="toc-motion-and-irreversibility-can-come-apart" class="nav-link" data-scroll-target="#motion-and-irreversibility-can-come-apart">3. Motion and irreversibility can come apart</a></li>
-  <li><a href="#some-questions-require-a-different-measurement" id="toc-some-questions-require-a-different-measurement" class="nav-link" data-scroll-target="#some-questions-require-a-different-measurement">4. Some questions require a different measurement</a></li>
-  <li><a href="#quantum-physics-and-gravity-may-reveal-opposite-limits" id="toc-quantum-physics-and-gravity-may-reveal-opposite-limits" class="nav-link" data-scroll-target="#quantum-physics-and-gravity-may-reveal-opposite-limits">5. Quantum physics and gravity may reveal opposite limits</a></li>
+  <li><a href="#what-returns" id="toc-what-returns" class="nav-link" data-scroll-target="#what-returns">What returns?</a></li>
+  <li><a href="#what-is-shared-with-bose" id="toc-what-is-shared-with-bose" class="nav-link" data-scroll-target="#what-is-shared-with-bose">What is shared with Bose?</a></li>
+  <li><a href="#what-is-differentiated" id="toc-what-is-differentiated" class="nav-link" data-scroll-target="#what-is-differentiated">What is differentiated?</a></li>
+  <li><a href="#where-does-computation-enter" id="toc-where-does-computation-enter" class="nav-link" data-scroll-target="#where-does-computation-enter">Where does computation enter?</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -971,18 +1008,18 @@ ul.task-list li input[type="checkbox"] {
 
 <p><em>An introduction to Recursively Realized Distinguishability (R²D)</em></p>
 <p><strong>Josh E. Baker</strong></p>
-<p><a href="https://r2dscience.github.io/r2d-canon-publication/introduction/#duet">Listen to the duet</a> · <a href="https://r2dscience.github.io/r2d-canon-publication/introduction/#spectrum">Explore the spectrum</a> · <a href="https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf">Download the eleven-page introduction</a></p>
-<p>The things we count are projections of multiplicities. Our mistake was to think we could recover those multiplicities simply by counting the things.</p>
-<p>We ask, <em>How many things are there?</em> R²D begins one question earlier.</p>
-<p><strong>How many ways are there to be one?</strong></p>
-<p>What can change about a thing and still leave it recognizable as the same thing? Count all the ways it can be realized under those conditions. That count is its <em>multiplicity</em>.</p>
-<p>When I recognize the thing, I keep what those ways have in common and lose sight of their differences. That is a <em>projection</em>. I could count a million occurrences and still have seen only one way.</p>
-<p>What determines which combinations are possible and which count as the same thing? In R²D, the relationship that settles both questions is <strong>enclosing compatibility</strong>.</p>
-<p>The arithmetic of multiplicity is basic algebra. We add the counts of mutually exclusive alternatives. We multiply when every choice in one set can go with every choice in another. Otherwise we count the combinations the whole permits.</p>
-<p>It is tempting to imagine that the things we count are projections of a mysterious deeper geometry. Where did the geometry come from? In R²D, we draw it from the very same relationship that gave us the things.</p>
+<p><a href="https://r2dscience.github.io/r2d-canon-publication/introduction/#duet">Listen to the duet</a> · <a href="https://r2dscience.github.io/r2d-canon-publication/introduction/#spectrum">Explore the spectrum</a> · <a href="https://r2dscience.github.io/r2d-canon-publication/introduction/We-Got-Counting-Backward.pdf">Download the 16-page introduction</a></p>
+<p>We use the same word for a whole and for each of its parts. We call both of them <em>one</em>.</p>
+<p>“I counted one molecule.” That answers the question of how many molecules I saw. There is another count hidden in that sentence.</p>
+<p><strong>How many ways are there to be One?</strong></p>
+<p>Take myosin, the protein I have spent much of my life studying. How many arrangements of the protein and its surroundings preserve the folded structure I recognize? Each can give me the same answer when I count molecules.</p>
+<p>I will write <strong>One</strong> for the multiplicity held together by a common identity. I will write <em>one</em> for a unit we can pick out and count. What I count as <em>one</em> in a muscle can itself be <strong>One</strong> on the scale of a molecule.</p>
+<p>We measure a <em>multiplicity</em> by counting the ways of realizing that identity. What decides which distinctions belong together, which combinations are possible and which differences leave the identity intact? I call that relationship <strong>enclosing compatibility</strong>.</p>
+<p>Reading all those ways as the same thing is a <em>projection</em>. I can count a million occurrences and still have seen only a single way of realizing what I counted.</p>
+<p><strong>The things we count are projections of multiplicities. How much of a multiplicity can we recover by counting the things?</strong></p>
 <p>I began this work thinking we had been counting the physical world backward. I now think we had been counting backward, period.</p>
-<p>This is the sense in which I call R²D a new arithmetic. It begins before we take the unit for granted. I call that order <em>area before radius</em>. The whole relationship defines what we can pick out and measure within it.</p>
-<p><strong>We count a multiplicity as one. Then we count the ones.</strong></p>
+<p>This is the sense in which I call R²D a new arithmetic. It begins before we take the unit for granted. I call that order <em>area before radius</em>. The enclosing relationship defines what we can distinguish and measure within it.</p>
+<p><strong>We read One as one. Then we count the ones.</strong></p>
 <section id="what-do-two-musicians-share" class="level2">
 <h2 class="anchored" data-anchor-id="what-do-two-musicians-share">What do two musicians share?</h2>
 <p>I can change every pair of notes you hear in a duet without changing either melody.</p>
@@ -990,19 +1027,19 @@ ul.task-list li input[type="checkbox"] {
 <p>Four times six gives twenty-four. Start A and 1 together. Listen for twelve beats.</p>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 24%">
 <col style="width: 6%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
-<col style="width: 7%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1058,50 +1095,12 @@ ul.task-list li input[type="checkbox"] {
 <p>Now have the cellist come in one beat later. During the next twelve shared beats A goes with 4, 2 and 6. Again we hear each piano note three times and each cello note twice. The performances share no pair.</p>
 <p>Pool the records. All twenty-four pairs are there. Can I play you the duet they describe?</p>
 <p><strong>Every pair is possible. No single choice of starting beat permits them all.</strong></p>
-<p>Erase the musicians, the sounds and the duration of a beat. What remains? We counted the same succession two ways. The first decision in our arithmetic was what the two counts had to share.</p>
-<p>One return of the duet carries three returns of the piano phrase and two of the cello phrase. Either musician can serve as our clock.</p>
+<p>A sounding pair is <em>one</em> in the passage. The duet is <strong>One</strong>. To say what belongs to this duet I must keep the relationship that permits those twelve pairs and excludes the other twelve.</p>
+<p>Each return of the duet carries three returns of the piano phrase and two of the cello phrase.</p>
 <p>Listen for two complete passages and then three more. How many beats did we hear?</p>
 <p><strong>12 × (2 + 3) = 24 + 36 = 60</strong></p>
-<p>An average of twelve beats per passage would never have told us where we stopped after two. We knew because <em>each</em> passage carried twelve beats.</p>
-<p>A <em>boundary</em> defines what counts as one. We add within a boundary. Multiplication carries that sum across boundaries at a fixed rate. We get the same answer whether we add passages first or convert to beats first. That is distributivity. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">Addendum 172</a></p>
-</section>
-<section id="what-is-a-prime-number" class="level2">
-<h2 class="anchored" data-anchor-id="what-is-a-prime-number">What is a prime number?</h2>
-<p>Count the same succession in twos, threes, fours and so on. Start each count at position 1. Each time <em>all</em> the earlier counts return to their starting positions, look at the position of the new count.</p>
-<p>Two and three return together every six occurrences. Where is four? After six steps it is at position 3. Six more and it is back at 1. Two of its four positions are missing.</p>
-<p>We could have made four look completely free by comparing it with three alone. We would have had to forget two.</p>
-<p>Keep two, three and four. They return together every twelve occurrences. Watch five.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Steps from the start</th>
-<th style="text-align: center;">0</th>
-<th style="text-align: center;">12</th>
-<th style="text-align: center;">24</th>
-<th style="text-align: center;">36</th>
-<th style="text-align: center;">48</th>
-<th style="text-align: center;">60</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Position in five</td>
-<td style="text-align: center;">1</td>
-<td style="text-align: center;">3</td>
-<td style="text-align: center;">5</td>
-<td style="text-align: center;">2</td>
-<td style="text-align: center;">4</td>
-<td style="text-align: center;">1</td>
-</tr>
-</tbody>
-</table>
-<p>We visit every position before repeating one, wherever the earlier counts begin.</p>
-<p><strong>A whole number greater than one is prime precisely when every one of its positions can occur with every position of the complete preceding count.</strong></p>
-<p>Before two there is just one position. A composite number has a smaller factor greater than one. Whenever the count by that factor returns to 1, the new count can visit only positions spaced that factor apart. A prime shares no such factor with the shortest common return of the earlier counts. To revisit the same position in the prime, the <em>number of returns</em> must therefore be a multiple of the prime. We visit every position along the way.</p>
-<p>We usually recognize a prime by how little divides it. Here we recognize it by everything it can go with.</p>
-<p>The counts through thirteen return together every 360,360 steps. On each return, fourteen and fifteen stay in place. Sixteen alternates between two places. Seventeen visits all seventeen. The gap of four measures how far we had to go to recover complete freedom of pairing.</p>
-<p>There is room for a new distinction inside a prime gap. Sixteen gave us one.</p>
-<p>In <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-173-what-is-a-prime-number.md">Addendum 173’s recovery experiment</a> we hide the agreements among counts through ten at three consecutive places. At each visit, one joint return apart, we compare only larger counts. How many visits guarantee recovery? Eleven. Ten can fail. The next prime answers a question we can ask without mentioning primes.</p>
+<p>An average of twelve beats per passage would have left us guessing where we stopped after two. We know because <em>each</em> passage carries twelve beats.</p>
+<p>A <em>boundary</em> defines what counts as <em>one</em>. We add within a boundary. Multiplication carries that sum across boundaries at a fixed rate. We get the same answer whether we add passages first or convert to beats first. That is distributivity. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">Addendum 172</a></p>
 </section>
 <section id="where-did-the-geometry-come-from" class="level2">
 <h2 class="anchored" data-anchor-id="where-did-the-geometry-come-from">Where did the geometry come from?</h2>
@@ -1209,168 +1208,449 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>A checkerboard becomes two rectangles. Follow the beat numbers. The music passes from one rectangle to the other at every step. Two apparent objects, one uninterrupted passage.</p>
+<p>A checkerboard becomes two rectangles. Follow the beat numbers. We cross from one rectangle to the other at every step. Two apparent objects, a single uninterrupted passage.</p>
 <p>We could put the notes around two circles. Turn the circles independently and all twenty-four pairs are available. Advance them together from A and 1 and we recover the first duet. Set the cello back one position before we start and we recover the second.</p>
 <p>Where in the construction did I tell the two circles to turn together?</p>
 <p><strong>That is where I put the duet back in.</strong></p>
 <p>AI brings an old question into sharp focus for me. Proof of what? Give a machine every detail of the separate melodies and ask it to prove which of our two performances I heard. Both fit everything I gave it.</p>
-<p>Let it hear one pair.</p>
-<p>That settles it. One shared beat gives us something no amount of analysis of either part alone can supply.</p>
-<p>When different mathematical languages converge on a common structure, we ask where that structure has been hiding. I think we should also ask <strong>what we did to make it disappear</strong>. In the duet we did it ourselves. We kept the two parts and discarded their common beginning and rule of advance.</p>
-<p>We had the algebra of the duet before we drew a circle. Two odd positions in the piano phrase can each go with three odd positions in the cello phrase. The same holds for the even positions. Both pictures show the same sum, <strong>(2 × 3) + (2 × 3) = 12</strong>. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md">Addendum 167</a></p>
+<p>Let it hear <em>one</em> pair. That settles it. Each pair identifies the whole set to which it belongs.</p>
+<p>Where was that relationship hiding? We made it disappear ourselves. We kept the melodies and discarded how they went together.</p>
+<p>The algebra preceded the picture. Each of two odd piano positions can go with three odd cello positions. Likewise for the even ones. <strong>(2 × 3) + (2 × 3) = 12</strong>. We add exclusive alternatives and multiply choices that can all go together.</p>
+<p>Where is the other factor of two in 4 × 6? It counts the two ways of organizing the entire passage. Matching parity or opposite parity. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md">Addendum 167</a></p>
 </section>
-<section id="does-a-rule-create-a-spectrum" class="level2">
-<h2 class="anchored" data-anchor-id="does-a-rule-create-a-spectrum">Does a rule create a spectrum?</h2>
-<p>We drew the rule. Can we hear it?</p>
-<p>Give three people a pencil apiece. The first taps at A, the second at 1. The third taps only when A and 1 sound together. Count one mark for each tap. Here are the beat numbers.</p>
+<section id="what-is-in-the-number-twelve" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-in-the-number-twelve">What is in the number twelve?</h2>
+<p>Take away the musicians. Take away the sound. Take away time.</p>
+<p>Keep the arithmetic. After twelve we start over. Start at zero and keep adding four. We go from 0 to 4 to 8 and back to 0. It takes three additions. Add six instead and it takes two. Add five and it takes twelve.</p>
+<p>Try every step from 1 through 12. Count the additions to the first return.</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">What we mark</th>
-<th style="text-align: left;">Begin together</th>
-<th style="text-align: left;">Delay the cello one beat</th>
+<th style="text-align: left;">Add this much</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+<th style="text-align: center;">10</th>
+<th style="text-align: center;">11</th>
+<th style="text-align: center;">12</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Every A</td>
-<td style="text-align: left;">1, 5, 9</td>
-<td style="text-align: left;">1, 5, 9</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Every 1</td>
-<td style="text-align: left;">1, 7</td>
-<td style="text-align: left;">2, 8</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">A with 1</td>
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">None</td>
+<td style="text-align: left;">First return</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">1</td>
 </tr>
 </tbody>
 </table>
-<p>Play at two beats a second. The first pencil taps every two seconds, the second every three. The third taps every six seconds in one performance and stays silent in the other.</p>
-<p><strong>We silenced a rhythm without changing the rate of either musician.</strong></p>
-<p>Now add the first two records. Count two taps where they coincide. The sum repeats every twelve beats. Does its spectrum show a line at one cycle in twelve beats?</p>
-<p>Put the beats of the first performance around a clock face, starting at the top. Draw one arrow from the center to each tap. The two cello arrows point in opposite directions. The three piano arrows are evenly spaced. Each set cancels. So does their sum. The third pencil leaves one arrow.</p>
-<p>This is one step of a Fourier analysis. The length of the combined arrow tells us the strength of that frequency. The twelve-beat line is absent from the sum and present in the record of coincidences.</p>
-<p>The rule and the choice of what to record give an exact spectrum of the marks. The tempo supplies seconds. We could still play the duet in any key.</p>
-<p>The distinction matters in the laboratory. A molecule can emit light rarely at a very high frequency. Changing how often it emits can leave the spectral line in the same place. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-151-retained-constraint-as-enclosing-compatibility.md">Addendum 151</a></p>
-<p>In the duet I supplied the rule for the rhythm. What sets the pitch of the cello?</p>
+<p>Now ask the question the other way around. How many ways are there to return in three additions? Two. Add four each time or add eight each time. Here is the whole answer.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Return length</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ways to realize it</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Twelve has a spectrum of returns before anything vibrates.</strong></p>
+<p>The first row gives every length that can occur. The bottom row gives its multiplicity. The two rows together are what I mean here by the <em>spectrum of return lengths</em>.</p>
+<p>Why those lengths? Keep adding until the total is a multiple of twelve. Cancel the factors shared by the step and twelve. What remains of twelve is the number of steps required. So every return length divides twelve. Every divisor occurs. To return in three, for example, just add 12/3.</p>
+<p>There are three different answers to “How many?” Twelve possible steps. Six distinguishable return lengths. Four ways of making the longest return.</p>
+<p>We chose to ask a question about return. Twelve supplied both rows of the answer. We can give the twelve beats any duration we please and neither row will change. Both duets have this spectrum.</p>
+<p><strong>And the two duets have no pair in common.</strong></p>
+<p>Even a complete answer to our question about twelve can leave the identity of the performance entirely open. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a></p>
+</section>
+<section id="what-is-a-prime-number" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-a-prime-number">What is a prime number?</h2>
+<p>Try eleven. Every step from 1 through 10 visits every place. Only the full step returns immediately. What makes eleven different?</p>
+<p>Count in twos, threes, fours and so on. Start each at position 1. Whenever <em>all</em> the earlier counts return together, look at the new count.</p>
+<p>Two and three return together every six occurrences. Where is four? After six steps it is at position 3. Six more and it is back at 1. Two of its four positions are missing.</p>
+<p>Compare four with three alone and four looks completely free. We forgot two.</p>
+<p>Keep two, three and four. They return together every twelve occurrences. Watch five.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Steps from the start</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">12</th>
+<th style="text-align: center;">24</th>
+<th style="text-align: center;">36</th>
+<th style="text-align: center;">48</th>
+<th style="text-align: center;">60</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Position in five</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+<p>We visit every position. Start at any other place in the preceding count and we still visit all five.</p>
+<p><strong>A whole number greater than one is prime precisely when every one of its positions can occur with every position of the complete preceding count.</strong></p>
+<p>Before two there is just one position. A composite number has a smaller factor greater than one. Whenever the count by that factor returns to 1, the new count can visit only positions spaced that factor apart. A prime shares no such factor with the shortest common return of the earlier counts. To revisit the same position in the prime, the <em>number of returns</em> must therefore be a multiple of the prime. We visit every position along the way.</p>
+<p>We usually recognize a prime by how little divides it. Here we recognize it by everything it can go with.</p>
+<p>The counts through thirteen return together every 360,360 steps. On each return, fourteen and fifteen stay in place. Sixteen alternates between two places. Seventeen visits all seventeen. The gap of four measures how far we had to go to recover complete freedom of pairing.</p>
+<p>In <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-173-what-is-a-prime-number.md">Addendum 173’s recovery experiment</a> we hide the agreements among counts through ten at three consecutive places. At each visit, one joint return apart, we compare only larger counts. How many visits guarantee recovery? Eleven. Ten can fail. The next prime answers a question we can ask without mentioning primes.</p>
+</section>
+<section id="how-many-twos-are-in-a-number" class="level2">
+<h2 class="anchored" data-anchor-id="how-many-twos-are-in-a-number">How many twos are in a number?</h2>
+<p>Look inside the gap between thirteen and seventeen. Take sixteen.</p>
+<p>Use the same rule of return. Set aside the full step, which leaves us where we started. Here are all fifteen steps that move us. Divide each step by two as many times as it will go.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Twos in the step</th>
+<th style="text-align: left;">Steps</th>
+<th style="text-align: center;">Ways</th>
+<th style="text-align: center;">Additions to return</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">1, 3, 5, 7, 9, 11, 13, 15</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">16</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2, 6, 10, 14</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">4, 12</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">8</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p>Each additional two cuts the return length in half. It also cuts the number of ways of realizing that length in half. The spectrum of returns has supplied its own weights.</p>
+<p>Now let me give you a counter that can display only 0 or 1. I use each admitted step once. A third of the readings are 1.</p>
+<p><strong>What did I allow?</strong></p>
+<p>I could have ruled out every step containing two or more factors of two. That leaves eight steps with no two and four with a single two. The counter reads 1 on four of twelve.</p>
+<p>I could also have admitted all fifteen steps. Put the twos in pairs. Count only the unpaired two. A step of 8 contains three twos. It now gives the same reading as a step of 2. The counter reads 1 on five of fifteen.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">What I do with the twos</th>
+<th style="text-align: center;">Read 0</th>
+<th style="text-align: center;">Read 1</th>
+<th style="text-align: center;">Fraction reading 1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Forbid a second two</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4/12 = 1/3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Keep only the unpaired two</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">5/15 = 1/3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ask if any two is present</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">7/15</td>
+</tr>
+</tbody>
+</table>
+<p>In the last row I simply stop counting at the first two. Losing a distinction can have quite different consequences depending on which relationship survives.</p>
+<p><strong>When the counter says one, was a second two impossible?</strong></p>
+<p>The answer is in the <strong>One</strong> that defined the count. The proportions of zeros and ones cannot tell you. Try a step of eight. The first rule rejects it. The second accepts it and returns 1.</p>
+</section>
+<section id="how-did-bose-and-fermi-get-in" class="level2">
+<h2 class="anchored" data-anchor-id="how-did-bose-and-fermi-get-in">How did Bose and Fermi get in?</h2>
+<p>Read the four multiplicities for sixteen in pairs. Eight and four. Two and one.</p>
+<p>The same two-to-one relationship occurs twice. That is why the two rules agree. Try returning at eight instead. The rows have four, two and one entries. The last row has no partner. Now the rules give 2/6 and 2/7.</p>
+<p>Choose any prime <em>p</em> and return at a positive even power of <em>p</em>. Again set aside the full step. How many steps have exactly <em>j</em> factors of <em>p</em>? Count the multiples of <em>p</em> to the power <em>j</em> and subtract the multiples of the next power.</p>
+<p>Each row has 1/<em>p</em> as many entries as the preceding row. Call that fraction <em>q</em>. Relative to the first row the weights are successive powers of <em>q</em>.</p>
+<p><strong>1, q, q², q³, …</strong></p>
+<p>Count the unpaired factor. An even exponent gives an even number of rows. Each even row, starting at zero, has an odd partner with <em>q</em> times as many ways. The fraction in the odd rows is <strong>q/(1 + q)</strong>. Keep just rows zero and one and the fraction is exactly the same.</p>
+<p>Count every factor instead. As we increase the power without bound, the fraction with at least one factor tends to <em>q</em>, the fraction with at least two tends to <em>q²</em>, and so on. Each is another contribution to the mean.</p>
+<p><strong>q + q² + q³ + … = q/(1 − q)</strong></p>
+<p>Write <em>q</em> as exp(−<em>z</em>). For the prime count, <em>z</em> is simply ln <em>p</em>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">What the count admits or retains</th>
+<th style="text-align: center;">Mean</th>
+<th style="text-align: center;">At p = 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Repetition without a fixed limit</td>
+<td style="text-align: center;">1/(exp(z) − 1)</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Binary occupancy</td>
+<td style="text-align: center;">1/(exp(z) + 1)</td>
+<td style="text-align: center;">1/3</td>
+</tr>
+</tbody>
+</table>
+<p>These are the Bose–Einstein and Fermi–Dirac occupation factors. For repetition we took a limit. The binary answer is exact at every even power. Primes give particular values of <em>z</em>. The sums work for every ratio between zero and one.</p>
+<p><strong>In the limit at p = 2, the mean is one. Half the numbers have no two at all.</strong></p>
+<p>Where, in obtaining either expression, did we need to know what a particle was? <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.md">Addendum 130</a></p>
+</section>
+<section id="can-one-count-contain-the-other" class="level2">
+<h2 class="anchored" data-anchor-id="can-one-count-contain-the-other">Can one count contain the other?</h2>
+<p>I left something out when I counted the unpaired two. What did I do with the pairs?</p>
+<p>Start with 8. It contains three factors of two. There is <em>one</em> left over and <em>one</em> pair. In the original count that pair contributes two. In a count of pairs, the pair itself counts as <em>one</em>.</p>
+<p>Now take 128. Its seven twos give us a single two and three pairs. Pair the pairs. There is a pair left over and a pair of pairs. Read the three successive answers in the original units.</p>
+<p><strong>7 = 1 + 2 + 4</strong></p>
+<p>At each boundary the question about the remainder admits only 0 and 1. Repetition has been carried forward into the next question.</p>
+<p>This works for every nonnegative occupancy. Write down the weights for zero through seven factors. There is a choice to keep or leave out a single, a pair and a group of four. Multiply.</p>
+<p><span class="math display">\[
+1 + q + q^2 + \cdots + q^7 = (1 + q)(1 + q^2)(1 + q^4)
+\]</span></p>
+<p>Every power on the left occurs once on the right. Every choice on the right is permissible. Those two facts are the reason the multiplication works.</p>
+<p>For a concrete example take the 255 steps below 256. The odds of retaining a single are 1 to 2, of retaining an unpaired pair 1 to 4, and of retaining a group of four 1 to 16.</p>
+<p><strong>A repeatable occupancy can be read completely as a succession of binary occupancies, provided we carry the scale of each answer with it.</strong></p>
+<p>Let B(q) be the limiting mean when we count every factor and F(q) the mean left unpaired. Adding a pair multiplies the weight by q². The pairs follow the original rule at q², and each contributes two original units.</p>
+<p><strong>B(q) = F(q) + 2 B(q²)</strong></p>
+<p>At q = 1/2 this says 1 = 1/3 + 2 × 1/3. Keeping only the first answer loses the contribution of every pair.</p>
+<p>This is what I mean by a <em>readability horizon</em>. Two different relationships can agree in every observation that survives the horizon. They disagree on what could have happened together. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md">Addendum 171</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">Addendum 172</a></p>
+<p>How much can the law of a count tell us about what occupies it?</p>
+</section>
+<section id="which-part-of-light-is-in-the-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="which-part-of-light-is-in-the-numbers">Which part of light is in the numbers?</h2>
+<p>When a formula developed to count light turns up in the arithmetic of integers, the temptation is to ask what mysterious property of numbers makes them behave like light.</p>
+<p><strong>I want to ask the question in the other direction. How much of what we attributed to light belonged to the way we counted it?</strong></p>
+<p>In December 2026, OpenAI released work on arithmetic tensor geometry. In <a href="https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L5767-L5814">one of the papers</a> the authors identify the same expression Bose obtained for the mean number of light quanta in a cell. In their calculation it measures how much of a mathematical distribution lies beyond a threshold. They trace the expression to a sum over powers.</p>
+<p>In both sums each term carries the same fraction of the term before it. That is enough to give us the common expression. How did we get from a power in a sum to a particle in a box?</p>
+<p>The count at sixteen is my own elementary illustration of how such an agreement is possible. When the next piece of physics turns up in mathematics I will ask the same questions.</p>
+<p>What can be repeated? Which combinations does the whole permit? What is carried into the next count? What has ceased to be distinguishable?</p>
+<p>In the R²D account of radiation, an occupancy of two is an answer admitted by a repeatable count. The numeral 2 gives us no means of following a first photon and a second photon through their separate histories. To conclude that two independently identifiable objects were there all along would put into the explanation the very distinction the measurement has lost.</p>
+<p>Now ask what color the light is.</p>
+<p>Our count has given us no answer. To predict the light in a cavity we need to know which modes the cavity admits, the energy associated with each increment and the physical conditions that weight the occupancies. The background has to supply the comparisons by which we measure length, duration and temperature. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.md">Addendum 143</a></p>
+<p>The source, the cavity and the detector enter into the conditions for counting. Then we give the count a name and speak as if the named thing had supplied its own conditions.</p>
+<p><strong>A photon is a real count. What entitles us to make the photon the cause of the conditions under which it counts as one?</strong> <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-102-particles-are-imagined.md">Addendum 102</a></p>
 </section>
 <section id="what-occupies-the-mathematics" class="level2">
 <h2 class="anchored" data-anchor-id="what-occupies-the-mathematics">What occupies the mathematics?</h2>
-<p>Press a cello string against the fingerboard. My finger and the bridge set the limits of its vibration. In an ideal string a whole number of half wavelengths must fit between them. Halve that length at the same tension and every allowed frequency doubles.</p>
-<p>Now pluck the string exactly in the middle. Every even harmonic has a point that stays still precisely there. A pluck at that point leaves all the even harmonics silent. <strong>They are still allowed.</strong> Where I stop the string sets the rule. Where I pluck it selects what I hear.</p>
-<p>Can a physical constraint also impose the rhythm of our duet? Give me two wheels with four and six teeth. I mark one tooth on each. A lever advances each wheel by one tooth per stroke.</p>
-<p>My hand sets the tempo. The linkage requires a shared step. Hold either wheel fixed and try to move the lever.</p>
-<p><strong>In a physical system, a rule can be a constraint you can push against.</strong></p>
-<p>The constraint belongs to the assembly. It is <em>external</em> to either wheel considered alone, even when the linkage is inside the case.</p>
-<p>The lever can sit untouched forever. Each stroke that actually takes place is an <em>occurrence</em>. What makes the wheels turn one way?</p>
-<p>Hang a weight from the drive. One direction lowers the weight. The other would have to lift it. There is the <em>external asymmetry</em>.</p>
-<p>After twelve strokes the wheels are back where they started. The weight is lower.</p>
+<p>I supplied the rule in the duet. Who supplies it in a muscle?</p>
+<p>Begin with the simpler case. Give me two wheels, with four and six teeth. I mark a tooth on each. A lever advances both wheels by a single tooth per stroke. Hold either wheel fixed and try to move the lever.</p>
+<p><strong>A physical rule can be a constraint you can push against.</strong></p>
+<p>The linkage is external to either wheel taken alone. It can be inside the case. It makes a shared advance compulsory and leaves the whole assembly free to sit still.</p>
+<p>Hang a weight from the drive. In one direction the weight descends. In the other it has to be lifted. There is the external asymmetry. After twelve strokes the wheels are back where they started. The weight is lower.</p>
+<p>A local return counts as a <em>closure</em> when it is compatible with an occurrence at the next scale. Symmetric surroundings can sustain activity in both directions. An enclosing asymmetry can favor a direction. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-131-symmetric-background-before-turbine-recurrence.md">Addendum 131</a></p>
 <section id="what-happened-to-the-other-counts" class="level3">
 <h3 class="anchored" data-anchor-id="what-happened-to-the-other-counts">What happened to the other counts?</h3>
-<p>Start the marks together. Let a counter register each stroke and flash only when both marks return. It reads <em>once in twelve</em>. What became of the other eleven?</p>
-<p>They are still there in the twelve. Run the wheels backward and the counter still reads once in twelve. R²D calls a realized count <em>background</em> at the scale where its subordinate direction can no longer be distinguished.</p>
-<p>What of the twelve pairings this setting excludes? They never occurred. I could have chosen a different setting. That unused possibility adds no strokes to the background. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-157-what-closure-carries-across-a-boundary.md">Addendum 157</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a></p>
-<p><strong>The eleven strokes we stopped identifying help measure the one we kept.</strong></p>
+<p>Let a counter register each stroke and flash only when both marks return. What became of the other eleven strokes?</p>
+<p>They are still there in the twelve. Run the wheels backward and the counter still reads once in twelve. In R²D, realized count whose subordinate direction has become unreadable at a given boundary is <em>background</em> there. The eleven strokes we stopped identifying help measure the one we kept.</p>
+<p>The twelve pairings excluded by the starting arrangement never occurred. Neither did the alternative performance I might have chosen. Possibilities add no strokes to the background. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-157-what-closure-carries-across-a-boundary.md">Addendum 157</a></p>
+</section>
+<section id="how-many-wheels-within-wheels" class="level3">
+<h3 class="anchored" data-anchor-id="how-many-wheels-within-wheels">How many wheels within wheels?</h3>
+<p>Two scales suffice to say what a return counts for. Each answer can be <em>one</em> in a further comparison. Each time we ask what supplies the direction, we may have to follow the relationship outward again.</p>
+<p>R²D leaves the number of scales open. I assume a smallest distinguishable recurrence and a largest presently realized enclosure whose path remains unfinished. I locate the ultimate asymmetry in that incomplete closure. Those are postulates. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-i">Part I</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.md">Addendum 53</a></p>
 </section>
 </section>
-<section id="how-many-wheels-within-wheels" class="level2">
-<h2 class="anchored" data-anchor-id="how-many-wheels-within-wheels">How many wheels within wheels?</h2>
-<p>In 2000 David Thomas and I put a paddle wheel in a model of muscle. We let molecular motors bind to it and release it. At equilibrium the motors could keep changing state without turning the wheel in a preferred direction.</p>
-<p>In the model a chemical process continually replenished the unbound population. Binding could then turn the wheel against a load. Replenish the bound population instead and the same reversible switch could support the opposite turn. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-165-muscle-contraction-the-experimental-origin-of-r2d.md">Addendum 165</a></p>
-<p><strong>We could reverse the wheel by changing what its surroundings renewed.</strong></p>
-<p>What makes the wheel close a cycle? Its drive keeps it moving. Its construction brings the mark back. That is a local <em>return</em>. It counts as a <em>closure</em> when it can participate in an occurrence at the next scale. A symmetric background can sustain reciprocal activity. An external asymmetry can give that activity a direction by making the conditions for the outward and return steps different. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-131-symmetric-background-before-turbine-recurrence.md">Addendum 131</a></p>
-<p>In muscle, ATP helps release attached motors. Metabolism maintains the chemical imbalance that lets this renewal continue. The mechanical load determines whether we see force at fixed length or movement against the load. Where does the metabolism get its direction? Follow it outward to the exchange of food, oxygen and waste with the environment. Each time we follow the source of direction we find ourselves asking about the next wheel.</p>
-<p>Follow a heartbeat the other way. The ventricle ejects blood and fills again. At the end it can have exactly the volume it had at the beginning. Has anything happened?</p>
+<section id="can-entropy-tell-us-which-way-to-go" class="level2">
+<h2 class="anchored" data-anchor-id="can-entropy-tell-us-which-way-to-go">Can entropy tell us which way to go?</h2>
+<p>Put seven places in a row. Give the first to a molecule and the other six to its surroundings. Each place can be blank or marked. Require exactly three marks in all.</p>
+<p>If the molecule is blank, three of the remaining six places must be marked. There are twenty ways. If the molecule is marked, two of the remaining six must be marked. There are fifteen ways.</p>
+<p>Now change a single word in the rule. Require <em>four</em> marks in all.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Marks required</th>
+<th style="text-align: center;">Molecule blank</th>
+<th style="text-align: center;">Molecule marked</th>
+<th style="text-align: center;">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Three</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">35</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Four</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">35</td>
+</tr>
+</tbody>
+</table>
+<p><strong>The molecule has the same two states. The whole has the same multiplicity. The preference reverses.</strong></p>
+<p>The first place admits a single local way to be blank and a single local way to be marked. The twenty and fifteen count the ways the surroundings can go with each answer. The change in direction is in the relationship between the two counts.</p>
+<p>Here is what makes the result easy to miss. Tell me the entropy of the complete family under each rule. Both answers are ln 35. In R²D the native entropy of a specified state is the logarithm of the number of compatible ways of realizing it. That single number leaves out how the thirty-five ways are divided.</p>
+<p>Keep the division. The two conditional counts give a contrast of ln(15/20) under the first rule and ln(20/15) under the second. Changing a word changed the sign.</p>
+<p>Even the exchanges can be paired. With three marks, each of twenty blank records admits three choices of a mark to move into the first place. Each of fifteen marked records admits four moves back. Sixty each way. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.md">Addendum 150</a></p>
+<p>If we sample complete records equally, the chance of a mark at the first place changes from 3/7 to 4/7. A preference among states can coexist with balanced exchange. To keep a wheel turning against a load we need to ask what renews the asymmetry.</p>
+<p>The number 35 is a measure of <strong>One</strong>. We need the relationship it measures to say which way the preference goes. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md">Addendum 105</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-166-the-consequences-of-the-causal-inversion.md">Addendum 166</a></p>
+</section>
+<section id="which-way-will-the-wheel-turn" class="level2">
+<h2 class="anchored" data-anchor-id="which-way-will-the-wheel-turn">Which way will the wheel turn?</h2>
+<p>I came to this question through muscle.</p>
+<p>In 1999 my colleagues and I measured force and the fraction of myosin molecules in a strongly bound state simultaneously in active muscle held at a fixed length. In our scallop experiments a twenty-fivefold increase in inorganic phosphate reduced force by 14 percent. The estimated fraction changed by less than one percentage point. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1300540/">The experiment, Table 1</a></p>
+<p>Suppose we had perfected the molecular measurement and left the force transducer out of the experiment. What would we have missed?</p>
+<p>In 2000 David Thomas and I put a paddle wheel into a model of muscle. The molecular motors could bind and release at equilibrium without turning the wheel in a preferred direction.</p>
+<p>Replenish the population of unbound motors and binding could turn the wheel against a load. Replenish the bound population instead and the reverse transition could turn it the other way.</p>
+<p><strong>We reversed the direction in the model by changing which population the surroundings renewed.</strong> <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-165-muscle-contraction-the-experimental-origin-of-r2d.md">Addendum 165</a></p>
+<p>The molecular switch tells me how the change is realized. What makes one change favorable? I have to ask about the load and the chemical relationship in which the switch participates. In muscle ATP helps release attached motors. Metabolism maintains the chemical imbalance. Follow that relationship outward to the exchange of food, oxygen and waste.</p>
+<p>Follow it inward again. When the ventricle ejects blood and fills, its pressure and volume can trace a closed loop. A great many molecular replacements are compatible with that beat. The heart is ready to beat again. Has anything happened?</p>
 <p><strong>Ask the circulation.</strong></p>
-<p>Another delivery. A host of molecular cycles can contribute to one contraction. The heart restores the conditions for another beat. That is one <em>replacement</em>. When it does so again, we count a <em>recurrence</em>. The delivery is an <em>occurrence</em> for the circulation, which can count it without identifying which motors bound in which order.</p>
-<p>Two scales are enough to ask what one return counts for. The answer can become a unit in the next comparison. How many such scales does nature realize? R²D leaves the number open. It assumes a smallest distinguishable recurrence and a largest presently realized enclosure whose path remains open. I take the unresolved asymmetry of that unfinished path as the ultimate source of direction. That is a postulate. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-i">Part I</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.md">Addendum 53</a></p>
+<p>Another delivery. What closes in the heart can register as an occurrence in the circulation. The circulation can distinguish that delivery without retaining the identity of any participating motor.</p>
+<p>This is the causal inversion I am proposing. I can take the muscle apart to find out how it realizes a contraction. In taking it apart I can destroy the relationship that would have told me whether the muscle was going to lift the weight, hold it still or be stretched by it. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-103-the-causal-implications-of-the-microstate-definition.md">Addendum 103</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.md">Addendum 130</a></p>
+</section>
+<section id="what-is-the-thing-we-counted" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-the-thing-we-counted">What is the thing we counted?</h2>
+<p>Take a molecule of myosin out of a muscle. How far can I carry the word <em>same</em>?</p>
+<p>I can keep the covalent chain intact and change the solvent enough to lose the fold. Even while it stays folded, a great many arrangements of chain and water share that identity. A fold can restrict the chain and admit more arrangements of its surroundings. Which possibilities count together is a question about both. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-ii">Part II</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.md">Addendum 10</a></p>
+<p>When I say <em>one molecule</em> in an account of contraction I have carried a whole distinction across a boundary. I have made <strong>One</strong> available as <em>one</em>. I have also made almost everything required to sustain that identity disappear from the name.</p>
+<section id="now-put-the-molecule-in-an-isolated-cavity" class="level3">
+<h3 class="anchored" data-anchor-id="now-put-the-molecule-in-an-isolated-cavity">Now put the molecule in an isolated cavity</h3>
+<p>Consider an ideal exchange. A molecule gains an internal energy ε and the rest of the cavity loses exactly ε. Include the radiation in the accounting. Compare states at rest and hold all other energy contributions fixed.</p>
+<p>Ask a spectroscopist about an allowed radiative transition. Neglecting recoil, the energy difference fixes the line through ε = hν. Ask about the mass difference of the two molecular states. It is ε/c². Ask about the change in mass of the whole isolated cavity. It is zero. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-151-retained-constraint-as-enclosing-compatibility.md">Addendum 151</a></p>
+<p><strong>Where did the change in mass go when I included the rest of the cavity?</strong></p>
+<p>It is still readable in the relation between the parts. A measurement of the whole can lose it completely.</p>
+<p>In R²D, mass expresses how a specified whole couples to its surroundings in a way that survives reversal of orientation. In a wave description of light we can follow a recurrence and its phase. At a detector we may count a single exchange. The particle in our description gives that distinction an identity we can carry forward as <em>one</em>. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.md">Addendum 143</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iv">Part IV</a></p>
+<p>The energy accounting is familiar physics. What I am reversing is the explanation. Start with the complete exchange as <strong>One</strong>. Now ask which part of that relationship we keep when we assign a mass to a molecule, specify a color of light or count <em>one</em> photon.</p>
+<p><strong>We have given the parts credit for the relationship that made them parts.</strong></p>
+</section>
 </section>
 <section id="five-innovations-in-r²d" class="level2">
 <h2 class="anchored" data-anchor-id="five-innovations-in-r²d">Five innovations in R²D</h2>
-<p>I would put these five first because they change what we have to establish before we can interpret a measurement.</p>
-<section id="begin-before-one" class="level3">
-<h3 class="anchored" data-anchor-id="begin-before-one">1. Begin before one</h3>
-<p>Specify the whole relationship that permits different realizations to count as the same thing. This is <em>area before radius</em>. Even the unit with which we propose to build the whole owes its identity to that whole. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md">Addendum 105</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md">Addendum 167</a></p>
+<p>These are the five changes in the order of explanation on which I place the most weight.</p>
+<section id="begin-before-the-unit" class="level3">
+<h3 class="anchored" data-anchor-id="begin-before-the-unit">1. Begin before the unit</h3>
+<p>Before I count <em>one</em>, I must be able to say what can vary while <strong>One</strong> remains recognizable. I call that priority <em>area before radius</em>. A geometry can display those relationships once we have specified them. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md">Addendum 167</a></p>
 </section>
-<section id="count-what-can-happen-together" class="level3">
-<h3 class="anchored" data-anchor-id="count-what-can-happen-together">2. Count what can happen together</h3>
-<p>Keep one assignment for the entire relationship. Let me change the cello’s starting beat whenever it suits me and I can justify every pair in a performance the two musicians could never play. The arithmetic has to preserve the common beginning. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md">Addendum 122</a></p>
+<section id="define-a-microstate-through-the-whole" class="level3">
+<h3 class="anchored" data-anchor-id="define-a-microstate-through-the-whole">2. Define a microstate through the whole</h3>
+<p>A microstate is a complete, jointly permissible realization at a specified boundary. Let me change the cello’s entrance from pair to pair and I can justify every position in a duet the musicians could never play. I must use the same assignment throughout. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md">Addendum 122</a></p>
 </section>
-<section id="locate-the-source-of-direction" class="level3">
-<h3 class="anchored" data-anchor-id="locate-the-source-of-direction">3. Locate the source of direction</h3>
-<p>Take three switches. Require exactly one to be on. There are two arrangements with the first switch off and one with it on. Require two to be on and the preference reverses. The first switch still has two states. The enclosing count reverses which state has more ways to occur. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-166-the-consequences-of-the-causal-inversion.md">Addendum 166</a></p>
+<section id="separate-what-is-possible-from-what-occurs" class="level3">
+<h3 class="anchored" data-anchor-id="separate-what-is-possible-from-what-occurs">3. Separate what is possible from what occurs</h3>
+<p>The thirty-five arrangements tell us what is admissible. How often a motor binds, how long it stays bound and how often the muscle shortens require further distinctions. Counting a realization repeatedly need never reveal how many other realizations were available. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-103-the-causal-implications-of-the-microstate-definition.md">Addendum 103</a></p>
 </section>
-<section id="count-a-return-again-at-the-next-scale" class="level3">
-<h3 class="anchored" data-anchor-id="count-a-return-again-at-the-next-scale">4. Count a return again at the next scale</h3>
-<p>One enclosing occurrence can admit several different sets of subordinate replacements. Where every passage carries the same number of beats, multiplication carries addition across the boundary. Distributivity says the conversions agree whether we group the passages before or after we count their beats. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md">Addendum 171</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">Addendum 172</a></p>
+<section id="define-the-unit-again-at-every-scale" class="level3">
+<h3 class="anchored" data-anchor-id="define-the-unit-again-at-every-scale">4. Define the unit again at every scale</h3>
+<p>A <em>replacement</em> restores the relationship required for another realization at its own scale. Another replacement is a <em>recurrence</em>. An enclosing <em>occurrence</em> can admit many different sets of subordinate replacements. This is how a whole at one boundary can count as <em>one</em> at another. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md">Addendum 171</a></p>
+<p>When every passage carries the same number of beats, multiplication carries addition across that boundary. Distributivity expresses the agreement of the two ways of counting the passage. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">Addendum 172</a></p>
 </section>
-<section id="account-for-the-distinctions-a-count-leaves-behind" class="level3">
-<h3 class="anchored" data-anchor-id="account-for-the-distinctions-a-count-leaves-behind">5. Account for the distinctions a count leaves behind</h3>
-<p>At a <em>readability horizon</em> we lose access to a distinction while another count remains readable. The record can conceal how many realizations shared an identity. It can also conceal which apparent combinations were never jointly permissible. Those two errors can even give us the right total. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a></p>
-</section>
-</section>
-<section id="what-i-was-counting-in-muscle" class="level2">
-<h2 class="anchored" data-anchor-id="what-i-was-counting-in-muscle">What I was counting in muscle</h2>
-<p>I could choose the conditions that turned the model wheel. In the laboratory I had to find out which conditions mattered.</p>
-<p>In 1999 my colleagues and I simultaneously measured force and the fraction of myosin molecules in a strongly bound state in active muscle held at a fixed length. In our scallop experiments, raising inorganic phosphate twenty-fivefold reduced force by 14 percent. The estimated fraction changed by less than one percentage point. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC1300540/">The 1999 experiment, Table 1</a></p>
-<p>Suppose we had perfected the molecular measurement and left the force transducer out of the experiment. What would we have missed?</p>
-<p>A nearly unchanged molecular count accompanied a substantial change in force. David Thomas and I began our thermodynamic account with an ensemble of motors binding under a common load. Counting the bound molecules left out the chemical conditions under which they bound.</p>
-<p>Consider ten distinguishable attachment sites. Five are occupied. How many ways can that happen?</p>
-<p>If any five sites can be occupied, there are 252 arrangements. Start instead with ten occupied sites and release them in order from the left, as in an idealized advancing crack. When five remain, there is just one arrangement. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-168-fracture-the-exhaustion-of-a-retained-multiplicity-landscape.md">Addendum 168</a></p>
-<p>Five is the correct count in both cases. What differs is the <em>multiplicity</em>, the number of permissible ways of realizing the state. A switch can change which arrangement is realized. It cannot give the advancing crack a second way to reach five without a change in the conditions of fracture.</p>
-<p>This is where I think we got the physics backward. We asked how a molecular switch produces the behavior of muscle. I want to know what it is about the muscle that makes the same reversible switch a participant in holding a weight still in one case and lifting it in another.</p>
-<p>Here is an open test. Estimate the effective number of switches from the relation between binding and force. Estimate it again from fluctuations in the fraction bound. Under matched conditions the ideal binary model predicts agreement. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-161-thermal-fluctuations-before-physical-scaling.md">Addendum 161</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-165-muscle-contraction-the-experimental-origin-of-r2d.md">Addendum 165</a></p>
-</section>
-<section id="where-else-can-we-try-it" class="level2">
-<h2 class="anchored" data-anchor-id="where-else-can-we-try-it">Where else can we try it?</h2>
-<section id="what-keeps-a-protein-folded" class="level3">
-<h3 class="anchored" data-anchor-id="what-keeps-a-protein-folded">What keeps a protein folded?</h3>
-<p>A folded protein is still moving. How many molecular arrangements preserve the fold? The amino acid sequence and its surroundings constrain which arrangements are possible. The familiar folding funnel gives those possibilities a shape. Watching one molecule fold traces just one route through them. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.md">Addendum 10</a></p>
-</section>
-<section id="what-can-an-ai-decide" class="level3">
-<h3 class="anchored" data-anchor-id="what-can-an-ai-decide">What can an AI decide?</h3>
-<p>A million different situations can look identical to a machine and still present no difficulty if one action works in all of them. Just two situations can defeat it if they look identical and require opposite actions. No amount of computation on that same information can guarantee success. One more distinction might. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-127-the-readability-horizon-of-conscious-agency.md">Addendum 127</a></p>
-</section>
-<section id="when-has-a-neutron-completed-a-turn" class="level3">
-<h3 class="anchored" data-anchor-id="when-has-a-neutron-completed-a-turn">When has a neutron completed a turn?</h3>
-<p>Rotate a neutron’s spin along one path of an interferometer. Use the other path as a reference. After a full turn the spin points as it did before, yet the detector that registered more neutrons can now register fewer. A second turn restores the interference pattern. The R²D model distinguishes both returns by keeping track of the sign in the comparison. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.md">Addendum 129</a></p>
-</section>
-<section id="what-does-a-planets-year-count" class="level3">
-<h3 class="anchored" data-anchor-id="what-does-a-planets-year-count">What does a planet’s year count?</h3>
-<p>Trace the edge of a square grid once for each cell. Double the side of the grid. There are twice as many steps around its edge and four times as many cells to visit. A full return takes eight times as many steps. If the number of cells measures orbital size and the steps measure time, this model reproduces Kepler’s third law. Around the same star, an orbit four times as large takes eight times as long. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.md">Addendum 158</a></p>
-</section>
-<section id="what-does-the-speed-of-light-measure" class="level3">
-<h3 class="anchored" data-anchor-id="what-does-the-speed-of-light-measure">What does the speed of light measure?</h3>
-<p>We use a ruler and a clock to ask how far light travels in a second. What makes one division of the ruler comparable to one tick of the clock? I propose that the speed of light expresses that compatibility. R²D relates those references to the quantum and gravitational limits of observation. A test requires independent measures of both. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.md">Addendum 163</a></p>
+<section id="say-exactly-what-a-horizon-conceals" class="level3">
+<h3 class="anchored" data-anchor-id="say-exactly-what-a-horizon-conceals">5. Say exactly what a horizon conceals</h3>
+<p>A surviving count can hide how many ways there were to realize it. It can also hide which combinations were impossible. Think of the second two. A perfectly measured binary law left open whether a pair had been forbidden or carried into the next count. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a></p>
 </section>
 </section>
-<section id="five-implications-of-the-inversion" class="level2">
-<h2 class="anchored" data-anchor-id="five-implications-of-the-inversion">Five implications of the inversion</h2>
-<section id="primes-can-be-counted-by-what-we-can-recover" class="level3">
-<h3 class="anchored" data-anchor-id="primes-can-be-counted-by-what-we-can-recover">1. Primes can be counted by what we can recover</h3>
-<p>In the recovery experiment, start at eight and keep enlarging the count. Every jump in the visits required marks a prime. The size of the jump gives the next prime gap. That result is exact. Estimating the frequency of the jumps remains a separate problem. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-173-what-is-a-prime-number.md">Addendum 173</a></p>
+<section id="five-implications-for-science" class="level2">
+<h2 class="anchored" data-anchor-id="five-implications-for-science">Five implications for science</h2>
+<section id="a-distribution-can-outlive-its-physical-interpretation" class="level3">
+<h3 class="anchored" data-anchor-id="a-distribution-can-outlive-its-physical-interpretation">1. A distribution can outlive its physical interpretation</h3>
+<p>We obtained the Bose and Fermi forms by counting factors. A binary binding site in muscle can also exhibit the Fermi form. The equation alone cannot tell us the identity of a constituent, its spin or which distinctions were ever physically available. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a></p>
 </section>
-<section id="reproducing-a-result-can-leave-its-cause-open" class="level3">
-<h3 class="anchored" data-anchor-id="reproducing-a-result-can-leave-its-cause-open">2. Reproducing a result can leave its cause open</h3>
-<p>Prescribe how often each motor binds and a model may turn the wheel correctly. If the rates already reflect the chemical imbalance, we have put the direction into the model. Change the imbalance and see whether the direction follows. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-166-the-consequences-of-the-causal-inversion.md">Addendum 166</a></p>
+<section id="the-source-of-direction-may-be-outside-the-mechanism" class="level3">
+<h3 class="anchored" data-anchor-id="the-source-of-direction-may-be-outside-the-mechanism">2. The source of direction may be outside the mechanism</h3>
+<p>If I build the observed bias into the binding rates of a motor, I can reproduce the direction in which it turns. I may have put the answer into the rates. Change which population is renewed while preserving the switch. Which part of my explanation predicts the reversal? <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-166-the-consequences-of-the-causal-inversion.md">Addendum 166</a></p>
 </section>
-<section id="motion-and-irreversibility-can-come-apart" class="level3">
-<h3 class="anchored" data-anchor-id="motion-and-irreversibility-can-come-apart">3. Motion and irreversibility can come apart</h3>
-<p>A muscle can consume ATP and release heat at zero speed. An ideal reversible wheel can turn without dissipating energy. R²D proposes that when the two legs of a cycle realize occurrences with unequal efficiency, the loss of directional count and the gain in enclosing background match on a logarithmic scale. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-162-the-relationship-that-survives-the-horizons.md">Addendum 162</a></p>
+<section id="a-cycle-can-end-with-its-entropy-restored" class="level3">
+<h3 class="anchored" data-anchor-id="a-cycle-can-end-with-its-entropy-restored">3. A cycle can end with its entropy restored</h3>
+<p>Return a muscle to the same state under the same conditions and its multiplicity is restored. Its entropy comes back with it. Now try to restore everything that sustained the contraction. Where is the ATP? Where did the heat go? R²D locates irreversibility in what went forward in the enclosing relationship as the muscle returned. Entropy measures the possibilities of a state. In this account it can change without ever being produced. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-164-where-is-entropy-produced.md">Addendum 164</a></p>
 </section>
-<section id="some-questions-require-a-different-measurement" class="level3">
-<h3 class="anchored" data-anchor-id="some-questions-require-a-different-measurement">4. Some questions require a different measurement</h3>
-<p>Take eight yes-or-no answers. Require an even number of yeses in one case and an odd number in the other. Every seven-answer pattern is possible under both rules. Each admits 128 records. They have <em>no complete record in common</em>. Even a perfect analysis of the two lists of allowed seven-answer patterns cannot tell the rules apart. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">Addendum 170</a></p>
+<section id="the-units-of-matter-depend-on-what-can-be-read" class="level3">
+<h3 class="anchored" data-anchor-id="the-units-of-matter-depend-on-what-can-be-read">4. The units of matter depend on what can be read</h3>
+<p>At the quantum horizon R²D proposes that recurrence remains accessible as subordinate identity disappears. At the gravitational horizon an enduring distinction can be read while its enclosing recurrence escapes us. Our accounts of light and mass may begin at complementary limits of the same counting structure. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.md">Addendum 163</a></p>
 </section>
-<section id="quantum-physics-and-gravity-may-reveal-opposite-limits" class="level3">
-<h3 class="anchored" data-anchor-id="quantum-physics-and-gravity-may-reveal-opposite-limits">5. Quantum physics and gravity may reveal opposite limits</h3>
-<p>In thermodynamics we can often read both a distinction and its recurrence. R²D proposes that at the quantum horizon we retain recurrence while losing the individual distinctions within it. At the gravitational horizon a form remains distinguishable while the enclosing recurrence escapes us. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.md">Addendum 150</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.md">Addendum 163</a></p>
-<p><strong>The relationship we try to reconstruct last, after counting all the parts, is the one we used first, when we called them parts of one thing.</strong></p>
-<p><a href="https://r2dscience.github.io/r2d-canon-publication/">The R²D canon</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-i">Part I</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-ii">Part II</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iv">Part IV</a></p>
+<section id="the-decisive-experiment-may-require-two-measurements" class="level3">
+<h3 class="anchored" data-anchor-id="the-decisive-experiment-may-require-two-measurements">5. The decisive experiment may require two measurements</h3>
+<p>Change how many configurations the surroundings admit for an excited molecule, keeping their energies equal. In the ideal model the occupation can shift while the spectral line stays put. Change the energy gap and the line shifts too. Measure both. A changed population alone leaves the cause open. <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-151-retained-constraint-as-enclosing-compatibility.md">Addendum 151</a></p>
+<p>The most consequential question I can ask of a scientific explanation is the one I had to ask of my own experiment.</p>
+<p><strong>What did I have to hold together in order to count the things I have since taken apart?</strong></p>
+</section>
+</section>
+<section id="a-note-on-the-new-arithmetic-papers" class="level2">
+<h2 class="anchored" data-anchor-id="a-note-on-the-new-arithmetic-papers">A note on the new arithmetic papers</h2>
+<p>Do integers have temperatures? OpenAI’s December 2026 preprints give several mathematical words from physics precise jobs in arithmetic. Here is how I read the comparison.</p>
+<section id="what-returns" class="level3">
+<h3 class="anchored" data-anchor-id="what-returns">What returns?</h3>
+<p>In a finite field of size <em>q</em>, raising an element to the power <em>q</em> returns that element. The authors relate this operation to a change of scale by a factor of <em>q</em>. On a logarithmic scale that change is a translation by ln <em>q</em>. Under the conditions of their comparison a complete band can recover a residue label. Frequency and temperature are defined variables of this comparison. No thermal measurement on an integer is involved. <a href="https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L7160-L7185">Windows</a> · <a href="https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L7324-L7350">The band</a></p>
+</section>
+<section id="what-is-shared-with-bose" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-shared-with-bose">What is shared with Bose?</h3>
+<p>The arithmetic paper obtains a distribution with a projected tail 1/(exp(<em>z</em>) − 1). Its derivation uses powers and a geometric sum. The authors explicitly compare Bose’s mean occupancy and refer to the companion result for exterior powers with a plus sign in the denominator. The finite stride argument in this essay is a separate calculation. <a href="https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L5767-L5815">The Bose measure</a></p>
+</section>
+<section id="what-is-differentiated" class="level3">
+<h3 class="anchored" data-anchor-id="what-is-differentiated">What is differentiated?</h3>
+<p>Two ways of representing a number in a larger arithmetic setting agree when read back as the original number. Their first difference can survive. For compatible choices the coefficient obeys the product rule. At <em>p</em> it is 1. At <em>p</em>² it is 2<em>p</em>. Ordinary divisibility already distinguishes the two. Multiplying two windows keeps both cross terms at first order. The authors use this extra reading in bounds involving many primes. <a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex#L1418-L1515">Two lifts</a> · <a href="https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex#L475-L506">Powers</a> · <a href="https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex#L5493-L5526">Products</a></p>
+<p>There is a revealing limit. The coefficient at 1 is zero. If the operation respected addition, adding <em>p</em> copies of 1 would give a coefficient of zero at <em>p</em>. We just found 1.</p>
+</section>
+<section id="where-does-computation-enter" class="level3">
+<h3 class="anchored" data-anchor-id="where-does-computation-enter">Where does computation enter?</h3>
+<p>A related paper establishes Euclidean spaces of every finite dimension inside certain mathematical spaces of comparisons. A proof uses a self-referential program. A curvature argument credits a construction from <a href="https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L7988-L7994">Claude’s 3-SAT preprint</a>. These are connections between precise constructions. What each construction represents in nature remains a physical question. <a href="https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1274-L1303">Geometry</a> · <a href="https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5480-L5495">Computation</a> · <a href="https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L714-L727">Curvature</a></p>
+<p><a href="https://r2dscience.github.io/r2d-canon-publication/">The R²D canon</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-i">Part I</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-ii">Part II</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iii">Part III</a> · <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/github-reading/README.md#part-iv">Part IV</a> · <a href="https://github.com/openai/math/blob/main/history.md#december-14-2026">OpenAI manuscripts</a></p>
 
 
 </section>
