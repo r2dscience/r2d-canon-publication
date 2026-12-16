@@ -51,7 +51,9 @@ jobs:
             grep -q 'been counting backward' _book/search.json
             grep -q 'Five innovations' _book/introduction/we-got-counting-backward.html
             grep -q 'Five implications' _book/introduction/we-got-counting-backward.html
-            grep -q 'How many ways are there to be one' _book/introduction/we-got-counting-backward.html
+            grep -q 'How many ways are there to be One' _book/introduction/we-got-counting-backward.html
+            grep -q 'Can one count contain the other' _book/introduction/we-got-counting-backward.html
+            grep -q 'A note on the new arithmetic papers' _book/introduction/we-got-counting-backward.html
             for n in 171 172 173; do grep -q "addendum-${n}-" _book/index.html; done
             cmp introduction/index.html _book/introduction/index.html
             cmp introduction/We-Got-Counting-Backward.pdf _book/introduction/We-Got-Counting-Backward.pdf
@@ -64,5 +66,5 @@ jobs:
           git -C "$site" config user.name "github-actions[bot]"
           git -C "$site" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C "$site" add -A
-          git -C "$site" commit -m "Render canon ${{ matrix.edition }} with the revised introduction"
+          git -C "$site" commit -m "Render canon ${{ matrix.edition }} with the One and one introduction"
           git -C "$site" push origin HEAD:refs/heads/canon-rendered-${{ matrix.edition }}-introduction
