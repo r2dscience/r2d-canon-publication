@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-17">
+
+<title>R²D Addendum 176 — What Must Agree Across All Primes? – R²D Canon and Addenda</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../addenda/addendum-177-what-did-boltzmann-count.html" rel="next">
+<link href="../addenda/addendum-175-can-a-count-have-a-height.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-816dd27da671f9fba5c49f66be31298f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-176-what-must-agree-across-all-primes.html"><span class="chapter-title">R²D Addendum 176 — What Must Agree Across All Primes?</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">R²D Canon and Addenda</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We’ve been counting backward</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-i.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part I — A Theory of Dimensionless Recursive Counting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-ii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part II — Joint Readability of Recurrence and Distinguishability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part III — The Recursive Clock and the Horizons of Readability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iv.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part IV — Projection: The Physics Constructed from What Remains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Addenda</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 1 — Recursive Replacement Precedes the Formal Navier–Stokes Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-002-boundary-mass-occurs-before-relativity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 2 — Boundary Mass Occurs Before Relativity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-003-complementary-readability-occurs-before-phase-and-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 3 — Complementary Readability Occurs Before Phase and Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-004-enclosing-organization-occurs-before-myosin-switch-realization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 4 — Enclosing Organization Occurs Before Myosin Switch Realization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-005-ensemble-replacement-occurs-before-muscle-scale-statehood.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 5 — Ensemble Replacement Occurs Before Muscle-Scale Statehood</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-006-closure-complete-subordinate-dynamics-occur-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 6 — Closure-Complete Subordinate Dynamics Occur Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-007-frequency-selected-readability-occurs-before-cross-scale-spectra.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 7 — Frequency-Selected Readability Occurs Before Cross-Scale Spectra</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-008-biological-function-makes-recursive-replacement-observable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 8 — Biological Function Makes Recursive Replacement Observable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-009-joint-readability-occurs-before-the-quantum-and-gravitational-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 9 — Joint Readability Occurs Before the Quantum and Gravitational Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 10 — Folded Statehood Occurs Before the Folding Trajectory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-011-enclosing-relation-occurs-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 11 — Enclosing Relation Occurs Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-035-the-reference-boundary-occurs-before-lorentz-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 35 — The Reference Boundary Occurs Before Lorentz Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-036-invariant-boundary-coupling-occurs-before-mc2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 36 — Invariant Boundary Coupling Occurs Before mc²</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-037-differential-free-fall-rapidity-occurs-before-curvature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 37 — Differential Free-Fall Rapidity Occurs Before Curvature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-038-tidal-rapidity-occurs-before-the-riemann-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 38 — Tidal Rapidity Occurs Before the Riemann Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-039-source-compatibility-occurs-before-the-einstein-tensor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 39 — Source Compatibility Occurs Before the Einstein Tensor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-040-keplerian-closure-occurs-before-gravitational-force.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 40 — Keplerian Closure Occurs Before Gravitational Force</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 41 — Gravitational Area Occurs Before Areal Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 42 — Gravitational Retention Occurs Before Schwarzschild Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-043-horizon-multiplicity-occurs-before-planck-area-calibration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 43 — Horizon Multiplicity Occurs Before Planck-Area Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-044-entropic-well-depth-occurs-before-maximum-gravitational-mass.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 44 — Entropic-Well Depth Occurs Before Maximum Gravitational Mass</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-045-multiplicity-gap-closure-occurs-before-the-nariai-limit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 45 — Multiplicity-Gap Closure Occurs Before the Nariai Limit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-046-boundary-clock-replacement-occurs-before-nariai-temperature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 46 — Boundary-Clock Replacement Occurs Before Nariai Temperature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-047-horizon-count-clock-calibration-persists-across-boundary-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 47 — Horizon Count–Clock Calibration Persists Across Boundary Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-048-coupled-horizon-retention-occurs-before-kerr-newman-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 48 — Coupled Horizon Retention Occurs Before Kerr–Newman Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-049-horizon-branch-distinguishability-occurs-before-hawking-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 49 — Horizon-Branch Distinguishability Occurs Before Hawking Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-050-recursive-closure-carry-occurs-before-gravitational-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 50 — Recursive Closure Carry Occurs Before Gravitational Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-051-radiative-identity-replacement-occurs-before-the-gravitational-wave-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 51 — Radiative Identity Replacement Occurs Before the Gravitational-Wave Background</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-052-count-to-space-calibration-occurs-before-g.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 52 — Count-to-Space Calibration Occurs Before G</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 53 — Terminal Nonclosure Occurs Before Cosmological Direction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-054-cosmological-state-classification-occurs-before-gravitational-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 54 — Cosmological State Classification Occurs Before Gravitational Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-055-peer-compatibility-occurs-before-gravitational-interaction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 55 — Peer Compatibility Occurs Before Gravitational Interaction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-056-cosmological-boundary-area-occurs-before-the-scale-factor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 56 — Cosmological Boundary Area Occurs Before the Scale Factor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-057-directional-asymmetry-occurs-before-the-friedmann-branch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 57 — Directional Asymmetry Occurs Before the Friedmann Branch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-058-physical-clock-calibration-occurs-before-the-hubble-rate.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 58 — Physical Clock Calibration Occurs Before the Hubble Rate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-059-recursive-throughput-occurs-before-the-friedmann-magnitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 59 — Recursive Throughput Occurs Before the Friedmann Magnitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-060-friedmann-partition-occurs-after-recursive-throughput.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 60 — Friedmann Partition Occurs After Recursive Throughput</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-061-peer-energy-and-boundary-support-occur-before-cosmological-energy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 61 — Peer Energy and Boundary Support Occur Before Cosmological Energy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-062-boundary-geometry-occurs-before-the-friedmann-curvature-term.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 62 — Boundary Geometry Occurs Before the Friedmann Curvature Term</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-063-fixed-reference-area-occurs-before-dark-energy-attribution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 63 — Fixed Reference Area Occurs Before Dark-Energy Attribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-064-source-support-work-occurs-before-cosmological-acceleration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 64 — Source-Support Work Occurs Before Cosmological Acceleration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-065-boundary-area-scaling-occurs-before-cosmological-epochs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 65 — Boundary-Area Scaling Occurs Before Cosmological Epochs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-066-recursive-realization-occurs-before-the-big-bang-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 66 — Recursive Realization Occurs Before the Big-Bang Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-067-sparse-realization-occurs-before-continuum-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 67 — Sparse Realization Occurs Before Continuum Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-068-closure-rate-separation-occurs-before-the-cosmological-ultraviolet-scale.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 68 — Closure-Rate Separation Occurs Before the Cosmological Ultraviolet Scale</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-069-recursive-replacement-occurs-before-the-thermal-quantum-transition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 69 — Recursive Replacement Occurs Before the Thermal–Quantum Transition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-070-subordinate-replacement-occurs-before-blackbody-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 70 — Subordinate Replacement Occurs Before Blackbody Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-071-relative-recurrence-occurs-before-the-compton-shift.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 71 — Relative Recurrence Occurs Before the Compton Shift</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-072-closure-phase-occurs-before-complex-amplitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 72 — Closure Phase Occurs Before Complex Amplitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-073-normalized-realization-occurs-before-the-born-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 73 — Normalized Realization Occurs Before the Born Rule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-074-boundary-preserving-recurrence-occurs-before-unitary-evolution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 74 — Boundary-Preserving Recurrence Occurs Before Unitary Evolution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-075-boundary-preserving-translation-occurs-before-quantum-momentum.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 75 — Boundary-Preserving Translation Occurs Before Quantum Momentum</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-076-residual-mass-recurrence-occurs-before-the-spatial-schrodinger-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 76 — Residual Mass Recurrence Occurs Before the Spatial Schrödinger Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-077-constraint-phase-bias-occurs-before-the-scalar-potential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 77 — Constraint Phase Bias Occurs Before the Scalar Potential</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-078-local-phase-comparison-occurs-before-electromagnetic-minimal-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 78 — Local Phase Comparison Occurs Before Electromagnetic Minimal Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-079-connection-curvature-occurs-before-electric-and-magnetic-fields.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 79 — Connection Curvature Occurs Before Electric and Magnetic Fields</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-080-conserved-oriented-coupling-occurs-before-the-maxwell-source-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 80 — Conserved Oriented Coupling Occurs Before the Maxwell Source Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-081-repeated-subordinate-closure-occurs-before-quantum-interference.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 81 — Repeated Subordinate Closure Occurs Before Quantum Interference</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-082-joint-boundary-statehood-occurs-before-spatial-nonlocality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 82 — Joint Boundary Statehood Occurs Before Spatial Nonlocality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-083-detector-boundary-realization-occurs-before-quantum-measurement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 83 — Detector-Boundary Realization Occurs Before Quantum Measurement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-084-paradox-as-boundary-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 84 - Paradox as Boundary Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-085-local-agency-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 85 - Local Agency and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-086-the-status-of-a-physical-mapping.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 86 - The Status of a Physical Mapping</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-087-possibility-relations-and-the-limits-of-agency-stories.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 87 - Possibility Relations and the Limits of Agency Stories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 88 - Sustained Closure, Experience, and Recursive Surveying</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-089-logical-consistency-before-physical-comparison.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 89 - Logical Consistency Before Physical Comparison</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-090-ecosystems-and-enclosing-sustenance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 90 - Ecosystems and Enclosing Sustenance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-091-societies-and-enclosing-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 91 - Societies and Enclosing Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-092-markets-compatibility-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 92 - Markets, Compatibility, and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-093-institutions-roles-and-sustained-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 93 - Institutions, Roles, and Sustained Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-094-life-and-sustained-viable-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 94 - Life and Sustained Viable Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-095-evolution-as-enclosing-possibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 95 - Evolution as Enclosing Possibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-096-local-laws-and-global-fit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 96: Local Laws and Global Fit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-097-mathematical-structure-before-local-laws.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 97: Mathematical Structure Before Local Laws</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-098-enclosing-compatibility-occurs-before-microscopic-causality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 98: Enclosing Compatibility Occurs Before Microscopic Causality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-099-born-rule-consistency-without-primitive-quantum-causation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 99 — Born-Rule Consistency Without Primitive Quantum Causation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-100-the-empty-vessel-recursive-replacement-observation-and-irreversibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 100 — The Empty Vessel: Recursive Replacement, Observation, and Irreversibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 101 — The Enclosing Relation Before Quantum Representation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-102-particles-are-imagined.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 102 — Particles Are Imagined</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-103-the-causal-implications-of-the-microstate-definition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 103 — The Causal Implications of the Microstate Definition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-104-the-count-relation-survives-before-state-identity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 104 — The Count Relation Survives Before State Identity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-105-the-observational-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 105 — The Observational Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-106-angular-momentum-and-nuclear-spectroscopy-as-boundary-relative-count-projections.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 106 — Angular Momentum and Nuclear Spectroscopy as Boundary-Relative Count Projections</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 107 — Possibilities Pull; Probabilities Do Not Push</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-108-a-branch-is-not-an-occupied-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 108 — A Branch Is Not an Occupied World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-109-charge-classification-occurs-before-causal-strings.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 109 — Charge Classification Occurs Before Causal Strings</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-110-the-inferred-gravitational-source-is-not-an-occupied-object.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 110 — The Inferred Gravitational Source Is Not an Occupied Object</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-111-the-objectification-of-the-unreadable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 111 — The Objectification of the Unreadable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-112-sampled-multiplicity-before-thermal-fluctuations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 112 — Sampled Multiplicity Before Thermal Fluctuations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-113-r2d-and-the-black-hole-information-paradox.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 113 — R²D and the Black Hole Information Paradox</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-115-what-sustains-flow.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 115 — What Sustains Flow?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-116-conservation-before-transport.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 116 — Conservation Before Transport</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-117-pressure-and-viscosity-are-enclosing-constraints.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 117 — Pressure and Viscosity Are Enclosing Constraints</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-118-navier-stokes-as-a-boundary-owned-physical-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 118 — Navier–Stokes as a Boundary-Owned Physical Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-119-navier-stokes-singularity-joint-mechanical-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 119 — The Navier–Stokes Singularity Is a Limit of Joint Mechanical Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-120-boundary-owned-identity-and-the-algebra-of-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 120 — Boundary-Owned Identity and the Algebra of Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-121-nested-wells-compatibility-and-harmonic-structure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 121 — Nested Wells, Compatibility, and Harmonic Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-122-enclosing-compatibility-before-categorical-composition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 122 — Enclosing Compatibility Before Categorical Composition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-123-enclosing-possibility-before-model-based-decision.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 123 — Enclosing Possibility Before Model-Based Decision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-124-enclosing-recurrence-before-competing-closure-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 124 — Enclosing Recurrence Before Competing Closure Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-125-native-occurrence-before-completed-closure-statistics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 125 — Native Occurrence Before Completed-Closure Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 126 — Consciousness, Free Will, and the Projection of Causal Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-127-the-readability-horizon-of-conscious-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 127 — The Readability Horizon of Conscious Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-128-the-hidden-torus-and-the-enclosing-well.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 128 — The Hidden Torus and the Enclosing Well</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 129 — Spinorial Sign Reversal as Boundary-Relative Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 130 — Closure, Recorded Occurrence, and the Quantum Readability Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-131-symmetric-background-before-turbine-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 131 — Symmetric Background Before Turbine Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-132-the-invariant-that-survives-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 132 — The Invariant That Survives Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-133-thermodynamic-doppler-reciprocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 133 — Thermodynamic Doppler Reciprocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-134-symmetric-recurrence-across-the-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 134 — Symmetric Recurrence Across the Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-135-the-admissible-structures-of-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 135 — The Admissible Structures of Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-136-native-identification-constrains-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 136 — Native Identification Constrains Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-137-enclosing-compatibility-determines-cross-stage-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 137 — Enclosing Compatibility Determines Cross-Stage Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-138-enclosing-native-recurrence-before-subordinate-decomposition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 138 — Enclosing-Native Recurrence Before Subordinate Decomposition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-139-observational-coherence-across-recursive-backgrounds.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 139 — Observational Coherence Across Recursive Backgrounds</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-140-compatibility-fingerprints-and-relational-persistence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 140 — Compatibility Fingerprints and Relational Persistence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-141-background-scales-before-motion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 141 — Background Scales Before Motion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-142-relative-motion-before-velocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 142 — Relative Motion Before Velocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 143 — Mass, Light, and Kinetic Energy as Background-Defined Physical Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-144-from-relative-distinguishability-to-energetic-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 144 — From Relative Distinguishability to Energetic Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-145-propagation-as-enclosing-constraint-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 145 — Propagation as Enclosing Constraint and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-146-enclosing-possibility-before-electromagnetic-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 146 — Enclosing Possibility Before Electromagnetic Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-147-electromagnetic-radiation-as-a-background-defined-physical-read.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 147 — Electromagnetic Radiation as a Background-Defined Physical Read</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-148-bound-closure-across-gravitational-and-quantum-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 148 — Bound Closure Across Gravitational and Quantum Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-149-electric-and-magnetic-reads-of-reciprocal-constraint-possibility-propagation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 149 — Electric and Magnetic Reads of Reciprocal Constraint–Possibility Propagation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 150 — One Enclosing Compatibility Across Three Readability Regimes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-151-retained-constraint-as-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 151 — Retained Constraint as Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-152-states-and-processes-as-complementary-reads-of-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 152 — States and Processes as Complementary Reads of Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-153-symplectic-pairing-from-enclosing-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 153 — Symplectic Pairing from Enclosing Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-154-operational-junction-records-and-two-dimensional-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 154 — Operational Junction Records and Two-Dimensional Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 155 — Classical Liouville Measure from Compatible Finite Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 157 — What Closure Carries Across a Boundary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 158 — Bound Closure Occurs Before Force and Gravitational Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-159-bound-closure-compatibility-occurs-before-physical-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 159 — Bound-Closure Compatibility Occurs Before Physical Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 160 — Recursive Scaling Before Fundamental Constants</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 162 — The Relationship That Survives the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 163 — The Ruler and the Clock Across the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-164-where-is-entropy-produced.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 164 — Where Is Entropy Produced?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-165-muscle-contraction-the-experimental-origin-of-r2d.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 165 — Muscle Contraction: The Experimental Origin of R²D</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-166-the-consequences-of-the-causal-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 166 — The Consequences of the Causal Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-167-multiplicity-before-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 167 — Multiplicity Before Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-168-fracture-the-exhaustion-of-a-retained-multiplicity-landscape.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 168 — Fracture: The Exhaustion of a Retained Multiplicity Landscape</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-169-the-multiplicity-of-no-distinction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 169 — The Multiplicity of No Distinction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-170-what-a-readability-horizon-conceals.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 170 — What a Readability Horizon Conceals</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — What Counts as One Replacement?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — What Does Multiplication Preserve?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — What Is a Prime Number?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-174-what-makes-a-distinction-readable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 174 — What Makes a Distinction Readable?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-175-can-a-count-have-a-height.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 175 — Can a Count Have a Height?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-176-what-must-agree-across-all-primes.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">R²D Addendum 176 — What Must Agree Across All Primes?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-177-what-did-boltzmann-count.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 177 — What Did Boltzmann Count?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Abstract</a></li>
+  <li><a href="#the-same-succession-under-two-readings" id="toc-the-same-succession-under-two-readings" class="nav-link" data-scroll-target="#the-same-succession-under-two-readings">176.1 The same succession under two readings</a>
+  <ul class="collapse">
+  <li><a href="#the-visit-that-carries-every-pair" id="toc-the-visit-that-carries-every-pair" class="nav-link" data-scroll-target="#the-visit-that-carries-every-pair">The visit that carries every pair</a></li>
+  </ul></li>
+  <li><a href="#the-selection-preserved-by-a-complete-return" id="toc-the-selection-preserved-by-a-complete-return" class="nav-link" data-scroll-target="#the-selection-preserved-by-a-complete-return">176.2 The selection preserved by a complete return</a></li>
+  <li><a href="#from-a-complete-block-to-arithmetic-division" id="toc-from-a-complete-block-to-arithmetic-division" class="nav-link" data-scroll-target="#from-a-complete-block-to-arithmetic-division">176.3 From a complete block to arithmetic division</a>
+  <ul class="collapse">
+  <li><a href="#the-arithmetic-division-in-a-proposed-absolute-shtuka" id="toc-the-arithmetic-division-in-a-proposed-absolute-shtuka" class="nav-link" data-scroll-target="#the-arithmetic-division-in-a-proposed-absolute-shtuka">The arithmetic division in a proposed absolute shtuka</a></li>
+  </ul></li>
+  <li><a href="#one-identification-for-the-complete-family" id="toc-one-identification-for-the-complete-family" class="nav-link" data-scroll-target="#one-identification-for-the-complete-family">176.4 One identification for the complete family</a>
+  <ul class="collapse">
+  <li><a href="#a-common-rational-identification" id="toc-a-common-rational-identification" class="nav-link" data-scroll-target="#a-common-rational-identification">A common rational identification</a></li>
+  </ul></li>
+  <li><a href="#the-first-possible-failure-of-integral-identification" id="toc-the-first-possible-failure-of-integral-identification" class="nav-link" data-scroll-target="#the-first-possible-failure-of-integral-identification">176.5 The first possible failure of integral identification</a>
+  <ul class="collapse">
+  <li><a href="#a-return-defined-by-multiplication" id="toc-a-return-defined-by-multiplication" class="nav-link" data-scroll-target="#a-return-defined-by-multiplication">A return defined by multiplication</a></li>
+  <li><a href="#the-first-nontrivial-cycle" id="toc-the-first-nontrivial-cycle" class="nav-link" data-scroll-target="#the-first-nontrivial-cycle">The first nontrivial cycle</a></li>
+  </ul></li>
+  <li><a href="#the-complete-selection-supplies-the-first-fraction" id="toc-the-complete-selection-supplies-the-first-fraction" class="nav-link" data-scroll-target="#the-complete-selection-supplies-the-first-fraction">176.6 The complete selection supplies the first fraction</a></li>
+  <li><a href="#the-visit-the-selection-and-the-class" id="toc-the-visit-the-selection-and-the-class" class="nav-link" data-scroll-target="#the-visit-the-selection-and-the-class">176.7 The visit, the selection and the class</a></li>
+  <li><a href="#multiplicity-at-every-resolution" id="toc-multiplicity-at-every-resolution" class="nav-link" data-scroll-target="#multiplicity-at-every-resolution">176.8 Multiplicity at every resolution</a>
+  <ul class="collapse">
+  <li><a href="#proof-of-the-lifting-assertion" id="toc-proof-of-the-lifting-assertion" class="nav-link" data-scroll-target="#proof-of-the-lifting-assertion">Proof of the lifting assertion</a></li>
+  <li><a href="#seven-continuations-of-one-class" id="toc-seven-continuations-of-one-class" class="nav-link" data-scroll-target="#seven-continuations-of-one-class">Seven continuations of one class</a></li>
+  <li><a href="#what-a-larger-enclosure-excludes" id="toc-what-a-larger-enclosure-excludes" class="nav-link" data-scroll-target="#what-a-larger-enclosure-excludes">What a larger enclosure excludes</a></li>
+  </ul></li>
+  <li><a href="#when-the-order-of-comparison-remains-readable" id="toc-when-the-order-of-comparison-remains-readable" class="nav-link" data-scroll-target="#when-the-order-of-comparison-remains-readable">176.9 When the order of comparison remains readable</a>
+  <ul class="collapse">
+  <li><a href="#a-failed-triple" id="toc-a-failed-triple" class="nav-link" data-scroll-target="#a-failed-triple">A failed triple</a></li>
+  </ul></li>
+  <li><a href="#the-comparison-supplied-by-the-next-exterior" id="toc-the-comparison-supplied-by-the-next-exterior" class="nav-link" data-scroll-target="#the-comparison-supplied-by-the-next-exterior">176.10 The comparison supplied by the next exterior</a></li>
+  <li><a href="#what-a-finite-resolution-can-conceal" id="toc-what-a-finite-resolution-can-conceal" class="nav-link" data-scroll-target="#what-a-finite-resolution-can-conceal">176.11 What a finite resolution can conceal</a>
+  <ul class="collapse">
+  <li><a href="#a-distinction-first-visible-at-a-higher-degree" id="toc-a-distinction-first-visible-at-a-higher-degree" class="nav-link" data-scroll-target="#a-distinction-first-visible-at-a-higher-degree">A distinction first visible at a higher degree</a></li>
+  <li><a href="#a-different-identification-at-each-finite-test" id="toc-a-different-identification-at-each-finite-test" class="nav-link" data-scroll-target="#a-different-identification-at-each-finite-test">A different identification at each finite test</a></li>
+  <li><a href="#the-determinant-can-erase-the-entire-difference" id="toc-the-determinant-can-erase-the-entire-difference" class="nav-link" data-scroll-target="#the-determinant-can-erase-the-entire-difference">The determinant can erase the entire difference</a></li>
+  </ul></li>
+  <li><a href="#area-before-radius" id="toc-area-before-radius" class="nav-link" data-scroll-target="#area-before-radius">176.12 Area before radius</a></li>
+  <li><a href="#finite-verification" id="toc-finite-verification" class="nav-link" data-scroll-target="#finite-verification">Finite verification</a></li>
+  <li><a href="#sources-and-scope" id="toc-sources-and-scope" class="nav-link" data-scroll-target="#sources-and-scope">Sources and scope</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-176-what-must-agree-across-all-primes.html"><span class="chapter-title">R²D Addendum 176 — What Must Agree Across All Primes?</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">R²D Addendum 176 — What Must Agree Across All Primes?</span></h1>
+<p class="subtitle lead">Enclosing Compatibility and a Proposed Theory of Absolute Shtukas</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 17, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Josh E. Baker</strong> · December 17, 2026<br>
+<strong>Status</strong> Author-approved for canon publication</p>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>Read every occurrence in a common succession of counts from two through ten. Then read every eleventh occurrence. Both readings traverse all 2,520 positions of the complete relationship. Include the count of eleven. The first reading visits all eleven positions of the new count. The second returns to the same position at every reading.</p>
+<p>Can the comparisons through ten already tell us where a common identification of the two readings must fail?</p>
+<p>We construct the arithmetic record of a complete block of occurrences. The same polynomial defines the first division in the multiplicative example of a proposed theory of absolute shtukas. In a rank-one model we require both orders of multiplication to carry the same assignment. We ask when one integral change of basis identifies all the comparisons simultaneously.</p>
+<p>Let <em>P</em> be the first prime greater than the count boundary <em>N</em>. Through degree <span class="math inline">\(P-2\)</span> every normalized family in this model admits a common integral identification with the unit family. Through degree <span class="math inline">\(P-1\)</span> there are exactly <em>P</em> inequivalent classes. Only one extends to the boundary <em>P</em> at that degree.</p>
+<p><strong>One integer gives the size of the first selection that can reveal this difference, the number of classes at that degree and the minimum number of visits in Addendum 173.</strong> The comparison with the visit theorem holds for <span class="math inline">\(N\ge8\)</span>.</p>
+<p>We determine the multiplicity at every finite degree. We then allow the two orders of comparison to differ and determine which differences can belong to one family across all primes.</p>
+</section>
+<section id="the-same-succession-under-two-readings" class="level2">
+<h2 class="anchored" data-anchor-id="the-same-succession-under-two-readings">176.1 The same succession under two readings</h2>
+<p>At each occurrence <em>u</em>, retain its remainder in every count from 2 through <em>N</em>. The enclosing relationship specifies which remainders can occur together. For example, the remainder in a count of four determines the remainder in a count of two. All remainders return together after</p>
+<p><span class="math display">\[
+R_N=\mathrm{lcm}(2,3,\ldots,N)
+\qquad\text{(176.1)}
+\]</span></p>
+<p>occurrences. There are <span class="math inline">\(R_N\)</span> permissible joint positions. The two readings in the abstract start at zero and proceed by steps of 1 and 11. Since eleven is relatively prime to 2,520, multiplication by eleven permutes the joint positions through ten. The order in which the positions occur distinguishes the readings even at this boundary. An inventory of the positions alone loses that distinction.</p>
+<p>For general <span class="math inline">\(N\ge2\)</span>, the first prime <span class="math inline">\(P&gt;N\)</span> is the first integer above <em>N</em> relatively prime to <span class="math inline">\(R_N\)</span>. Every intervening integer has a prime factor already present. Two operations involving <em>P</em> will be important. Advancing by <em>P</em> permutes the original joint positions. Advancing by <span class="math inline">\(R_N\)</span> preserves the original position and permutes the <em>P</em> positions of the new count in a single cycle.</p>
+<section id="the-visit-that-carries-every-pair" class="level3">
+<h3 class="anchored" data-anchor-id="the-visit-that-carries-every-pair">The visit that carries every pair</h3>
+<p>In <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html">Addendum 173, §§173.2–173.6</a>, a count is marked at remainder zero. Write <span class="math inline">\(D_{a,b}(u)=1\)</span> if exactly one of the counts <span class="math inline">\(a,b\)</span> is marked at <em>u</em>, and zero otherwise. Visit the same original position at intervals of <span class="math inline">\(R_N\)</span>. The counts <span class="math inline">\(aP\)</span> and <span class="math inline">\(bP\)</span> give</p>
+<p><span class="math display">\[
+\sum_{k=0}^{P-1} D_{aP,bP}(u+kR_N)=D_{a,b}(u).
+\qquad\text{(176.2)}
+\]</span></p>
+<p>Exactly one visit has remainder zero modulo <em>P</em>. At that visit the marks of <span class="math inline">\(aP\)</span> and <span class="math inline">\(bP\)</span> reproduce those of <em>a</em> and <em>b</em>. At every other visit neither larger count is marked. <strong>The visit is the same for every pair at the given place.</strong></p>
+<p>Addendum 173 retains the pair agreements at three consecutive places while concealing the starting place. Let <span class="math inline">\(T(N)\)</span> be the least number of visits sufficient for recovery at every start, using pair agreements among counts in a fixed finite exterior. Equation (176.2) gives the upper bound <em>P</em>. The two starting places constructed in §173.5 give the matching lower bound for <span class="math inline">\(N\ge8\)</span>. We shall compare that result with a second calculation which uses no visit data.</p>
+</section>
+</section>
+<section id="the-selection-preserved-by-a-complete-return" class="level2">
+<h2 class="anchored" data-anchor-id="the-selection-preserved-by-a-complete-return">176.2 The selection preserved by a complete return</h2>
+<p>Through ten, a return of 2,520 occurrences advances the count of eleven by one position. Mark any two of those eleven positions and carry both marks through successive returns. The pair occupies eleven distinct arrangements before it repeats. The 55 pairs divide into five families of translates.</p>
+<p>Mark ten positions. The one unmarked position visits all eleven places. The eleven possible selections form one family. Finally mark all eleven. Each return permutes the individual positions, yet the complete selection is unchanged at every return.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 17%">
+<col style="width: 35%">
+<col style="width: 28%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Positions selected</th>
+<th style="text-align: right;">Selections</th>
+<th style="text-align: right;">Distinct translates per selection</th>
+<th style="text-align: right;">Selections divided by 11</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">165</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><span class="math inline">\(1/11\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Selecting all eleven positions gives the only nonempty selection unchanged by one return.</strong> It still constitutes one selection. The fraction <span class="math inline">\(1/11\)</span> results from retaining the same divisor that measured all the preceding selections.</p>
+<p>For general <span class="math inline">\(N\ge2\)</span>, the return acts on the <em>P</em> positions by <span class="math inline">\(j\mapsto j+R_N\)</span> modulo <em>P</em>. Every nonzero power of this translation short of the full return generates the entire cycle. A nonempty selection fixed by such a translation must contain every position. Thus each nonempty proper selection has exactly <em>P</em> distinct translates.</p>
+<p>Consequently <span class="math inline">\(\binom{P}{s}/P\)</span> counts whole families of translates for <span class="math inline">\(1\le s&lt;P\)</span>. For <span class="math inline">\(s=P\)</span> there is one fixed selection, one family and a normalized reading of <span class="math inline">\(1/P\)</span>. This change is a consequence of the very return that carried all the comparisons in (176.2).</p>
+</section>
+<section id="from-a-complete-block-to-arithmetic-division" class="level2">
+<h2 class="anchored" data-anchor-id="from-a-complete-block-to-arithmetic-division">176.3 From a complete block to arithmetic division</h2>
+<p>Label an occurrence by the number <em>i</em> of steps preceding it. Write <span class="math inline">\(q^i\)</span> for that record, with <em>q</em> a formal symbol. Concatenation of advances gives <span class="math inline">\(q^i q^j=q^{i+j}\)</span>. A block of <em>a</em> consecutive positions beginning at zero has record</p>
+<p><span class="math display">\[
+[a]_q=\sum_{i=0}^{a-1}q^i.
+\qquad\text{(176.3)}
+\]</span></p>
+<p>Starting the second block after the first gives <span class="math inline">\([a+b]_q=[a]_q+q^a[b]_q\)</span>. Let <span class="math inline">\(\phi_a\)</span> replace <em>q</em> by <span class="math inline">\(q^a\)</span>. The two assignments of a block of <span class="math inline">\(ab\)</span> occurrences then give</p>
+<p><span class="math display">\[
+[ab]_q=[a]_q\,\phi_a([b]_q)=[b]_q\,\phi_b([a]_q).
+\qquad\text{(176.4)}
+\]</span></p>
+<p>Every index of the block has a unique expression <span class="math inline">\(i+aj\)</span>, with <span class="math inline">\(0\le i&lt;a\)</span> and <span class="math inline">\(0\le j&lt;b\)</span>. Reversing the divisions indexes the same occurrences in another way. For instance, <span class="math inline">\([2]_q[3]_{q^2}\)</span> and <span class="math inline">\([3]_q[2]_{q^3}\)</span> contain the same six terms from <span class="math inline">\(1\)</span> to <span class="math inline">\(q^5\)</span>, each once. This is the assignment of Addendum 172 with the position of each completion retained.</p>
+<p>Put <span class="math inline">\(q=1+h\)</span>. The coefficient of <span class="math inline">\(h^d\)</span> in <span class="math inline">\((1+h)^i\)</span> counts the choices of <em>d</em> earlier positions. Include the occurrence at which the choice is read. Each selection of <span class="math inline">\(d+1\)</span> positions has a unique last member, so</p>
+<p><span class="math display">\[
+[h^d][a]_{1+h}=\sum_{i=0}^{a-1}\binom{i}{d}=\binom{a}{d+1}.
+\qquad\text{(176.5)}
+\]</span></p>
+<p>The shift by one has a counting origin. Degree ten describes ten preceding positions together with the occurrence at which they are read. Equation (176.5) applies to ordinary blocks. Signed series comparing two blocks need not themselves be counts of selections.</p>
+<section id="the-arithmetic-division-in-a-proposed-absolute-shtuka" class="level3">
+<h3 class="anchored" data-anchor-id="the-arithmetic-division-in-a-proposed-absolute-shtuka">The arithmetic division in a proposed absolute shtuka</h3>
+<p>The expression <em>absolute shtuka</em> refers here to the proposed arithmetic object over <span class="math inline">\(\mathrm{Spec}(\mathbb Z)\)</span> discussed by Scholze. A concrete candidate gives a setting in which to test what it means to identify all the comparisons at once. We use the multiplicative example in Alessandro Maria Masullo’s <em>Arithmetic Deformations of Crystalline Cohomology</em>, Part IV. The definition is provisional. It specifies one underlying module together with comparisons at successive divisions at every prime.</p>
+<p>In the <a href="https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36042-L36085">multiplicative example</a>, raising a primitive root of unity of order <span class="math inline">\(p^j\)</span> to the power <em>p</em> takes it to the preceding level. A root of order <em>p</em> goes to 1. In the coordinate <span class="math inline">\(h=q-1\)</span> the polynomial defining the first division divisor is</p>
+<p><span class="math display">\[
+t_p=\frac{\phi_p(h)}{h}=\frac{(1+h)^p-1}{h}=[p]_q.
+\qquad\text{(176.6)}
+\]</span></p>
+<p>The product of <span class="math inline">\(t_p,\phi_p(t_p),\ldots,\phi_p^{j-1}(t_p)\)</span> is <span class="math inline">\([p^j]_q\)</span>. Here the divisor is the locus where <span class="math inline">\(t_p\)</span> vanishes. The polynomial recording a complete block thus defines the first arithmetic division in this example. Its successive replacements supply the higher divisions.</p>
+<p>The block identity is elementary. The choice of the multiplicative formal group, the expansion at <span class="math inline">\(q=1\)</span> and the comparison of integral bases specify the arithmetic model in which we now use it.</p>
+</section>
+</section>
+<section id="one-identification-for-the-complete-family" class="level2">
+<h2 class="anchored" data-anchor-id="one-identification-for-the-complete-family">176.4 One identification for the complete family</h2>
+<p>Take a free line over <span class="math inline">\(S=\mathbb Z[[h]]\)</span>. This is a module with one basis element and formal series with integer coefficients as scalars. In Masullo’s adic version a comparison at <em>p</em> is an invertible multiplier over <span class="math inline">\(\mathbb Z_p[[h]][1/t_p]\)</span>. The ring <span class="math inline">\(\mathbb Z_p\)</span> records compatible residues at every power of <em>p</em>. The notation <span class="math inline">\([1/t_p]\)</span> means that division by <span class="math inline">\(t_p\)</span> is allowed.</p>
+<p>For two such systems on a line, divide their multipliers at each prime. The ratio <span class="math inline">\(C_p\)</span> records how the two comparisons differ. One isomorphism of the underlying lines must intertwine the comparisons at every prime.</p>
+<p>We restrict the first experiment to families whose comparison ratios <span class="math inline">\(C_a\)</span> lie in <span class="math inline">\(U=1+h\mathbb Z[[h]]\)</span>. Elements of <em>U</em> have constant term one and integral coefficients, and their reciprocals have the same properties. This gives us a common ring in which to evaluate both orders of comparison.</p>
+<p>A change of basis by <span class="math inline">\(g\in U\)</span> multiplies the ratio at <em>a</em> by</p>
+<p><span class="math display">\[
+\delta_a g=\frac{g}{\phi_a(g)}.
+\]</span></p>
+<p>A possible constant sign cancels. Two families of ratios represent the same class if their quotient at every <em>a</em> is <span class="math inline">\(\delta_a g\)</span> for <strong>one</strong> <em>g</em>. In particular <span class="math inline">\(C_a=\delta_a g\)</span> identifies a family with the one whose ratios are all 1. Through degree <em>k</em> we require exact equality modulo <span class="math inline">\(h^{k+1}\)</span>.</p>
+<p>For example, let <span class="math inline">\(g=1+xh+\cdots\)</span>. The coefficient of <em>h</em> in <span class="math inline">\(\delta_a g\)</span> is <span class="math inline">\((1-a)x\)</span>. A change of basis giving coefficient <span class="math inline">\(-1\)</span> at two must give coefficient <span class="math inline">\(-2\)</span> at three. Separate choices of <em>x</em> could give <span class="math inline">\(-1\)</span> at two and zero at three. Even the first coefficient can distinguish the two demands.</p>
+<p>When the two orders of multiplication describe the same assignment of occurrences, we require</p>
+<p><span class="math display">\[
+C_a\,\phi_a(C_b)=C_b\,\phi_b(C_a).
+\qquad\text{(176.7)}
+\]</span></p>
+<p>The substitutions commute automatically. Equation (176.7) requires agreement of the comparisons carried with them. Masullo’s definition leaves open the question of further compatibility across primes. Here (176.7) is an additional condition on the readings under investigation. Section 176.9 allows the order of the comparisons to remain distinguishable.</p>
+<p>Specify the comparisons at primes through <em>N</em> and set <span class="math inline">\(C_{ab}=C_a\phi_a(C_b)\)</span> on their products. Equation (176.7) makes this independent of factor order. Equivalently, one may use every <span class="math inline">\(2\le a\le N\)</span> with that product rule. A restricted assignment need not extend to a larger boundary.</p>
+<section id="a-common-rational-identification" class="level3">
+<h3 class="anchored" data-anchor-id="a-common-rational-identification">A common rational identification</h3>
+<p>For any available <span class="math inline">\(a&gt;1\)</span>, the equation <span class="math inline">\(G=C_a\phi_a(G)\)</span> with <span class="math inline">\(G(0)=1\)</span> has a unique solution over <span class="math inline">\(\mathbb Q[[h]]\)</span>. At degree <span class="math inline">\(d\ge1\)</span> the new coefficient <span class="math inline">\(G_d\)</span> occurs with factor <span class="math inline">\(1-a^d\)</span>. All other terms are already known. Fix <span class="math inline">\(a=2\)</span>. By (176.7), <span class="math inline">\(C_b\phi_b(G)\)</span> satisfies this same equation with constant 1, hence equals <em>G</em>. It follows that</p>
+<p><span class="math display">\[
+C_a=\delta_a G\quad\text{for every available }a.
+\qquad\text{(176.8)}
+\]</span></p>
+<p>This proof works unchanged at a finite degree. Multiplying <em>G</em> by a member of <em>U</em> changes the representative of the class. The original family admits a common integral identification with the unit family precisely when this rational <em>G</em> has integer coefficients.</p>
+</section>
+</section>
+<section id="the-first-possible-failure-of-integral-identification" class="level2">
+<h2 class="anchored" data-anchor-id="the-first-possible-failure-of-integral-identification">176.5 The first possible failure of integral identification</h2>
+<p><strong>Theorem 176.1.</strong> Let <span class="math inline">\(N\ge2\)</span> and let <em>P</em> be the first prime greater than <em>N</em>. For the normalized commuting comparisons of §176.4, there is one class through degree <span class="math inline">\(P-2\)</span>. Through degree <span class="math inline">\(P-1\)</span> the classes form a cyclic group of order <em>P</em> under multiplication. Only the identity class at this degree extends to the enlarged boundary <em>P</em>.</p>
+<section id="a-return-defined-by-multiplication" class="level3">
+<h3 class="anchored" data-anchor-id="a-return-defined-by-multiplication">A return defined by multiplication</h3>
+<p>For <span class="math inline">\(d\ge1\)</span> put</p>
+<p><span class="math display">\[
+g_N(d)=\gcd_{2\le a\le N}(a^d-1).
+\qquad\text{(176.9)}
+\]</span></p>
+<p>This number has a direct interpretation. On a cycle of length <em>m</em>, replace the reading <em>i</em> by <span class="math inline">\(ai\)</span> modulo <em>m</em>. Repeat the same replacement <em>d</em> times. Every position returns, for every available choice of <em>a</em>, exactly when <em>m</em> divides every <span class="math inline">\(a^d-1\)</span>. The largest such length is <span class="math inline">\(g_N(d)\)</span>. It is relatively prime to <span class="math inline">\(R_N\)</span>. A prime common to both would occur among the available multipliers and would fail its own return condition.</p>
+<p>Suppose <em>G</em> is integral through degree <span class="math inline">\(d-1\)</span>. Multiply by an integral unit to remove the lower nonconstant terms and write <em>x</em> for the resulting coefficient at degree <em>d</em>. The coefficient at degree <em>d</em> in <span class="math inline">\(\delta_a G\)</span> is now <span class="math inline">\((1-a^d)x\)</span>. The remaining freedom in an integral basis adds any integer to <em>x</em>. Thus the first possible fractional part belongs to the group</p>
+<p><span class="math display">\[
+\frac{1}{g_N(d)}\mathbb Z\big/\mathbb Z.
+\qquad\text{(176.10)}
+\]</span></p>
+<p>Every such value works at that degree, by taking <span class="math inline">\(G=1+xh^d\)</span> modulo <span class="math inline">\(h^{d+1}\)</span>. Multiplication adds the fractional parts. The same multiplier <span class="math inline">\(a^d\)</span> appears in the cycle and in the coefficient calculation because <span class="math inline">\(\phi_a(h)=ah+\cdots\)</span>.</p>
+</section>
+<section id="the-first-nontrivial-cycle" class="level3">
+<h3 class="anchored" data-anchor-id="the-first-nontrivial-cycle">The first nontrivial cycle</h3>
+<p>If a prime <em>r</em> divides <span class="math inline">\(g_N(d)\)</span>, then <span class="math inline">\(r&gt;N\)</span>. Otherwise the comparison <span class="math inline">\(a=r\)</span> excludes it. Every positive integer below <em>P</em> factors over the available primes. Consequently <span class="math inline">\(1,\ldots,P-1\)</span> are distinct roots of <span class="math inline">\(X^d-1\)</span> modulo <em>r</em>. This requires <span class="math inline">\(d\ge P-1\)</span>.</p>
+<p>At <span class="math inline">\(d=P-1\)</span>, multiplication by any <em>a</em> from 2 through <em>N</em> permutes the nonzero residues modulo <em>P</em>. Multiplying those residues together and cancelling their product gives <span class="math inline">\(a^{P-1}\equiv1\pmod P\)</span>. Thus <em>P</em> divides <span class="math inline">\(g_N(P-1)\)</span>. A larger prime divisor <em>r</em> would supply the additional root <span class="math inline">\(-1\)</span> distinct from the preceding <span class="math inline">\(P-1\)</span> residues, since <span class="math inline">\(P-1\)</span> is even. This exceeds the degree. The factor <span class="math inline">\(P^2\)</span> is excluded as well. Multiplicativity would require <span class="math inline">\((P-1)^{P-1}\)</span> to equal 1 modulo <span class="math inline">\(P^2\)</span>, whereas</p>
+<p><span class="math display">\[
+(P-1)^{P-1}=(1-P)^{P-1}\equiv 1+P\pmod{P^2}.
+\]</span></p>
+<p>We have proved</p>
+<p><span class="math display">\[
+g_N(d)=1\quad(1\le d&lt;P-1),\qquad g_N(P-1)=P.
+\qquad\text{(176.11)}
+\]</span></p>
+<p>Equation (176.10) now gives the class count. When the comparison <span class="math inline">\(a=P\)</span> is admitted, <span class="math inline">\(1-P^{P-1}\)</span> is a unit modulo <em>P</em>. Only the zero fractional part survives. The identity family supplies its extension. This proves Theorem 176.1 at the stated resolution.</p>
+</section>
+</section>
+<section id="the-complete-selection-supplies-the-first-fraction" class="level2">
+<h2 class="anchored" data-anchor-id="the-complete-selection-supplies-the-first-fraction">176.6 The complete selection supplies the first fraction</h2>
+<p>Compare the ordinary block with the block obtained by advancing <em>P</em> occurrences at a time. Their respective records are</p>
+<p><span class="math display">\[
+[a]_q=1+q+\cdots+q^{a-1},\qquad
+[a]_{q^P}=1+q^P+\cdots+q^{(a-1)P}.
+\]</span></p>
+<p>For every <span class="math inline">\(a\le N\)</span> the second ordering visits every residue of the first. At the new count <span class="math inline">\(a=P\)</span> its positions coincide modulo <em>P</em>.</p>
+<p>Consider the complete block of length <em>P</em> in the unit of its total multiplicity,</p>
+<p><span class="math display">\[
+B_P=\frac{[P]_q}{P}
+=\sum_{d=0}^{P-1}\frac{\binom{P}{d+1}}{P}h^d.
+\qquad\text{(176.12)}
+\]</span></p>
+<p>The division by <em>P</em> makes the constant term 1. Section 176.2 explains the resulting coefficients. Up to degree <span class="math inline">\(P-2\)</span> each counts the families of translates of a nonempty proper selection. The complete selection contributes <span class="math inline">\(1/P\)</span> at degree <span class="math inline">\(P-1\)</span>. Both ways of assigning the <span class="math inline">\(aP\)</span> positions in (176.4) give</p>
+<p><span class="math display">\[
+\frac{[a]_q}{[a]_{q^P}}
+=\frac{[P]_q}{[P]_{q^a}}
+=\delta_a B_P.
+\qquad\text{(176.13)}
+\]</span></p>
+<p>Since <em>a</em> and <em>P</em> are coprime, raising to the power <em>a</em> permutes the primitive roots of order <em>P</em>. Consequently <span class="math inline">\([P]_q\)</span> divides <span class="math inline">\([P]_{q^a}\)</span> in <span class="math inline">\(\mathbb Z[q]\)</span>. The quotient has value 1 at <span class="math inline">\(q=1\)</span>, so its reciprocal in (176.13) is in <em>U</em>. At an observed prime <em>p</em>, the ordinary block <span class="math inline">\([p]_q=t_p\)</span> is invertible in the adic ring with <span class="math inline">\(t_p\)</span> inverted. Its ratio to the other block is an integral unit. Both blocks therefore give admissible comparisons there.</p>
+<p>For <span class="math inline">\(P=11\)</span> the forced common rational change of basis is</p>
+<p><span class="math display">\[
+B_{11}=1+5h+15h^2+30h^3+42h^4+42h^5+
+30h^6+15h^7+5h^8+h^9+\frac{h^{10}}{11}.
+\]</span></p>
+<p>The coefficient 5 counts the five families of pairs under the common return. The coefficient of <span class="math inline">\(h^9\)</span> counts the one family of selections missing a single position. The coefficient of <span class="math inline">\(h^{10}\)</span> records what happens when no position is missing.</p>
+<p>The raw records differ much earlier. For <span class="math inline">\(a=2\)</span>, the linear coefficients of <span class="math inline">\(1+q\)</span> and <span class="math inline">\(1+q^{11}\)</span> are 1 and 11. Through degree nine one integral change of basis identifies the two readings simultaneously for every <em>a</em> from two through ten. At degree ten the required coefficient of that change of basis is fractional. This is what fails for the first time.</p>
+<p><strong>All classes occur.</strong> Take <span class="math inline">\(P-1\)</span> independent labeled copies of an <em>a</em>-position block. Give the first <em>j</em> copies the ordinary reading and the others the stride-<em>P</em> reading. The record with additive exponents is</p>
+<p><span class="math display">\[
+L_{a,j}=[a]_q^j[a]_{q^P}^{P-1-j},\qquad 0\le j&lt;P.
+\]</span></p>
+<p>Both readings obey the multiplication rule (176.4). Every coefficient in <em>q</em> counts choices with nonnegative integer multiplicity. Every total is <span class="math inline">\(a^{P-1}\)</span>. The ratio to <span class="math inline">\(L_{a,0}\)</span> is <span class="math inline">\(\delta_a(B_P^j)\)</span>. Its rational identification is <span class="math inline">\(B_P^j\)</span>. At degree <span class="math inline">\(P-1\)</span> one factor can contribute its last coefficient and all others their constants. All other contributions are integral. The fractional part is therefore <span class="math inline">\(j/P\)</span>. Thus every class of Theorem 176.1 is realized by a pair of positive records. The comparison ratios may have signed coefficients.</p>
+<p>At <span class="math inline">\(a=P\)</span> evaluate at a primitive root of unity of order <span class="math inline">\(P^2\)</span> in a <em>P</em>-adic field containing that root. Then <span class="math inline">\([P]_{q^P}=0\)</span> while <span class="math inline">\(t_P=[P]_q\)</span> is nonzero. Inverting <span class="math inline">\(t_P\)</span> therefore leaves <span class="math inline">\([P]_{q^P}\)</span> noninvertible. The extension statement in Theorem 176.1 concerns the normalized classes at the specified degree.</p>
+</section>
+<section id="the-visit-the-selection-and-the-class" class="level2">
+<h2 class="anchored" data-anchor-id="the-visit-the-selection-and-the-class">176.7 The visit, the selection and the class</h2>
+<p>Define the first degree permitting more than one class by</p>
+<p><span class="math display">\[
+D(N)=\min\{d\ge1:g_N(d)&gt;1\}.
+\]</span></p>
+<p>The definition uses only successive multiplications of the available counts. Combining the visit theorem of Addendum 173, equation (173.3), with (176.5) and (176.11) gives</p>
+<p><span class="math display">\[
+\boxed{T(N)=D(N)+1=g_N(D(N))=P,\qquad N\ge8.}
+\qquad\text{(176.14)}
+\]</span></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 16%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Counts through <span class="math inline">\(N\)</span></th>
+<th style="text-align: right;">Visits <span class="math inline">\(T(N)\)</span></th>
+<th style="text-align: right;">First degree <span class="math inline">\(D(N)\)</span></th>
+<th style="text-align: right;">Positions selected</th>
+<th style="text-align: right;">Classes at that degree</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">8–10</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">11–12</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13–16</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">17–18</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">19</td>
+</tr>
+</tbody>
+</table>
+<p>We can now specify how visits correspond to classes. With the orientation of (176.13), assign position <em>j</em> modulo <em>P</em> to the class represented by the family <span class="math inline">\((\delta_a B_P^j)_a\)</span>. Its fractional coefficient in the rational identification is <span class="math inline">\(j/P\)</span> modulo integers. This is an isomorphism of cyclic groups once the generator is chosen.</p>
+<p>At visit <em>k</em>, use the position <span class="math inline">\(j=u+kR_N\)</span> modulo <em>P</em>. The visit carrying every pair in (176.2) is precisely the one assigned to the identity class. One return adds <span class="math inline">\(R_N/P\)</span> modulo integers to the fractional coefficient. Since <span class="math inline">\(R_N\)</span> is prime to <em>P</em>, the return visits every class exactly once before repeating. This correspondence uses the specified generator. Agreement data alone can still conceal the starting place, as the 32 continuations in Addendum 173, §173.9, demonstrate.</p>
+<p>The prime gap acquires a further reading. For consecutive primes <span class="math inline">\(p,p'\)</span> with <span class="math inline">\(p\ge3\)</span>,</p>
+<p><span class="math display">\[
+g(p)=p'-p=D(p)-D(p-1).
+\qquad\text{(176.15)}
+\]</span></p>
+<p>For <span class="math inline">\(p\ge11\)</span> this is also the change in the number of visits in Addendum 173, equation (173.9). For example, admitting thirteen moves the first possible failure of integral identification from degree twelve to degree sixteen. The difference is the prime gap <span class="math inline">\(17-13=4\)</span>.</p>
+</section>
+<section id="multiplicity-at-every-resolution" class="level2">
+<h2 class="anchored" data-anchor-id="multiplicity-at-every-resolution">176.8 Multiplicity at every resolution</h2>
+<p><strong>Theorem 176.2.</strong> Write <span class="math inline">\(A_N(k)\)</span> for the number of commuting normalized integral families through degree <em>k</em>, up to one common integral change of basis, with the comparisons through <em>N</em>. For every <span class="math inline">\(N\ge2\)</span> and <span class="math inline">\(d\ge1\)</span>, each class through degree <span class="math inline">\(d-1\)</span> admits exactly <span class="math inline">\(g_N(d)\)</span> classes above it at degree <em>d</em>. Consequently</p>
+<p><span class="math display">\[
+\boxed{A_N(k)=\prod_{d=1}^{k}\gcd_{2\le a\le N}(a^d-1).}
+\qquad\text{(176.16)}
+\]</span></p>
+<p>Every such class lifts to full series at the same cutoff. This product counts the successive choices without assuming a decomposition of the group as a direct product.</p>
+<section id="proof-of-the-lifting-assertion" class="level3">
+<h3 class="anchored" data-anchor-id="proof-of-the-lifting-assertion">Proof of the lifting assertion</h3>
+<p>Represent each class by the unique rational <em>G</em> in (176.8) whose nonconstant coefficients lie in <span class="math inline">\([0,1)\)</span>. Multiplication by an integral unit adds an arbitrary integer to the next coefficient after lower coefficients have been fixed. This gives existence and uniqueness of the representative by induction.</p>
+<p>Given a representative through degree <span class="math inline">\(d-1\)</span>, set its temporarily unknown coefficient of degree <em>d</em> to zero and write <span class="math inline">\(B(a)=[h^d]\delta_a G\)</span>. The new coefficient <em>x</em> must satisfy</p>
+<p><span class="math display">\[
+B(a)+(1-a^d)x\in\mathbb Z\qquad(2\le a\le N).
+\qquad\text{(176.17)}
+\]</span></p>
+<p>Any two solutions differ by an element of <span class="math inline">\(\frac{1}{g_N(d)}\mathbb Z\)</span>, by Bézout’s identity. Conversely every such difference preserves (176.17). We must prove the simultaneous existence of <em>x</em>. Solving one congruence at a time without that proof would leave the product unjustified.</p>
+<p>Work first at one prime <em>r</em>, requiring the left side to lie in <span class="math inline">\(\mathbb Z_r\)</span>. The functions of <em>a</em> appearing at every fixed degree are rational polynomials in <em>a</em>, by the binomial expansion of <span class="math inline">\((1+h)^a\)</span>. For the multiplicative semigroup generated by <span class="math inline">\(2,\ldots,N\)</span>, lower coefficients remain integral because</p>
+<p><span class="math display">\[
+\delta_{ab}G=(\delta_aG)\,\phi_a(\delta_bG).
+\qquad\text{(176.18)}
+\]</span></p>
+<p><strong>When <span class="math inline">\(r\le N\)</span></strong>, choose <em>x</em> to make the degree-<em>d</em> coefficient at <span class="math inline">\(a=r\)</span> zero. For any <em>a</em>, compare the degree-<em>d</em> coefficients of (176.18) for <span class="math inline">\(ra\)</span> and <span class="math inline">\(ar\)</span>. All lower terms are integral at <em>r</em>. The possibly nonintegral coefficient at <em>a</em> is multiplied in the difference by <span class="math inline">\(1-r^d\)</span>, an <em>r</em>-adic unit. It must therefore be integral at <em>r</em>.</p>
+<p><strong>When <span class="math inline">\(r&gt;N\)</span></strong>, the prime <em>r</em> is odd. We can work with a single finite modulus. Write <span class="math inline">\(v_r\)</span> for the exponent of <em>r</em> in a rational number, with <span class="math inline">\(v_r(0)=+\infty\)</span>. Choose <span class="math inline">\(e\ge0\)</span> such that <span class="math inline">\(r^e B(X)\)</span> has coefficients integral at <em>r</em>. Set</p>
+<p><span class="math display">\[
+t=v_r(2^d-1),\qquad m=e+t+1.
+\]</span></p>
+<p>The products of the available multipliers modulo <span class="math inline">\(r^m\)</span> form a subgroup of the finite cyclic group of units. Choose an actual product <span class="math inline">\(u&gt;1\)</span> representing a generator. Some positive power of <em>u</em> represents 2. If <span class="math inline">\(u^d\)</span> were 1 modulo <span class="math inline">\(r^{t+1}\)</span>, then <span class="math inline">\(2^d\)</span> would be 1 there as well. Thus <span class="math inline">\(v_r(u^d-1)\le t\)</span>.</p>
+<p>Set <span class="math inline">\(x=B(u)/(u^d-1)\)</span>. The polynomial <span class="math inline">\(F(X)=B(X)+(1-X^d)x\)</span> vanishes at <em>u</em>, and <span class="math inline">\(r^{e+t}F(X)\)</span> has coefficients integral at <em>r</em>. The product identity (176.18) and the integrality of the lower degrees imply that <span class="math inline">\(F(u^j)\)</span> is integral at <em>r</em> for every positive <em>j</em>.</p>
+<p>Every available <em>a</em> is congruent to some <span class="math inline">\(u^j\)</span> modulo <span class="math inline">\(r^m\)</span>. Consequently <span class="math inline">\(F(a)-F(u^j)\)</span> is divisible at <em>r</em> by <span class="math inline">\(r^{m-e-t}=r\)</span>. This single choice of <em>x</em> makes every required coefficient integral at <em>r</em>.</p>
+<p><strong>One rational choice.</strong> Only finitely many primes occur in the denominators of the <span class="math inline">\(B(a)\)</span> in (176.17). At the others one may choose zero locally. At the exceptional primes prescribe the local <em>x</em> modulo <span class="math inline">\(\mathbb Z_r\)</span>. Multiply by a common denominator supported on those primes and apply the ordinary Chinese remainder theorem to the numerator. This gives one rational <em>x</em> satisfying every local requirement. A rational number integral at every prime is an integer, so (176.17) holds.</p>
+<p>There are exactly <span class="math inline">\(g_N(d)\)</span> representatives in <span class="math inline">\([0,1)\)</span>. Induction proves (176.16) and produces a full series along every successive choice of lifts.</p>
+</section>
+<section id="seven-continuations-of-one-class" class="level3">
+<h3 class="anchored" data-anchor-id="seven-continuations-of-one-class">Seven continuations of one class</h3>
+<p>At <span class="math inline">\(N=2\)</span> choose the degree-two class represented by <span class="math inline">\(G=1+h^2/3\)</span>. To retain one more degree, write <span class="math inline">\(G=1+h^2/3+xh^3\)</span> modulo <span class="math inline">\(h^4\)</span>. Substitution of <span class="math inline">\(\phi_2(h)=2h+h^2\)</span> gives</p>
+<p><span class="math display">\[
+\delta_2 G\equiv 1-h^2-\left(\frac43+7x\right)h^3\pmod{h^4}.
+\]</span></p>
+<p>There are seven permissible values in the chosen interval,</p>
+<p><span class="math display">\[
+x=\frac{2}{21}+\frac{j}{7},\qquad j=0,1,\ldots,6.
+\]</span></p>
+<p>The earlier coefficient determines the offset <span class="math inline">\(2/21\)</span>. The return at degree three determines the spacing <span class="math inline">\(1/7\)</span>. Even here the number of continuations alone would leave their positions undetermined.</p>
+</section>
+<section id="what-a-larger-enclosure-excludes" class="level3">
+<h3 class="anchored" data-anchor-id="what-a-larger-enclosure-excludes">What a larger enclosure excludes</h3>
+<p>If <span class="math inline">\(M&gt;N\)</span>, restriction from <em>M</em> to <em>N</em> is injective on classes. If two restrictions agree after an integral change of basis, apply that same change at every larger count. Their ratios at 2 now agree. Uniqueness in (176.8) forces their rational identifications, and hence every comparison through <em>M</em>, to agree. Thus exactly <span class="math inline">\(A_M(k)\)</span> of the <span class="math inline">\(A_N(k)\)</span> classes extend at that resolution.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 30%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Count boundary</th>
+<th style="text-align: right;">Classes through degree 9</th>
+<th style="text-align: right;">Through degree 10</th>
+<th style="text-align: right;">Through degree 12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">143</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>Through degree twelve at <span class="math inline">\(N=10\)</span>, the only factors of (176.16) exceeding one are <span class="math inline">\(g_{10}(10)=11\)</span> and <span class="math inline">\(g_{10}(12)=13\)</span>. Thus there are <span class="math inline">\(11\cdot13=143\)</span> classes. Including eleven removes the first factor. Including thirteen removes the second.</p>
+<p><strong>Corollary.</strong> In the normalized model over all primes, agreement of the two orders of comparison is necessary and sufficient for one common integral identification with the unit family.</p>
+<p>Necessity follows by substituting <span class="math inline">\(\delta_a g\)</span> into (176.7). For sufficiency fix a degree <em>k</em> and take <span class="math inline">\(N\ge k+1\)</span>. Equation (176.11) excludes every fractional coefficient through degree <em>k</em>. All these finite calculations use the same rational solution determined at two. Every coefficient of that one solution is therefore integral.</p>
+</section>
+</section>
+<section id="when-the-order-of-comparison-remains-readable" class="level2">
+<h2 class="anchored" data-anchor-id="when-the-order-of-comparison-remains-readable">176.9 When the order of comparison remains readable</h2>
+<p>Suppose the two orders need not agree. Can their disagreements be freely assigned?</p>
+<p>Retain all primes and allow comparisons</p>
+<p><span class="math display">\[
+C_p=t_p^{s_p}V_p,\qquad s_p\in\mathbb Z,\quad V_p\in U.
+\]</span></p>
+<p>Here <span class="math inline">\(s_p\)</span> prescribes the order along the first division divisor. The series <span class="math inline">\(V_p\)</span> has global integer coefficients. This is a restriction on the adic data. For distinct primes <span class="math inline">\(p,b\)</span> form the ratio of the two paths in <span class="math inline">\(\mathbb Q[[h]]\)</span>,</p>
+<p><span class="math display">\[
+E_{p,b}=\frac{C_p\,\phi_p(C_b)}{C_b\,\phi_b(C_p)}
+=\frac{\delta_b C_p}{\delta_p C_b}.
+\qquad\text{(176.19)}
+\]</span></p>
+<p>One common change of basis cancels from the ratio. Since <span class="math inline">\(t_p(q^b)=t_p(q)\Phi_{pb}(q)\)</span>, where <span class="math inline">\(\Phi_{pb}\)</span> is the cyclotomic polynomial for primitive roots of order <span class="math inline">\(pb\)</span>, the bare powers alone contribute <span class="math inline">\(\Phi_{pb}(q)^{s_b-s_p}\)</span>. Its value at <span class="math inline">\(q=1\)</span> is 1. Thus <span class="math inline">\(E_{p,b}\in U\)</span> even when some orders are negative.</p>
+<p><strong>Theorem 176.3.</strong> Prescribe the integer orders <span class="math inline">\(s_p\)</span>. A table in <em>U</em> indexed by all pairs of primes arises from one family in (176.19) if and only if <span class="math inline">\(E_{p,p}=1\)</span>, <span class="math inline">\(E_{b,p}=E_{p,b}^{-1}\)</span> and every triple satisfies</p>
+<p><span class="math display">\[
+\boxed{\delta_r E_{p,b}\,\delta_p E_{b,r}\,\delta_b E_{r,p}=1.}
+\qquad\text{(176.20)}
+\]</span></p>
+<p>For the prescribed orders the family is then unique up to one common integral change of basis.</p>
+<p><strong>Proof.</strong> The operators <span class="math inline">\(\delta\)</span> commute on the multiplicative group of series with nonzero constant. Their contributions in (176.20) cancel in pairs. Divide the proposed table by the table of the bare powers <span class="math inline">\(t_p^{s_p}\)</span>. It suffices to construct the unit factors <span class="math inline">\(V_p\)</span>.</p>
+<p>Assume the construction agrees through degree <span class="math inline">\(d-1\)</span>. Divide the target table by the current table. Write <span class="math inline">\(e_{p,b}\)</span> for the degree-<em>d</em> coefficients of the remaining ratios and put <span class="math inline">\(a_p=1-p^d\)</span>. At that degree (176.20) gives</p>
+<p><span class="math display">\[
+a_r e_{p,b}+a_p e_{b,r}+a_b e_{r,p}=0.
+\]</span></p>
+<p>Choose finitely supported integers <span class="math inline">\(v_r\)</span> with <span class="math inline">\(\sum_r v_r a_r=1\)</span>. They exist because any prime dividing all <span class="math inline">\(1-p^d\)</span> would fail at its own comparison. In fact primes through <span class="math inline">\(d+1\)</span> suffice by the root count in §176.5. Put <span class="math inline">\(u_p=\sum_r v_r e_{p,r}\)</span>. Then</p>
+<p><span class="math display">\[
+a_bu_p-a_pu_b=e_{p,b}.
+\]</span></p>
+<p>Multiplying each <span class="math inline">\(V_p\)</span> by <span class="math inline">\(1+u_ph^d\)</span> gives precisely the missing coefficients simultaneously. The previous degrees are unchanged. Iterating constructs every series. The ratio of two solutions with the same orders belongs to <em>U</em> at each prime and satisfies (176.7). The all-prime conclusion of §176.8 supplies a common integral basis change. This proves the theorem.</p>
+<section id="a-failed-triple" class="level3">
+<h3 class="anchored" data-anchor-id="a-failed-triple">A failed triple</h3>
+<p>Prescribe <span class="math inline">\(E_{2,3}=q\)</span>, <span class="math inline">\(E_{2,5}=E_{3,5}=1\)</span>. Any two requirements can be met.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Requirements kept</th>
+<th style="text-align: center;"><span class="math inline">\(C_2\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(C_3\)</span></th>
+<th style="text-align: center;"><span class="math inline">\(C_5\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">(2, 3) and (2, 5)</td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(q\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">(2, 3) and (3, 5)</td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(q\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(q^2\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">(2, 5) and (3, 5)</td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The full prescription would require <span class="math inline">\(\delta_5q=q^{-4}=1\)</span>. The third comparison excludes what separate pairs admit. Conversely, in this sector (176.20) settles the question for the entire table. With the complete set of primes present, these triple conditions suffice at every degree.</p>
+<p>There is also a useful control on the role of the orders. For bare powers, equality of the two paths requires all the orders to agree. With the unit factors retained, the table <span class="math inline">\(E_{p,b}=1\)</span> is realizable for <strong>every</strong> prescribed order vector. Removing the unit factors can impose a false restriction on the multiplicities.</p>
+</section>
+</section>
+<section id="the-comparison-supplied-by-the-next-exterior" class="level2">
+<h2 class="anchored" data-anchor-id="the-comparison-supplied-by-the-next-exterior">176.10 The comparison supplied by the next exterior</h2>
+<p>The sufficiency proof at degree <em>d</em> uses the availability of enough primes to obtain the integer combination <span class="math inline">\(\sum_r v_ra_r=1\)</span>. The following example isolates that requirement.</p>
+<p>Retain only the primes 2, 3 and 5, with all prescribed orders zero. Use the normalized block <span class="math inline">\(B_7\)</span> of (176.12) and set</p>
+<p><span class="math display">\[
+A=B_7-\frac{h^6}{7},\qquad H=\frac{B_7}{A}.
+\]</span></p>
+<p>Here <span class="math inline">\(A\in U\)</span> and <em>H</em> begins with <span class="math inline">\(1+h^6/7\)</span>. Consider the <strong>rational</strong> comparisons <span class="math inline">\(C_2=1\)</span>, <span class="math inline">\(C_3=H\)</span>, <span class="math inline">\(C_5=1\)</span>. They produce the table</p>
+<p><span class="math display">\[
+E_{2,3}=(\delta_2H)^{-1},\qquad E_{2,5}=1,\qquad E_{3,5}=\delta_5H.
+\]</span></p>
+<p>Every entry belongs to <em>U</em> by (176.13) and the integrality of <em>A</em> and its inverse. The table satisfies the triple condition exactly. Does any family of <strong>integral</strong> comparisons produce it?</p>
+<p>All three ratios agree with 1 through degree five. If an integral realization existed, Theorem 176.1 at <span class="math inline">\(N=5\)</span> would let us remove all its lower coefficients with one integral change of basis. Write <span class="math inline">\(u_2,u_3\)</span> for its resulting degree-six coefficients. The coefficient of <span class="math inline">\(h^6\)</span> in <span class="math inline">\(E_{2,3}\)</span> would have to be</p>
+<p><span class="math display">\[
+(1-3^6)u_2-(1-2^6)u_3=-728u_2+63u_3.
+\]</span></p>
+<p>Every such value is divisible by seven. The actual coefficient in <span class="math inline">\((\delta_2 H)^{-1}\)</span> is <span class="math inline">\((2^6-1)/7=9\)</span>. The integral realization is impossible.</p>
+<p>The comparison with seven detects the failure directly. If a table extending these entries satisfied the triples through degree six, the construction in Theorem 176.3 would produce an integral realization through that degree. All primes through <span class="math inline">\(6+1\)</span> would be present. This contradicts the coefficient 9.</p>
+<p><strong>The original triple satisfies its compatibility equation at every degree. No assignment of its comparisons with seven can satisfy the enlarged set of triple conditions through degree six.</strong></p>
+</section>
+<section id="what-a-finite-resolution-can-conceal" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-finite-resolution-can-conceal">176.11 What a finite resolution can conceal</h2>
+<section id="a-distinction-first-visible-at-a-higher-degree" class="level3">
+<h3 class="anchored" data-anchor-id="a-distinction-first-visible-at-a-higher-degree">A distinction first visible at a higher degree</h3>
+<p>The first possible failure need not be the first actual failure of a particular pair. Let <em>P</em> be an omitted prime and <span class="math inline">\(j\ge1\)</span>. Put</p>
+<p><span class="math display">\[
+F_j(h)=\frac{\Phi_{P^j}(1+h)}{P},\qquad d_j=P^{j-1}(P-1).
+\]</span></p>
+<p>The numerator is monic of degree <span class="math inline">\(d_j\)</span> and reduces modulo <em>P</em> to <span class="math inline">\(h^{d_j}\)</span>, by the geometric sum for <span class="math inline">\(\Phi_{P^j}\)</span>. Its value at <span class="math inline">\(h=0\)</span> is <em>P</em>. Thus <span class="math inline">\(F_j\)</span> has its first fractional coefficient at degree <span class="math inline">\(d_j\)</span>. For every <em>a</em> relatively prime to <em>P</em>, the same divisibility argument as in (176.13) gives <span class="math inline">\(\delta_a F_j\in U\)</span>. The additional comparison at <em>P</em> fails integrality at degree <span class="math inline">\(d_j\)</span> because <span class="math inline">\(1-P^{d_j}\)</span> is prime to <em>P</em>.</p>
+<p>This shows that <strong>every prime is necessary</strong> for the conclusion of §176.8. Even if all the other primes are retained, <span class="math inline">\(F_1\)</span> still gives a counterexample at degree <span class="math inline">\(P-1\)</span>. More precisely, among nonempty sets of prime comparisons, the guarantee of one integral identification through degree <em>k</em> holds for every commuting normalized family exactly when all primes through <span class="math inline">\(k+1\)</span> are present. Sufficiency follows from the root count in §176.5 applied at each degree. Necessity follows by omitting any such prime and using <span class="math inline">\(F_1\)</span>.</p>
+<p>No fixed finite degree certifies extension of a full family to the missing prime. Even the order <em>P</em> of the first class in §176.5 is a statement about the truncated calculation. The polynomial <span class="math inline">\(B_P^m\)</span> has top coefficient <span class="math inline">\(P^{-m}\)</span> for every <span class="math inline">\(m&gt;0\)</span>. Its full class therefore has infinite order.</p>
+<p>For a fixed omitted prime, the first visible difference can therefore be postponed arbitrarily far. For example, at <span class="math inline">\(P=3\)</span> the following three normalized polynomials all give integral comparison ratios away from three.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 37%">
+<col style="width: 41%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Division order</th>
+<th style="text-align: right;">Degree of first fraction</th>
+<th style="text-align: right;">First fractional coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;"><span class="math inline">\(1/3\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"><span class="math inline">\(1/3\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;"><span class="math inline">\(1/3\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The last example passes the test through degree seventeen even at three. At degree eighteen the coefficient in the additional comparison has fractional part <span class="math inline">\(1/3\)</span>.</p>
+</section>
+<section id="a-different-identification-at-each-finite-test" class="level3">
+<h3 class="anchored" data-anchor-id="a-different-identification-at-each-finite-test">A different identification at each finite test</h3>
+<p>We now allow coefficients in separate local rings, while retaining regular normalized units. Each family already defines an object on one global line. We ask whether it can be identified with the unit object. Let <span class="math inline">\(U_p=1+h\mathbb Z_p[[h]]\)</span>. For a family <span class="math inline">\(C_p\in U_p\)</span>, (176.8) has a unique normalized solution <span class="math inline">\(G_p\in U_p\)</span> at each prime, since <span class="math inline">\(1-p^d\)</span> is a unit there. A single global identification exists precisely when, for every degree, all these local coefficients are the images of one integer.</p>
+<p>Take <span class="math inline">\(C_2=q^{-1}\)</span> and <span class="math inline">\(C_p=1\)</span> for odd primes. The local solutions are <span class="math inline">\(G_2=q\)</span> and <span class="math inline">\(G_p=1\)</span> at odd primes. One global series would have to give its linear coefficient both values 1 and 0. In this example the multipliers also have global expansions, so (176.19) is available and gives <span class="math inline">\(E_{2,3}=q^2\)</span>.</p>
+<p>Yet at any finite set of prime-power roots, there is one change of basis <span class="math inline">\(q^z\)</span> fitting all the values in that set. At a root of order <span class="math inline">\(p^j\)</span>, the value of <span class="math inline">\(q^z\)</span> depends only on <em>z</em> modulo <span class="math inline">\(p^j\)</span>. For depths <span class="math inline">\(J_p\)</span> it suffices to choose</p>
+<p><span class="math display">\[
+z\equiv 1\pmod{2^{J_2}},\qquad
+z\equiv 0\pmod{p^{J_p}}\quad(p\text{ odd}).
+\]</span></p>
+<p>The Chinese remainder theorem always supplies such an integer. Take all prime powers through <em>N</em>. Through ten, <span class="math inline">\(z=945\)</span> works modulo 2,520. Through eleven the least absolute value is 3,465. More generally any solution through <em>N</em> is a nonzero multiple of the odd part of <span class="math inline">\(R_N\)</span>, which grows without bound. The compatible residues define an idempotent in <span class="math inline">\(\widehat{\mathbb Z}=\prod_p\mathbb Z_p\)</span>, equal to 1 at two and 0 elsewhere. They satisfy <span class="math inline">\(z^2=z\)</span> at every finite resolution. The only ordinary integers with that property at all resolutions are 0 and 1, and neither satisfies the prescribed residues.</p>
+<p>The table gives the least absolute representatives for the exponent in this example. The odd part of <span class="math inline">\(R_N\)</span> requires the same exponent to vanish at all the indicated odd prime powers. Its residue at the largest power of two must remain one.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 26%">
+<col style="width: 25%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Counts through <span class="math inline">\(N\)</span></th>
+<th style="text-align: right;">Joint period <span class="math inline">\(R_N\)</span></th>
+<th style="text-align: right;">Odd part of <span class="math inline">\(R_N\)</span></th>
+<th style="text-align: right;">Exponent <span class="math inline">\(z\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;"><span class="math inline">\(-3\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;"><span class="math inline">\(-15\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">105</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2,520</td>
+<td style="text-align: right;">315</td>
+<td style="text-align: right;">945</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">27,720</td>
+<td style="text-align: right;">3,465</td>
+<td style="text-align: right;">3,465</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">360,360</td>
+<td style="text-align: right;">45,045</td>
+<td style="text-align: right;"><span class="math inline">\(-135{,}135\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The witnesses can differ as integers while agreeing on every earlier periodic reading. The next test asks whether keeping more than the values at the roots repairs this failure.</p>
+<p><strong>Finite orders of expansion at the division divisors.</strong> For each selected prime take depth <span class="math inline">\(J_p\)</span> and precision <span class="math inline">\(e_p\)</span> and put</p>
+<p><span class="math display">\[
+W_p=\frac{(1+h)^{p^{J_p}}-1}{h}
+=\prod_{j=1}^{J_p}\Phi_{p^j}(1+h).
+\]</span></p>
+<p>For any finite collection of primes and any normalized local family, seek one <span class="math inline">\(g\in U\)</span> and local series <span class="math inline">\(b_p\in\mathbb Z_p[[h]]\)</span> satisfying</p>
+<p><span class="math display">\[
+g-C_p\phi_p(g)=hW_p^{e_p}b_p.
+\qquad\text{(176.21)}
+\]</span></p>
+<p>For <span class="math inline">\(J_p,e_p\ge1\)</span> the two new entries at degree <span class="math inline">\(d\ge1\)</span> are <span class="math inline">\(g_d\)</span> and the coefficient of <span class="math inline">\(h^{d-1}\)</span> in <span class="math inline">\(b_p\)</span>. Their multipliers are <span class="math inline">\(1-p^d\)</span> and <span class="math inline">\(p^{J_pe_p}\)</span>. Choose the integer <span class="math inline">\(g_d\)</span> by simultaneous congruences modulo <span class="math inline">\(p^{J_pe_p}\)</span>, since the first multiplier is a unit at <em>p</em>. Division determines the next coefficient of each <span class="math inline">\(b_p\)</span>. Iteration solves (176.21). This proves exact agreement to every requested finite order at the selected divisors, in the regular rings before puncturing.</p>
+<p>A complete germ, an exact coefficient at the origin and a finite reading at a division divisor are different questions. For instance, the two exact linear coefficients at the origin already refute a global identification in the example. The finite tests here concern different data from the truncations at <span class="math inline">\(h=0\)</span> in Theorem 176.1.</p>
+<p><strong>A boundedness criterion.</strong> Along nested finite tests exhausting the primes and depths, one common <em>g</em> exists if and only if witnesses to (176.21) can be chosen with each fixed coefficient bounded in ordinary absolute value independently of the test. Sufficiency follows by selecting a subsequence constant successively in each integer coefficient. For fixed <em>i</em>, the coefficient <span class="math inline">\(\binom{p^J}{i+1}\)</span> of <span class="math inline">\(W_p\)</span> is divisible by at least <span class="math inline">\(p^{J-v_p(i+1)}\)</span> for sufficiently large <em>J</em>, where <span class="math inline">\(v_p\)</span> counts the powers of <em>p</em> in an integer. Hence every fixed coefficient of the right side of (176.21) tends to zero <em>p</em>-adically. The limiting coefficients give exact equality at every prime. Necessity follows by using the exact <em>g</em> throughout. Bounds may depend on degree.</p>
+<p>This illustrates the distinction in <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-174-what-makes-a-distinction-readable.html">Addendum 174, §174.4</a> between every finite record having a realization and one realization carrying the whole record. Here a bound is a further condition in the chosen basis. The proof uses congruences and bounded integer coefficients. It makes no inference about logical undecidability.</p>
+</section>
+<section id="the-determinant-can-erase-the-entire-difference" class="level3">
+<h3 class="anchored" data-anchor-id="the-determinant-can-erase-the-entire-difference">The determinant can erase the entire difference</h3>
+<p>The test of agreement with the unit family has a matrix version. Take square matrices <span class="math inline">\(C_p\)</span> with entries in <span class="math inline">\(\mathbb Z[[h]]\)</span> and <span class="math inline">\(C_p(0)=I\)</span>. Require the ordered equality in (176.7). The recursion for <span class="math inline">\(G=C_p\phi_p(G)\)</span> uses the scalar <span class="math inline">\(1-p^d\)</span> on each new matrix entry. The uniqueness argument of §176.4 gives one rational matrix <em>G</em>, and integrality at its own prime follows at every <em>p</em>. Thus <em>G</em> is integral, with invertible constant <em>I</em>.</p>
+<p>Let <em>E</em> be the <span class="math inline">\(2\times2\)</span> matrix whose only nonzero entry is 1 in row one, column two. For any <span class="math inline">\(k\ge1\)</span> take</p>
+<p><span class="math display">\[
+C_2=I+\big(h^k-\phi_2(h)^k\big)E,\qquad
+C_p=I\quad(p\ne2).
+\]</span></p>
+<p>Every determinant equals 1. The difference of the paths at 2 and 3 first appears in the upper right entry at degree <em>k</em>, with coefficient <span class="math inline">\((1-2^k)(1-3^k)\)</span>. Reducing each comparison to a determinant erases the distinction at every degree. The classification by the scalar ratios (176.19) has not been assumed for arbitrary matrices.</p>
+</section>
+</section>
+<section id="area-before-radius" class="level2">
+<h2 class="anchored" data-anchor-id="area-before-radius">176.12 Area before radius</h2>
+<p>Each of the eleven visits in §176.1 preserves the relationship through ten. The visits differ in their positions within the next count. For each original place, one visit carries every pair at that place. Choosing a separate visit for each pair would discard the fact that they belong to a common occurrence.</p>
+<p>The same distinction enters arithmetic through the choice of basis. One may ask whether each comparison admits an identification, whether every finite collection of readings admits one, or whether one identification carries the complete family. In §176.11 the family with <span class="math inline">\(C_2=q^{-1}\)</span> passes every finite periodic test. Its first coefficient already excludes a single identification across all primes.</p>
+<p>The order of construction is the one used in Addenda 105, 122 and 153. The enclosing relationship specifies which comparisons belong to a single realization. Its multiplicity can then be counted. In Addendum 175, retaining only an average removes a contribution to the height of a reading. Here a common return moves each selected position while leaving the selection of all positions unchanged. The coefficient <span class="math inline">\(1/P\)</span> records the one fixed selection in the unit used for the families of translates.</p>
+<p>Increasing the degree and enlarging the enclosure therefore answer different questions. Increasing the degree can distinguish assignments previously identified. Enlarging the enclosure can exclude assignments previously distinguishable. At degree twelve the number of classes falls from 143 to 13 to 1 as the boundary moves from ten to eleven to thirteen.</p>
+<p>The arithmetic construction uses a specified multiplicative rule, expansion at <span class="math inline">\(q=1\)</span> and integral changes of basis. General local coefficients at different primes carry no prescribed common rational expansion. The results leave open the construction of the general arithmetic space envisaged by Scholze and its differentials.</p>
+<p><strong>What must agree across all primes is the identification of the underlying relationship.</strong> When the two orders of comparison represent the same assignment, their agreement suffices in the normalized model. When the orders remain distinguishable, the differences themselves must be jointly realizable. For the rank-one families of Theorem 176.3, the condition on every triple is both necessary and sufficient when all primes are included.</p>
+</section>
+<section id="finite-verification" class="level2">
+<h2 class="anchored" data-anchor-id="finite-verification">Finite verification</h2>
+<p>The proofs above apply to the stated ranges. The following independent counts and coefficient calculations test their constructions.</p>
+<ul>
+<li>For <span class="math inline">\(N=10\)</span> the recovery check used all 27,720 starting residues of the joint cycle, three adjacent places and 36 pairs per place. All 2,993,760 pair readings were recovered. The program also found the 32 possible locations of the three-place record in Addendum 173, §173.9.</li>
+<li>For <span class="math inline">\(N=8\)</span> through <span class="math inline">\(13\)</span> the translation check classified 153,594 nonempty selections, counted across the six experiments. It found 9,528 orbits of full length and six fixed selections, one complete selection per experiment.</li>
+<li>For each <em>N</em> from 2 through 200 the coefficient calculation located the first nontrivial common factor before testing the next-prime prediction. It also verified 253 polynomial divisions and 279 classes at the first possible failure over the tested prime boundaries.</li>
+<li>The program enumerated the integral comparison classes at six cutoffs. It tested the construction of comparison tables on six primes through degree twelve and checked the failure of extension to seven in §176.10 through the same degree.</li>
+</ul>
+</section>
+<section id="sources-and-scope" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-scope">Sources and scope</h2>
+<ol type="1">
+<li>R²D, <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md">Part I</a>, §§3.7–3.8 and Axiom 4. Recursive replacement and the continuations a boundary must preserve.</li>
+<li>Addenda <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md">105</a>, <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md">122</a> and <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-153-symplectic-pairing-from-enclosing-closure.md">153</a>. Enclosing priority and one common realization.</li>
+<li>Addenda <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-170-what-a-readability-horizon-conceals.md">170</a>, §§170.5–170.8, <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md">171</a>, §§171.7–171.9, and <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md">172</a>, §§172.5–172.8. Readability, recurrence and multiplication across count boundaries.</li>
+<li>Addendum <a href="https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md">167</a>, §§167.6–167.10. Multiplicity before geometry and the direction of explanation.</li>
+<li>Josh E. Baker, R²D <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html">Addendum 173</a>, §§173.2–173.9. Recovery from the next exterior, the prime gap and the unreadable starting place.</li>
+<li>Addendum <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-174-what-makes-a-distinction-readable.html">174</a>, §174.4. A permissible realization for each finite record and a common realization for the whole succession.</li>
+<li>Josh E. Baker, R²D <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-175-can-a-count-have-a-height.html">Addendum 175</a>, <em>Can a Count Have a Height?</em>, §175.4. The effect of retaining an average in place of the complete set of comparisons.</li>
+<li>Peter Scholze, <a href="https://www.math.uni-bonn.de/people/scholze/Rio.pdf"><em>p-adic geometry</em>, §9</a> and <a href="https://mathoverflow.net/questions/518553">discussion of shtukas over the integers</a>, December 2026.</li>
+<li>Alessandro Maria Masullo, <a href="https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L32853-L32901"><em>Arithmetic Deformations of Crystalline Cohomology</em></a>, revised December 13, 2026. See <a href="https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36130-L36216">the two types of restriction</a>, <a href="https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36218-L36283">definitions and the limitation of adic extension</a> and <a href="https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36428-L36466">action of a common basis</a>. Equation (176.7) is an additional condition introduced in this addendum.</li>
+<li>Keith Conrad, <a href="https://kconrad.math.uconn.edu/blurbs/gradnumthy/primepowerunitsandGLnQ.pdf"><em>Prime Powers Units and Finite Subgroups of <span class="math inline">\(\mathrm{GL}_n(\mathbb Q)\)</span></em></a>, Theorem 1.1 and Appendix A, for cyclicity of the unit groups used in §176.8.</li>
+</ol>
+<p>Masullo’s provisional construction supplies the distinction between adic and punctured comparisons. The common integral expansion and the requirement in (176.7) specify the first experiment in this addendum. Theorem 176.3 addresses the case in which (176.7) is relaxed.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../addenda/addendum-175-can-a-count-have-a-height.html" class="pagination-link" aria-label="R²D Addendum 175 — Can a Count Have a Height?">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">R²D Addendum 175 — Can a Count Have a Height?</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../addenda/addendum-177-what-did-boltzmann-count.html" class="pagination-link" aria-label="R²D Addendum 177 — What Did Boltzmann Count?">
+        <span class="nav-page-text"><span class="chapter-title">R²D Addendum 177 — What Did Boltzmann Count?</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
