@@ -1,7 +1,7 @@
 ---
 r2d_id: "addendum-173"
-title: "R²D Addendum 173 — What Is a Prime Number?"
-subtitle: "The Enclosing Recurrence Required to Recover a Distinction"
+title: "R²D Addendum 173 — Primes and Enclosing Recurrence"
+subtitle: "The Recovery of a Distinction from Larger Counts"
 source_type: "addendum"
 authority: "addendum"
 primitive_authority: false
@@ -13,384 +13,279 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-14"
-revision_date: "2026-12-14"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-14"
-promotion_basis: "explicit_author_authorization_2026-12-14"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
-**Josh E. Baker** · December 14, 2026  
+**Josh E. Baker** · Revised December 19, 2026  
 **Status** Author-approved for canon publication
 
-## 173.1 Did two and four agree?
+**A count greater than one is prime when each of its positions can occur with every joint position of all the smaller counts.** In R²D all these counts refer to one succession of occurrences. That common succession determines which positions can occur together.
 
-You have covered my readings of two and four. You will let me compare twenty-two and forty-four.
+<a id="did-two-and-four-agree"></a>
 
-“Did two and four agree?”
+## 173.1 The count of eleven at successive returns through ten
 
-Begin with one succession of occurrences. Mark every second occurrence, every third, every fourth and so on through every tenth. Begin all the counts together at zero. At any one occurrence two counts agree if both have a mark there or if neither does.
+I mark every second occurrence, every third occurrence and so on through every tenth occurrence. All the counts begin at zero. The first time they are all marked again is at 2,520. Every interval of 2,520 brings each count back to the position it occupied at the beginning of the interval.
 
-At twelve, two and four agree. Both are marked. At thirty-four, they differ. Only two is marked.
+In the count of eleven, the same interval advances the position by one. There are 229 elevens in 2,520 with one left over. I can therefore observe all eleven positions while returning each time to the same joint position of the counts through ten.
 
-Choose one of those two places without telling me which. Every 2,520 occurrences you will be back at the same place in all the counts through ten. Let the counts of twenty-two and forty-four run with them from the common beginning. Tell me only whether those two larger counts agree each time you revisit the chosen place.
+I call each observation a *visit*. **Eleven visits suffice to recover the agreements among the counts through ten from observations of larger counts alone.** Ten visits can leave a difference unresolved for any finite choice of larger counts.
 
-| Where you began | First ten visits | Eleventh visit |
-|:------------------------------|:---------------------------------:|:--------------------------------:|
-| 12 | Agree every time | Agree |
-| 34 | Agree every time | Differ |
+<a id="what-have-we-kept"></a>
 
-On the eleventh visit the two possible readings are at 25,212 and 25,234. Both are multiples of 22. Only the first is a multiple of 44.
+## 173.2 The record we recover
 
-I can now answer your question about two and four.
-
-You might reasonably object that I chose twenty-two and forty-four. Give me different counts and perhaps I could have answered sooner.
-
-Now choose any place in the succession. Give me as many larger counts as I like. Let me compare every one with every other. Let me look one occurrence before and one occurrence after the chosen place as well.
-
-> Can I always recover the distinction in fewer than eleven visits?
-
-## 173.2 What have we kept?
-
-Keep one common succession. The enclosing relationship specifies which marks can occur together. Once a place in the succession has been chosen, every count has its place. We cannot move one of the marks to make it agree with another.
-
-Let the original counts run from 2 through $N$. A position in a count of length $d$ is the remainder on division by $d$. A mark appears at position zero. The first positive number of occurrences that returns all the counts together is
+At occurrence $u$, the position of a count of length $d$ is the remainder on dividing $u$ by $d$. The count is marked at position zero. Two counts agree when both are marked or both are unmarked. The counts through $N$ return together after
 
 $$
-R_N=\mathrm{lcm}(2,3,\ldots,N).
+R_N=\mathrm{lcm}(2,3,\ldots,N)
 \qquad\text{(173.1)}
 $$
 
-The least common multiple measures one return of the relationship we have already specified.
+occurrences. One visit covers three successive places, $u-1,u,u+1$. Each subsequent visit advances all three by $R_N$. The first observation counts as one visit. Eleven visits span ten returns.
 
-At three consecutive places, record which pairs of original counts agree. Three places will let us recognize the arrival at a joint return, as we will see in §173.9. Retain the names of the pairs and the order of the three places. Cover the original record. We keep the interval between visits, $R_N$, but lose our place within it.
+The record to be recovered gives the agreement of every named pair from 2 through $N$ at each of the three places. The three places allow us to recognize a joint return (§173.9). The observations give only the agreements among counts from $N+1$ through a fixed finite limit $M$ at those same places on each visit. The starting position is unknown.
 
-Choose any finite larger boundary $M$. At each visit we may ask only which pairs of counts from $N+1$ through $M$ agree at those same three places. We have no readings between visits. All visits belong to one uninterrupted succession.
+Write $T(N)$ for the least number of consecutive visits that allows recovery at **every starting position** for some fixed choice of $M$.
 
-Write $T(N)$ for the least number of consecutive visits that lets us recover the original agreement record for **every starting place** using one fixed finite exterior. The first observation counts as one visit. Eleven visits span ten returns.
+<a id="why-did-twenty-two-and-forty-four-answer"></a>
 
-We have defined the experiment without specifying a prime number.
+## 173.3 The comparison of two and four
 
-## 173.3 Why did twenty-two and forty-four answer?
+The counts of 2 and 4 agree at occurrence 12. Both are marked. At 34 they differ because only 2 is marked. That difference persists at intervals of 2,520. Its effect on the larger counts 22 and 44 becomes readable on the eleventh visit.
 
-At every place that is a multiple of eleven, twenty-two is marked precisely when two is marked. Forty-four is marked precisely when four is marked. At every other place twenty-two and forty-four are both unmarked.
+| Start | First ten visits to 22 and 44 | Eleventh visit | Marks on that visit |
+|:------|:-----------------------------|---------------:|:--------------------|
+| 12 | Both unmarked | 25,212 | 22 and 44 |
+| 34 | Both unmarked | 25,234 | 22 only |
 
-Divide 2,520 by eleven. We have 229 whole groups and one occurrence left over. Each return through ten advances the count of eleven by that one place. In eleven visits we encounter every position in the count of eleven exactly once.
+Both starts leave remainder one on division by eleven. Ten returns bring that remainder to zero. At a multiple of eleven, 22 is marked precisely when 2 is marked, and 44 precisely when 4 is marked. The larger counts then reproduce the original agreement or disagreement.
 
-At one of those visits the comparison of twenty-two and forty-four reproduces the comparison of two and four. At the other ten visits the larger counts agree.
+<a id="can-we-recover-the-whole-relationship-at-once"></a>
 
-**A difference occurs once if the original counts differed. If they agreed, the difference never occurs.**
+## 173.4 One visit carries every pair
 
-## 173.4 Can we recover the whole relationship at once?
+Let $P$ be the first prime above $N$. It is the smallest length above $N$ relatively prime to $R_N$. Every intervening length has a prime factor already present in the counts through $N$.
 
-What did we require of eleven? At successive returns of the smaller relationship, we had to visit every position in the count of eleven before visiting any position twice.
+Successive advances by $R_N$ visit all $P$ positions exactly once before repeating. At exactly one of those visits the occurrence is a multiple of $P$. At that visit, for every $a$ from 2 through $N$, the count $aP$ is marked precisely when $a$ is marked. At every other visit all these larger counts are unmarked.
 
-For a count of length $m$, this happens exactly when $m$ and $R_N$ share no factor greater than one. If they share a factor, adding $R_N$ preserves the remainder on division by that factor. Some positions can never be visited.
-
-Which is the first length above $N$ with this freedom? Let $P$ be the first prime above $N$. Every integer strictly between $N$ and $P$ has a prime factor already present in $R_N$. The prime $P$ shares no such factor with $R_N$. Two visits can coincide in the count of $P$ only if the number of returns between them is a multiple of $P$.
-
-Take any two original counts $a$ and $b$. At a place $u$, write $D_{a,b}(u)=1$ if they differ and zero if they agree. Compare the two larger counts $aP$ and $bP$ over $P$ visits. Then
+Write $D_{a,b}(u)=1$ when $a$ and $b$ differ at $u$, and zero when they agree. The observations give
 
 $$
-\sum_{k=0}^{P-1} D_{aP,bP}(u+kR_N)=D_{a,b}(u).
+\sum_{k=0}^{P-1}D_{aP,bP}(u+kR_N)=D_{a,b}(u).
 \qquad\text{(173.2)}
 $$
 
-Why? Exactly once, $u+kR_N$ is a multiple of $P$. At that visit, $aP$ is marked if and only if $a$ is marked, and the same holds for $bP$ and $b$. At all the other visits both larger counts are unmarked.
+**Every pair at a given place is recovered through the same occurrence.** This is the condition of joint realization developed in Addendum 170. The place immediately before $u$ and the place immediately after it each have their own visit in the same group of $P$. The finite limit $M=NP$ suffices for the entire record.
 
-Now keep that one visit. Replace $a$ and $b$ with any other pair of original counts. **It is still the same visit.**
+<a id="what-if-we-let-every-larger-count-answer"></a>
 
-At that place the entire pattern of agreements among
+## 173.5 The limit of a shorter observation
 
-$$
-2P,3P,\ldots,NP
-$$
+The two starts in §173.3 establish a delay for one pair of larger counts. Other starts can produce the same delay for all pairs together, up to any finite limit chosen in advance.
 
-is the original pattern among
+For $N=10$, take two middle places with remainders 4 and 2 on division by 8. The count of 2 is marked at both. The count of 4 is marked only at the first. Both neighboring places are odd. We can choose the two starts so that, for ten visits, every larger count through the specified limit is unmarked in the middle. At each neighboring place the two records can also agree throughout those visits.
 
-$$
-2,3,\ldots,N.
-$$
+Appendix A constructs these two starts for every $N\ge8$ and every finite $M>N$. Even the individual marks outside the original boundary can agree for $P-1$ visits while an original pair differs.
 
-The three successive places are carried at three different visits within the same group of $P$. A boundary through $NP$ therefore suffices.
+<a id="what-changed-when-eleven-came-inside"></a>
 
-Addendum 170 asked whether separately readable distinctions could belong to one realization. Here we have recovered every pair at a given place through a common occurrence. We could have counted all the differences correctly and still missed this fact.
+## 173.6 The minimum number of visits
 
-> At each place, every pair is recovered at the same visit.
-
-Could several larger counts, each supplying only part of what we need, answer sooner together?
-
-## 173.5 What if we let every larger count answer?
-
-Return to the counts through ten. We are looking for two possible places where two and four give different relationships. This time we are free to choose the places after the outer limit of the comparison has been specified.
-
-Choose two middle places that leave remainders four and two on division by eight. Both places are even. Only the first is a multiple of four. Their neighbors on either side are odd.
-
-Can we arrange for every larger count to give the same readings in both cases for ten visits? We can. Here is the construction for every $N\ge8$.
-
-Let $q$ be the largest power of two through $N$ and put $d=q/2$. For any finite $M>N$, choose two middle places $u$ and $v$ by the following remainders. Use one condition for each indicated odd prime $r$.
-
-| Divide by | At $u$ | At $v$ |
-|:-------------------------------------------------------|:--------------------:|:--------------------:|
-| The power of two $q$ | $d$ | $d/2$ |
-| Largest power of $r$ through $M$, odd $r\le N$ | 1 | 1 |
-| Largest power of $r$ through $M$, $N<r\le M$ | $-(P-1)R_N$ | $-(P-1)R_N$ |
-
-The last row uses a negative representative of the remainder. The divisors in the table are powers of different primes. The Chinese remainder theorem guarantees one simultaneous choice for each column.
-
-At every visit both middle places are marked by 2. Only the first is marked by $d$. At the two neighboring places all even counts are unmarked and all odd counts agree between the two realizations.
-
-At the middle, no old odd prime divides either place. Number the first $P-1$ visits from $k=0$ through $P-2$. At visit $k$ the last row becomes $(k-P+1)R_N$ modulo $r$. A new prime $r$ is at least $P$. It divides neither $R_N$ nor the nonzero factor of magnitude less than $P$. Neither place is a multiple of $q$, so no larger power of two can mark it either.
-
-Every count above $N$ through $M$ is therefore unmarked at the middle for all $P-1$ visits. Even the individual exterior readings are identical throughout the three places. The old agreement of 2 with $d$ differs.
-
-On visit $P$ the last row becomes zero modulo $P$ whenever the exterior includes $P$. If it extends through $dP$, then $2P$ and $dP$ agree in the first realization and differ in the second. Through ten, these are precisely twenty-two and forty-four.
-
-For any finite exterior we can conceal the distinction for $P-1$ visits. By (173.2) we can recover every pair in $P$.
-
-## 173.6 What changed when eleven came inside?
-
-**The next prime is the least number of visits that guarantees recovery of the original three-place relationship from the exterior, wherever we begin.**
-
-For the comparison defined in §173.2,
+The recovery in §173.4 and the limit in §173.5 give the exact result
 
 $$
-T(N)=\min\lbrace p>N:p\text{ is prime}\rbrace,\qquad N\ge8.
+T(N)=\min\{p>N\mid p\text{ is prime}\},\qquad N\ge8.
 \qquad\text{(173.3)}
 $$
 
-| Original counts through | Occurrences in one return | Visits required for recovery |
-|:-----------------------------:|---------------------------------:|----------------------------------:|
+| Counts through | Occurrences per return | Visits required |
+|:---------------|-----------------------:|----------------:|
 | 8 | 840 | 11 |
-| 9 | 2,520 | 11 |
-| 10 | 2,520 | 11 |
-| 11 | 27,720 | 13 |
-| 12 | 27,720 | 13 |
+| 9 or 10 | 2,520 | 11 |
+| 11 or 12 | 27,720 | 13 |
 | 13 | 360,360 | 17 |
 
-Include eleven among the original counts. The eleven visits that allowed us to read the relationship through ten now occupy eleven different places in one return through eleven.
+Including eleven in the original relationship changes the interval between visits.
 
 $$
 R_{11}=11R_{10}.
 \qquad\text{(173.4)}
 $$
 
-Visit the same place again after 27,720 occurrences. Where is eleven? Exactly where we left it. Begin at twelve or at thirty-four. Twenty-two and forty-four will now agree on every visit. We can wait as long as we like.
+At intervals of 27,720 the count of eleven remains fixed. At the two starts in §173.3 the counts of 22 and 44 now remain unmarked indefinitely. The counts of 26 and 52 recover the comparison of 2 and 4 in thirteen visits.
 
-To recover the comparison of two and four we can now use twenty-six and fifty-two. The count of thirteen runs through all thirteen of its positions while the counts through eleven keep returning to the same place.
-
-This gives us two readings of one number. For every prime $p\ge11$,
+For any prime $p\ge11$,
 
 $$
 T(p-1)=p=\frac{R_p}{R_{p-1}}.
 \qquad\text{(173.5)}
 $$
 
-Read from the smaller boundary, $p$ counts visits. Read from the larger boundary, $p$ counts the complete returns of the smaller relationship carried in one return of the larger.
+At the smaller boundary, $p$ counts visits. At the larger boundary, it counts the complete returns of the smaller relationship in one enclosing return. Each visit begins one such interval. Completing the last interval restores the joint position at the first visit. This is the common assignment of a multiplier described in Addendum 172.
 
-Each visit begins one whole return. Completing the last return brings us back to the first visit. This is the common assignment that Addendum 172 requires of a multiplier.
+<a id="what-is-a-prime-number"></a>
 
-Equation (173.3) also gives an operational test. For $n\ge9$, $T(n)>T(n-1)$ holds precisely when $n$ is prime.
+## 173.7 Primality as complete compatibility
 
-**Eleven remains prime. What changes is which relationship eleven can make readable.**
-
-## 173.7 What is a prime number?
-
-Can we say what a prime is without first asking how it can be divided?
-
-Hold the entire count through ten at one of its 2,520 positions. Which positions of eleven can occur there?
-
-All eleven. Choose a different position in the count through ten. Again, all eleven. In one return through eleven, each of the 2,520 positions occurs with each of the eleven positions exactly once.
-
-Try twelve. If the count through eleven is at its origin, can twelve be one place beyond its origin? Two would have to be both at its origin and one place beyond it. In fact, twelve divides 27,720. At any given position through eleven, only one position of twelve is permissible.
-
-**Definition of a prime.** A whole count greater than one is prime when every position of that count is compatible with every position of the **complete preceding relationship**.
-
-Here compatibility asks whether the two positions occur together somewhere in the common succession. The preceding relationship includes every length from 2 through $n-1$. At the beginning, take $R_1=1$.
+The usual definition of a prime concerns its factors. The R²D definition concerns the positions permitted together in one occurrence. These definitions agree for every integer greater than one. With $R_1=1$,
 
 $$
 n\text{ is prime}\quad\Longleftrightarrow\quad R_n=nR_{n-1},\qquad n\ge2.
 \qquad\text{(173.6)}
 $$
 
-Why must we keep the *complete* preceding relationship? Compare four with three alone. Every position of four occurs with every position of three. Restore two. We now distinguish six positions in the preceding relationship. At each of the six, only two positions of four are possible. Four cannot be prime merely because we have forgotten two.
-
-To prove the equivalence, return to any one position of the preceding count. Each return advances the new count by $R_{n-1}$ places. The first repeated pairing is a joint return. The number of different positions visited before that return is
+At any fixed joint position through $n-1$, each return advances the new count by $R_{n-1}$. The number of positions of $n$ visited before the first repeat is
 
 $$
 \frac{R_n}{R_{n-1}}=\frac{n}{\gcd(n,R_{n-1})}.
 \qquad\text{(173.7)}
 $$
 
-If $n$ has a proper divisor greater than one, that divisor is already among the preceding counts. Both positions must agree on the remainder it assigns. If $n$ is prime, no earlier length contains that factor. All $n$ positions are visited before any repeats. This proves (173.6), including the small primes.
+A proper divisor greater than one is already among the preceding counts. Its position restricts the new count to positions with that same remainder. A prime shares no such divisor with the preceding counts, so all its positions occur.
 
 | New count | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-|:---------------------------|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|-----:|
-| Positions permitted | 2 | 3 | 2 | 5 | 1 | 7 | 2 | 3 | 1 | 11 | 1 | 13 |
+|:----------|--:|--:|--:|--:|--:|--:|--:|--:|---:|---:|---:|---:|
+| Positions | 2 | 3 | 2 | 5 | 1 | 7 | 2 | 3 | 1 | 11 | 1 | 13 |
 
-> Read inward, a prime admits no decomposition into two smaller whole factors. Read across the boundary, it admits every pairing with the preceding relationship.
+The preceding relationship must be complete. Each position of 4 occurs with each position of 3. Including 2 fixes the parity of the occurrence. At each of the six joint positions of 2 and 3 only two positions of 4 remain possible. At the other extreme, 12 divides 27,720. A joint position through eleven fixes the position of twelve completely.
 
-## 173.8 What does a prime gap count?
+<a id="what-does-a-prime-gap-count"></a>
 
-Thirteen is followed by seventeen. What happened at fourteen, fifteen and sixteen?
+## 173.8 The meaning of a prime gap
 
-Keep the complete relationship through thirteen fixed. It returns after 360,360 occurrences. At each return, record which positions we can visit in each of the next four counts.
+A composite count can introduce a new distinction. The return of 360,360 occurrences through thirteen leaves 14 and 15 fixed. It moves 16 by eight places and 17 by eleven.
 
-| Count examined | Advance on each return | Positions visited | Total positions |
-|:-------------------:|----------------------------:|------------------------:|------------------------:|
+| Length | Advance per return | Positions visited | Total positions |
+|:-------|-------------------:|------------------:|----------------:|
 | 14 | 0 | 1 | 14 |
 | 15 | 0 | 1 | 15 |
 | 16 | 8 | 2 | 16 |
 | 17 | 11 | 17 | 17 |
 
-Fourteen and fifteen return to the same place. Sixteen alternates between two places eight apart. Seventeen visits every one of its places.
+Including sixteen doubles the period. Fourteen of its positions remain unavailable at any one position through thirteen. Seventeen admits every pairing.
 
-**There is a new distinction at sixteen.** The composite count doubles the period when it is included. Yet at any one place in the preceding relationship, fourteen of its sixteen positions remain unavailable.
-
-Let $p$ be a prime and let $g(p)$ be the distance to the following prime. Begin with the count through $p$. How far must we go before every position of a larger count can again occur with every position through $p$?
+For a prime $p$, the gap to the next prime is the distance to the first length that again permits every pairing with the counts through $p$.
 
 $$
-g(p)=\min\lbrace k\ge1:\gcd(p+k,R_p)=1\rbrace.
+g(p)=\min\{k\ge1\mid\gcd(p+k,R_p)=1\}.
 \qquad\text{(173.8)}
 $$
 
-The first such length must be prime. If it were composite, one of its prime factors would itself be greater than $p$ and would have met the condition sooner. Conversely, the next prime shares no factor with $R_p$. This gives a count of the gap for every prime.
-
-In the recovery experiment we can read the same gap a second way. By (173.3) and (173.5), for every prime $p\ge11$,
+A composite length meeting this condition would have a smaller prime factor above $p$ already meeting it. The first such length is therefore prime. For $p\ge11$ the same gap measures the increase in visits,
 
 $$
 g(p)=T(p)-p=T(p)-T(p-1).
 \qquad\text{(173.9)}
 $$
 
-We needed thirteen visits through twelve. Include thirteen and we need seventeen visits. Thus $g(13)=17-13=4$. Seventeen remains the required count through thirteen, fourteen, fifteen and sixteen. The gap also counts those four consecutive boundaries.
+Including thirteen raises the requirement from thirteen visits to seventeen. The four boundaries from thirteen through sixteen all require seventeen visits.
 
-> A gap counts how far we must go to recover complete freedom of pairing. A new distinction can become permissible within that gap.
+<a id="do-we-know-where-we-were"></a>
 
-## 173.9 Do we know where we were?
+## 173.9 A recovered record with 32 possible positions
 
-Recover all the agreements through ten at three successive places. How soon will the entire relationship return to its origin? The table lists every count marked at each place.
+The agreement of every pair at three consecutive places can be known while the distance to the next joint return remains uncertain. Two examples through ten give identical marks.
 
-| Places observed | First mark | Second | Third | Steps to joint return |
-|:----------------------------|:--------------:|:------------:|:-----------:|---------------------------:|
+| Three places | First | Second | Third | Steps from third to return |
+|:-------------|:------|:-------|:------|---------------------------:|
 | 501, 502, 503 | 3 | 2 | None | 2,017 |
 | 2,517, 2,518, 2,519 | 3 | 2 | None | 1 |
 
-The marks themselves can be recovered. The count of 2 alternates. Of its two possible starting assignments only one gives the count of 3 exactly one mark in three places. This fixes which side of every agreement pattern carries a mark.
+Pair agreements suffice to identify the marks here. The count of 2 alternates. Of its two starting assignments, only one gives 3 exactly one mark in three places. Once 2 is assigned, its agreement with every other count fixes all the marks.
 
-The very next occurrence returns the second realization to its origin. In the first, 504 is divisible by every length through ten except 5 and 10.
-
-This record occurs exactly 32 times in one return through ten. The middle place is even and misses four, leaving two positions in eight. The first place is a multiple of three and misses nine, leaving two positions in nine. Five and seven miss all three places, leaving two positions in five and four in seven. The requirements on six and ten are already satisfied. Since 8, 9, 5 and 7 are pairwise coprime, the choices can be made together.
+There are exactly 32 positions for this record in one return through ten. The respective numbers of choices modulo 8, 9, 5 and 7 give
 
 $$
 2\cdot2\cdot2\cdot4=32.
 \qquad\text{(173.10)}
 $$
 
-Each of the 32 places has a different distance to the next joint return. That return is readable from agreements alone. On two successive occasions of unanimous agreement, one place must be even. At that place 2 is marked, so every count is marked. Immediately before and after a joint return all counts are unmarked. Two places before it, 2 and 3 differ. The sequence *divided, unanimous, unanimous* therefore identifies the arrival at the joint return.
+Each position has a different distance to the next joint return. That return is recognizable from agreement alone. Two successive unanimous places include an even place where 2 is marked, so every count is marked there. Both neighbors of a joint return are unmarked. Two places before it, 2 and 3 differ. A divided reading followed by two unanimous readings therefore locates the return at the third place.
 
-The three-place record admits 32 distinguishable continuations to that return.
+**The record identifies 32 possible continuations without identifying the one we occupy.** All 32 can give identical observations at every visit, even if we extend the observations to any fixed finite limit. Appendix B gives the count and the reason for this remaining uncertainty.
 
-Could we identify the original place by reading a still larger exterior at these same visits? The largest powers of the four primes through ten are 8, 9, 5 and 7. All four miss all three places. So do all their higher powers. Those absences persist at every visit.
+<a id="what-does-the-riemann-hypothesis-measure"></a><a id="proof-of-what"></a>
 
-For any finite exterior, keep the positions of all newly introduced primes and their powers fixed while choosing any of the 32 old positions. The Chinese remainder theorem permits every choice. All composite marks follow from simultaneous marks of their prime power factors. The entire exterior record can therefore be the same for all 32.
+## 173.10 The distribution of changes in the recovery count
 
-> We have recovered the relationship that admits all thirty-two continuations. We can count them without knowing which one we occupy.
-
-## 173.10 What does the Riemann hypothesis measure?
-
-Suppose I give you only the sequence of minimum recovery counts. You have no table of primes. Can you count the primes through thirty?
-
-Begin at eight. Each time the number of visits required for recovery increases, count one. When the requirement goes from thirteen to seventeen, count one. The size of the increase gives the gap. The increase itself tells us we crossed one prime.
-
-Let $J(x)$ count these increases as the original boundary advances from 8 through $x$. Add the four primes already passed, 2, 3, 5 and 7. If $\pi(x)$ counts primes through $x$, we have, for $x\ge8$,
+For $n\ge9$, the required number of visits increases at $n$ exactly when $n$ is prime. Let $J(x)$ count the increases from the boundary 8 through $x$. The four primes through 8 give
 
 $$
-J(x)+4=\pi(x).
+J(x)+4=\pi(x),\qquad x\ge8,
 \qquad\text{(173.11)}
 $$
 
-Through thirty we see six increases, at 11, 13, 17, 19, 23 and 29. Six plus four gives ten primes.
+where $\pi(x)$ counts the primes through $x$. The six increases through 30 occur at 11, 13, 17, 19, 23 and 29. Together with the first four primes these give ten.
 
-Riemann related the count of primes to the zeros of the zeta function. His hypothesis states that every nontrivial zero has real part one half. Von Koch established an equivalent statement about the error in approximating the count of primes by a smooth integral. In the terms of our experiment that statement is
+The Riemann hypothesis places every nontrivial zero of the zeta function on the line with real part one half. By von Koch’s equivalence, in the present count the hypothesis takes the form
 
 $$
 J(x)=\int_2^x\frac{dt}{\log t}-4+O(\sqrt{x}\log x).
 \qquad\text{(173.12)}
 $$
 
-The estimate concerns the accumulated number of changes in the recovery requirement. It allows an error bounded, for sufficiently large $x$, by a fixed multiple of the square root of $x$ times its logarithm.
+This estimate concerns the accumulated number of increases. The exact recovery theorem identifies the events being counted. Establishing the stated bound on their distribution remains a separate problem.
 
-### Proof of what?
+<a id="where-did-the-geometry-come-from"></a>
 
-We could establish (173.12) and still ask why eleven had anything to do with recovering the agreement of two and four. We can also answer that question completely before making any estimate of the distribution of primes.
+## 173.11 Geometry of the permitted pairs
 
-In what sense is the R²D account more fundamental? In the order of explanation. We first establish what constitutes one distinction at the boundary. We can then count how often that distinction occurs and ask how far the accumulated count departs from a smooth estimate.
+The counts of 2 and 3 have six joint positions. Including 4 gives twelve occurrences in one return. Both tables locate each occurrence by its position in six and its position in four. The entries are occurrence numbers, beginning at zero.
 
-Equations (173.3), (173.6) and (173.9) are exact consequences of the common succession and the specified comparisons. They require no assumption about the zeros of the zeta function. Equation (173.12) expresses the Riemann hypothesis in those counts. The recovery argument alone supplies no bound of that size.
+| Six / Four | 0 | 1 | 2 | 3 |  | Six / Four | 0 | 2 | 1 | 3 |
+|:----------:|:-:|:-:|:-:|:-:|:-:|:----------:|:-:|:-:|:-:|:-:|
+| 0 | 0 | | 6 | | | 0 | 0 | 6 | | |
+| 1 | | 1 | | 7 | | 2 | 8 | 2 | | |
+| 2 | 8 | | 2 | | | 4 | 4 | 10 | | |
+| 3 | | 9 | | 3 | | 1 | | | 1 | 7 |
+| 4 | 4 | | 10 | | | 3 | | | 9 | 3 |
+| 5 | | 5 | | 11 | | 5 | | | 5 | 11 |
 
-> Before we can understand the significance of a distribution, we must be able to say what is distributed.
+Position 1 in six requires an odd occurrence. Position 0 in four requires an even one. Their common cell is empty because both readings refer to the same occurrence.
 
-## 173.11 Where did the geometry come from?
+Placing the even positions first on both axes turns the checkerboard into two rectangles. Occurrence 7 still has position 1 in six and position 3 in four. The succession alternates between the rectangles in one cycle of twelve. When we include 5, each of the twelve positions occurs with all five positions of the new count. The resulting table has sixty occupied cells and no blanks.
 
-Take the counts of two and three. They return together in six occurrences. Include four. We now have twelve occurrences in one complete return.
+<a id="have-we-been-counting-backward"></a>
 
-Give each position in six a row and each position in four a column. Enter the number of the occurrence that permits the two positions to be read together. Begin at zero. A blank means that the pairing never occurs.
+## 173.12 Area before radius
 
-| Six / Four | 0 | 1 | 2 | 3 |
-|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
-| 0 | 0 | | 6 | |
-| 1 | | 1 | | 7 |
-| 2 | 8 | | 2 | |
-| 3 | | 9 | | 3 |
-| 4 | 4 | | 10 | |
-| 5 | | 5 | | 11 |
+Two independently adjustable dials with six and four positions admit twenty-four pairings. When both start at zero and advance one place at each occurrence, twelve pairings remain possible. The shape of each dial is unchanged. The common advance supplies the relationship that accounts for every occupied cell.
 
-A checkerboard. Now put the even positions first along both edges. Follow occurrence seven. In both tables it belongs to position one in six and position three in four.
+In R²D the enclosing relationship defines the permissible count. We can then represent the count geometrically and measure how it changes as we enlarge the boundary.
 
-| Six / Four | 0 | 2 | 1 | 3 |
-|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
-| 0 | 0 | 6 | | |
-| 2 | 8 | 2 | | |
-| 4 | 4 | 10 | | |
-| 1 | | | 1 | 7 |
-| 3 | | | 9 | 3 |
-| 5 | | | 5 | 11 |
+**Through ten, eleven measures the visits required to recover the relationship. Through eleven, it measures the complete returns of that same relationship in one enclosing recurrence.**
 
-Two rectangles. Follow the occurrences in order from zero through eleven and back to zero. The succession passes from one rectangle to the other at every step. It makes one cycle.
+## Mathematical appendix
 
-Why is the cell for position one in six and position zero in four empty in both tables?
+### A. Identical observations at two starting positions
 
-Position one in six requires an odd occurrence. Position zero in four requires an even occurrence. Both counts refer to the **same occurrence**.
+Fix $N\ge8$ and any finite $M>N$. Write $q$ for the largest power of 2 through $N$ and $d=q/2$. For each odd prime $r\le M$, write $Q_r$ for its largest power through $M$. Choose the middle places $u$ and $v$ by the following remainders.
 
-Now include five in the complete relationship through four. Each of the twelve positions can occur with each of the five. The next table has sixty entries and no blanks.
+| Modulus | At $u$ | At $v$ |
+|:--------|:------:|:------:|
+| $q$ | $d$ | $d/2$ |
+| $Q_r$ for odd $r\le N$ | 1 | 1 |
+| $Q_r$ for $N<r\le M$ | $-(P-1)R_N$ | $-(P-1)R_N$ |
 
-**The difference between a prime and a composite count was already present in which places we could fill.**
+The moduli are pairwise coprime, so the Chinese remainder theorem supplies both starts. Since $q\ge8$, both middle places are even and only the first is divisible by $d$. The counts of 2 and $d$ agree at the first place and differ at the second. At both neighboring places all even counts are unmarked. All odd counts through $M$ have identical remainders in the two realizations at corresponding places on every visit.
 
-## 173.12 Have we been counting backward?
+In the middle, neither position is divisible by $q$ or by any odd prime through $N$. These exclusions persist because $q$ and the old primes divide $R_N$. At visit $k$, numbered from zero, the middle remainder modulo each new prime $r$ is $(k-P+1)R_N$. For $0\le k\le P-2$, the first factor has magnitude between 1 and $P-1$, and $r\ge P$ divides neither factor. Among counts of length at least 2, only powers of 2 below $q$ can be marked in the middle. Every count from $N+1$ through $M$ is therefore unmarked there.
 
-A machine can produce a proof we can verify and still leave us wondering what we have learned.
+The full exterior records coincide for $P-1$ visits. On visit $P$, if $M\ge dP$, the pair $2P,dP$ distinguishes the starts. Equation (173.2) guarantees recovery of every pair for $M=NP$.
 
-Perhaps the mathematics we can read is a projection of some larger, mysterious geometry. If we could see the whole geometry, would we understand why the smaller relationships take the forms they do?
+### B. The 32 continuations through ten
 
-Return to the blank in the table.
+For the record in §173.9 the middle place is even and misses 4, leaving two positions modulo 8. The first is divisible by 3 and misses 9, leaving two positions modulo 9. The three places miss both 5 and 7, leaving two and four choices respectively. The marks of 6 and 10 are already determined. The four moduli are pairwise coprime, giving (173.10).
 
-If I give you the checkerboard first, you can search for a larger geometry that explains its alternating pattern. Wrap the six positions around one circle and the four around another. Allow the circles to turn independently and all twenty-four pairings are possible. Start both at zero and advance them one place together at each occurrence. Now you recover exactly the twelve occupied places.
+The highest powers 8, 9, 5 and 7 all miss the three places. Every higher power of these primes also misses them at every visit. For a given finite exterior, fix the starting remainder modulo the highest power of each new prime through $M$. These choices are compatible with every one of the 32 original positions by the Chinese remainder theorem. A composite count is marked exactly when each of its prime power factors is marked. Consequently all exterior marks can coincide for all 32 positions throughout the observation.
 
-The circles are the same in both constructions. Where did you require them to turn together?
+<a id="references-and-canonical-connections"></a>
 
-**That is where you put the enclosing relationship back in.**
-
-Geometry can make a relationship visible. The two rectangles let us see the common count of two at a glance. The occurrence numbers preserve the succession even when we rearrange the rows and columns.
-
-**We have been counting backward when we begin with the form taken by the permitted occurrences and ask that form to supply the compatibility that permitted them.**
-
-Area before radius places the complete enclosing relationship first. In this example we can follow the construction in that order all the way from one common succession to the geometry of the count. What appeared mysterious in the geometry follows from the requirement that two readings belong to one occurrence.
-
-Through ten, eleven tells us how many times we must look to be sure we can recover the relationship. Through eleven, it tells us how many complete returns of that relationship belong to one enclosing recurrence.
-
-> We asked whether two and four agreed. Twenty-two and forty-four answered. Eleven tells us what made their answer possible.
-
-## References and canonical connections
+## Sources and canonical connections
 
 1. R²D, [Part I](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md), §§3.7–3.8 and Axiom 4. Recursive replacement and the continuations a boundary must preserve.
 2. Addenda [105](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md), [122](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md) and [153](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-153-symplectic-pairing-from-enclosing-closure.md). Enclosing priority and one common realization.
