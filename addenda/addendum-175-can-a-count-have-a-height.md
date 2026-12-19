@@ -117,9 +117,9 @@ On the second line I can discard the names of the rows copied and still retain $
 
 ## 175.5 A measure of the relationship among all four rows
 
-The horizontal records and the starting marks contribute different parts of the calculation. Dividing the rows into two pairs gives $2\cdot8^2=128$ horizontal records on each side. Only half the $128^2$ proposed combinations have matching parity. One bit of agreement joins the two sides. Every other division into two nonempty groups requires that same bit.
+When I divide the four rows into two pairs, each side admits $2\cdot8^2=128$ horizontal records. Common parity permits 8,192 of the 16,384 proposed pairings. The ratio of proposed to permitted pairings is two. Its base-two logarithm is one.
 
-The starting marks determine how far apart the rows can be in each accumulated record. At each integer level between the smallest and largest readings, the rows above that level must agree in parity with the rows below or at it. Summing one bit at each level gives the difference between the largest and smallest readings. This range measures all four readings together.
+The starting marks determine how far apart the rows can be in each accumulated record. At each integer level from the smallest reading up to the step before the largest, the rows above that level form one group and the remaining rows form the other. The same parity condition applies across every division into two nonempty groups. Each integer step therefore contributes one to the sum. The total is the difference between the largest and smallest readings.
 
 Theorems 175.1 and 175.2 in Appendix B extend the calculation to finite abelian codes and their translates. The mean range, or its weighted counterpart for a general code, gives the geometric value in *Arithmetic tensor geometry* after normalization and passage to the limit. Averaging can reduce this value. In the four-row example it is preserved exactly when every pairwise difference survives.
 
@@ -159,7 +159,7 @@ Adding rounds can move the ratio in either direction. Resolving more distinction
 
 In the first comparison the two rules assigned different beginnings to D. In the second, the rule for copying remained fixed and we changed the resolution of the reading. The first change doubled a height. The second removed a dimension.
 
-I can report a fractional occupancy of $1/3$ for each myosin motor and lose every indication of whether the motors were bound together. To measure their agreement I have to know which observations of one motor belong with which observations of the other. The common instant of measurement supplies that relationship.
+I see each motor bound once in three observations. If I preserve the pairing of the observations, I can tell whether I saw both motors bound at the same instant.
 
 **The enclosure establishes which differences can be counted together. Under the specified recurrence their mean square gives a squared distance. Its square root gives a length in the chosen unit.** This is the order of explanation in *area before radius*. A physical ruler, a clock and the dimension of physical space require further conditions.
 
@@ -264,7 +264,7 @@ Swapping an inverted adjacent pair increases the expression by the gap times a n
 
 Split $Z=X+W$ into projections of the means and residuals. Every residual is orthogonal to every group mean, so the Gaussian lists $X,W$ are independent. For fixed $x$, convexity gives $\mathbb E L_Y(x+W)\ge L_Y(x)$. If $W$ is constant within blocks almost surely, adding it preserves the seminorm. Otherwise the inequality is strict at zero and, by continuity, throughout a neighborhood of zero. Every centered Gaussian $X$ assigns that neighborhood positive probability. The variance of $W_i-W_j$ is the residual term in (175.3) for $f_i-f_j$, establishing the equality criterion. $\square$
 
-A single shared bit gives one block. A fully independent product gives singleton blocks and value zero. On a finite domain, successive refinements eventually stabilize. The full value need not have the additive increments of a squared distance.
+A single shared binary index gives one block. A fully independent product gives singleton blocks and value zero. On a finite domain, successive refinements eventually stabilize. The full value need not have the additive increments of a squared distance.
 
 ### C. Distance under coherent repetition
 
@@ -313,7 +313,7 @@ The recurrence of §175.2 also depends on its assumptions. Repeating the same si
 
 <a id="passing-from-stable-wire-lengths-to-a-complete-space"></a>
 
-**The limiting space.** For rational readings $x_i$ and a nonzero rational tensor $T$, evaluate at $mx_i$ for $m=j!$ large enough to clear denominators. Divide the scaled logarithm by $m p(\mathbf1)$. Theorem 175.3 gives convergence on wires. The value of a bit shared by all sites lies between the diameter and any spanning tree length. A decomposition of $T$ into $r$ simple tensors bounds its value between zero and $\log_2 r$ times that shared value.
+**The limiting space.** For rational readings $x_i$ and a nonzero rational tensor $T$, evaluate at $mx_i$ for $m=j!$ large enough to clear denominators. Divide the scaled logarithm by $m p(\mathbf1)$. Theorem 175.3 gives convergence on wires. The value of a binary index shared by all sites lies between the diameter and any spanning tree length. A decomposition of $T$ into $r$ simple tensors bounds its value between zero and $\log_2 r$ times that shared value.
 
 The rational lists and tensors are countable. Boundedness gives a common convergent subsequence by diagonal extraction. For positive limiting diameter, normalizing by the limiting shared value and exponentiating to base two gives a spectral point. Its identities and modular inequalities persist under limits. At zero diameter all the logarithmic values vanish. The [wire transport inequality](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L593-L630) extends the compatible values continuously to the completion, which is Euclidean by Theorem 175.3. The Gaussian formula fixes the code values on this space. All convergent subsequences agree on those values, giving convergence along the factorial sequence. The argument leaves the evaluation of arbitrary tensors open.
 
@@ -330,7 +330,7 @@ All rational tensor values in this system survive precisely when every pair pass
 
 <a id="the-direct-sum-obstruction"></a>
 
-**Direct sums.** At positions $0,1,2$ on a line, share one bit between the first two sites in one tensor and between the last two in another. Each tensor has value one and the bit common to all three sites has value two. Taking the direct sum in disjoint blocks gives rank three across each successive cut. Summing the cut values gives $2\log_2 3=\log_2 9$. Spectral additivity before taking the logarithm requires
+**Direct sums.** At positions $0,1,2$ on a line, the first two sites share a binary index in one tensor and the last two share a binary index in another. Each tensor has value one. A binary index shared by all three sites has value two. Taking the direct sum in disjoint blocks gives rank three across each successive cut. Summing the cut values gives $2\log_2 3=\log_2 9$. Spectral additivity before taking the logarithm requires
 
 $$
 2\log_2(2^{1/2}+2^{1/2})=3=\log_2 8.

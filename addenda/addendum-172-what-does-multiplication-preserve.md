@@ -174,7 +174,7 @@ Suppose one replacement takes three successive ticks of a subordinate clock. Spe
 
 After two ticks the clock records no completed replacement. Taken separately from a new beginning, the remaining tick also gives no completed replacement. Taken in succession the three ticks complete one.
 
-The distinction we lost by beginning again was our position in the replacement. A record of the first two ticks can preserve that distinction across the cut. The third tick then completes what the first two began.
+The third tick completes the replacement because all three ticks belong to the same succession. A record of the first two preserves our position within the replacement and lets us recognize its completion across the cut.
 
 The conversion from whole replacements to ticks distributes over addition. To count whole replacements in the other direction across an arbitrary cut, we have to carry the unfinished part. These are the two directions of the comparison in §171.9.
 

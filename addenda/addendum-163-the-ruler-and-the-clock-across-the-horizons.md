@@ -13,17 +13,17 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-08"
-revision_date: "2026-12-12"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-12"
-promotion_basis: "explicit_author_authorization_2026-12-12"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
 # R²D Addendum 163 — The Ruler and the Clock Across the Horizons
 
 *Observer-Relative Backgrounds, Faithful Reference Extension, and the Invariant Propagation Relationship*
 
-**Status:** Author-approved for canon publication — December 8, 2026; targeted revision approved December 12, 2026
+**Status:** Author-approved for canon publication — December 8, 2026 · Targeted revisions approved December 12 and 19, 2026
 **Canonical basis:** R²D Parts I–IV; Addenda 56, 58, 65, 69, 120, 131–132, 139, 141–147, 149, 153–155; companion Addenda 158–162.  
 **Scope:** Boundary-relative spatial and temporal references; local thermodynamic propagation; complementary horizon calibration; faithful native reference comparison; conditional one-dimensional Lorentz reconstruction; distinction between recursive-scale changes and inertial-frame changes; dimensional calibration and cosmological expansion.
 
@@ -158,7 +158,7 @@ R_j(n+1)=R_{j-1}(n).
 \qquad\text{(163.9)}
 $$
 
-This is a concrete witness of adjacent native distinction extension per recurrence comparison. Its cyclic finite domain requires its own successor relation; invertibility of an arbitrary finite cyclic phase map would not alone establish preservation of the chosen generator. The selected traveling owner does preserve that successor. A finite cyclic phase comparison witnesses local unit extension, but does not by itself establish the full ordered integer comparison of (163.7)–(163.8): an unwrapped comparison would require independently preserved oriented step or winding information. Identification of its two indices with the cosmic ruler and quantum clock remains a physical hypothesis.
+This is a concrete witness of adjacent native distinction extension per recurrence comparison. Its cyclic finite domain requires its own successor relation; invertibility of an arbitrary finite cyclic phase map would not alone establish preservation of the chosen generator. The selected traveling owner does preserve that successor. A finite cyclic phase comparison establishes local unit extension. The full ordered integer comparison of (163.7)–(163.8) also requires a separate count of oriented steps or windings. Identification of its two indices with the cosmic ruler and quantum clock remains a physical hypothesis.
 
 A common complete reference occurrence is another way of formulating faithful comparison. The encompassing owner may classify each complete occurrence once in both surviving projections without preserving subordinate identity in either. Independently identifying the native reference units with that occurrence would establish (163.8). Merely redefining the units to make the equality hold is a normalization convention, not a selection theorem. Whether an actual enclosing physical reference comparison independently requires the two faithful projections remains open.
 

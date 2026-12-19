@@ -1321,19 +1321,15 @@ $$\text{constraint~reduces~or~biases~admissible~realization}.$$
 
 Thus, causal efficacy does not require every cause to be a locally conserved substance. A boundary relation can be causally effective by determining which realizations remain compatible.
 
-### 9.32 Information Is Also a Projection Unless a Count Domain Is Specified
+<a id="information-is-also-a-projection-unless-a-count-domain-is-specified"></a>
 
-The word *information* is often treated as foundational across many disciplines. R²D requires more precision. Information about what? Distinguished by which boundary? Counted over which state domain? Without these specifications, information can become another projected abstraction promoted to primitive ontology.
+### 9.32 Reading Replacement from Below
 
-R²D begins instead with actual distinguishability:
+The boundary defines the distinctions and the compatible realizations we count.
 
 $$\text{boundary} \rightarrow \text{distinction} \rightarrow \text{possible~count}\text{.}$$
 
-Only afterward can those distinctions be normalized, encoded, or interpreted informationally. Thus:
-
-$$\text{information} = \text{possible~read~of~distinguishability},$$
-
-not the primitive source from which distinguishability itself must arise.
+We can describe what a measurement preserves through replacement in the language of information. Specifying the count domain makes that description precise. It leaves the direction of explanation unchanged.
 
 ### 9.33 Probability Has the Same Status
 
