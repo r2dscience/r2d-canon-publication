@@ -186,7 +186,7 @@ The next enclosure can distinguish the cycle in which a cut occurs. Four cycles 
 
 Cuts 0, 1, 2, 3 and 9 each occur twice. A binary distinction at each of those cuts identifies its place in the table.
 
-Cycles I and III both pass from cut 1 to cut 2. In both we have just reversed C. From cut 2 the next replacement ends at cut 13 in cycle I and at cut 3 in cycle III. The distinction was already available when we arrived at cut 1. We arrived from cut 0 in one cycle and from cut 5 in the other. We need to retain it through the replacement of C.
+Cycles I and III both pass from cut 1 to cut 2. In both we have just reversed C. From cut 2 the next replacement ends at cut 13 in cycle I and at cut 3 in cycle III. The enclosing cycle fixes which replacement follows C. We arrived at cut 1 from cut 0 in one cycle and from cut 5 in the other. To identify the successor at cut 2, our record must preserve that distinction through the replacement of C.
 
 Require each distinguishable position on the enlarged record to have one successor and to return in five steps over one traversal. Each cycle contributes five positions. Three cycles cannot cover the cuts by §171.6. The table attains the minimum of
 

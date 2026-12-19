@@ -13,17 +13,17 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-09"
-revision_date: "2026-12-09"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-09"
-promotion_basis: "explicit_author_authorization_2026-12-09"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
 # R²D Addendum 164 — Where Is Entropy Produced?
 
 *Stochastic Thermodynamics, Recursive Closure, and Enclosing Background*
 
-**Status:** Author-approved for canon publication — December 9, 2026  
+**Status:** Author-approved for canon publication — December 9, 2026 · Targeted revision approved December 19, 2026  
 **Canonical basis:** R²D Part I, §§3.3–3.10; Part II, Chapters 6–7, 11 and 16; Addenda 004–006, 100, 105, 107, 120, 122, 125, 158–162.  
 **Scope:** Native multiplicity and stochastic entropy; entropy production along a trajectory; physical location of irreversible change; stationary closure and enclosing occurrence; actomyosin motility and chemical turnover; reference-renewal curvature; experimentally independent thermal, mechanical and chemical reads.
 
@@ -142,11 +142,9 @@ x=25(2\pi r).
 \qquad\text{(164.6)}
 $$
 
-Where in the two configurations is the number twenty-five readable?
+The two snapshots alone cannot distinguish twenty-five revolutions from one. Both return the filament to the same angular position modulo $2\pi$. An unwrapped angular coordinate retains the winding count as an additional distinction.
 
-It is not a native state coordinate. A circular angular classification distinguishes position modulo $2\pi$. Its initial and final values may be identical. An unwrapped angular coordinate retains an additional winding count; introducing it changes the information retained by the comparison. A camera recording successive passages, an electronic counter or a mechanically coupled larger gear supplies such an enclosing record. Those records are not assumed to reside within the instantaneous filament configuration.
-
-This is not a claim that the revolutions did not occur in the absence of observation. The encompassing compatibility defines the mechanical occurrence. An observing instrument may retain that occurrence as a distinction. The instrument does not create the underlying actin motion by counting it.
+A camera recording successive passages, an electronic counter or a mechanically coupled larger gear can preserve that count. From the record I can reconstruct the number of turns. The enclosing compatibility that sustains the motion operates whether or not I record it.
 
 At steady state a completed chemically and mechanically readable return has
 

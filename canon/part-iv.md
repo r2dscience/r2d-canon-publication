@@ -13,6 +13,7 @@ semantic_amendments:
 - 'Part IV closing synthesis: structural architecture distinguished from domain-specific mapping burden'
 - 'Part IV final program: universality claim reframed as mapping program rather than re-test of primitive count grammar'
 - '2026-12-13 — Joint compatibility in counting invariance and matched cycles in physical frequency comparisons'
+- '2026-12-19 — Sections 9.32 and 10.64 distinguish the reading of replacement from the conditions that define it.'
 review_status: authoritative
 source_of_truth: true
 canon_revision: '2026-09-25'
@@ -7987,19 +7988,15 @@ $$\text{constraint~reduces~or~biases~admissible~realization}.$$
 
 Thus, causal efficacy does not require every cause to be a locally conserved substance. A boundary relation can be causally effective by determining which realizations remain compatible.
 
-### 9.32 Information Is Also a Projection Unless a Count Domain Is Specified
+<a id="information-is-also-a-projection-unless-a-count-domain-is-specified"></a>
 
-The word *information* is often treated as foundational across many disciplines. R²D requires more precision. Information about what? Distinguished by which boundary? Counted over which state domain? Without these specifications, information can become another projected abstraction promoted to primitive ontology.
+### 9.32 Reading Replacement from Below
 
-R²D begins instead with actual distinguishability:
+The boundary defines the distinctions and the compatible realizations we count.
 
 $$\text{boundary} \rightarrow \text{distinction} \rightarrow \text{possible~count}\text{.}$$
 
-Only afterward can those distinctions be normalized, encoded, or interpreted informationally. Thus:
-
-$$\text{information} = \text{possible~read~of~distinguishability},$$
-
-not the primitive source from which distinguishability itself must arise.
+We can describe what a measurement preserves through replacement in the language of information. Specifying the count domain makes that description precise. It leaves the direction of explanation unchanged.
 
 ### 9.33 Probability Has the Same Status
 
@@ -9387,9 +9384,9 @@ Spacetime is the mature geometry of a projected world.
 
 ### 10.64 Nor Is Information Primitive
 
-Information requires distinguishable alternatives and a count domain. Probability requires possible counts to normalize. Entropy requires multiplicity. Therefore, none can precede the boundary-defined distinction from which it is calculated. Thus, the **primitive is not information**.
+The boundary defines which alternatives are distinguishable and which realizations count together. Entropy requires their multiplicity. Probability requires a choice of counts and a total against which to normalize them.
 
-Information is a readable relation among distinctions. The primitive requirement is that there be distinctions to read.
+**R²D does not define information.** We use the word when we read top-down replacement from the bottom up.
 
 ### 10.65 The Primitive Is Recursive Counting
 

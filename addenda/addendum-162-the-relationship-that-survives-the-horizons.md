@@ -13,17 +13,17 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-08"
-revision_date: "2026-12-08"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-08"
-promotion_basis: "explicit_author_authorization_2026-12-08"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
 # R²D Addendum 162 — The Relationship That Survives the Horizons
 
 *Reciprocal Background, Retained Closure, and the Architecture of Fundamental Scaling Constants*
 
-**Status:** Author-approved for canon publication — December 8, 2026
+**Status:** Author-approved for canon publication — December 8, 2026 · Targeted revision approved December 19, 2026
 **Canonical basis:** R²D Parts I–IV; Addenda 36, 69, 72, 78–80, 109, 120, 131–132, 139, 141–143, 145–149, and 153–155; companion Addenda 158–161.  
 **Scope:** Complementary horizon readability; multiplicity-independent scaling; retained compatibility and reciprocal fluctuations; quadratic response and energetic calibration; joint retained-source and exported-background compatibility; refinement-invariant source response. Numerical derivation of the electromagnetic fine-structure constant is reserved for subsequent investigation.
 
@@ -33,7 +33,7 @@ Thermodynamics permits the two complementary sides of closure to be read togethe
 
 This addendum develops several explicit mathematical realizations of that proposition. A binary encompassing replacement that combines native domains while retaining their normalized aggregate occupancy changes the logarithmic compatibility deficit and reciprocal variance in opposite directions. Their product is asymptotically independent of multiplicity and is quadratic near the maximum of compatibility. The existing thermal calibration converts this relationship to a normalized energetic comparison when the energetic curvature of the reference is independently specified. The ideal hydrogenic and Keplerian physical dictionaries admit related quadratic binding-energy reads; the stationary Schwarzschild calibration supplies a separate exact example of spectral and mass-energy scaling. None of these physical correspondences is used to define the primitive count construction.
 
-Oriented intersection, reciprocal exchange, and complete cyclic phase symmetry admit normalized positive quadratic responses. Intersection preservation alone does not select a response magnitude. A finite joint retained-source and reciprocal-background domain further shows why absolute effective multiplicity cannot be identified with coupling without specifying the relevant readable classification. Normalizing source-conditioned compatible measures against their reciprocal background yields a quadratic response that survives changes in multiplicity whenever the relative compatibility is preserved. Its local source susceptibility is an independently defined Fisher-information-type count quantity.
+Oriented intersection, reciprocal exchange, and complete cyclic phase symmetry admit normalized positive quadratic responses. Intersection preservation alone does not select a response magnitude. A finite joint retained-source and reciprocal-background domain further shows why absolute effective multiplicity cannot be identified with coupling without specifying the relevant readable classification. Normalizing source-conditioned compatible measures against their reciprocal background yields a quadratic response that survives changes in multiplicity whenever the relative compatibility is preserved. The local source susceptibility follows from the change in the compatible measures relative to their reference.
 
 The central hypothesis is that fundamental scaling constants can be physical reads of relationships between the two sides of closure, preserved when those sides are no longer independently readable. Universality of the primitive law does not imply universality of its numerical coefficients: a coefficient is invariant under preservation of its defining relative compatibility, but may change when that compatibility changes. Thermodynamics exposes this distinction experimentally. At the horizons the corresponding enclosing conditions may not be independently accessible, so numerical calibration may require empirical measurement rather than deduction from primitive mathematics alone. This does not establish that every physical constant has that origin, select a unique electromagnetic source domain, or determine the numerical fine-structure constant.
 

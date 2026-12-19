@@ -8,15 +8,15 @@ review_status: "author_approved"
 indexable: true
 canon_revision_basis: "2026-09-25"
 date: 2026-11-22
-revision_date: "2026-12-08"
+revision_date: "2026-12-19"
 scope: "Finite boundary-owned factor types and complete-context product certificates; exact distinction between reclassification, native replacement, new composites, and independent multiplicative generators; count-only counterowner with identical W, Theta, and P; logarithmic projection of sums and products; conditional arithmetic-prime specialization and generator-rank staircase; limitations of cross-boundary coherence and physical-scale interpretation"
 primitive_authority: false
 addendum: 156
 text_status: "authoritative"
 publication_status: "approved_pending_deployment"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-08"
-promotion_basis: "explicit_author_authorization_2026-12-08"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 ---
@@ -25,7 +25,7 @@ source_format: "author_approved_markdown"
 
 *Faithful Multiplicative Compatibility, Contextual Indecomposability, and Discrete Logarithmic Projection*
 
-**Status:** Author-approved for canon publication — December 8, 2026
+**Status:** Author-approved for canon publication — December 8, 2026 · Targeted revision approved December 19, 2026
 **Canonical basis:** R²D Part I (September 25, 2026); especially Addenda 105, 107, 120, 122, 138–139, and 150–152.  
 **Result type:** Exact finite definitions, factor-certification theorem, counterexample, and conditional arithmetic reconstruction. The primitive canon does not, by itself, select the free multiplicative monoid of positive integers or identify prime counts with every physical change of scale.
 
@@ -112,7 +112,7 @@ $$
 
 The symbol $F_t$ denotes distinguishable native realizations at the selected boundary. It does not assert that one subordinate object persists across recursive changes of boundary.
 
-To preserve the enclosing owner's actual information, associate with $t$ the collection of complete comparison relations and response reads $\mathscr R_J(t)$ needed for the selected question. This collection may include admissibility/rejection, native target identification, visible peer classifications, and contextual continuation comparisons. It must be **specified by $J$**, not inferred from $w(t)$.
+For each $t$, let $\mathscr R_J(t)$ collect the comparison relations and response reads specified by the enclosure $J$ for the selected question. These may include which combinations are admitted or rejected, how native targets are identified, which peer classifications are visible and which continuations are compatible in each context. The count $w(t)$ alone cannot supply these relations.
 
 Two presented factor types are **$J$-equivalent**, written
 
@@ -129,7 +129,7 @@ when their complete owner supplies a bijective correspondence of native realizat
 2. The target native-identification/read map $\lambda_{t,u}:F_t\times F_u\to F_h$ is a bijection (no missing native realization and no counting of multiple presentations as distinct natives).
 3. The declared complete responses of $h$ are those of the corresponding joint pairs, including the peer/context distinctions required by $J$; the certificate is not obtained by joining incomplete projections and accepting spurious pairs.
 
-A certificate includes a comparison owner and its contextual read information. It does not mean that a product is universally admissible in every larger owner or physical context.
+A certificate identifies the comparison owner and the distinctions it preserves in each context. It does not mean that a product is universally admissible in every larger owner or physical context.
 
 For a certified product,
 

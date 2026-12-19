@@ -64,19 +64,23 @@ The observational inversion of [Addendum 105](https://github.com/r2dscience/r2d-
 
 The same distinction applies when a signal participates in the process. In a pump with an electrically operated valve, a voltage pulse can open the valve. The direction of flow depends on the pressure difference across it. Reversing that difference can reverse the flow through the open passage while the pulse remains identical. Our description of the pulse as an instruction to deliver fluid already assumes the organization of the pump and its surroundings.
 
-## 178.3 Information required for continuation
+<a id="information-required-for-continuation"></a>
 
-A record sufficient to continue a process can leave much of its history unresolved. Several different histories may admit the same next replacement.
+## 178.3 The distinctions a crew needs to choose a preparation
 
-The distinction between reconstruction and continuation leads to two precise results. To reconstruct all the choices available, the record must distinguish histories whenever their sets of choices differ. To make one choice, the histories left unresolved need only share one permissible response. The appendix gives the two criteria and verifies them in the count used in Addenda 171 and 172.
+A maintenance crew must prepare to remove one of four connections in a network. The network determines which preparations keep it in service. Several requests can admit the same preparation. The crew can act on a partial record whenever one preparation serves every request consistent with that record.
 
-For example, a maintenance crew may have to prepare for the removal of one of four connections while keeping a network in service. The network has two branches with two connections each. One preparation makes either connection on the first branch removable. A different preparation serves the second branch. With time for just one preparation, the crew needs to know the branch in advance. The exact connection can be identified later.
+The network has two branches with two connections each. One preparation makes either connection on the first branch removable. A different preparation serves the second branch. With time for just one preparation, the crew needs to know the branch in advance. The exact connection can be identified later.
 
-The distinction has to be available when it first affects the choice of a response. If the possible responses diverge later, the system needs access to the distinction by then. If a common response remains possible through completion, the system can dispense with that distinction altogether. A record that identifies the beginning after the process is over may be useful for reconstruction and arrive too late to help realize the process.
+To reconstruct all the choices available, the crew must distinguish requests whenever their sets of choices differ. To choose one preparation, the crew needs only a choice common to the requests still under consideration. The appendix gives the two criteria and verifies them in the count used in Addenda 171 and 172.
+
+If no single preparation serves all the remaining requests, the crew must distinguish enough of them to choose a suitable preparation by the deadline. The network imposes that requirement on the crew.
 
 ## 178.4 Information and the choice of a response
 
-In the network example each connection is equally likely to require replacement. The advance signal identifies the pair containing the requested number. Its two possible values designate the pair 1 and 2 or the pair 3 and 4. This reduces the number of equally likely possibilities from four to two. The mutual information between the request $X$ and signal $Y$ is one bit,
+In the network example each connection is equally likely to require replacement. The advance signal identifies the pair containing the requested number. Its two possible values designate the pair 1 and 2 or the pair 3 and 4. This reduces the number of equally likely possibilities from four to two.
+
+I can now use Shannon’s measure to describe how much the signal tells the crew about the request number. The mutual information between the request $X$ and signal $Y$ is one bit,
 
 $$
 I(X;Y)=H(X)-H(X\mid Y)=2-1=1.
@@ -181,7 +185,7 @@ $$
 
 In triangle ABC with CD attached, exchanging AC for BD makes CD removable while AB becomes indispensable. Repeating this operation on the new triangle when required maintains service with one link always indispensable.
 
-**Finite criterion.** Let $V$ be the finite set of presently acceptable decision records. Each record specifies the possible next observations, demands and outcomes for every underlying situation still consistent with the record. Define a complete round by the function to be renewed and its deadline.
+**Finite criterion.** We now test whether a crew choosing from the available records can keep the network in service through repeated demands. Let $V$ be the finite set of presently acceptable decision records. Each record specifies the possible next observations, demands and outcomes for every underlying situation still consistent with the record. Define a complete round by the function to be renewed and its deadline.
 
 Let $F(K)$ retain the records in $V$ admitting a next observation and a feasible response to each possible observation. The response must sustain the function throughout the round and end in $K$ for every covered demand and outcome. It may use new observations as they arrive. Indistinguishable histories require the same choice. Absence of warning counts as an observation.
 

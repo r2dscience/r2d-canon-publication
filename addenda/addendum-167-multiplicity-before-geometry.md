@@ -13,17 +13,17 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-13"
-revision_date: "2026-12-13"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-13"
-promotion_basis: "explicit_author_authorization_2026-12-13"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
 # R²D Addendum 167 — Multiplicity Before Geometry
 
 *Imposed Recursive Rules, Natural Enclosing Compatibility, and the Geometry of Readable Counts*
 
-**Status:** Author-approved for canon publication — December 13, 2026  
+**Status:** Author-approved for canon publication — December 13, 2026 · Targeted revision approved December 19, 2026  
 **Canonical basis:** R²D Part I, especially the definition of boundary-relative statehood, the composition of multiplicities, and recursive replacement; Addenda 98, 105, 111, 120, 122, 156, 163, and 166.  
 **Scope:** Distinguish the mathematics of an imposed recursion from the primitive count organization proposed for physical systems; identify the relation among native multiplicity, realized counts, topology, and geometry; establish what a geometric representation can and cannot determine about its enclosing compatibility; distinguish the use of R²D as a mathematical discovery method from the imposition of a physical analogy on pure mathematics, with the Birch and Swinnerton-Dyer conjecture as an example. No new primitive law is introduced.
 
@@ -255,7 +255,7 @@ This establishes the exact non-identifiability statement:
 
 > The observable geometry, total possible multiplicity, and a selected realized read do not in general determine the native multiplicity landscape.
 
-A richer geometric representation could explicitly encode each fiber, for example by marking its number of records or including all subordinate labels and relations. Such a representation would distinguish the two owners. If it faithfully preserves the entire relevant comparison, the original information can be recovered from it. But this recovery uses the compatibility information encoded in the representation; it does not establish the representation as the autonomous origin of that compatibility.
+A richer geometric representation could distinguish the two owners by marking the number of records in each fiber. It could also preserve every subordinate label and every permitted relationship. I could then recover the complete comparison from the representation because the construction preserved the relationships specified by the enclosure.
 
 Thus there is no prohibition on calculating counts from geometry. A drawing, metric model, topological complex, or more abstract mathematical representation can encode counts and their relations, sometimes completely.
 

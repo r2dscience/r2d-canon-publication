@@ -1009,9 +1009,9 @@ Spacetime is the mature geometry of a projected world.
 
 ### 10.64 Nor Is Information Primitive
 
-Information requires distinguishable alternatives and a count domain. Probability requires possible counts to normalize. Entropy requires multiplicity. Therefore, none can precede the boundary-defined distinction from which it is calculated. Thus, the **primitive is not information**.
+The boundary defines which alternatives are distinguishable and which realizations count together. Entropy requires their multiplicity. Probability requires a choice of counts and a total against which to normalize them.
 
-Information is a readable relation among distinctions. The primitive requirement is that there be distinctions to read.
+**R²D does not define information.** We use the word when we read top-down replacement from the bottom up.
 
 ### 10.65 The Primitive Is Recursive Counting
 

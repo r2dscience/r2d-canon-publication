@@ -13,17 +13,17 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-09"
-revision_date: "2026-12-09"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-09"
-promotion_basis: "explicit_author_authorization_2026-12-09"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
 # R²D Addendum 166 — The Consequences of the Causal Inversion
 
 *Mathematical Success, Ontological Inversion, and the Direction of Scientific Discovery*
 
-**Status:** Author-approved for canon publication — December 9, 2026  
+**Status:** Author-approved for canon publication — December 9, 2026 · Targeted revision approved December 19, 2026  
 **Canonical basis:** R²D Part I, especially the boundary-indexed count and recursive-replacement architecture and its realization postulates; Parts III–IV; Addenda 98, 103–105, 107–112, 125, 130, 158–165.  
 **Scope:** The generality of the observational inversion, the distinction between statistical representation and causal explanation, the conversion of inferred entities into research objectives, and the design of enclosing-first scientific investigations. This addendum extends Addenda 105 and 111; it introduces no new primitive law.
 
@@ -156,7 +156,7 @@ The distinction between the two explanations can now be stated exactly:
 - A description of the exchange mechanism explains how a compatible configuration changes.
 - The enclosing count relation explains why the two alternatives have the particular relative multiplicities to be realized.
 
-The native landscape alone cannot supply the second explanation. To introduce the enclosing information into the microscopic model and subsequently attribute the complete result to the microscopic model alone is to conceal the dependency that made the result possible.
+The native landscape alone cannot supply the second explanation. The microscopic model reproduces the relative multiplicities because it incorporates the conserved total, the group capacities and the permitted exchanges. Crediting the exchange mechanism alone conceals that dependence.
 
 This is the mathematical core of the causal inversion.
 

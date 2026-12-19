@@ -201,7 +201,7 @@ The same two tables give a different result if all eight units can be redistribu
 
 ## 177.10 The direction of explanation
 
-When I count myosin molecules in muscle, I count a molecule before and after a change in its conformation as the same molecule. When I measure the distribution of conformations, that same change moves the molecule from one class to another. The measurement determines which differences I must record. R²D extends Boltzmann’s treatment of multiplicity to the identity of the unit I count.
+When I count myosin molecules in muscle, I count a molecule before and after a change in its conformation as the same molecule. When I measure the distribution of conformations, that same change moves the molecule from one class to another. The relationship being counted determines which changes my measurement must preserve. R²D extends Boltzmann’s treatment of multiplicity to the identity of the unit I count.
 
 The three numbers 140, 980 and 665 fit both rows. An AI given those numbers has no basis for selecting one row over the other. The sizes of the groups of final arrangements settle the distinction in a single comparison.
 
