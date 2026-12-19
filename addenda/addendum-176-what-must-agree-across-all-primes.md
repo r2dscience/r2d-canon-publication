@@ -1,7 +1,7 @@
 ---
 r2d_id: "addendum-176"
-title: "R²D Addendum 176 — What Must Agree Across All Primes?"
-subtitle: "Enclosing Compatibility and a Proposed Theory of Absolute Shtukas"
+title: "R²D Addendum 176 — A Common Basis Across All Primes"
+subtitle: "Enclosing Compatibility in a Model of Absolute Shtukas"
 source_type: "addendum"
 authority: "addendum"
 primitive_authority: false
@@ -13,212 +13,275 @@ indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-17"
-revision_date: "2026-12-17"
+revision_date: "2026-12-19"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-17"
-promotion_basis: "explicit_author_authorization_2026-12-17"
+approval_date: "2026-12-19"
+promotion_basis: "explicit_author_authorization_2026-12-19"
 ---
 
-**Josh E. Baker** · December 17, 2026  
+**Josh E. Baker** · Revised December 19, 2026  
 **Status** Author-approved for canon publication
 
-## Abstract
+<a id="abstract"></a>
 
-Read every occurrence in a common succession of counts from two through ten. Then read every eleventh occurrence. Both readings traverse all 2,520 positions of the complete relationship. Include the count of eleven. The first reading visits all eleven positions of the new count. The second returns to the same position at every reading.
+**The enclosing relationship determines which readings can belong to one occurrence.** When I count the same events in pairs and in groups of four, the end of every group of four is also the end of a pair. Taken separately, the two counts allow eight combinations of remainders. Taken together they allow four.
 
-Can the comparisons through ten already tell us where a common identification of the two readings must fail?
+In the normalized arithmetic model developed here, one change of basis must serve every prime. **A common integral change of basis exists exactly when the two orders of grouping give the same assignment for every pair of primes.**
 
-We construct the arithmetic record of a complete block of occurrences. The same polynomial defines the first division in the multiplicative example of a proposed theory of absolute shtukas. In a rank-one model we require both orders of multiplication to carry the same assignment. We ask when one integral change of basis identifies all the comparisons simultaneously.
+<a id="the-same-succession-under-two-readings"></a><a id="the-visit-that-carries-every-pair"></a>
 
-Let *P* be the first prime greater than the count boundary *N*. Through degree $P-2$ every normalized family in this model admits a common integral identification with the unit family. Through degree $P-1$ there are exactly *P* inequivalent classes. Only one extends to the boundary *P* at that degree.
+## 176.1 The common occurrence
 
-**One integer gives the size of the first selection that can reveal this difference, the number of classes at that degree and the minimum number of visits in Addendum 173.** The comparison with the visit theorem holds for $N\ge8$.
-
-We determine the multiplicity at every finite degree. We then allow the two orders of comparison to differ and determine which differences can belong to one family across all primes.
-
-## 176.1 The same succession under two readings
-
-At each occurrence *u*, retain its remainder in every count from 2 through *N*. The enclosing relationship specifies which remainders can occur together. For example, the remainder in a count of four determines the remainder in a count of two. All remainders return together after
+I start nine counts together at zero. They mark every second occurrence, every third occurrence and so on through every tenth. All nine return to zero together after 2,520 occurrences. In general the joint period through $N$ is
 
 $$
 R_N=\mathrm{lcm}(2,3,\ldots,N)
 \qquad\text{(176.1)}
 $$
 
-occurrences. There are $R_N$ permissible joint positions. The two readings in the abstract start at zero and proceed by steps of 1 and 11. Since eleven is relatively prime to 2,520, multiplication by eleven permutes the joint positions through ten. The order in which the positions occur distinguishes the readings even at this boundary. An inventory of the positions alone loses that distinction.
+Recording every occurrence gives all 2,520 joint positions. Recording every eleventh occurrence also gives all 2,520, in a different order. Eleven shares no prime factor with 2,520. Once I include the count of eleven, the difference appears in the inventory itself. The first reading visits all eleven positions of the new count. The second visits only zero.
 
-For general $N\ge2$, the first prime $P>N$ is the first integer above *N* relatively prime to $R_N$. Every intervening integer has a prime factor already present. Two operations involving *P* will be important. Advancing by *P* permutes the original joint positions. Advancing by $R_N$ preserves the original position and permutes the *P* positions of the new count in a single cycle.
+Each advance of 2,520 preserves the original nine readings and moves the count of eleven ahead one place. In eleven visits to any one of the original positions we reach a multiple of eleven exactly once. At that visit the marks of $22,33,\ldots,110$ reproduce the marks of $2,3,\ldots,10$ all at once.
 
-### The visit that carries every pair
+For $N\ge2$, let $P$ be the first prime above $N$. It is the first integer above $N$ relatively prime to $R_N$. Every intervening integer has a prime factor already included. Adding $R_N$ repeatedly therefore visits every remainder modulo $P$ in one cycle.
 
-In [Addendum 173, §§173.2–173.6](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html), a count is marked at remainder zero. Write $D_{a,b}(u)=1$ if exactly one of the counts $a,b$ is marked at *u*, and zero otherwise. Visit the same original position at intervals of $R_N$. The counts $aP$ and $bP$ give
+Write $D_{a,b}(u)=1$ if exactly one of the counts $a,b$ marks occurrence $u$, and zero otherwise. For $2\le a,b\le N$,
 
 $$
 \sum_{k=0}^{P-1} D_{aP,bP}(u+kR_N)=D_{a,b}(u).
 \qquad\text{(176.2)}
 $$
 
-Exactly one visit has remainder zero modulo *P*. At that visit the marks of $aP$ and $bP$ reproduce those of *a* and *b*. At every other visit neither larger count is marked. **The visit is the same for every pair at the given place.**
+The one visit at a multiple of $P$ carries every pair at that place. At the other visits both larger counts are unmarked. [Addendum 173, §§173.2–173.6](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html) proves that for $N\ge8$ these $P$ visits are also the minimum needed to recover the agreements at three consecutive places from a fixed finite set of larger counts, for every starting place.
 
-Addendum 173 retains the pair agreements at three consecutive places while concealing the starting place. Let $T(N)$ be the least number of visits sufficient for recovery at every start, using pair agreements among counts in a fixed finite exterior. Equation (176.2) gives the upper bound *P*. The two starting places constructed in §173.5 give the matching lower bound for $N\ge8$. We shall compare that result with a second calculation which uses no visit data.
+<a id="the-selection-preserved-by-a-complete-return"></a>
 
-## 176.2 The selection preserved by a complete return
+## 176.2 The selection preserved by a return
 
-Through ten, a return of 2,520 occurrences advances the count of eleven by one position. Mark any two of those eleven positions and carry both marks through successive returns. The pair occupies eleven distinct arrangements before it repeats. The 55 pairs divide into five families of translates.
+There are 55 ways to select two of the eleven positions. As the original counts return, both selected positions advance together. The pair goes through eleven distinct arrangements. The 55 pairs therefore form five families.
 
-Mark ten positions. The one unmarked position visits all eleven places. The eleven possible selections form one family. Finally mark all eleven. Each return permutes the individual positions, yet the complete selection is unchanged at every return.
-
-| Positions selected | Selections | Distinct translates per selection | Selections divided by 11 |
-|-------------------:|----------------:|----------------------------------:|---------------------------:|
+| Positions selected | Selections | Arrangements per family | Selections divided by 11 |
+|---:|---:|---:|---:|
 | 1 | 11 | 11 | 1 |
 | 2 | 55 | 11 | 5 |
 | 3 | 165 | 11 | 15 |
 | 10 | 11 | 11 | 1 |
 | 11 | 1 | 1 | $1/11$ |
 
-**Selecting all eleven positions gives the only nonempty selection unchanged by one return.** It still constitutes one selection. The fraction $1/11$ results from retaining the same divisor that measured all the preceding selections.
+A selection of ten has one missing position. Moving that position gives eleven arrangements. A selection of all eleven has no missing position. Every position moves, and the selection stays the same.
 
-For general $N\ge2$, the return acts on the *P* positions by $j\mapsto j+R_N$ modulo *P*. Every nonzero power of this translation short of the full return generates the entire cycle. A nonempty selection fixed by such a translation must contain every position. Thus each nonempty proper selection has exactly *P* distinct translates.
+**The complete selection counts once.** The fraction $1/11$ appears when we continue to divide by eleven after the number of arrangements per family has fallen to one.
 
-Consequently $\binom{P}{s}/P$ counts whole families of translates for $1\le s<P$. For $s=P$ there is one fixed selection, one family and a normalized reading of $1/P$. This change is a consequence of the very return that carried all the comparisons in (176.2).
+The argument applies to every prime $P$ above the boundary. Each of the first $P-1$ returns shifts the positions by a nonzero amount modulo $P$. Repeating any such shift traverses the whole cycle. A nonempty selection unchanged by that shift contains every position. Each proper nonempty selection therefore has $P$ distinct translates.
 
-## 176.3 From a complete block to arithmetic division
+<a id="from-a-complete-block-to-arithmetic-division"></a>
 
-Label an occurrence by the number *i* of steps preceding it. Write $q^i$ for that record, with *q* a formal symbol. Concatenation of advances gives $q^i q^j=q^{i+j}$. A block of *a* consecutive positions beginning at zero has record
+## 176.3 The record of a complete block
+
+In a count of six, two groups of three and three groups of two assign the same six occurrences to different groups. I can retain the position of each occurrence by writing $q^i$ for the occurrence preceded by $i$ steps. The symbol $q$ keeps track of position. The record of a block of length $a$ is
 
 $$
 [a]_q=\sum_{i=0}^{a-1}q^i.
 \qquad\text{(176.3)}
 $$
 
-Starting the second block after the first gives $[a+b]_q=[a]_q+q^a[b]_q$. Let $\phi_a$ replace *q* by $q^a$. The two assignments of a block of $ab$ occurrences then give
+After a block of length $a$ the next block begins at position $a$, giving $[a+b]_q=[a]_q+q^a[b]_q$. Write $\phi_a$ for the substitution of $q^a$ for $q$. Grouping a block of length $ab$ in the two orders gives
 
 $$
 [ab]_q=[a]_q\,\phi_a([b]_q)=[b]_q\,\phi_b([a]_q).
 \qquad\text{(176.4)}
 $$
 
-Every index of the block has a unique expression $i+aj$, with $0\le i<a$ and $0\le j<b$. Reversing the divisions indexes the same occurrences in another way. For instance, $[2]_q[3]_{q^2}$ and $[3]_q[2]_{q^3}$ contain the same six terms from $1$ to $q^5$, each once. This is the assignment of Addendum 172 with the position of each completion retained.
+For six positions the two products are $(1+q)(1+q^2+q^4)$ and $(1+q+q^2)(1+q^3)$. Each contains every power from $1$ to $q^5$ once. In general the indices $i+aj$ with $0\le i<a$ and $0\le j<b$ account for all $ab$ positions once. This is the multiplication of Addendum 172 with the positions retained.
 
-Put $q=1+h$. The coefficient of $h^d$ in $(1+h)^i$ counts the choices of *d* earlier positions. Include the occurrence at which the choice is read. Each selection of $d+1$ positions has a unique last member, so
+Writing $q=1+h$ makes the selections of §176.2 readable in the same record. The coefficient of $h^d$ in $(1+h)^i$ counts choices of $d$ earlier positions. Including the occurrence at which we read them gives a selection of $d+1$ positions. Each selection has one last member, so
 
 $$
 [h^d][a]_{1+h}=\sum_{i=0}^{a-1}\binom{i}{d}=\binom{a}{d+1}.
 \qquad\text{(176.5)}
 $$
 
-The shift by one has a counting origin. Degree ten describes ten preceding positions together with the occurrence at which they are read. Equation (176.5) applies to ordinary blocks. Signed series comparing two blocks need not themselves be counts of selections.
+The coefficient at degree ten counts selections of eleven positions. Retaining more degrees lets us distinguish larger selections.
 
-### The arithmetic division in a proposed absolute shtuka
+<a id="one-identification-for-the-complete-family"></a>
 
-The expression *absolute shtuka* refers here to the proposed arithmetic object over $\mathrm{Spec}(\mathbb Z)$ discussed by Scholze. A concrete candidate gives a setting in which to test what it means to identify all the comparisons at once. We use the multiplicative example in Alessandro Maria Masullo’s *Arithmetic Deformations of Crystalline Cohomology*, Part IV. The definition is provisional. It specifies one underlying module together with comparisons at successive divisions at every prime.
+## 176.4 One change of basis for the whole record
 
-In the [multiplicative example](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36042-L36085), raising a primitive root of unity of order $p^j$ to the power *p* takes it to the preceding level. A root of order *p* goes to 1. In the coordinate $h=q-1$ the polynomial defining the first division divisor is
+We can express the same relationship in different units. In this model a change of basis replaces one unit with another. Write $C_a$ for the ratio between two records at count $a$. We use ratios with integer coefficients and constant term one. A change of unit by a series $g$ of this same form accounts for the difference when $C_a=g/\phi_a(g)$ at every count.
+
+For example, if $g=1+xh+\cdots$, the coefficient of $h$ in $C_2$ is $-x$ and in $C_3$ it is $-2x$. A coefficient of $-1$ at two fixes $x=1$. This same choice requires a coefficient of $-2$ at three. Fitting the two records separately would lose that condition.
+
+In the first model the two orders of grouping in (176.4) must carry the same assignment. Under this condition a single series with rational coefficients always accounts for the differences. A common integral unit exists precisely when every coefficient of that series is an integer. Appendix A defines the comparison and its relation to a proposed theory of absolute shtukas.
+
+<a id="the-first-possible-failure-of-integral-identification"></a>
+
+## 176.5 The first difference that a change of basis preserves
+
+For the counts through ten, a single integral change of basis suffices through degree nine. Through degree ten there are eleven inequivalent classes of records. Including the count of eleven leaves just one of those classes.
+
+**Theorem 176.1.** For $N\ge2$, the normalized comparisons that agree in both orders form one class through degree $P-2$. Through degree $P-1$ their classes form a cyclic group of order $P$ under multiplication. Only the identity class extends to the boundary $P$ at that degree.
+
+Two families of records belong to the same class when a single integral change of basis identifies one family with the other. Appendix B establishes the first degree at which such a change can leave a difference.
+
+<a id="the-complete-selection-supplies-the-first-fraction"></a>
+
+## 176.6 The complete selection in the change of basis
+
+Compare the record of consecutive positions with the record of every eleventh position. For a block of two the records are $1+q$ and $1+q^{11}$. Their linear coefficients in $h$ are already different. The series that relates the two readings simultaneously for every count through ten is the complete block of eleven divided by its multiplicity,
+
+$$
+\begin{aligned}
+B_{11}={}&1+5h+15h^2+30h^3+42h^4+42h^5\\
+&+30h^6+15h^7+5h^8+h^9+\frac{h^{10}}{11}.
+\end{aligned}
+$$
+
+The five families of pairs give the coefficient of $h$. The one family of ten gives the coefficient of $h^9$. The complete selection gives $1/11$ at degree ten. At this degree the change of basis would have to use a fraction. This is the first difference we cannot remove with a common integral unit.
+
+## 176.7 The visit, the selection and the class
+
+For $N\ge8$ the number of visits needed to recover all the pair agreements equals the size of the first selection that requires a fraction. It also equals the number of classes at that degree.
+
+| Counts through $N$ | Visits | First degree | Positions selected | Classes |
+|---:|---:|---:|---:|---:|
+| 8–10 | 11 | 10 | 11 | 11 |
+| 11–12 | 13 | 12 | 13 | 13 |
+| 13–16 | 17 | 16 | 17 | 17 |
+| 17–18 | 19 | 18 | 19 | 19 |
+
+For the counts through ten, the eleven classes have fractional coefficients $0,1/11,\ldots,10/11$. Each return of 2,520 adds $1/11$ modulo integers. With the correspondence in Appendix C, the visit that carries all the pairs at a given place has coefficient zero.
+
+<a id="multiplicity-at-every-resolution"></a>
+
+## 176.8 Two ways of changing the count
+
+Retaining more coefficients distinguishes records at a fixed boundary. Requiring the same identification to work for more counts excludes records at a fixed degree.
+
+| Counts through | Classes through degree 9 | Degree 10 | Degree 12 |
+|---:|---:|---:|---:|
+| 10 | 1 | 11 | 143 |
+| 11 | 1 | 1 | 13 |
+| 13 | 1 | 1 | 1 |
+
+At the boundary of ten each of the eleven classes through degree ten has thirteen continuations through degree twelve. At degree twelve including eleven leaves thirteen classes. Including thirteen leaves one. Theorem 176.2 in Appendix D counts the continuations at every degree.
+
+**With all primes included, agreement of the two orders of comparison is necessary and sufficient for one integral change of basis** in the normalized model. Each finite degree needs only the primes through the next integer. All degrees use the same rational series fixed by the count of two.
+
+<a id="when-the-order-of-comparison-remains-readable"></a><a id="a-failed-triple"></a>
+
+## 176.9 Differences between the two orders of comparison
+
+The second model allows the order to matter. At two and three, for example, we divide $C_2\phi_2(C_3)$ by $C_3\phi_3(C_2)$. A common change of basis cancels from the ratio.
+
+Require the two orders to differ by a factor $q$ at the pair $(2,3)$ and to agree at $(2,5)$ and $(3,5)$. Any two requirements are compatible. The following choices of comparison factors $C_p$ realize each pair of requirements.
+
+| Requirements retained | $C_2$ | $C_3$ | $C_5$ |
+|:---|:---:|:---:|:---:|
+| $(2,3)$ and $(2,5)$ | $1$ | $q$ | $1$ |
+| $(2,3)$ and $(3,5)$ | $1$ | $q$ | $q^2$ |
+| $(2,5)$ and $(3,5)$ | $1$ | $1$ | $1$ |
+
+Agreement with five in both comparisons requires the ratio at two and three to survive the substitution of $q^5$ for $q$. The prescribed ratio $q$ changes to $q^5$. Thus the three requirements cannot hold together.
+
+Theorem 176.3 in Appendix E proves that with all primes included, checking every triple suffices. Comparing a prime with itself must give one, and reversing a pair must invert its ratio.
+
+<a id="the-comparison-supplied-by-the-next-exterior"></a>
+
+## 176.10 The additional comparison at seven
+
+With only the primes two, three and five, the triple condition can hold at every degree even though no integral family gives the specified ratios.
+
+Appendix E constructs an example in which the comparison of two and three requires the coefficient 9 at degree six. Every integral realization would give a multiple of seven. Including seven would make the triple tests sufficient through that degree. The original table therefore admits no extension to seven that passes those tests.
+
+<a id="what-a-finite-resolution-can-conceal"></a>
+
+## 176.11 The limits of finite agreement
+
+A separate choice of basis for each finite record can conceal the absence of a common choice. For example, require an integer exponent to have remainder one at each power of two and remainder zero at every odd prime power. Through ten the exponent 945 works. Through eleven the exponent 3,465 works. Each finite list of these requirements has a solution.
+
+A single integer satisfying all of them would be divisible by every odd prime. Only zero qualifies, and it fails the requirement at two. The series $q^z=(1+h)^z$ has first coefficient $z$. Agreement at periodic positions tests only the remainders of $z$. An exact first coefficient would require the same integer at every prime.
+
+Appendix F establishes when bounded integer coefficients let the finite choices give one common basis. It also shows how an omitted prime can first become consequential at an arbitrarily high degree, and how retaining only a determinant can erase a difference at every degree.
+
+## 176.12 Area before radius
+
+The end of a group of four and the end of a pair belong to one occurrence. In the calculation through ten, the same visit supplies every comparison at a given place. In the arithmetic model the same change of basis has to identify the comparisons at every prime.
+
+In each case the enclosing relationship defines the permissible joint realizations. Counting them gives the multiplicity. The change from 143 classes to 13 to 1 measures the consequence of requiring the very same comparisons to belong to a larger whole.
+
+**In R²D the requirement that the readings belong together comes first. It determines which differences a change of basis can remove and which differences have to remain readable.**
+
+## Mathematical appendix
+
+<a id="the-arithmetic-division-in-a-proposed-absolute-shtuka"></a><a id="a-common-rational-identification"></a>
+
+### A. A common rational basis
+
+The proposed theory of absolute shtukas over $\mathrm{Spec}(\mathbb Z)$ discussed by Scholze motivates the comparison. In Masullo’s provisional [multiplicative example](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36042-L36085) one module carries comparisons at successive divisions at every prime. Raising a primitive root of order $p^j$ to the power $p$ takes it to the preceding level. A root of order $p$ goes to 1. In the coordinate $h=q-1$ the first division divisor is the zero locus of
 
 $$
 t_p=\frac{\phi_p(h)}{h}=\frac{(1+h)^p-1}{h}=[p]_q.
 \qquad\text{(176.6)}
 $$
 
-The product of $t_p,\phi_p(t_p),\ldots,\phi_p^{j-1}(t_p)$ is $[p^j]_q$. Here the divisor is the locus where $t_p$ vanishes. The polynomial recording a complete block thus defines the first arithmetic division in this example. Its successive replacements supply the higher divisions.
+The product of $t_p,\phi_p(t_p),\ldots,\phi_p^{j-1}(t_p)$ is $[p^j]_q$ by (176.4). The record of a complete block thus defines the first division, and its successive replacements supply the higher divisions.
 
-The block identity is elementary. The choice of the multiplicative formal group, the expansion at $q=1$ and the comparison of integral bases specify the arithmetic model in which we now use it.
+Take a free module of rank one over $S=\mathbb Z[[h]]$. An adic comparison at $p$ is an invertible multiplier in $\mathbb Z_p[[h]][1/t_p]$, allowing division by $t_p$. Here $\mathbb Z_p$ records compatible residues modulo the powers of $p$.
 
-## 176.4 One identification for the complete family
-
-Take a free line over $S=\mathbb Z[[h]]$. This is a module with one basis element and formal series with integer coefficients as scalars. In Masullo’s adic version a comparison at *p* is an invertible multiplier over $\mathbb Z_p[[h]][1/t_p]$. The ring $\mathbb Z_p$ records compatible residues at every power of *p*. The notation $[1/t_p]$ means that division by $t_p$ is allowed.
-
-For two such systems on a line, divide their multipliers at each prime. The ratio $C_p$ records how the two comparisons differ. One isomorphism of the underlying lines must intertwine the comparisons at every prime.
-
-We restrict the first experiment to families whose comparison ratios $C_a$ lie in $U=1+h\mathbb Z[[h]]$. Elements of *U* have constant term one and integral coefficients, and their reciprocals have the same properties. This gives us a common ring in which to evaluate both orders of comparison.
-
-A change of basis by $g\in U$ multiplies the ratio at *a* by
-
-$$
-\delta_a g=\frac{g}{\phi_a(g)}.
-$$
-
-A possible constant sign cancels. Two families of ratios represent the same class if their quotient at every *a* is $\delta_a g$ for **one** *g*. In particular $C_a=\delta_a g$ identifies a family with the one whose ratios are all 1. Through degree *k* we require exact equality modulo $h^{k+1}$.
-
-For example, let $g=1+xh+\cdots$. The coefficient of *h* in $\delta_a g$ is $(1-a)x$. A change of basis giving coefficient $-1$ at two must give coefficient $-2$ at three. Separate choices of *x* could give $-1$ at two and zero at three. Even the first coefficient can distinguish the two demands.
-
-When the two orders of multiplication describe the same assignment of occurrences, we require
+For two systems on this line let $C_p$ be the ratio of their multipliers. We first require that these ratios belong to $U=1+h\mathbb Z[[h]]$, so that every comparison has a common integral expansion. With $\phi_a(h)=(1+h)^a-1$, impose the additional condition
 
 $$
 C_a\,\phi_a(C_b)=C_b\,\phi_b(C_a).
 \qquad\text{(176.7)}
 $$
 
-The substitutions commute automatically. Equation (176.7) requires agreement of the comparisons carried with them. Masullo’s definition leaves open the question of further compatibility across primes. Here (176.7) is an additional condition on the readings under investigation. Section 176.9 allows the order of the comparisons to remain distinguishable.
+The substitutions commute. Equation (176.7) makes the accompanying assignments agree as well. We impose it here because the two orders describe one record. The provisional definition leaves additional compatibility across primes open.
 
-Specify the comparisons at primes through *N* and set $C_{ab}=C_a\phi_a(C_b)$ on their products. Equation (176.7) makes this independent of factor order. Equivalently, one may use every $2\le a\le N$ with that product rule. A restricted assignment need not extend to a larger boundary.
+Use the primes through $N$ and set $C_{ab}=C_a\phi_a(C_b)$ on their products. Equation (176.7) makes this independent of factor order. Two families are equivalent when their quotient at every $a$ equals $\delta_a g=g/\phi_a(g)$ for the same $g\in U$. A constant sign cancels. Equality through degree $k$ means equality modulo $h^{k+1}$.
 
-### A common rational identification
-
-For any available $a>1$, the equation $G=C_a\phi_a(G)$ with $G(0)=1$ has a unique solution over $\mathbb Q[[h]]$. At degree $d\ge1$ the new coefficient $G_d$ occurs with factor $1-a^d$. All other terms are already known. Fix $a=2$. By (176.7), $C_b\phi_b(G)$ satisfies this same equation with constant 1, hence equals *G*. It follows that
+The equation $G=C_2\phi_2(G)$ with $G(0)=1$ determines a unique series over $\mathbb Q$. The new coefficient at degree $d\ge1$ enters with multiplier $1-2^d$. By (176.7) the series $C_a\phi_a(G)$ solves the same equation with the same constant. Uniqueness gives
 
 $$
 C_a=\delta_a G\quad\text{for every available }a.
 \qquad\text{(176.8)}
 $$
 
-This proof works unchanged at a finite degree. Multiplying *G* by a member of *U* changes the representative of the class. The original family admits a common integral identification with the unit family precisely when this rational *G* has integer coefficients.
+The recursion also works at every finite degree. A family is equivalent to the unit family precisely when its unique normalized rational $G$ is integral.
 
-## 176.5 The first possible failure of integral identification
+<a id="a-return-defined-by-multiplication"></a><a id="the-first-nontrivial-cycle"></a>
 
-**Theorem 176.1.** Let $N\ge2$ and let *P* be the first prime greater than *N*. For the normalized commuting comparisons of §176.4, there is one class through degree $P-2$. Through degree $P-1$ the classes form a cyclic group of order *P* under multiplication. Only the identity class at this degree extends to the enlarged boundary *P*.
+### B. Proof of Theorem 176.1
 
-### A return defined by multiplication
-
-For $d\ge1$ put
+Define the largest cycle length on which $d$ repetitions of multiplication by any available $a$ return every position to itself,
 
 $$
 g_N(d)=\gcd_{2\le a\le N}(a^d-1).
 \qquad\text{(176.9)}
 $$
 
-This number has a direct interpretation. On a cycle of length *m*, replace the reading *i* by $ai$ modulo *m*. Repeat the same replacement *d* times. Every position returns, for every available choice of *a*, exactly when *m* divides every $a^d-1$. The largest such length is $g_N(d)$. It is relatively prime to $R_N$. A prime common to both would occur among the available multipliers and would fail its own return condition.
+Indeed a cycle of length $m$ has this property exactly when $m$ divides each $a^d-1$. No prime through $N$ divides the gcd, since that prime is itself an available multiplier.
 
-Suppose *G* is integral through degree $d-1$. Multiply by an integral unit to remove the lower nonconstant terms and write *x* for the resulting coefficient at degree *d*. The coefficient at degree *d* in $\delta_a G$ is now $(1-a^d)x$. The remaining freedom in an integral basis adds any integer to *x*. Thus the first possible fractional part belongs to the group
+Suppose $G$ is integral through degree $d-1$. Multiplication by an integral unit removes its lower nonconstant coefficients. With $x$ the resulting coefficient at degree $d$, the coefficient in $\delta_a G$ is $(1-a^d)x$. The remaining integral basis changes shift $x$ by integers. The possible fractional parts therefore form the group
 
 $$
 \frac{1}{g_N(d)}\mathbb Z\big/\mathbb Z.
 \qquad\text{(176.10)}
 $$
 
-Every such value works at that degree, by taking $G=1+xh^d$ modulo $h^{d+1}$. Multiplication adds the fractional parts. The same multiplier $a^d$ appears in the cycle and in the coefficient calculation because $\phi_a(h)=ah+\cdots$.
+Every such part occurs by taking $G=1+xh^d$ through degree $d$. Multiplying representatives adds the fractional parts.
 
-### The first nontrivial cycle
-
-If a prime *r* divides $g_N(d)$, then $r>N$. Otherwise the comparison $a=r$ excludes it. Every positive integer below *P* factors over the available primes. Consequently $1,\ldots,P-1$ are distinct roots of $X^d-1$ modulo *r*. This requires $d\ge P-1$.
-
-At $d=P-1$, multiplication by any *a* from 2 through *N* permutes the nonzero residues modulo *P*. Multiplying those residues together and cancelling their product gives $a^{P-1}\equiv1\pmod P$. Thus *P* divides $g_N(P-1)$. A larger prime divisor *r* would supply the additional root $-1$ distinct from the preceding $P-1$ residues, since $P-1$ is even. This exceeds the degree. The factor $P^2$ is excluded as well. Multiplicativity would require $(P-1)^{P-1}$ to equal 1 modulo $P^2$, whereas
-
-$$
-(P-1)^{P-1}=(1-P)^{P-1}\equiv 1+P\pmod{P^2}.
-$$
-
-We have proved
+A prime divisor $r$ of $g_N(d)$ exceeds $N$. Each integer from 1 to $P-1$ factors over the available primes, so these are distinct roots of $X^d-1$ modulo $r$. Thus $d\ge P-1$. At equality Fermat’s theorem gives the factor $P$. A larger prime divisor would give the additional root $-1$, since $P-1$ is even. A factor $P^2$ would force $(P-1)^{P-1}\equiv1\pmod{P^2}$, whereas the binomial expansion gives $1+P$ modulo $P^2$. Hence
 
 $$
 g_N(d)=1\quad(1\le d<P-1),\qquad g_N(P-1)=P.
 \qquad\text{(176.11)}
 $$
 
-Equation (176.10) now gives the class count. When the comparison $a=P$ is admitted, $1-P^{P-1}$ is a unit modulo *P*. Only the zero fractional part survives. The identity family supplies its extension. This proves Theorem 176.1 at the stated resolution.
+At degree $P-1$ including $a=P$ multiplies $x$ by $1-P^{P-1}$, prime to $P$. Only the zero fractional part survives. The identity family gives its extension. $\square$
 
-## 176.6 The complete selection supplies the first fraction
+### C. The records representing the classes
 
-Compare the ordinary block with the block obtained by advancing *P* occurrences at a time. Their respective records are
-
-$$
-[a]_q=1+q+\cdots+q^{a-1},\qquad
-[a]_{q^P}=1+q^P+\cdots+q^{(a-1)P}.
-$$
-
-For every $a\le N$ the second ordering visits every residue of the first. At the new count $a=P$ its positions coincide modulo *P*.
-
-Consider the complete block of length *P* in the unit of its total multiplicity,
+By (176.5) the normalized complete block is
 
 $$
 B_P=\frac{[P]_q}{P}
@@ -226,7 +289,7 @@ B_P=\frac{[P]_q}{P}
 \qquad\text{(176.12)}
 $$
 
-The division by *P* makes the constant term 1. Section 176.2 explains the resulting coefficients. Up to degree $P-2$ each counts the families of translates of a nonempty proper selection. The complete selection contributes $1/P$ at degree $P-1$. Both ways of assigning the $aP$ positions in (176.4) give
+The coefficients through degree $P-2$ count the families of translates in §176.2. The last is $1/P$. The two assignments of $aP$ positions in (176.4) give
 
 $$
 \frac{[a]_q}{[a]_{q^P}}
@@ -235,156 +298,86 @@ $$
 \qquad\text{(176.13)}
 $$
 
-Since *a* and *P* are coprime, raising to the power *a* permutes the primitive roots of order *P*. Consequently $[P]_q$ divides $[P]_{q^a}$ in $\mathbb Z[q]$. The quotient has value 1 at $q=1$, so its reciprocal in (176.13) is in *U*. At an observed prime *p*, the ordinary block $[p]_q=t_p$ is invertible in the adic ring with $t_p$ inverted. Its ratio to the other block is an integral unit. Both blocks therefore give admissible comparisons there.
+For $a$ prime to $P$, taking the $a$th power permutes the primitive roots of order $P$. Thus $[P]_q$ divides $[P]_{q^a}$ in $\mathbb Z[q]$. The quotient equals one at $q=1$, giving $\delta_a B_P\in U$. At an observed prime $p$ the block $[p]_q=t_p$ is invertible after inverting $t_p$, and its ratio to the second block is a unit. At $a=P$, evaluation at a primitive root of order $P^2$ in a $P$-adic field gives $[P]_{q^P}=0$ and $t_P\ne0$. Inverting $t_P$ leaves the second block noninvertible there.
 
-For $P=11$ the forced common rational change of basis is
-
-$$
-B_{11}=1+5h+15h^2+30h^3+42h^4+42h^5+
-30h^6+15h^7+5h^8+h^9+\frac{h^{10}}{11}.
-$$
-
-The coefficient 5 counts the five families of pairs under the common return. The coefficient of $h^9$ counts the one family of selections missing a single position. The coefficient of $h^{10}$ records what happens when no position is missing.
-
-The raw records differ much earlier. For $a=2$, the linear coefficients of $1+q$ and $1+q^{11}$ are 1 and 11. Through degree nine one integral change of basis identifies the two readings simultaneously for every *a* from two through ten. At degree ten the required coefficient of that change of basis is fractional. This is what fails for the first time.
-
-**All classes occur.** Take $P-1$ independent labeled copies of an *a*-position block. Give the first *j* copies the ordinary reading and the others the stride-*P* reading. The record with additive exponents is
+Take $P-1$ independently labeled blocks, reading $j$ of them consecutively and the others in steps of $P$. Their joint record is
 
 $$
 L_{a,j}=[a]_q^j[a]_{q^P}^{P-1-j},\qquad 0\le j<P.
 $$
 
-Both readings obey the multiplication rule (176.4). Every coefficient in *q* counts choices with nonnegative integer multiplicity. Every total is $a^{P-1}$. The ratio to $L_{a,0}$ is $\delta_a(B_P^j)$. Its rational identification is $B_P^j$. At degree $P-1$ one factor can contribute its last coefficient and all others their constants. All other contributions are integral. The fractional part is therefore $j/P$. Thus every class of Theorem 176.1 is realized by a pair of positive records. The comparison ratios may have signed coefficients.
+Every coefficient in $q$ counts choices, with total $a^{P-1}$. The ratio to $L_{a,0}$ is $\delta_a(B_P^j)$. Only one factor at a time can contribute the last coefficient of $B_P$ to degree $P-1$. The fractional part is $j/P$, realizing every class by a pair of records with nonnegative coefficients. The ratios themselves may have signed coefficients.
 
-At $a=P$ evaluate at a primitive root of unity of order $P^2$ in a *P*-adic field containing that root. Then $[P]_{q^P}=0$ while $t_P=[P]_q$ is nonzero. Inverting $t_P$ therefore leaves $[P]_{q^P}$ noninvertible. The extension statement in Theorem 176.1 concerns the normalized classes at the specified degree.
-
-## 176.7 The visit, the selection and the class
-
-Define the first degree permitting more than one class by
-
-$$
-D(N)=\min\{d\ge1:g_N(d)>1\}.
-$$
-
-The definition uses only successive multiplications of the available counts. Combining the visit theorem of Addendum 173, equation (173.3), with (176.5) and (176.11) gives
+Write $T(N)$ for the minimum visits of §176.1 and $D(N)=\min\{d\ge1:g_N(d)>1\}$. By (173.3), (176.5) and (176.11),
 
 $$
 \boxed{T(N)=D(N)+1=g_N(D(N))=P,\qquad N\ge8.}
 \qquad\text{(176.14)}
 $$
 
-| Counts through $N$ | Visits $T(N)$ | First degree $D(N)$ | Positions selected | Classes at that degree |
-|------------------:|---------------:|-------------------:|-------------------:|------------------------:|
-| 8–10 | 11 | 10 | 11 | 11 |
-| 11–12 | 13 | 12 | 13 | 13 |
-| 13–16 | 17 | 16 | 17 | 17 |
-| 17–18 | 19 | 18 | 19 | 19 |
+With the orientation of (176.13), position $j$ modulo $P$ corresponds to the class of $(\delta_a B_P^j)_a$. This identifies the cyclic groups after a generator is chosen. At visit $k$ take $j=u+kR_N$ modulo $P$. Each return adds $R_N/P$ modulo integers. The visit carrying every pair is assigned to the identity. The agreements can still conceal the starting place, as the 32 possibilities in §173.9 illustrate.
 
-We can now specify how visits correspond to classes. With the orientation of (176.13), assign position *j* modulo *P* to the class represented by the family $(\delta_a B_P^j)_a$. Its fractional coefficient in the rational identification is $j/P$ modulo integers. This is an isomorphism of cyclic groups once the generator is chosen.
-
-At visit *k*, use the position $j=u+kR_N$ modulo *P*. The visit carrying every pair in (176.2) is precisely the one assigned to the identity class. One return adds $R_N/P$ modulo integers to the fractional coefficient. Since $R_N$ is prime to *P*, the return visits every class exactly once before repeating. This correspondence uses the specified generator. Agreement data alone can still conceal the starting place, as the 32 continuations in Addendum 173, §173.9, demonstrate.
-
-The prime gap acquires a further reading. For consecutive primes $p,p'$ with $p\ge3$,
+For consecutive primes $p,p'$ with $p\ge3$ the gap is
 
 $$
 g(p)=p'-p=D(p)-D(p-1).
 \qquad\text{(176.15)}
 $$
 
-For $p\ge11$ this is also the change in the number of visits in Addendum 173, equation (173.9). For example, admitting thirteen moves the first possible failure of integral identification from degree twelve to degree sixteen. The difference is the prime gap $17-13=4$.
+For $p\ge11$ it is also the change in visits in (173.9). Including thirteen moves the first possible failure from degree twelve to sixteen.
 
-## 176.8 Multiplicity at every resolution
+<a id="proof-of-the-lifting-assertion"></a>
 
-**Theorem 176.2.** Write $A_N(k)$ for the number of commuting normalized integral families through degree *k*, up to one common integral change of basis, with the comparisons through *N*. For every $N\ge2$ and $d\ge1$, each class through degree $d-1$ admits exactly $g_N(d)$ classes above it at degree *d*. Consequently
+### D. Counting the continuations
+
+**Theorem 176.2.** For $N\ge2$ every class of normalized commuting comparisons through degree $d-1$ has exactly $g_N(d)$ extensions through degree $d\ge1$. Each lifts to a full series at that boundary. The number of classes through degree $k$ is
 
 $$
 \boxed{A_N(k)=\prod_{d=1}^{k}\gcd_{2\le a\le N}(a^d-1).}
 \qquad\text{(176.16)}
 $$
 
-Every such class lifts to full series at the same cutoff. This product counts the successive choices without assuming a decomposition of the group as a direct product.
-
-### Proof of the lifting assertion
-
-Represent each class by the unique rational *G* in (176.8) whose nonconstant coefficients lie in $[0,1)$. Multiplication by an integral unit adds an arbitrary integer to the next coefficient after lower coefficients have been fixed. This gives existence and uniqueness of the representative by induction.
-
-Given a representative through degree $d-1$, set its temporarily unknown coefficient of degree *d* to zero and write $B(a)=[h^d]\delta_a G$. The new coefficient *x* must satisfy
+**Proof.** Choose the unique representative $G$ with all nonconstant coefficients in $[0,1)$. An integral unit shifts each successive coefficient by any integer while preserving the preceding ones. Given the coefficients through degree $d-1$, temporarily set the next one to zero and write $B(a)=[h^d]\delta_a G$. The desired coefficient $x$ must satisfy
 
 $$
 B(a)+(1-a^d)x\in\mathbb Z\qquad(2\le a\le N).
 \qquad\text{(176.17)}
 $$
 
-Any two solutions differ by an element of $\frac{1}{g_N(d)}\mathbb Z$, by Bézout’s identity. Conversely every such difference preserves (176.17). We must prove the simultaneous existence of *x*. Solving one congruence at a time without that proof would leave the product unjustified.
-
-Work first at one prime *r*, requiring the left side to lie in $\mathbb Z_r$. The functions of *a* appearing at every fixed degree are rational polynomials in *a*, by the binomial expansion of $(1+h)^a$. For the multiplicative semigroup generated by $2,\ldots,N$, lower coefficients remain integral because
+Two solutions differ by a multiple of $1/g_N(d)$ by Bézout’s identity, and each such difference is allowed. Existence requires a simultaneous choice. We first work at a single prime $r$. The binomial expansion makes $B(a)$ a rational polynomial in $a$. All lower coefficients stay integral on products of available multipliers because
 
 $$
 \delta_{ab}G=(\delta_aG)\,\phi_a(\delta_bG).
 \qquad\text{(176.18)}
 $$
 
-**When $r\le N$**, choose *x* to make the degree-*d* coefficient at $a=r$ zero. For any *a*, compare the degree-*d* coefficients of (176.18) for $ra$ and $ar$. All lower terms are integral at *r*. The possibly nonintegral coefficient at *a* is multiplied in the difference by $1-r^d$, an *r*-adic unit. It must therefore be integral at *r*.
+**For $r\le N$**, choose $x$ to make the coefficient at $a=r$ vanish. Comparing (176.18) for $ra$ and $ar$ gives an integral expression at $r$ for $(1-r^d)$ times the required coefficient at $a$. Since $1-r^d$ is an $r$-adic unit, this coefficient is integral at $r$.
 
-**When $r>N$**, the prime *r* is odd. We can work with a single finite modulus. Write $v_r$ for the exponent of *r* in a rational number, with $v_r(0)=+\infty$. Choose $e\ge0$ such that $r^e B(X)$ has coefficients integral at *r*. Set
+**For $r>N$**, the prime $r$ is odd. Write $v_r$ for the exponent of $r$ in a rational number, taking $v_r(0)=+\infty$. Choose $e\ge0$ so $r^eB(X)$ has coefficients integral at $r$. Put $t=v_r(2^d-1)$ and $m=e+t+1$. Products of available multipliers modulo $r^m$ form a subgroup of the cyclic unit group. Choose an actual product $u>1$ representing a generator. Some power represents 2. Therefore $v_r(u^d-1)\le t$, since a higher valuation would force $2^d\equiv1\pmod{r^{t+1}}$.
 
-$$
-t=v_r(2^d-1),\qquad m=e+t+1.
-$$
+Take $x=B(u)/(u^d-1)$. Then $F(X)=B(X)+(1-X^d)x$ vanishes at $u$ and $r^{e+t}F(X)$ has integral coefficients at $r$. By (176.18), $F(u^j)$ is integral there for every positive $j$. Each available $a$ is congruent to some $u^j$ modulo $r^m$. Thus $F(a)-F(u^j)$ is divisible at $r$ by $r^{m-e-t}=r$.
 
-The products of the available multipliers modulo $r^m$ form a subgroup of the finite cyclic group of units. Choose an actual product $u>1$ representing a generator. Some positive power of *u* represents 2. If $u^d$ were 1 modulo $r^{t+1}$, then $2^d$ would be 1 there as well. Thus $v_r(u^d-1)\le t$.
+**Combining the choices.** Outside the finitely many primes dividing denominators of the $B(a)$ we can take zero locally. At the exceptional primes prescribe the local $x$ modulo $\mathbb Z_r$. Clear their denominators with a product of powers of those primes and apply the Chinese remainder theorem to the numerator. The resulting rational $x$ makes (176.17) integral at every prime, hence integral over $\mathbb Z$. There are exactly $g_N(d)$ choices in $[0,1)$. Iterating gives (176.16) and full lifts. $\square$
 
-Set $x=B(u)/(u^d-1)$. The polynomial $F(X)=B(X)+(1-X^d)x$ vanishes at *u*, and $r^{e+t}F(X)$ has coefficients integral at *r*. The product identity (176.18) and the integrality of the lower degrees imply that $F(u^j)$ is integral at *r* for every positive *j*.
+<a id="seven-continuations-of-one-class"></a>
 
-Every available *a* is congruent to some $u^j$ modulo $r^m$. Consequently $F(a)-F(u^j)$ is divisible at *r* by $r^{m-e-t}=r$. This single choice of *x* makes every required coefficient integral at *r*.
-
-**One rational choice.** Only finitely many primes occur in the denominators of the $B(a)$ in (176.17). At the others one may choose zero locally. At the exceptional primes prescribe the local *x* modulo $\mathbb Z_r$. Multiply by a common denominator supported on those primes and apply the ordinary Chinese remainder theorem to the numerator. This gives one rational *x* satisfying every local requirement. A rational number integral at every prime is an integer, so (176.17) holds.
-
-There are exactly $g_N(d)$ representatives in $[0,1)$. Induction proves (176.16) and produces a full series along every successive choice of lifts.
-
-### Seven continuations of one class
-
-At $N=2$ choose the degree-two class represented by $G=1+h^2/3$. To retain one more degree, write $G=1+h^2/3+xh^3$ modulo $h^4$. Substitution of $\phi_2(h)=2h+h^2$ gives
+The product counts choices at consecutive degrees without assuming a direct product of groups. For example, at $N=2$ take $G=1+h^2/3+xh^3$ through degree three. Then
 
 $$
-\delta_2 G\equiv 1-h^2-\left(\frac43+7x\right)h^3\pmod{h^4}.
+\delta_2G\equiv1-h^2-\left(\frac43+7x\right)h^3\pmod{h^4}.
 $$
 
-There are seven permissible values in the chosen interval,
+The seven choices are $x=2/21+j/7$ for $0\le j\le6$. The earlier coefficient fixes the offset and the return fixes the spacing.
 
-$$
-x=\frac{2}{21}+\frac{j}{7},\qquad j=0,1,\ldots,6.
-$$
+<a id="what-a-larger-enclosure-excludes"></a>
 
-The earlier coefficient determines the offset $2/21$. The return at degree three determines the spacing $1/7$. Even here the number of continuations alone would leave their positions undetermined.
+Restriction from $M>N$ to $N$ is injective on classes. If one integral change identifies the restrictions, apply it to the larger families. Agreement at two fixes their common rational identification by (176.8). Exactly $A_M(k)$ of the $A_N(k)$ classes extend. For $N=10$ through degree twelve, only $g_{10}(10)=11$ and $g_{10}(12)=13$ exceed one.
 
-### What a larger enclosure excludes
+**Corollary.** Over all primes, (176.7) is necessary and sufficient for one common integral identification in the normalized model. Necessity follows by substitution. For every $k$, taking $N\ge k+1$ excludes all fractions through degree $k$ by (176.11). The solution fixed at two works at all degrees.
 
-If $M>N$, restriction from *M* to *N* is injective on classes. If two restrictions agree after an integral change of basis, apply that same change at every larger count. Their ratios at 2 now agree. Uniqueness in (176.8) forces their rational identifications, and hence every comparison through *M*, to agree. Thus exactly $A_M(k)$ of the $A_N(k)$ classes extend at that resolution.
+### E. Realization of the differences between orders
 
-| Count boundary | Classes through degree 9 | Through degree 10 | Through degree 12 |
-|-------------------:|-----------------------------:|------------------------:|------------------------:|
-| 10 | 1 | 11 | 143 |
-| 11 | 1 | 1 | 13 |
-| 13 | 1 | 1 | 1 |
-
-Through degree twelve at $N=10$, the only factors of (176.16) exceeding one are $g_{10}(10)=11$ and $g_{10}(12)=13$. Thus there are $11\cdot13=143$ classes. Including eleven removes the first factor. Including thirteen removes the second.
-
-**Corollary.** In the normalized model over all primes, agreement of the two orders of comparison is necessary and sufficient for one common integral identification with the unit family.
-
-Necessity follows by substituting $\delta_a g$ into (176.7). For sufficiency fix a degree *k* and take $N\ge k+1$. Equation (176.11) excludes every fractional coefficient through degree *k*. All these finite calculations use the same rational solution determined at two. Every coefficient of that one solution is therefore integral.
-
-## 176.9 When the order of comparison remains readable
-
-Suppose the two orders need not agree. Can their disagreements be freely assigned?
-
-Retain all primes and allow comparisons
-
-$$
-C_p=t_p^{s_p}V_p,\qquad s_p\in\mathbb Z,\quad V_p\in U.
-$$
-
-Here $s_p$ prescribes the order along the first division divisor. The series $V_p$ has global integer coefficients. This is a restriction on the adic data. For distinct primes $p,b$ form the ratio of the two paths in $\mathbb Q[[h]]$,
+Allow $C_p=t_p^{s_p}V_p$ for prescribed integers $s_p$ and $V_p\in U$. Here $s_p$ is the order along the first division divisor. The global integral expansion of $V_p$ restricts the adic data. Form the ratio of the two paths over $\mathbb Q[[h]]$,
 
 $$
 E_{p,b}=\frac{C_p\,\phi_p(C_b)}{C_b\,\phi_b(C_p)}
@@ -392,122 +385,67 @@ E_{p,b}=\frac{C_p\,\phi_p(C_b)}{C_b\,\phi_b(C_p)}
 \qquad\text{(176.19)}
 $$
 
-One common change of basis cancels from the ratio. Since $t_p(q^b)=t_p(q)\Phi_{pb}(q)$, where $\Phi_{pb}$ is the cyclotomic polynomial for primitive roots of order $pb$, the bare powers alone contribute $\Phi_{pb}(q)^{s_b-s_p}$. Its value at $q=1$ is 1. Thus $E_{p,b}\in U$ even when some orders are negative.
+The factors from a common basis cancel. For distinct primes $p,b$, the identity $t_p(q^b)=t_p(q)\Phi_{pb}(q)$ gives a contribution $\Phi_{pb}(q)^{s_b-s_p}$ from the bare powers. The cyclotomic polynomial $\Phi_{pb}$ equals one at $q=1$, so $E_{p,b}\in U$ even for negative orders.
 
-**Theorem 176.3.** Prescribe the integer orders $s_p$. A table in *U* indexed by all pairs of primes arises from one family in (176.19) if and only if $E_{p,p}=1$, $E_{b,p}=E_{p,b}^{-1}$ and every triple satisfies
+**Theorem 176.3.** A table in $U$ indexed by all prime pairs arises from one family with these orders exactly when $E_{p,p}=1$, $E_{b,p}=E_{p,b}^{-1}$ and every triple satisfies
 
 $$
 \boxed{\delta_r E_{p,b}\,\delta_p E_{b,r}\,\delta_b E_{r,p}=1.}
 \qquad\text{(176.20)}
 $$
 
-For the prescribed orders the family is then unique up to one common integral change of basis.
+The family is then unique up to one common integral change of basis.
 
-**Proof.** The operators $\delta$ commute on the multiplicative group of series with nonzero constant. Their contributions in (176.20) cancel in pairs. Divide the proposed table by the table of the bare powers $t_p^{s_p}$. It suffices to construct the unit factors $V_p$.
+**Proof.** The operators $\delta$ commute on series with nonzero constant, so the factors in (176.20) cancel in pairs. Divide the target table by the table of bare powers. It suffices to construct the units $V_p$.
 
-Assume the construction agrees through degree $d-1$. Divide the target table by the current table. Write $e_{p,b}$ for the degree-*d* coefficients of the remaining ratios and put $a_p=1-p^d$. At that degree (176.20) gives
+After matching through degree $d-1$, divide the target by the current table. Let $e_{p,b}$ be the remaining coefficients at degree $d$ and put $a_p=1-p^d$. Equation (176.20) gives
 
 $$
 a_r e_{p,b}+a_p e_{b,r}+a_b e_{r,p}=0.
 $$
 
-Choose finitely supported integers $v_r$ with $\sum_r v_r a_r=1$. They exist because any prime dividing all $1-p^d$ would fail at its own comparison. In fact primes through $d+1$ suffice by the root count in §176.5. Put $u_p=\sum_r v_r e_{p,r}$. Then
+Choose finitely supported integers $v_r$ with $\sum_r v_r a_r=1$. The root count in Appendix B shows that primes through $d+1$ suffice. With $u_p=\sum_r v_r e_{p,r}$ the triple equation gives $a_bu_p-a_pu_b=e_{p,b}$. Multiplying $V_p$ by $1+u_ph^d$ supplies all the missing coefficients at once. Iteration constructs the series. The ratio of two solutions satisfies (176.7) in $U$, so the corollary in Appendix D proves uniqueness up to a common basis. $\square$
 
-$$
-a_bu_p-a_pu_b=e_{p,b}.
-$$
+For bare powers alone, agreement of the paths requires equal orders. With the units present, the table $E_{p,b}=1$ is realizable for every prescribed order vector.
 
-Multiplying each $V_p$ by $1+u_ph^d$ gives precisely the missing coefficients simultaneously. The previous degrees are unchanged. Iterating constructs every series. The ratio of two solutions with the same orders belongs to *U* at each prime and satisfies (176.7). The all-prime conclusion of §176.8 supplies a common integral basis change. This proves the theorem.
-
-### A failed triple
-
-Prescribe $E_{2,3}=q$, $E_{2,5}=E_{3,5}=1$. Any two requirements can be met.
-
-| Requirements kept | $C_2$ | $C_3$ | $C_5$ |
-|:---------------------------------------|:------------------:|:------------------:|:------------------:|
-| (2, 3) and (2, 5) | $1$ | $q$ | $1$ |
-| (2, 3) and (3, 5) | $1$ | $q$ | $q^2$ |
-| (2, 5) and (3, 5) | $1$ | $1$ | $1$ |
-
-The full prescription would require $\delta_5q=q^{-4}=1$. The third comparison excludes what separate pairs admit. Conversely, in this sector (176.20) settles the question for the entire table. With the complete set of primes present, these triple conditions suffice at every degree.
-
-There is also a useful control on the role of the orders. For bare powers, equality of the two paths requires all the orders to agree. With the unit factors retained, the table $E_{p,b}=1$ is realizable for **every** prescribed order vector. Removing the unit factors can impose a false restriction on the multiplicities.
-
-## 176.10 The comparison supplied by the next exterior
-
-The sufficiency proof at degree *d* uses the availability of enough primes to obtain the integer combination $\sum_r v_ra_r=1$. The following example isolates that requirement.
-
-Retain only the primes 2, 3 and 5, with all prescribed orders zero. Use the normalized block $B_7$ of (176.12) and set
-
-$$
-A=B_7-\frac{h^6}{7},\qquad H=\frac{B_7}{A}.
-$$
-
-Here $A\in U$ and *H* begins with $1+h^6/7$. Consider the **rational** comparisons $C_2=1$, $C_3=H$, $C_5=1$. They produce the table
+**The example in §176.10.** Use only the primes 2, 3 and 5 with orders zero. Set $A=B_7-h^6/7$ and $H=B_7/A$. Then $A\in U$ and $H$ begins with $1+h^6/7$. The rational choices $C_2=C_5=1$, $C_3=H$ give
 
 $$
 E_{2,3}=(\delta_2H)^{-1},\qquad E_{2,5}=1,\qquad E_{3,5}=\delta_5H.
 $$
 
-Every entry belongs to *U* by (176.13) and the integrality of *A* and its inverse. The table satisfies the triple condition exactly. Does any family of **integral** comparisons produce it?
-
-All three ratios agree with 1 through degree five. If an integral realization existed, Theorem 176.1 at $N=5$ would let us remove all its lower coefficients with one integral change of basis. Write $u_2,u_3$ for its resulting degree-six coefficients. The coefficient of $h^6$ in $E_{2,3}$ would have to be
+By (176.13) these entries belong to $U$. They satisfy (176.20) exactly and are one through degree five. For an integral realization Theorem 176.1 at $N=5$ allows all lower coefficients to be removed simultaneously. With $u_2,u_3$ the resulting degree-six coefficients, the required coefficient of $E_{2,3}$ would be
 
 $$
 (1-3^6)u_2-(1-2^6)u_3=-728u_2+63u_3.
 $$
 
-Every such value is divisible by seven. The actual coefficient in $(\delta_2 H)^{-1}$ is $(2^6-1)/7=9$. The integral realization is impossible.
+This is divisible by seven, whereas $(2^6-1)/7=9$ is the actual coefficient. A table extending to seven and satisfying the triples through degree six would provide all the primes required by the construction through that degree. It would give the impossible integral realization.
 
-The comparison with seven detects the failure directly. If a table extending these entries satisfied the triples through degree six, the construction in Theorem 176.3 would produce an integral realization through that degree. All primes through $6+1$ would be present. This contradicts the coefficient 9.
+### F. The limits of finite tests
 
-**The original triple satisfies its compatibility equation at every degree. No assignment of its comparisons with seven can satisfy the enlarged set of triple conditions through degree six.**
+<a id="a-distinction-first-visible-at-a-higher-degree"></a>
 
-## 176.11 What a finite resolution can conceal
-
-### A distinction first visible at a higher degree
-
-The first possible failure need not be the first actual failure of a particular pair. Let *P* be an omitted prime and $j\ge1$. Put
+**An omitted prime.** For any omitted prime $P$ and $j\ge1$, define
 
 $$
 F_j(h)=\frac{\Phi_{P^j}(1+h)}{P},\qquad d_j=P^{j-1}(P-1).
 $$
 
-The numerator is monic of degree $d_j$ and reduces modulo *P* to $h^{d_j}$, by the geometric sum for $\Phi_{P^j}$. Its value at $h=0$ is *P*. Thus $F_j$ has its first fractional coefficient at degree $d_j$. For every *a* relatively prime to *P*, the same divisibility argument as in (176.13) gives $\delta_a F_j\in U$. The additional comparison at *P* fails integrality at degree $d_j$ because $1-P^{d_j}$ is prime to *P*.
+The geometric sum for $\Phi_{P^j}$ gives a monic numerator of degree $d_j$ with constant $P$, reducing modulo $P$ to $h^{d_j}$. The first fraction in $F_j$ is $1/P$ at degree $d_j$. Equation (176.13) uses a divisibility argument that applies equally to primitive roots of order $P^j$, giving $\delta_a F_j\in U$ for every $a$ prime to $P$. At $a=P$ the factor $1-P^{d_j}$ leaves the fraction at degree $d_j$. For $P=3$ the orders 3, 9 and 27 first show it at degrees 2, 6 and 18.
 
-This shows that **every prime is necessary** for the conclusion of §176.8. Even if all the other primes are retained, $F_1$ still gives a counterexample at degree $P-1$. More precisely, among nonempty sets of prime comparisons, the guarantee of one integral identification through degree *k* holds for every commuting normalized family exactly when all primes through $k+1$ are present. Sufficiency follows from the root count in §176.5 applied at each degree. Necessity follows by omitting any such prime and using $F_1$.
+Among nonempty sets of prime comparisons, every normalized commuting family admits an integral identification through degree $k$ exactly when the set includes all primes through $k+1$. Sufficiency follows from Appendix B and necessity from $F_1$ for an omitted prime. Increasing $j$ postpones the failure beyond any prescribed finite degree. Even the order of a class depends on the resolution. The class represented by $B_P$ has order $P$ at degree $P-1$, but infinite order for full series because the leading coefficient of the polynomial $B_P^m$ is $P^{-m}$ for every $m>0$.
 
-No fixed finite degree certifies extension of a full family to the missing prime. Even the order *P* of the first class in §176.5 is a statement about the truncated calculation. The polynomial $B_P^m$ has top coefficient $P^{-m}$ for every $m>0$. Its full class therefore has infinite order.
+<a id="a-different-identification-at-each-finite-test"></a>
 
-For a fixed omitted prime, the first visible difference can therefore be postponed arbitrarily far. For example, at $P=3$ the following three normalized polynomials all give integral comparison ratios away from three.
+**Separate local coefficients.** Allow normalized ratios $C_p\in1+h\mathbb Z_p[[h]]$ on one global line. Each equation $G_p=C_p\phi_p(G_p)$ has a unique normalized local solution since $1-p^d$ is a unit at $p$. A global identification requires the coefficients at each degree to be images of a single integer.
 
-| Division order | Degree of first fraction | First fractional coefficient |
-|---------------------:|------------------------------------:|----------------------------------------:|
-| 3 | 2 | $1/3$ |
-| 9 | 6 | $1/3$ |
-| 27 | 18 | $1/3$ |
+In §176.11 the example is $C_2=q^{-1}$ and $C_p=1$ for odd $p$. Thus $G_2=q$ and $G_p=1$ elsewhere. The exact linear coefficient would have to be both one and zero. Here global expansions of the given multipliers also allow (176.19), which gives $E_{2,3}=q^2$.
 
-The last example passes the test through degree seventeen even at three. At degree eighteen the coefficient in the additional comparison has fractional part $1/3$.
+At a root of order $p^j$, the value $q^z$ depends only on the residue of $z$ modulo $p^j$. For a finite set of primes and depths $J_p$, the Chinese remainder theorem supplies $z$ congruent to one modulo $2^{J_2}$ and zero modulo each odd $p^{J_p}$. The table gives least absolute representatives when all prime powers through $N$ are retained.
 
-### A different identification at each finite test
-
-We now allow coefficients in separate local rings, while retaining regular normalized units. Each family already defines an object on one global line. We ask whether it can be identified with the unit object. Let $U_p=1+h\mathbb Z_p[[h]]$. For a family $C_p\in U_p$, (176.8) has a unique normalized solution $G_p\in U_p$ at each prime, since $1-p^d$ is a unit there. A single global identification exists precisely when, for every degree, all these local coefficients are the images of one integer.
-
-Take $C_2=q^{-1}$ and $C_p=1$ for odd primes. The local solutions are $G_2=q$ and $G_p=1$ at odd primes. One global series would have to give its linear coefficient both values 1 and 0. In this example the multipliers also have global expansions, so (176.19) is available and gives $E_{2,3}=q^2$.
-
-Yet at any finite set of prime-power roots, there is one change of basis $q^z$ fitting all the values in that set. At a root of order $p^j$, the value of $q^z$ depends only on *z* modulo $p^j$. For depths $J_p$ it suffices to choose
-
-$$
-z\equiv 1\pmod{2^{J_2}},\qquad
-z\equiv 0\pmod{p^{J_p}}\quad(p\text{ odd}).
-$$
-
-The Chinese remainder theorem always supplies such an integer. Take all prime powers through *N*. Through ten, $z=945$ works modulo 2,520. Through eleven the least absolute value is 3,465. More generally any solution through *N* is a nonzero multiple of the odd part of $R_N$, which grows without bound. The compatible residues define an idempotent in $\widehat{\mathbb Z}=\prod_p\mathbb Z_p$, equal to 1 at two and 0 elsewhere. They satisfy $z^2=z$ at every finite resolution. The only ordinary integers with that property at all resolutions are 0 and 1, and neither satisfies the prescribed residues.
-
-The table gives the least absolute representatives for the exponent in this example. The odd part of $R_N$ requires the same exponent to vanish at all the indicated odd prime powers. Its residue at the largest power of two must remain one.
-
-| Counts through $N$ | Joint period $R_N$ | Odd part of $R_N$ | Exponent $z$ |
-|------------------------:|-------------------------:|------------------------:|-----------------------:|
+| $N$ | Period $R_N$ | Odd part of $R_N$ | Exponent $z$ |
+|---:|---:|---:|---:|
 | 4 | 12 | 3 | $-3$ |
 | 5 | 60 | 15 | $-15$ |
 | 7 | 420 | 105 | 105 |
@@ -515,67 +453,53 @@ The table gives the least absolute representatives for the exponent in this exam
 | 11 | 27,720 | 3,465 | 3,465 |
 | 13 | 360,360 | 45,045 | $-135{,}135$ |
 
-The witnesses can differ as integers while agreeing on every earlier periodic reading. The next test asks whether keeping more than the values at the roots repairs this failure.
+Every solution is a nonzero multiple of the odd part of $R_N$, which grows without bound. These compatible residues define an idempotent in $\widehat{\mathbb Z}=\prod_p\mathbb Z_p$, one at two and zero elsewhere. The only ordinary integers satisfying $z^2=z$ are zero and one.
 
-**Finite orders of expansion at the division divisors.** For each selected prime take depth $J_p$ and precision $e_p$ and put
+**Finite expansions at division divisors.** For a finite collection of primes take depths $J_p\ge1$ and precisions $e_p\ge1$. Put
 
 $$
 W_p=\frac{(1+h)^{p^{J_p}}-1}{h}
 =\prod_{j=1}^{J_p}\Phi_{p^j}(1+h).
 $$
 
-For any finite collection of primes and any normalized local family, seek one $g\in U$ and local series $b_p\in\mathbb Z_p[[h]]$ satisfying
+For any normalized local family we can find $g\in U$ and $b_p\in\mathbb Z_p[[h]]$ with
 
 $$
 g-C_p\phi_p(g)=hW_p^{e_p}b_p.
 \qquad\text{(176.21)}
 $$
 
-For $J_p,e_p\ge1$ the two new entries at degree $d\ge1$ are $g_d$ and the coefficient of $h^{d-1}$ in $b_p$. Their multipliers are $1-p^d$ and $p^{J_pe_p}$. Choose the integer $g_d$ by simultaneous congruences modulo $p^{J_pe_p}$, since the first multiplier is a unit at *p*. Division determines the next coefficient of each $b_p$. Iteration solves (176.21). This proves exact agreement to every requested finite order at the selected divisors, in the regular rings before puncturing.
+At degree $d\ge1$ the new entries $g_d$ and $[h^{d-1}]b_p$ have multipliers $1-p^d$ and $p^{J_pe_p}$. The former is a unit at $p$. Choose $g_d$ by simultaneous congruences modulo $p^{J_pe_p}$, then divide to obtain the local coefficients of $b_p$. Iteration gives exact agreement to the specified finite orders in the regular rings before inverting the divisors.
 
-A complete germ, an exact coefficient at the origin and a finite reading at a division divisor are different questions. For instance, the two exact linear coefficients at the origin already refute a global identification in the example. The finite tests here concern different data from the truncations at $h=0$ in Theorem 176.1.
+**Boundedness criterion.** Along nested tests exhausting all primes and depths, a common exact $g$ exists if and only if witnesses in (176.21) can be chosen with each fixed coefficient bounded in ordinary absolute value independently of the test. An exact $g$ supplies the bounds. Conversely, bounded integer coefficients allow a subsequence eventually constant in each degree by successive extraction. For fixed $i$, the coefficient $\binom{p^J}{i+1}$ of $h^i$ in $W_p$ is divisible by $p^{J-v_p(i+1)}$ for sufficiently large $J$. Each fixed coefficient on the right of (176.21) therefore tends to zero $p$-adically. The limiting series solves every comparison exactly.
 
-**A boundedness criterion.** Along nested finite tests exhausting the primes and depths, one common *g* exists if and only if witnesses to (176.21) can be chosen with each fixed coefficient bounded in ordinary absolute value independently of the test. Sufficiency follows by selecting a subsequence constant successively in each integer coefficient. For fixed *i*, the coefficient $\binom{p^J}{i+1}$ of $W_p$ is divisible by at least $p^{J-v_p(i+1)}$ for sufficiently large *J*, where $v_p$ counts the powers of *p* in an integer. Hence every fixed coefficient of the right side of (176.21) tends to zero *p*-adically. The limiting coefficients give exact equality at every prime. Necessity follows by using the exact *g* throughout. Bounds may depend on degree.
+As in [Addendum 174, §174.4](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-174-what-makes-a-distinction-readable.html), realization of each finite record and realization of the complete succession have different requirements. Here boundedness in a chosen basis supplies the additional condition. The argument concerns integer coefficients and congruences. It makes no claim about logical undecidability.
 
-This illustrates the distinction in [Addendum 174, §174.4](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-174-what-makes-a-distinction-readable.html) between every finite record having a realization and one realization carrying the whole record. Here a bound is a further condition in the chosen basis. The proof uses congruences and bounded integer coefficients. It makes no inference about logical undecidability.
+<a id="the-determinant-can-erase-the-entire-difference"></a>
 
-### The determinant can erase the entire difference
+**Matrix comparisons.** For square matrices $C_p$ over $\mathbb Z[[h]]$ with $C_p(0)=I$, require (176.7) in the displayed order. The recursion $G=C_p\phi_p(G)$ uses $1-p^d$ on each new entry. As in Appendix A, uniqueness gives one rational matrix $G$. Recursion at each prime gives integrality there, hence global integrality, with constant $I$.
 
-The test of agreement with the unit family has a matrix version. Take square matrices $C_p$ with entries in $\mathbb Z[[h]]$ and $C_p(0)=I$. Require the ordered equality in (176.7). The recursion for $G=C_p\phi_p(G)$ uses the scalar $1-p^d$ on each new matrix entry. The uniqueness argument of §176.4 gives one rational matrix *G*, and integrality at its own prime follows at every *p*. Thus *G* is integral, with invertible constant *I*.
-
-Let *E* be the $2\times2$ matrix whose only nonzero entry is 1 in row one, column two. For any $k\ge1$ take
+The determinant alone can miss a failure of (176.7). Let $E$ be the two by two matrix with just one nonzero entry, a one in the upper right. For $k\ge1$ put
 
 $$
-C_2=I+\big(h^k-\phi_2(h)^k\big)E,\qquad
-C_p=I\quad(p\ne2).
+C_2=I+\big(h^k-\phi_2(h)^k\big)E,\qquad C_p=I\quad(p\ne2).
 $$
 
-Every determinant equals 1. The difference of the paths at 2 and 3 first appears in the upper right entry at degree *k*, with coefficient $(1-2^k)(1-3^k)$. Reducing each comparison to a determinant erases the distinction at every degree. The classification by the scalar ratios (176.19) has not been assumed for arbitrary matrices.
+All determinants equal one. The paths at two and three differ at degree $k$ in the upper right entry by $(1-2^k)(1-3^k)$. The classification in Theorem 176.3 applies to the scalar model with the specified integral expansions. General local coefficients and arbitrary matrices lie outside that classification. The arithmetic space envisaged by Scholze and its differentials remain open.
 
-## 176.12 Area before radius
+<a id="finite-verification"></a>
 
-Each of the eleven visits in §176.1 preserves the relationship through ten. The visits differ in their positions within the next count. For each original place, one visit carries every pair at that place. Choosing a separate visit for each pair would discard the fact that they belong to a common occurrence.
+### G. Finite verification
 
-The same distinction enters arithmetic through the choice of basis. One may ask whether each comparison admits an identification, whether every finite collection of readings admits one, or whether one identification carries the complete family. In §176.11 the family with $C_2=q^{-1}$ passes every finite periodic test. Its first coefficient already excludes a single identification across all primes.
+For $N=10$ the recovery calculation used 27,720 starting residues, three adjacent places and 36 pairs per place. It recovered all 2,993,760 readings and found the 32 possible locations of the record in §173.9.
 
-The order of construction is the one used in Addenda 105, 122 and 153. The enclosing relationship specifies which comparisons belong to a single realization. Its multiplicity can then be counted. In Addendum 175, retaining only an average removes a contribution to the height of a reading. Here a common return moves each selected position while leaving the selection of all positions unchanged. The coefficient $1/P$ records the one fixed selection in the unit used for the families of translates.
+For $N=8$ through 13 the six translation calculations covered 153,594 nonempty selections. They gave 9,528 orbits of full length and six fixed selections.
 
-Increasing the degree and enlarging the enclosure therefore answer different questions. Increasing the degree can distinguish assignments previously identified. Enlarging the enclosure can exclude assignments previously distinguishable. At degree twelve the number of classes falls from 143 to 13 to 1 as the boundary moves from ten to eleven to thirteen.
+For $2\le N\le200$ the first nontrivial common factor was located before comparison with the next prime. The calculations also checked 253 polynomial divisions and 279 classes at the first possible failure over the tested prime boundaries. Further checks enumerated the classes at six cutoffs, constructed tables on six primes through degree twelve and tested the failure of extension to seven in §176.10 through the same degree.
 
-The arithmetic construction uses a specified multiplicative rule, expansion at $q=1$ and integral changes of basis. General local coefficients at different primes carry no prescribed common rational expansion. The results leave open the construction of the general arithmetic space envisaged by Scholze and its differentials.
+<a id="sources-and-scope"></a>
 
-**What must agree across all primes is the identification of the underlying relationship.** When the two orders of comparison represent the same assignment, their agreement suffices in the normalized model. When the orders remain distinguishable, the differences themselves must be jointly realizable. For the rank-one families of Theorem 176.3, the condition on every triple is both necessary and sufficient when all primes are included.
-
-## Finite verification
-
-The proofs above apply to the stated ranges. The following independent counts and coefficient calculations test their constructions.
-
-- For $N=10$ the recovery check used all 27,720 starting residues of the joint cycle, three adjacent places and 36 pairs per place. All 2,993,760 pair readings were recovered. The program also found the 32 possible locations of the three-place record in Addendum 173, §173.9.
-- For $N=8$ through $13$ the translation check classified 153,594 nonempty selections, counted across the six experiments. It found 9,528 orbits of full length and six fixed selections, one complete selection per experiment.
-- For each *N* from 2 through 200 the coefficient calculation located the first nontrivial common factor before testing the next-prime prediction. It also verified 253 polynomial divisions and 279 classes at the first possible failure over the tested prime boundaries.
-- The program enumerated the integral comparison classes at six cutoffs. It tested the construction of comparison tables on six primes through degree twelve and checked the failure of extension to seven in §176.10 through the same degree.
-
-## Sources and scope
+## Sources and canonical connections
 
 1. R²D, [Part I](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md), §§3.7–3.8 and Axiom 4. Recursive replacement and the continuations a boundary must preserve.
 2. Addenda [105](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md), [122](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md) and [153](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-153-symplectic-pairing-from-enclosing-closure.md). Enclosing priority and one common realization.
@@ -583,9 +507,7 @@ The proofs above apply to the stated ranges. The following independent counts an
 4. Addendum [167](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-167-multiplicity-before-geometry.md), §§167.6–167.10. Multiplicity before geometry and the direction of explanation.
 5. Josh E. Baker, R²D [Addendum 173](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html), §§173.2–173.9. Recovery from the next exterior, the prime gap and the unreadable starting place.
 6. Addendum [174](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-174-what-makes-a-distinction-readable.html), §174.4. A permissible realization for each finite record and a common realization for the whole succession.
-7. Josh E. Baker, R²D [Addendum 175](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-175-can-a-count-have-a-height.html), *Can a Count Have a Height?*, §175.4. The effect of retaining an average in place of the complete set of comparisons.
+7. Josh E. Baker, R²D [Addendum 175](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-175-can-a-count-have-a-height.html), §175.4. The effect of retaining an average in place of the complete set of comparisons.
 8. Peter Scholze, [*p-adic geometry*, §9](https://www.math.uni-bonn.de/people/scholze/Rio.pdf) and [discussion of shtukas over the integers](https://mathoverflow.net/questions/518553), December 2026.
 9. Alessandro Maria Masullo, [*Arithmetic Deformations of Crystalline Cohomology*](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L32853-L32901), revised December 13, 2026. See [the two types of restriction](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36130-L36216), [definitions and the limitation of adic extension](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36218-L36283) and [action of a common basis](https://github.com/mccorvie/arithmetic-deformations-masullo/blob/faee0894aefb0ac451ca8024b1d67115aa345af6/paper/Arithmetic-Deformations-Complete.tex#L36428-L36466). Equation (176.7) is an additional condition introduced in this addendum.
-10. Keith Conrad, [*Prime Powers Units and Finite Subgroups of $\mathrm{GL}_n(\mathbb Q)$*](https://kconrad.math.uconn.edu/blurbs/gradnumthy/primepowerunitsandGLnQ.pdf), Theorem 1.1 and Appendix A, for cyclicity of the unit groups used in §176.8.
-
-Masullo’s provisional construction supplies the distinction between adic and punctured comparisons. The common integral expansion and the requirement in (176.7) specify the first experiment in this addendum. Theorem 176.3 addresses the case in which (176.7) is relaxed.
+10. Keith Conrad, [*Prime Powers Units and Finite Subgroups of $\mathrm{GL}_n(\mathbb Q)$*](https://kconrad.math.uconn.edu/blurbs/gradnumthy/primepowerunitsandGLnQ.pdf), Theorem 1.1 and Appendix A, for cyclicity of the unit groups used in Appendix D.
