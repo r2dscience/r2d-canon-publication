@@ -27,6 +27,10 @@ Earlier authoritative packages remain provenance snapshots. Quarto HTML and PDFs
 
 An addendum becomes part of this authoritative publication only when its source file and status have been reviewed, it is listed in `_quarto.yml`, and the change is committed. Missing addendum numbers do not imply missing publication files.
 
+## Formal Verification
+
+[Formal verification guide](formal-verification.qmd) · [R²D Formal Foundations v0.1.0](https://github.com/r2dscience/r2d-lean/releases/tag/v0.1.0). The Lean companion records its assumptions and the source revision it uses. Part I retains authority over the primitive definitions.
+
 ## Reading equations on GitHub
 
 [Read Parts I–IV in shorter sections](github-reading/README.md) so GitHub displays the equations throughout each Part. These pages are generated from the four authoritative files. After editing a Part, run `python3 scripts/build_github_reading.py` and then `python3 scripts/build_github_reading.py --check` to verify the copies.

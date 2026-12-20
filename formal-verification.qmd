@@ -1,0 +1,27 @@
+# Formal Verification {.unnumbered}
+
+[R²D Formal Foundations v0.1.0](https://github.com/r2dscience/r2d-lean/releases/tag/v0.1.0) is the Lean companion to Part I and selected addenda. Josh E. Baker authored the software. Josh E. Baker and Julie A. Ellsworth authored the canon.
+
+## What survives replacement
+
+Five places are occupied by two classes. Each class must occur, and A must be in the majority. The same enclosing identity permits four A and one B, or three A and two B.
+
+Across all fifteen assignments, each assignment has fourteen alternatives when any compatible replacement is allowed. The two profiles become distinguishable when the enclosure permits one place to change at a time. Four changes preserve the first profile’s enclosing identity and two preserve the second’s. This example separates the persistence of an identity from the determination of its occupied expression.
+
+[Read the five-place example](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/OccupiedExpression.md) · [Inspect the Lean proof](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/R2DPartI/FivePlaces.lean)
+
+## The six realization postulates
+
+For specified finite models, the proofs identify comparisons sufficient for P1 through P5. The same comparison of marked exchanges yields both directional efficiency and background growth when every reverse choice is covered and the background supplies exactly enough labels to distinguish the choices within each occurrence.
+
+A two-level construction satisfies the five numerical laws and admits an open terminal path. The terminal order is supplied. The proofs establish conditions for transmitting a given orientation. The claim in P6 that terminal nonclosure supplies causal orientation remains a physical premise.
+
+[Read the eight-page report](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/R2D-Six-Postulates.pdf) · [Follow the hypotheses and counterexamples](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/SixPostulates.md)
+
+## Scope and reproducibility
+
+The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
+
+The Lean checks establish the mathematical implications of the stated definitions and hypotheses. Part I retains authority over the primitive definitions. The release identifies its source revision and leaves the status of the physical postulates unchanged.
+
+[Browse all 906 theorems](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/Index.md) · [Reproduce the checks](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/VERIFYING.md) · [Review the source revision](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/Sources.md)
