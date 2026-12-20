@@ -32,6 +32,7 @@ jobs:
             texbin=$(find "$HOME" -name tlmgr -print -quit 2>/dev/null || true)
             if [ -n "$texbin" ]; then
               export PATH="$(dirname "$texbin"):$PATH"
+              tlmgr update --self
               tlmgr install lm-math luacolor lua-ul
               luaotfload-tool --update --force
             fi
