@@ -8,18 +8,18 @@ primitive_authority: false
 addendum: 180
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-19"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
 I turn on the stair light by moving the downstairs switch up. Someone upstairs turns it off. I turn it on again by moving the downstairs switch down.
@@ -36,7 +36,11 @@ In both cases I have restored agreement. Either switch is again available to tur
 
 **The light has returned to its original state even when both switches have changed position.**
 
-This is the replacement described in Addendum 171. At the scale of one use I count the two returns together. At the next scale I distinguish them. I write $0$ when both switches return to their previous positions and $1$ when both reverse. The same distinction applies when I begin with both switches up.
+The return to *off* closes one use of the light. When I turn it on and off again, the cycle recurs.
+
+As in Addendum 171, the relationship can return while the marks that realize it change. At the switch boundary I distinguish both down from both up. At the boundary of the light the two arrangements count as one state, *off*, with multiplicity two. **This change in what counts as a state is recursive replacement.**
+
+To follow the switches through successive uses, I write $0$ when both return to their previous positions and $1$ when both reverse. The same distinction applies when I begin with both switches up.
 
 ## 180.2 A replacement at the next scale
 
@@ -49,11 +53,11 @@ I use the light three times. At the end of each use the light is off. At the end
 
 In $000$ I used the same switch twice on each occasion. In $011$ I used opposite switches on the last two occasions. The first reversal changed both positions. The second restored them.
 
-I can replace $000$ with $011$ and begin the next group of three uses with the switches in exactly the same positions. I can make the same substitution with $101$ or $110$.
+I can substitute $011$ for $000$ and begin the next group of three uses with the switches in exactly the same positions. I can make the same substitution with $101$ or $110$.
 
-Each entry in the table records three completed replacements. The four entries in a row count as one result at the next scale. I can again write $0$ for restoration and $1$ for reversal.
+Each three-digit record describes three completed uses of the light. The enclosing comparison distinguishes an even number of reversals from an odd number. I write $0$ for restoration and $1$ for reversal, just as I did for one use.
 
-**The distinction I made between two ways of completing one use is now a distinction between two ways of completing a group of uses.** This is recursive replacement.
+**The substitution tests whether two records give the same result. Recursive replacement occurs where the four distinct records in each row count as one result of multiplicity four.** The result preserves the parity of the record and leaves open which of the four records occurred.
 
 ## 180.3 The origin of a logical operation
 
@@ -74,7 +78,7 @@ The third column gives a $1$ when the inputs differ. This is exclusive OR (XOR).
 
 The same two inputs give opposite answers in the two columns. I have changed the logical operation by changing what I require of the nine uses. The switches, their connections and the operation of the light are unchanged.
 
-**The enclosing requirement determines which sets of replacements complete the whole. Reading that relationship from $A$ and $B$ to $C$ gives me a computation.**
+**The enclosing requirement determines which triples of group results are compatible. Reading that relationship from $A$ and $B$ to $C$ gives me a computation.**
 
 ## 180.4 The direction of the computation
 
@@ -99,13 +103,13 @@ I have completed the return without keeping a record of the first eight uses.
 
 ## 180.5 What a computer must preserve
 
-A computer can determine the required result of the third group from a record of the first six uses. It can replace the first three entries with their parity, even or odd, do the same for the next three and compare the two results.
+A computer can determine the required result of the third group from a record of the first six uses. It can calculate the parity of the first three entries, do the same for the next three and compare the two results.
 
 The first group can be $001$ or $111$. One contains a single reversal and the other contains three. I can substitute either for the other in every calculation of the required third result. Both reverse the switches.
 
 I could also keep just the first entry of each group. This divides the eight records into two classes of four, exactly as parity does. But $000$ and $001$ now fall in the same class. With the second group unchanged, substituting one for the other reverses the required result of the third.
 
-**What makes a result usable in a subsequent calculation is the relationship preserved through its replacement.** Equal multiplicities alone cannot establish that relationship.
+**Parity preserves the distinction the next calculation requires.** Equal multiplicities alone cannot establish that relationship.
 
 In a physical computer, the construction of the device determines which conditions I can set, which changes follow and where I can read the result. A second device can take the place of the first in a larger calculation if it preserves everything the next operation requires. This includes delivering the result in time for that operation.
 
@@ -135,7 +139,7 @@ On the stairs, I can watch the light go on and off nine times and still be unabl
 
 I can describe the switches as keeping track of parity. I can explain how they do so by tracing the two ways of restoring agreement. To invoke a calculation of parity to explain why the switches return to agreement would reverse that explanation. This is the epiphenomenological (EP) projection error described in Addendum 105.
 
-In Addendum 178 I described information as our reading of the distinctions that survive replacement. Here I have used one of those distinctions in a second comparison. What I call the output of one calculation can serve as the input to another because a completed replacement at one scale can count as an occurrence at the next.
+In Addendum 178 I described information as our reading of the distinctions that survive recursive replacement. Here I have used one of those distinctions in a second comparison. Four different records can give me the same value of $A$. That one result can serve as an input to the next calculation because the enclosing requirement gives all four records the same consequence for $C$ at a given $B$.
 
 R²D takes neither information nor computation as primitive.
 
@@ -165,7 +169,9 @@ For $n\geq1$ uses, changing the last entry pairs each even record with exactly o
 
 **Finite verification.** With both switches initially down, each of the 512 records occurs 512 times among the $2^{18}=262{,}144$ possible sequences of switch movements. For every choice of the first 17 moves, moving the switch pointing up on the last move restores both starting positions.
 
-### B. When one result can replace a set of realizations
+<a id="b.-when-one-result-can-replace-a-set-of-realizations"></a><a id="b-when-one-result-can-replace-a-set-of-realizations"></a>
+
+### B. When the input determines the result
 
 Let $D$ be the set of complete realizations admitted by an enclosing condition. Let $i(d)$ be the input reading and $o(d)$ the output reading of a realization $d\in D$. There is a single-valued calculation $f$ on the attained inputs with $o(d)=f(i(d))$ exactly when
 

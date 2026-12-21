@@ -8,21 +8,21 @@ primitive_authority: false
 addendum: 178
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-18"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · Revised December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
-**Information is a metaphor we use to account for replacement.** A change in pressure can be recorded as a change in voltage and the voltage recorded as a number. We say that the same information survives these replacements to the extent that each record preserves the distinction we set out to measure.
+**Information is a metaphor we use to account for replacement.** I can record a change in pressure as a change in voltage and write the voltage as a number. I say that the same information survives these changes of representation when each record preserves the distinction I set out to measure. The physical relationship that gives the distinction its meaning comes first.
 
 ## 178.1 The relationship preserved in a measurement
 
@@ -48,17 +48,21 @@ An ideal rectangular loop makes the consequence exact. The ventricle ejects a vo
 
 Every value in both records is preserved. Each instrument records the same sequence of changes. The calculated work reverses sign because the second calculation pairs changes that occurred at different times. Both calculations refer to the same beat.
 
-I can replace a pressure transducer with a different instrument and recover the same work if the new measurement preserves the calibrated pressures and their correspondence with the changes in volume. I can keep both original instruments and lose that correspondence.
+I can change pressure transducers and recover the same work if the new instrument preserves the calibrated pressures and their correspondence with the changes in volume. I can keep both original instruments and lose that correspondence.
 
 **The information required to measure work includes a relationship between the two measurements. Each instrument can be accurate while the measurement of work is wrong.**
 
 ## 178.2 The direction of explanation
 
-In R²D the enclosing boundary defines which differences among realizations leave the identity of the whole unchanged. In muscle, many arrangements of the individual myosin motors can realize the same measured force. We distinguish these arrangements when we study the motors. We count them together when we measure force. The relationship that makes them equivalent at the boundary of the muscle defines the multiplicity of that force state.
+In R²D the enclosing boundary defines which differences among realizations leave the identity of the whole unchanged. In the two-state model of Addendum 5, take ten myosin switches with five in each state. Any five can occupy the first state. If I identify each switch, I can distinguish 252 assignments. If I count how many switches occupy each state, all 252 assignments give me the same answer, five and five.
 
-A replacement restores the relationship required for another realization at the scale being considered. A completed replacement at one scale can count as an occurrence at the next. Many sets of subordinate replacements can realize that one occurrence. In the example above, the ventricle completes a cycle and the circulation registers another delivery of blood.
+I can make this comparison at a single instant. I need never see one motor take the place of another. At the ensemble boundary the assignments lose their separate identities. Their number becomes the multiplicity of the occupancy state. In the language of the introduction, those 252 ways of realizing a common identity are **One**. I count that state as *one*.
 
-This is the meaning of **top-down** in R²D. The enclosing relationship determines which changes belong together and what counts as a completed replacement. The muscle, valves and blood physically realize the beat. We observe those changes and reconstruct the work of the ventricle. Our reading proceeds **bottom-up**.
+A motor can return to its initial state. Its cycle can recur while the muscle sustains a steady force. Measuring force introduces a different comparison. Under specified conditions many arrangements of the motors can realize the same measured force.
+
+Filling renews the ventricle’s capacity to eject blood. At the boundary of the circulation, many patterns of muscular activity can count as one delivery of blood. The circulation can register that delivery without retaining the separate identity of each molecular path. **This change in what counts across boundaries is recursive replacement.**
+
+This is the meaning of **top-down** in R²D. The enclosing relationship determines which changes belong together as one occurrence. The muscle, valves and blood physically realize the beat. We observe those changes and reconstruct the work of the ventricle. Our reading proceeds **bottom-up**.
 
 The observational inversion of [Addendum 105](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md) occurs when we attribute the organization of the whole to the information we recovered from its parts. The pressure and volume records acquire their joint meaning from the beat in which the measurements were made. That physical relationship was already operative before either instrument recorded it.
 
@@ -78,7 +82,7 @@ If no single preparation serves all the remaining requests, the crew must distin
 
 ## 178.4 Information and the choice of a response
 
-In the network example each connection is equally likely to require replacement. The advance signal identifies the pair containing the requested number. Its two possible values designate the pair 1 and 2 or the pair 3 and 4. This reduces the number of equally likely possibilities from four to two.
+In the network example each connection is equally likely to be selected for removal. The advance signal identifies the pair containing the requested number. Its two possible values designate the pair 1 and 2 or the pair 3 and 4. This reduces the number of equally likely possibilities from four to two.
 
 I can now use Shannon’s measure to describe how much the signal tells the crew about the request number. The mutual information between the request $X$ and signal $Y$ is one bit,
 
@@ -99,7 +103,9 @@ In the first case the signal identifies the branch. In the second each pair cont
 
 Shannon’s measure gives the reduction in uncertainty about the requested number. The enclosing conditions determine which differences in that number require a different response. Both calculations are exact.
 
-## 178.5 Persistence through replacement
+<a id="persistence-through-replacement"></a><a id="1785-persistence-through-replacement"></a>
+
+## 178.5 What persistence requires
 
 The capacity a persistent organization must renew depends on the demands it must meet and when it must meet them. Immediate readiness for every response is a stronger condition than the ability to supply each response in time. The ventricle has to fill during part of the very cycle that restores its capacity to eject blood.
 
@@ -109,23 +115,23 @@ A separate experiment could first establish which loads a common preparation can
 
 My instruments must preserve the pairing of pressure and volume. The heart must renew the conditions for ejection. The second requirement gives the first its physical meaning.
 
-**R²D begins with the relationship that has to be renewed. Information is our reading of the distinctions that survive its replacement.**
+**The enclosing relationship determines which distinctions survive recursive replacement. Information is our bottom-up reading of those distinctions.**
 
 
 ## Mathematical appendix
 
 ### A. Recovery and continuation
 
-Let $x$ denote a beginning and $\mathcal E(x)$ the set of next replacements that admit a completion. The available reading $y$ groups together the beginnings in $X_y$. Two different requirements give two different tests.
+Let $x$ denote a beginning and $\mathcal E(x)$ the set of next choices that admit a completion. The available reading $y$ groups together the beginnings in $X_y$. Two different requirements give two different tests.
 
-**Recovery of all permissions.** A reading determines the complete set of permissible next replacements exactly when
+**Recovery of all permissions.** A reading determines the complete set of permissible next choices exactly when
 
 $$
 \mathcal E(x)=\mathcal E(x')\quad\text{for all } x,x'\in X_y .
 \qquad\text{(178.3)}
 $$
 
-**Realization of one replacement.** A reading permits a choice that works for every beginning giving that reading exactly when
+**Selection of one continuation.** A reading permits a choice that works for every beginning giving that reading exactly when
 
 $$
 \bigcap_{x\in X_y}\mathcal E(x)\ne\varnothing .
@@ -198,8 +204,8 @@ Since $F$ preserves inclusion, the sets decrease to a fixed point after at most 
 
 ## Sources and canonical connections
 
-1. Josh E. Baker, R²D, [Part I, §3.8](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md), [Part III, §2.11](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iii.md) and [Part IV, §§9.17–20, 9.32 and 10.64](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iv.md). Recursive carry, the interpretation of information and the distinction between local realization and enclosing organization.
-2. Addenda [105](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md), [157](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-157-what-closure-carries-across-a-boundary.md) and [177, §177.9](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html). The observational inversion and the relationship retained through replacement.
+1. Josh E. Baker, R²D, [Part I, §§3.7–8 and Axiom 4](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md), [Part III, §2.11](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iii.md) and [Part IV, §§9.17–20, 9.32 and 10.64](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-iv.md). Recursive carry, the interpretation of information and the distinction between local realization and enclosing organization.
+2. Addenda [5, §§5–6 and 14–16](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-005-ensemble-replacement-occurs-before-muscle-scale-statehood.md), [94, §6](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-094-life-and-sustained-viable-organization.md), [105](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-105-the-observational-inversion.md), [157](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-157-what-closure-carries-across-a-boundary.md) and [177, §177.9](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html). Motor recurrence, ensemble occupancy, renewal and the observational inversion.
 3. Addenda [120, §120.3](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-120-boundary-owned-identity-and-the-algebra-of-recursive-replacement.md), [122, §122.4](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-122-enclosing-compatibility-before-categorical-composition.md), [123, §123.3](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-123-enclosing-possibility-before-model-based-decision.md), [127, §§127.3–6](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-127-the-readability-horizon-of-conscious-agency.md), [139, §139.8](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-139-observational-coherence-across-recursive-backgrounds.md) and [170, §170.5](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-170-what-a-readability-horizon-conceals.html). Complete recovery, common responses and common distinctions.
 4. Addenda [171, §§171.2–8](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-171-what-counts-as-one-replacement.html) and [172, §§172.4–5](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-172-what-does-multiplication-preserve.html). The five-mark construction and its finite enumeration.
 5. C. E. Shannon, [*A Mathematical Theory of Communication*](https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf), *Bell System Technical Journal* **27** (1948), 379–423 and 623–656. See [Addendum 104, §104.3](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-104-the-count-relation-survives-before-state-identity.md) for the normalization of counts.
