@@ -8,18 +8,18 @@ primitive_authority: false
 addendum: 172
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-14"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · Revised December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
 **Multiplication preserves addition across count boundaries when the same conversion applies to each whole occurrence.** On a bicycle with a 48-tooth chainring driving a 16-tooth sprocket, each complete turn of the crank turns the sprocket three times. While I pedal in that gear, I can count either set of turns and recover the other at each completed turn of the crank.
@@ -30,20 +30,20 @@ If I make two turns of the crank on one stretch of road and three on the next, t
 
 ## 172.1 A common total and two different counts at the cut
 
-The five marks of Addendum 171 allow us to vary the number of changes in each replacement while keeping the same enclosing count.
+The five marks of Addendum 171 allow us to vary the number of elementary changes that realize each net reversal while keeping the same enclosing count.
 
 Begin with A, B, C, D and E light. Each letter records one reversal of the named mark. Two colorings give the same agreement pattern when the same pairs of marks agree. Reversing all five colors preserves the pattern.
 
-Each mark changes three times. Every agreement pattern visited before the fifteenth change must be distinct. In each column below only the named mark ends the group reversed relative to the start of that group. We count the group as one replacement.
+Each mark changes three times. Every agreement pattern visited before the fifteenth change must be distinct. In each column below only the named mark ends the group reversed relative to the start of that group. We count one net reversal per group.
 
 | Passage | C | D | E | A | B |
 |:---------|:------:|:------:|:-----------------:|:------:|:------:|
 | I | ACA | BDB | CEC | DAD | EBE |
 | II | C | D | CAEADBDECEB | A | B |
 
-At the cut after D, C and D are dark and the other marks are light. The two passages agree on the color of every mark at the end of every replacement. In each the complete agreement pattern first returns at the fifteenth change.
+At the cut after D, C and D are dark and the other marks are light. The two passages agree on the color of every mark at the end of every corresponding group. In each the complete agreement pattern first returns at the fifteenth change.
 
-At the enclosing boundary we count $2+3=5$ replacements in both passages. Counting the elementary changes on the two sides of the same cut gives $6+9=15$ in passage I and $2+13=15$ in passage II.
+At the enclosing boundary we count $2+3=5$ net reversals in both passages. Counting the elementary changes on the two sides of the same cut gives $6+9=15$ in passage I and $2+13=15$ in passage II.
 
 The distributive law gives
 
@@ -58,7 +58,9 @@ Both passages supply the total on the left. Only passage I supplies the two coun
 
 ## 172.2 The completions belonging to an occurrence
 
-An occurrence is one realization of a possibility defined by its boundary. Several subordinate replacements can realize that occurrence together. There can also be many ways to realize it. In the table, ACA and C are two ways to realize one replacement of C. One uses three elementary changes and the other uses one.
+An occurrence is one realization of a possibility defined by its boundary. In the first column, ACA and C are two ways to realize one net reversal of C. In ACA, A completes a local return. In C, A never changes.
+
+**Recursive replacement gives the two paths the same identity in the count of net reversals.** The count of elementary changes still distinguishes three from one. Knowing which mark reversed leaves open how many changes belong to that occurrence.
 
 Consider one realization. The enclosing relationship assigns each counted subordinate completion to one enclosing occurrence. Write $\pi$ for that assignment. For any collection $U$ of occurrences, $\pi^{-1}(U)$ contains all the subordinate completions that belong to them.
 
@@ -106,15 +108,15 @@ L=\sum_{j=1}^{E}d_j.
 \qquad\text{(172.5)}
 $$
 
-In passage II the five counts are 1, 1, 11, 1 and 1. Their mean is three. No replacement in this passage takes three changes.
+In passage II the five counts are 1, 1, 11, 1 and 1. Their mean is three. No group in this passage contains three changes.
 
-We can make the comparison across all permissible passages. Retain the starting cut and the order C, D, E, A, B. Allow groups of unequal lengths as in §171.5. The 192 passages with this reading give 71 different lists of lengths. The table counts how many passages realize a specified replacement in each of the possible numbers of changes.
+We can make the comparison across all permissible passages. Retain the starting cut and the order C, D, E, A, B. Allow groups of unequal lengths as in §171.5. The 192 passages with this reading give 71 different lists of lengths. The table counts how many passages realize a specified net reversal in each of the possible numbers of changes.
 
 | Changes in the group | 1 | 3 | 5 | 7 | 9 | 11 |
 |:-------------------------------------|-----:|----:|----:|----:|----:|----:|
 | Passages at any one position | 122 | 24 | 8 | 16 | 6 | 16 |
 
-In 122 passages the replacement of C takes one change. In 24 it takes three. The same row describes each of the other four positions.
+In 122 passages the net reversal of C takes one change. In 24 it takes three. The same row describes each of the other four positions.
 
 To see why, begin again after the first group and reset the starting colors to light. Rename D, E, A, B, C as C, D, E, A, B respectively. This operation rearranges the complete family reversibly. Each position takes its turn as the first.
 
@@ -129,7 +131,7 @@ Dividing by 192 recovers (172.1) exactly. The same conversion holds at every cut
 
 Of the 192 passages, 22 have six changes before the cut after D and nine after it. Only two have three changes in every group.
 
-**Three measures the mean at each position across the entire family. In two passages it also measures every individual replacement.**
+**Three measures the mean at each position across the entire family. In two passages it also measures the length of every group.**
 
 <a id="whose-nine-changes-belong-with-whose-six"></a>
 
@@ -167,29 +169,32 @@ Here the factor three counts passages. Move each ending up one row, giving the l
 The same three realizations supplied both terms on the right of (172.7). The numerical equality survives a change in the correspondence between the terms. The relationship that gave those terms their meaning can be lost in that change.
 
 <a id="what-does-the-clock-carry"></a>
+<a id="the-unfinished-part-of-a-replacement"></a>
 
-## 172.6 The unfinished part of a replacement
+<a id="1726-the-unfinished-part-of-a-replacement"></a>
 
-Suppose one replacement takes three successive ticks of a subordinate clock. Specifying that the ticks are successive matters. Three peers completing their replacements together could also supply a count of three.
+## 172.6 The unfinished part of a group
 
-After two ticks the clock records no completed replacement. Taken separately from a new beginning, the remaining tick also gives no completed replacement. Taken in succession the three ticks complete one.
+Suppose one enclosing occurrence requires three successive ticks of a subordinate clock. Specifying that the ticks are successive matters. Three peers completing their cycles together could also supply a count of three.
 
-The third tick completes the replacement because all three ticks belong to the same succession. A record of the first two preserves our position within the replacement and lets us recognize its completion across the cut.
+After two ticks we have no complete group. Count the remaining tick from a new beginning and we still have no complete group. Taken in succession the three ticks complete one.
 
-The conversion from whole replacements to ticks distributes over addition. To count whole replacements in the other direction across an arbitrary cut, we have to carry the unfinished part. These are the two directions of the comparison in §171.9.
+At the cut after the second tick, a record of the first two preserves our position within the group. It lets us recognize the next tick as the third.
+
+The conversion from whole groups to ticks distributes over addition. To count whole groups in the other direction across an arbitrary cut, we have to carry the unfinished part. These are the two directions of the comparison in §171.9.
 
 <a id="can-another-boundary-intervene"></a>
 
 ## 172.7 An intermediate count boundary
 
-Let one enclosing occurrence carry $b$ intermediate replacements, each carrying $a$ subordinate completions. Composing the conversions through the same intermediate replacements gives
+Let one enclosing occurrence carry $b$ intermediate occurrences, each carrying $a$ subordinate completions. Composing the conversions through the same intermediate occurrences gives
 
 $$
 F_a(F_b(k))=a(bk)=(ab)k.
 \qquad\text{(172.8)}
 $$
 
-A prime multiplier admits no intervening uniform conversion with both whole-number factors greater than one. A composite multiplier admits a numerical factorization. The enclosing relationship determines whether a corresponding intermediate replacement is possible.
+A prime multiplier admits no intervening uniform conversion with both whole-number factors greater than one. A composite multiplier admits a numerical factorization. The enclosing relationship determines whether the corresponding intermediate grouping is possible.
 
 In §171.4 both families have fifteen elementary changes per passage. The factorization $15=5\cdot3$ holds for both. Only the first family admits five equal groups with one net reversal apiece.
 

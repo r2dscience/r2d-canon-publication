@@ -8,27 +8,29 @@ primitive_authority: false
 addendum: 181
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-19"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
-**A successful simulation is an instance of replacement.** I can use one physical system in place of another to make a specified comparison. I can reproduce every result of that comparison and still be wrong about how the original system produced it.
+I can use one physical system to simulate another for a specified comparison. **I can reproduce every result of that comparison and still be wrong about how the original system produced it.**
 
 ## 181.1 Two switches and one bit
 
-The light on my stairs is off when the upstairs and downstairs switches agree. Moving either switch reverses the state of the light.
+The light on my stairs is off when the upstairs and downstairs switches agree. At the switch boundary, both up and both down are distinct arrangements. At the boundary of the light, they count as one state, *off*. The two ways the switches can disagree count as one state, *on*. Each state of the light has multiplicity two.
 
-I can simulate the light on a computer. I begin with the light off. Each time I am told that someone has moved a switch, I change one bit. I can report whether the light is on or off without ever being told which switch moved.
+That change in count identity is **recursive replacement**. It holds whether or not I build a computer model of the light.
+
+Moving either switch reverses the state of the light. I can simulate that relationship on a computer. I begin with the light off. Each time I am told that someone has moved a switch, I change one bit. I can report whether the light is on or off without ever being told which switch moved.
 
 In Addendum 180 I used the light nine times. I turned it on and off each time. There were 262,144 ways to make the 18 moves. My simulation gives the correct answer after every move in every sequence. It works just as well for any number of moves.
 
@@ -71,7 +73,7 @@ I leave the detectors in place and turn each source through 45 degrees about its
 
 **Even after the turn, the count is right. Eight of the nine readings are wrong.**
 
-I began with a circle, built a cross from my readings and used the cross to reproduce those readings exactly. If I now explain the circular light as an assembly of five luminous squares, I have given an accurate account of how I built its replacement.
+I began with a circle, built a cross from my readings and used the cross to reproduce those readings exactly. If I now explain the circular light as an assembly of five luminous squares, I have given an accurate account of how I built the cross.
 
 ## 181.4 The origin of a computational artifact
 
@@ -93,7 +95,9 @@ Horsman and colleagues distinguish the physical evolution of a device from the c
 
 Rosas and colleagues describe a condition they call *computational closure*. Several changes distinguishable at one scale can be counted together at another scale while preserving a definite rule for the next change. For the stair light, reversing either switch always takes me from off to on or from on to off. The new instruction in §181.2 breaks that agreement.
 
-In R²D the enclosing relationship determines which changes can replace one another. Each completed replacement can count as an occurrence at the next scale. If a second system preserves the distinctions required for each subsequent replacement, I can substitute it throughout the sequence. Agreement can persist indefinitely.
+Both up and both down still count as *off* after I add the new instruction. What changes is whether *off* suffices to predict the next state. I can simulate the enlarged set of instructions by keeping track of all four switch arrangements. That simulation succeeds even though it distinguishes every arrangement I started with.
+
+In R²D the enclosing relationship determines which arrangements count together. The test for simulation asks whether the distinctions I retain suffice to reproduce each subsequent reading. Success on that test alone establishes no change of count boundary.
 
 **A difference can be indispensable to the system I am studying and immaterial to the comparison I am making.**
 
@@ -117,11 +121,13 @@ R²D explains why a computational description can be accurate without taking com
 
 I can say exactly where the five squares came from. I used my reading of the circle to make them. To put those squares back inside the original circle as the cause of the reading is the epiphenomenological (EP) projection error of Addendum 105.
 
-**Information is a bottom-up reading of top-down replacement. Computation is a bottom-up reading of top-down recursive replacement. In a simulation I use that reading to make another replacement.**
+**Information is a bottom-up reading of top-down replacement. Computation is a bottom-up reading of top-down recursive replacement. In a simulation I use that reading to reproduce a specified relationship in another system.**
 
 ## Mathematical appendix
 
-### A. Exact replacement through successive changes
+<a id="a.-exact-replacement-through-successive-changes"></a><a id="a-exact-replacement-through-successive-changes"></a>
+
+### A. Exact simulation through successive changes
 
 Let $x$ denote a state of the original system and $p(x)$ the distinction retained by the simulation. Let $T_a$ be a change of the original system under an allowed instruction $a$. A deterministic simulation using only $p(x)$ and $a$ gives the correct next reading exactly when
 
@@ -138,6 +144,8 @@ S_a(p(x))=p(T_a x).
 $$
 
 Starting with matching readings, (181.2) restores agreement after one change. Reapplying it proves agreement after any finite sequence. If (181.1) fails, one simulated state requires two different responses to the same instruction.
+
+For the identity map $p(x)=x$, (181.1) holds for every deterministic change on the original state space. Every original distinction survives. The criterion for exact simulation therefore holds even when the count boundary stays fixed.
 
 Write $d$ and $u$ for the two switch positions, $0$ for down and $1$ for up. The light is given by $p(d,u)=d\oplus u$, where $\oplus$ denotes addition modulo two. Reversing either switch changes $p$ to $1-p$. Setting the downstairs switch down gives $p(0,u)=u$.
 

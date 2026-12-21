@@ -354,7 +354,7 @@ Replenish the population of unbound motors and binding could turn the wheel agai
 
 The molecular switch tells me how the change is realized. What makes one change favorable? I have to ask about the load and the chemical relationship in which the switch participates. In muscle ATP helps release attached motors. Metabolism maintains the chemical imbalance. Follow that relationship outward to the exchange of food, oxygen and waste.
 
-Follow it inward again. When the ventricle ejects blood and fills, its pressure and volume can trace a closed loop. A great many molecular replacements are compatible with that beat. The heart is ready to beat again. Has anything happened?
+Follow it inward again. When the ventricle ejects blood and fills, its pressure and volume can trace a closed loop. Many molecular cycles can contribute to that beat. The heart is ready to beat again. Has anything happened?
 
 **Ask the circulation.**
 
@@ -404,7 +404,7 @@ The thirty-five arrangements tell us what is admissible. How often a motor binds
 
 ### 4. Define the unit again at every scale
 
-A *replacement* restores the relationship required for another realization at its own scale. Another replacement is a *recurrence*. An enclosing *occurrence* can admit many different sets of subordinate replacements. This is how a whole at one boundary can count as *one* at another. [Addendum 171](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md)
+A repeated closure is a *recurrence*. Many patterns of muscle activity can realize what the circulation counts as one delivery of blood. This change in what counts across scales is *recursive replacement*. What is **One** at one scale can count as *one* at another. [Addendum 171](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-171-what-counts-as-one-replacement.md)
 
 When every passage carries the same number of beats, multiplication carries addition across that boundary. Distributivity expresses the agreement of the two ways of counting the passage. [Addendum 172](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-172-what-does-multiplication-preserve.md)
 

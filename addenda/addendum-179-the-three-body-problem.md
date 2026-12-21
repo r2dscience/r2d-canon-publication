@@ -8,18 +8,18 @@ primitive_authority: false
 addendum: 179
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-19"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · Revised December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
 **With two bodies the pair is the entire system. With three bodies every pair leaves one body out.** At three, an exact specification of the pair can leave its next change undetermined.
@@ -59,7 +59,9 @@ In both cases I can predict one tail. In neither can I identify the coin that tu
 
 **With two coins, every realization of one tail gives the same answer for the pair. With three coins, the one-tail class admits both answers.**
 
-## 179.3 One replacement at two scales
+<a id="one-replacement-at-two-scales"></a><a id="1793-one-replacement-at-two-scales"></a>
+
+## 179.3 Local returns and enclosing parity
 
 Addendum 171 shows how a relationship can return while the marks realizing it change. Take two marks that begin light. They pass through a disagreement and agree again. Both can be light or both can be dark. Either result renews their agreement.
 
@@ -72,7 +74,7 @@ The enclosing boundary now counts even and odd numbers of reversals separately. 
 | A, B | None, AB | A, B | 2 |
 | A, B, C | None, AB, AC, BC | A, B, C, ABC | 4 |
 
-With two peers, specifying the replacements at A and B settles which macrostate is realized. With three, every combination at A and B occurs once in each macrostate.
+With two peers, specifying how A and B returned to agreement settles which macrostate is realized. With three, every combination at A and B occurs once in each macrostate.
 
 | Reversals at A and B | Even realization | Odd realization |
 |:---------------------------|:-------------------------:|:-------------------------:|
@@ -85,11 +87,11 @@ The same table holds for either of the other pairs after exchanging the names. T
 
 ## 179.4 The enclosing occurrence determines compatibility
 
-In the last row A and B have both reversed. In the even class C must return to its original colors. In the odd class C must reverse. The same pair of reversals is compatible with both enclosing classes. The class determines which replacement at C completes the realization.
+In the last row A and B have both reversed. In the even class C must return to its original colors. In the odd class C must reverse. The same pair of reversals is compatible with both enclosing classes. The class determines which return at C completes the realization.
 
 In the even state any two peers can reverse together. All three cannot. The reversals AB, BC and CA belong to three different realizations of the even state. Treating the three allowed pairs as independently realizable in the same occurrence would admit ABC, which belongs exclusively to the odd state.
 
-A local return renews agreement. At the next scale, the manner of that return participates in a new distinction. This is recursive replacement. The enclosing occurrence defines which sets of local replacements are compatible.
+Every peer has returned to agreement in every row. Locally, I can distinguish the ways in which each peer returned. At the enclosing boundary, *none*, AB, AC and BC count as four realizations of one even state. **Recursive replacement occurs in this change of count identity.** The enclosing occurrence determines which combinations of local returns are compatible.
 
 **Three is the first number of peers for which two disjoint classes can agree in every labeled pair count.** A calculation given only these counts receives the same input in both cases. It must fail in at least one.
 
@@ -99,7 +101,9 @@ In §179.4 the separate pair counts leave the enclosing class undetermined. In �
 
 Return to the coins. Among $N$ ways to turn exactly one coin from heads to tails, two break the agreement of A and B. The other $N-2$ preserve it. Three is the first number of coins for which both outcomes occur.
 
-Now turn the sole tail back to heads. This completes one replacement. Repeat the same cycle $k$ times, allowing every choice again at each return. Read the pair halfway through each cycle.
+Turn the sole tail back to heads. That closes the cycle. At the midpoint of a three-coin cycle, THH, HTH and HHT count as one state of multiplicity three when I count tails. When I count agreement of A and B, the first two assignments count together and the third counts separately. The same three assignments enter two different classifications.
+
+Repeat the cycle $k$ times, allowing every choice again at each return. Read the pair halfway through each cycle.
 
 With two coins the $2^k$ histories give **one record** for the pair. A and B disagree every time. With three coins the $3^k$ histories give **all $2^k$ records** of agreement and disagreement. At any step C can preserve agreement and either A or B can break it. A record with $j$ disagreements has exactly $2^j$ realizations.
 
@@ -148,7 +152,7 @@ At each step I count how many of the two next choices satisfy the remaining requ
 
 ## 179.9 Information as an EP projection
 
-In §179.4 I can read the enclosing class from the three completed replacements. To say the peers required that reading to realize the replacements would reverse the direction of explanation.
+In §179.4 I can read the enclosing class from the ways the three peers returned to agreement. To say the peers required that reading to complete their returns would reverse the direction of explanation.
 
 Doron-Arad and Mossel arrange successive gravitational encounters so that the final separation tells me whether a logical statement is true. The alternatives belong to the logical comparison. Each Newtonian instance has one motion. Attributing its organization to information carried by the bodies would be the epiphenomenological (EP) projection error.
 

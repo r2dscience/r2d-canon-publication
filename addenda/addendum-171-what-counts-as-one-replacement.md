@@ -1,6 +1,6 @@
 ---
 r2d_id: "addendum-171"
-title: "R²D Addendum 171 — One Replacement and the Relationship It Renews"
+title: "R²D Addendum 171 — One Replacement and the Relationship It Preserves"
 subtitle: "Recurrence and the Compatibility of Successive Changes"
 source_type: "addendum"
 authority: "addendum"
@@ -8,21 +8,21 @@ primitive_authority: false
 addendum: 171
 text_status: "authoritative"
 review_status: "author_approved"
-publication_status: "approved_pending_deployment"
+publication_status: "published"
 indexable: true
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-12-13"
-revision_date: "2026-12-19"
+revision_date: "2026-12-21"
 canon_revision: "2026-09-25"
-approval_date: "2026-12-19"
-promotion_basis: "explicit_author_authorization_2026-12-19"
+approval_date: "2026-12-21"
+promotion_basis: "explicit_author_authorization_2026-12-21"
 ---
 
-**Josh E. Baker** · Revised December 19, 2026  
+**Josh E. Baker** · Revised December 21, 2026  
 **Status** Author-approved for canon publication
 
-**In R²D the enclosing relationship defines what counts as one replacement.** When I ride a bicycle, my right pedal returns to the top with each turn of the crank. The bicycle has advanced along the road. I can count the completed turn as one occurrence in the course of my ride.
+**In R²D the enclosing relationship defines which local changes count together as one occurrence.** When I ride a bicycle, my right pedal returns to the top with each turn of the crank. The bicycle has advanced along the road. I can count the completed turn as one occurrence in the course of my ride.
 
 Even the return of the pedal depends on the comparison I make. The pedal crosses the height of the crank axle twice per turn, once on the way up and once on the way down. A record of every crossing contains twice as many entries as a record of upward crossings alone.
 
@@ -41,9 +41,11 @@ Five marks give us a way to specify the relationship exactly. Each mark can be l
 
 A changes from light to dark and back to light. Both times A changes, it goes from agreeing with C to differing from C. In the interval C has changed to agree with A.
 
-A has completed one local return. Between the beginning and end of ACA only C has reversed. We can count the three changes as one replacement of C. The relationship among all five marks has yet to return.
+A has completed one local return. Between the beginning and end of ACA only C has reversed. The relationship among all five marks has yet to return.
 
-Part I distinguishes the completion of a local return from its compatibility with an enclosing occurrence. In the example, the changes of A belong to the realization of a change in C. The same local return can participate in several different enclosing replacements.
+Compare ACA with ECE. In one passage A returns and in the other E returns. If I count which marks end up reversed, both passages give me the same answer, C. At this boundary the two paths count together as ways of realizing one net reversal of C.
+
+**The return of A closes a local cycle. Recursive replacement changes what counts across boundaries.** The identity of the intervening path has been replaced by its consequence for the enclosing count. As Part I explains, the enclosing relationship determines which paths are compatible with the whole passage.
 
 <a id="must-every-mark-change-before-any-mark-changes-again"></a>
 
@@ -98,10 +100,13 @@ For the full family the count is 4,320 at the reference and 4,032 at each other 
 The succession of distinguishable relationships gives us an order for a spatial comparison. The recurring maximum gives us a clock. Their least periods agree before we assign a distance or a duration to any change.
 
 <a id="the-same-count-at-every-comparison"></a>
+<a id="equal-multiplicities-and-different-replacements"></a>
 
-## 171.4 Equal multiplicities and different replacements
+<a id="1714-equal-multiplicities-and-different-replacements"></a>
 
-The count at every cut can agree for two families that differ in whether a passage admits five equal replacements. The distinction lies in which changes can follow one another within a passage.
+## 171.4 Equal multiplicities and different divisions
+
+Two families can agree on the count for every agreement pattern and differ in whether a passage divides into five groups of equal length with one net reversal apiece. The distinction lies in which changes can follow one another within a passage.
 
 Number the cuts from 0 through 14. Read across the end of each record as we do when repeating it.
 
@@ -112,7 +117,7 @@ Number the cuts from 0 through 14. Read across the end of each record as we do w
 
 Keep A fixed, permute B through E, allow all fifteen origins and read in either direction. The successive gaps between appearances of A are 2, 8, 5 in the first record and 2, 9, 4 in the second. The three unequal gaps in each record distinguish its rotations and reflections. Each family contains $24\cdot15\cdot2=720$ passages.
 
-To divide a passage into five equal replacements, each group of three changes must leave exactly one mark reversed. Two consecutive changes of the same mark would restore an earlier pattern. The only possible triple is therefore $X,Y,X$, with $X$ returning while $Y$ reverses.
+In such a division each group of three changes must leave exactly one mark reversed. Two consecutive changes of the same mark would restore an earlier pattern. The only possible triple is therefore $X,Y,X$, with $X$ returning while $Y$ reverses.
 
 The first record admits the division in (171.2). The second has only three possible starts for such triples. Five are needed. The existence of a division somewhere on the circular record is preserved by every renaming, rotation and reversal.
 
@@ -122,7 +127,7 @@ The first record admits the division in (171.2). The second has only three possi
 | Passages through the reference | 720 | 720 |
 | Passages through each other pattern | 672 | 672 |
 | Least period of the count | 15 | 15 |
-| Passages admitting five equal replacements | 720 | 0 |
+| Passages admitting five equal groups | 720 | 0 |
 
 <a id="can-we-begin-anywhere"></a>
 
@@ -130,7 +135,7 @@ The first record admits the division in (171.2). The second has only three possi
 
 Allow groups of different lengths. Each group must still reverse exactly one mark between its endpoints. For this comparison we keep the actual changes of color. Reversing four marks produces the same agreement pattern as reversing the fifth alone. The two changes of color assignment are distinguishable.
 
-Choose five cuts of (171.2) and follow the intervening groups once around the record. All five marks must reverse over the passage, so each supplies the net change of one group. Two divisions beginning at cut 0 give different first replacements.
+Choose five cuts of (171.2) and follow the intervening groups once around the record. All five marks must reverse over the passage, so each supplies the net change of one group. Two divisions beginning at cut 0 give different first net reversals.
 
 | Selected cuts | Group lengths | Net changes |
 |:----------------------|:-------------------|:-----------------|
@@ -169,7 +174,7 @@ The remaining pairs are AB, AC, BD, CD, CE and DE. A must now neighbor AB and AC
 
 That leaves C, D, CD, CE and DE. C must neighbor CD and CE, and D must neighbor CD and DE. Closing the last cycle would join CE to DE. Both contain E.
 
-**Every cut permits five successive replacements. On the fifteen cuts alone, those completions cannot share one rule for continuation.**
+**Every cut permits a division into five groups with one net reversal apiece. On the fifteen cuts alone, those divisions cannot share one rule for continuation.**
 
 <a id="what-the-next-enclosure-supplies"></a>
 
@@ -186,7 +191,7 @@ The next enclosure can distinguish the cycle in which a cut occurs. Four cycles 
 
 Cuts 0, 1, 2, 3 and 9 each occur twice. A binary distinction at each of those cuts identifies its place in the table.
 
-Cycles I and III both pass from cut 1 to cut 2. In both we have just reversed C. From cut 2 the next replacement ends at cut 13 in cycle I and at cut 3 in cycle III. The enclosing cycle fixes which replacement follows C. We arrived at cut 1 from cut 0 in one cycle and from cut 5 in the other. To identify the successor at cut 2, our record must preserve that distinction through the replacement of C.
+Cycles I and III both pass from cut 1 to cut 2. In both we have just reversed C. From cut 2 the next group ends at cut 13 in cycle I and at cut 3 in cycle III. The enclosing cycle fixes which net reversal follows C. We arrived at cut 1 from cut 0 in one cycle and from cut 5 in the other. A count of net reversals can leave out the intervening changes. To identify the successor at cut 2, our record must also retain which cycle we are following.
 
 Require each distinguishable position on the enlarged record to have one successor and to return in five steps over one traversal. Each cycle contributes five positions. Three cycles cannot cover the cuts by §171.6. The table attains the minimum of
 
@@ -198,8 +203,11 @@ $$
 One realization follows five of these twenty positions. To preserve all sixteen divisions as separately realizable under the same rule requires sixteen cycles, or eighty positions. Each cycle realizes one division.
 
 <a id="how-many-ways-can-c-be-replaced"></a>
+<a id="two-realizations-of-the-same-five-replacements"></a>
 
-## 171.8 Two realizations of the same five replacements
+<a id="1718-two-realizations-of-the-same-five-replacements"></a>
+
+## 171.8 Two realizations of the same five net reversals
 
 With three changes per group and net reversals C, D, E, A and B in order, exactly two complete passages are possible.
 
@@ -221,11 +229,13 @@ Once group $i$ uses $p_{i+2}$, group $i+4$ must also use the plus choice. The mi
 
 Five independent binary choices would give thirty-two combinations. Each of the other thirty repeats an outside name and omits another. Renaming gives the same result for all 120 net orders.
 
-The five net reversals agree in the two rows. For the count of complete realizations their multiplicity is two. A single distinction between A and E as the mark that returned in the first group identifies the whole passage. The same distinction can be recovered at the other end of the record. EBE identifies ACA. DBD identifies ECE.
+For groups of three, the two rows realize the same ordered sequence of net reversals, C, D, E, A, B. At the boundary that counts those sequences, this one has multiplicity two. This is recursive replacement applied to the complete passage.
+
+If I follow the individual changes, knowing whether A or E returned in the first group identifies the whole passage. The same distinction can be recovered at the other end of the record. EBE identifies ACA. DBD identifies ECE.
 
 ## 171.9 The ruler and the clock
 
-A ruler identifies the same increment again. A clock identifies the same recurrence again. In (171.2) the fifteen elementary changes and the five replacements mark the same completed passage.
+A ruler identifies the same increment again. A clock identifies the same recurrence again. In (171.2) the fifteen elementary changes and the five net reversals mark the same completed passage.
 
 At the selected cuts the conversion of counts is $3k\mapsto k$. Extending that conversion additively to every elementary change in whole units would require
 
@@ -245,7 +255,7 @@ $$
 
 The returns in §171.3 were synchronized before we supplied a physical ruler or clock. Identifying this ratio with the speed of light would require establishing the physical calibration supplied by the background, as discussed in Addendum 163.
 
-The same pedal height recurs on the way up and on the way down. In §171.8 the same reversal of C occurs in two complete passages. In one the next three changes are BDB. In the other they are ADA. The comparison we need to retain depends on the replacement we are counting.
+The same pedal height recurs on the way up and on the way down. In §171.8 the same reversal of C occurs in two complete passages. In one the next three changes are BDB. In the other they are ADA. Knowing that D reverses next leaves open which path realizes that reversal.
 
 **Area before radius places the complete relationship first. It defines the unit we can count again and which changes can realize it together.**
 
