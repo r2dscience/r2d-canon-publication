@@ -920,7 +920,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — One Replacement and the Relationship It Renews</span></a>
+  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — One Replacement and the Relationship It Preserves</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -995,7 +995,7 @@ window.Quarto = {
   <li><a href="#mathematical-appendix" id="toc-mathematical-appendix" class="nav-link" data-scroll-target="#mathematical-appendix">Mathematical appendix</a>
   <ul class="collapse">
   <li><a href="#a.-the-count-at-two-scales" id="toc-a.-the-count-at-two-scales" class="nav-link" data-scroll-target="#a.-the-count-at-two-scales">A. The count at two scales</a></li>
-  <li><a href="#b.-when-one-result-can-replace-a-set-of-realizations" id="toc-b.-when-one-result-can-replace-a-set-of-realizations" class="nav-link" data-scroll-target="#b.-when-one-result-can-replace-a-set-of-realizations">B. When one result can replace a set of realizations</a></li>
+  <li><a href="#b.-when-the-input-determines-the-result" id="toc-b.-when-the-input-determines-the-result" class="nav-link" data-scroll-target="#b.-when-the-input-determines-the-result">B. When the input determines the result</a></li>
   </ul></li>
   <li><a href="#sources-and-canonical-connections" id="toc-sources-and-canonical-connections" class="nav-link" data-scroll-target="#sources-and-canonical-connections">Sources and canonical connections</a></li>
   </ul>
@@ -1030,7 +1030,7 @@ window.Quarto = {
 </header>
 
 
-<p><strong>Josh E. Baker</strong> · December 19, 2026<br>
+<p><strong>Josh E. Baker</strong> · Revised December 21, 2026<br>
 <strong>Status</strong> Author-approved for canon publication</p>
 <p>I turn on the stair light by moving the downstairs switch up. Someone upstairs turns it off. I turn it on again by moving the downstairs switch down.</p>
 <p>I have moved the same switch in opposite directions to accomplish the same thing.</p>
@@ -1040,7 +1040,9 @@ window.Quarto = {
 <p>I begin with both switches down. I turn the light on and then off. If I use the same switch twice, both switches finish down. If I use one switch at each end of the stairs, both finish up.</p>
 <p>In both cases I have restored agreement. Either switch is again available to turn the light on.</p>
 <p><strong>The light has returned to its original state even when both switches have changed position.</strong></p>
-<p>This is the replacement described in Addendum 171. At the scale of one use I count the two returns together. At the next scale I distinguish them. I write <span class="math inline">\(0\)</span> when both switches return to their previous positions and <span class="math inline">\(1\)</span> when both reverse. The same distinction applies when I begin with both switches up.</p>
+<p>The return to <em>off</em> closes one use of the light. When I turn it on and off again, the cycle recurs.</p>
+<p>As in Addendum 171, the relationship can return while the marks that realize it change. At the switch boundary I distinguish both down from both up. At the boundary of the light the two arrangements count as one state, <em>off</em>, with multiplicity two. <strong>This change in what counts as a state is recursive replacement.</strong></p>
+<p>To follow the switches through successive uses, I write <span class="math inline">\(0\)</span> when both return to their previous positions and <span class="math inline">\(1\)</span> when both reverse. The same distinction applies when I begin with both switches up.</p>
 </section>
 <section id="a-replacement-at-the-next-scale" class="level2">
 <h2 class="anchored" data-anchor-id="a-replacement-at-the-next-scale">180.2 A replacement at the next scale</h2>
@@ -1072,9 +1074,9 @@ window.Quarto = {
 </tbody>
 </table>
 <p>In <span class="math inline">\(000\)</span> I used the same switch twice on each occasion. In <span class="math inline">\(011\)</span> I used opposite switches on the last two occasions. The first reversal changed both positions. The second restored them.</p>
-<p>I can replace <span class="math inline">\(000\)</span> with <span class="math inline">\(011\)</span> and begin the next group of three uses with the switches in exactly the same positions. I can make the same substitution with <span class="math inline">\(101\)</span> or <span class="math inline">\(110\)</span>.</p>
-<p>Each entry in the table records three completed replacements. The four entries in a row count as one result at the next scale. I can again write <span class="math inline">\(0\)</span> for restoration and <span class="math inline">\(1\)</span> for reversal.</p>
-<p><strong>The distinction I made between two ways of completing one use is now a distinction between two ways of completing a group of uses.</strong> This is recursive replacement.</p>
+<p>I can substitute <span class="math inline">\(011\)</span> for <span class="math inline">\(000\)</span> and begin the next group of three uses with the switches in exactly the same positions. I can make the same substitution with <span class="math inline">\(101\)</span> or <span class="math inline">\(110\)</span>.</p>
+<p>Each three-digit record describes three completed uses of the light. The enclosing comparison distinguishes an even number of reversals from an odd number. I write <span class="math inline">\(0\)</span> for restoration and <span class="math inline">\(1\)</span> for reversal, just as I did for one use.</p>
+<p><strong>The substitution tests whether two records give the same result. Recursive replacement occurs where the four distinct records in each row count as one result of multiplicity four.</strong> The result preserves the parity of the record and leaves open which of the four records occurred.</p>
 </section>
 <section id="the-origin-of-a-logical-operation" class="level2">
 <h2 class="anchored" data-anchor-id="the-origin-of-a-logical-operation">180.3 The origin of a logical operation</h2>
@@ -1125,7 +1127,7 @@ window.Quarto = {
 </table>
 <p>The third column gives a <span class="math inline">\(1\)</span> when the inputs differ. This is exclusive OR (XOR). The fourth gives a <span class="math inline">\(1\)</span> when they agree. This is its complement (XNOR). The triples <span class="math inline">\((A,B,C)\)</span> in the two cases are the even and odd classes of Addendum 179.</p>
 <p>The same two inputs give opposite answers in the two columns. I have changed the logical operation by changing what I require of the nine uses. The switches, their connections and the operation of the light are unchanged.</p>
-<p><strong>The enclosing requirement determines which sets of replacements complete the whole. Reading that relationship from <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> to <span class="math inline">\(C\)</span> gives me a computation.</strong></p>
+<p><strong>The enclosing requirement determines which triples of group results are compatible. Reading that relationship from <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> to <span class="math inline">\(C\)</span> gives me a computation.</strong></p>
 </section>
 <section id="the-direction-of-the-computation" class="level2">
 <h2 class="anchored" data-anchor-id="the-direction-of-the-computation">180.4 The direction of the computation</h2>
@@ -1143,10 +1145,10 @@ C=A\oplus B,\qquad B=A\oplus C,\qquad A=B\oplus C,
 </section>
 <section id="what-a-computer-must-preserve" class="level2">
 <h2 class="anchored" data-anchor-id="what-a-computer-must-preserve">180.5 What a computer must preserve</h2>
-<p>A computer can determine the required result of the third group from a record of the first six uses. It can replace the first three entries with their parity, even or odd, do the same for the next three and compare the two results.</p>
+<p>A computer can determine the required result of the third group from a record of the first six uses. It can calculate the parity of the first three entries, do the same for the next three and compare the two results.</p>
 <p>The first group can be <span class="math inline">\(001\)</span> or <span class="math inline">\(111\)</span>. One contains a single reversal and the other contains three. I can substitute either for the other in every calculation of the required third result. Both reverse the switches.</p>
 <p>I could also keep just the first entry of each group. This divides the eight records into two classes of four, exactly as parity does. But <span class="math inline">\(000\)</span> and <span class="math inline">\(001\)</span> now fall in the same class. With the second group unchanged, substituting one for the other reverses the required result of the third.</p>
-<p><strong>What makes a result usable in a subsequent calculation is the relationship preserved through its replacement.</strong> Equal multiplicities alone cannot establish that relationship.</p>
+<p><strong>Parity preserves the distinction the next calculation requires.</strong> Equal multiplicities alone cannot establish that relationship.</p>
 <p>In a physical computer, the construction of the device determines which conditions I can set, which changes follow and where I can read the result. A second device can take the place of the first in a larger calculation if it preserves everything the next operation requires. This includes delivering the result in time for that operation.</p>
 </section>
 <section id="the-cost-of-prediction" class="level2">
@@ -1165,7 +1167,7 @@ C=A\oplus B,\qquad B=A\oplus C,\qquad A=B\oplus C,
 <p>In his construction, circuits with the same number of steps can be described by the same clock rotation. The change of coordinates he uses contains the gates of each circuit in the order in which they act. The rotation alone leaves open which calculation I am reading.</p>
 <p>On the stairs, I can watch the light go on and off nine times and still be unable to say whether the switches have returned to their starting positions. Every one of the 512 records gives me the same nine cycles of light. The distinction between restoration and reversal survives in the positions of the switches. It disappears from a record of the light alone.</p>
 <p>I can describe the switches as keeping track of parity. I can explain how they do so by tracing the two ways of restoring agreement. To invoke a calculation of parity to explain why the switches return to agreement would reverse that explanation. This is the epiphenomenological (EP) projection error described in Addendum 105.</p>
-<p>In Addendum 178 I described information as our reading of the distinctions that survive replacement. Here I have used one of those distinctions in a second comparison. What I call the output of one calculation can serve as the input to another because a completed replacement at one scale can count as an occurrence at the next.</p>
+<p>In Addendum 178 I described information as our reading of the distinctions that survive recursive replacement. Here I have used one of those distinctions in a second comparison. Four different records can give me the same value of <span class="math inline">\(A\)</span>. That one result can serve as an input to the next calculation because the enclosing requirement gives all four records the same consequence for <span class="math inline">\(C\)</span> at a given <span class="math inline">\(B\)</span>.</p>
 <p>R²D takes neither information nor computation as primitive.</p>
 <p><strong>Information is a bottom-up reading of top-down replacement. Computation is a bottom-up reading of top-down recursive replacement.</strong></p>
 </section>
@@ -1186,9 +1188,10 @@ p(u)\oplus p(v)\oplus p(w)=r .
 <p>For each of the four choices of <span class="math inline">\(A=p(u)\)</span> and <span class="math inline">\(B=p(v)\)</span>, there are <span class="math inline">\(4\times4=16\)</span> records of the first six uses. Each admits four records of the last three uses, all with <span class="math inline">\(C=r\oplus A\oplus B\)</span>. Each row of the table in §180.3 therefore contributes 64 complete records for the specified result, giving <span class="math inline">\(W_r=256\)</span>.</p>
 <p>For <span class="math inline">\(n\geq1\)</span> uses, changing the last entry pairs each even record with exactly one odd record. Each class has multiplicity <span class="math inline">\(2^{n-1}\)</span>. A single running parity suffices to classify every record.</p>
 <p><strong>Finite verification.</strong> With both switches initially down, each of the 512 records occurs 512 times among the <span class="math inline">\(2^{18}=262{,}144\)</span> possible sequences of switch movements. For every choice of the first 17 moves, moving the switch pointing up on the last move restores both starting positions.</p>
+<p><a id="b.-when-one-result-can-replace-a-set-of-realizations"></a><a id="b-when-one-result-can-replace-a-set-of-realizations"></a></p>
 </section>
-<section id="b.-when-one-result-can-replace-a-set-of-realizations" class="level3">
-<h3 class="anchored" data-anchor-id="b.-when-one-result-can-replace-a-set-of-realizations">B. When one result can replace a set of realizations</h3>
+<section id="b.-when-the-input-determines-the-result" class="level3">
+<h3 class="anchored" data-anchor-id="b.-when-the-input-determines-the-result">B. When the input determines the result</h3>
 <p>Let <span class="math inline">\(D\)</span> be the set of complete realizations admitted by an enclosing condition. Let <span class="math inline">\(i(d)\)</span> be the input reading and <span class="math inline">\(o(d)\)</span> the output reading of a realization <span class="math inline">\(d\in D\)</span>. There is a single-valued calculation <span class="math inline">\(f\)</span> on the attained inputs with <span class="math inline">\(o(d)=f(i(d))\)</span> exactly when</p>
 <p><span class="math display">\[
 i(d)=i(d')\quad\Longrightarrow\quad o(d)=o(d')

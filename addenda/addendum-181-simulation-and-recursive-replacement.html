@@ -919,7 +919,7 @@ window.Quarto = {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — One Replacement and the Relationship It Renews</span></a>
+  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — One Replacement and the Relationship It Preserves</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -993,7 +993,7 @@ window.Quarto = {
   <li><a href="#the-simulation-hypothesis" id="toc-the-simulation-hypothesis" class="nav-link" data-scroll-target="#the-simulation-hypothesis">181.7 The simulation hypothesis</a></li>
   <li><a href="#mathematical-appendix" id="toc-mathematical-appendix" class="nav-link" data-scroll-target="#mathematical-appendix">Mathematical appendix</a>
   <ul class="collapse">
-  <li><a href="#a.-exact-replacement-through-successive-changes" id="toc-a.-exact-replacement-through-successive-changes" class="nav-link" data-scroll-target="#a.-exact-replacement-through-successive-changes">A. Exact replacement through successive changes</a></li>
+  <li><a href="#a.-exact-simulation-through-successive-changes" id="toc-a.-exact-simulation-through-successive-changes" class="nav-link" data-scroll-target="#a.-exact-simulation-through-successive-changes">A. Exact simulation through successive changes</a></li>
   <li><a href="#b.-equal-areas-and-unequal-readings" id="toc-b.-equal-areas-and-unequal-readings" class="nav-link" data-scroll-target="#b.-equal-areas-and-unequal-readings">B. Equal areas and unequal readings</a></li>
   </ul></li>
   <li><a href="#sources-and-canonical-connections" id="toc-sources-and-canonical-connections" class="nav-link" data-scroll-target="#sources-and-canonical-connections">Sources and canonical connections</a></li>
@@ -1029,13 +1029,14 @@ window.Quarto = {
 </header>
 
 
-<p><strong>Josh E. Baker</strong> · December 19, 2026<br>
+<p><strong>Josh E. Baker</strong> · Revised December 21, 2026<br>
 <strong>Status</strong> Author-approved for canon publication</p>
-<p><strong>A successful simulation is an instance of replacement.</strong> I can use one physical system in place of another to make a specified comparison. I can reproduce every result of that comparison and still be wrong about how the original system produced it.</p>
+<p>I can use one physical system to simulate another for a specified comparison. <strong>I can reproduce every result of that comparison and still be wrong about how the original system produced it.</strong></p>
 <section id="two-switches-and-one-bit" class="level2">
 <h2 class="anchored" data-anchor-id="two-switches-and-one-bit">181.1 Two switches and one bit</h2>
-<p>The light on my stairs is off when the upstairs and downstairs switches agree. Moving either switch reverses the state of the light.</p>
-<p>I can simulate the light on a computer. I begin with the light off. Each time I am told that someone has moved a switch, I change one bit. I can report whether the light is on or off without ever being told which switch moved.</p>
+<p>The light on my stairs is off when the upstairs and downstairs switches agree. At the switch boundary, both up and both down are distinct arrangements. At the boundary of the light, they count as one state, <em>off</em>. The two ways the switches can disagree count as one state, <em>on</em>. Each state of the light has multiplicity two.</p>
+<p>That change in count identity is <strong>recursive replacement</strong>. It holds whether or not I build a computer model of the light.</p>
+<p>Moving either switch reverses the state of the light. I can simulate that relationship on a computer. I begin with the light off. Each time I am told that someone has moved a switch, I change one bit. I can report whether the light is on or off without ever being told which switch moved.</p>
 <p>In Addendum 180 I used the light nine times. I turned it on and off each time. There were 262,144 ways to make the 18 moves. My simulation gives the correct answer after every move in every sequence. It works just as well for any number of moves.</p>
 </section>
 <section id="one-change-in-the-instruction" class="level2">
@@ -1110,7 +1111,7 @@ window.Quarto = {
 </tbody>
 </table>
 <p><strong>Even after the turn, the count is right. Eight of the nine readings are wrong.</strong></p>
-<p>I began with a circle, built a cross from my readings and used the cross to reproduce those readings exactly. If I now explain the circular light as an assembly of five luminous squares, I have given an accurate account of how I built its replacement.</p>
+<p>I began with a circle, built a cross from my readings and used the cross to reproduce those readings exactly. If I now explain the circular light as an assembly of five luminous squares, I have given an accurate account of how I built the cross.</p>
 </section>
 <section id="the-origin-of-a-computational-artifact" class="level2">
 <h2 class="anchored" data-anchor-id="the-origin-of-a-computational-artifact">181.4 The origin of a computational artifact</h2>
@@ -1125,7 +1126,8 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="why-the-simulation-works">181.5 Why the simulation works</h2>
 <p>Horsman and colleagues distinguish the physical evolution of a device from the calculation we use it to perform. A correspondence between the device and the system under study specifies what the simulation can tell us.</p>
 <p>Rosas and colleagues describe a condition they call <em>computational closure</em>. Several changes distinguishable at one scale can be counted together at another scale while preserving a definite rule for the next change. For the stair light, reversing either switch always takes me from off to on or from on to off. The new instruction in §181.2 breaks that agreement.</p>
-<p>In R²D the enclosing relationship determines which changes can replace one another. Each completed replacement can count as an occurrence at the next scale. If a second system preserves the distinctions required for each subsequent replacement, I can substitute it throughout the sequence. Agreement can persist indefinitely.</p>
+<p>Both up and both down still count as <em>off</em> after I add the new instruction. What changes is whether <em>off</em> suffices to predict the next state. I can simulate the enlarged set of instructions by keeping track of all four switch arrangements. That simulation succeeds even though it distinguishes every arrangement I started with.</p>
+<p>In R²D the enclosing relationship determines which arrangements count together. The test for simulation asks whether the distinctions I retain suffice to reproduce each subsequent reading. Success on that test alone establishes no change of count boundary.</p>
 <p><strong>A difference can be indispensable to the system I am studying and immaterial to the comparison I am making.</strong></p>
 </section>
 <section id="a-box-of-bits-and-a-skull-full-of-neurons" class="level2">
@@ -1141,12 +1143,13 @@ window.Quarto = {
 <p>The proposal that another civilization has simulated our experience places a computer in a world that encloses the simulation. The computer, the civilization and the conditions that sustain them still require a physical account. Moving the apparatus outside our observable universe leaves the direction of dependence intact.</p>
 <p>R²D explains why a computational description can be accurate without taking computation as a primitive. The claim that we inhabit someone else’s simulation requires independent evidence.</p>
 <p>I can say exactly where the five squares came from. I used my reading of the circle to make them. To put those squares back inside the original circle as the cause of the reading is the epiphenomenological (EP) projection error of Addendum 105.</p>
-<p><strong>Information is a bottom-up reading of top-down replacement. Computation is a bottom-up reading of top-down recursive replacement. In a simulation I use that reading to make another replacement.</strong></p>
+<p><strong>Information is a bottom-up reading of top-down replacement. Computation is a bottom-up reading of top-down recursive replacement. In a simulation I use that reading to reproduce a specified relationship in another system.</strong></p>
 </section>
 <section id="mathematical-appendix" class="level2">
 <h2 class="anchored" data-anchor-id="mathematical-appendix">Mathematical appendix</h2>
-<section id="a.-exact-replacement-through-successive-changes" class="level3">
-<h3 class="anchored" data-anchor-id="a.-exact-replacement-through-successive-changes">A. Exact replacement through successive changes</h3>
+<p><a id="a.-exact-replacement-through-successive-changes"></a><a id="a-exact-replacement-through-successive-changes"></a></p>
+<section id="a.-exact-simulation-through-successive-changes" class="level3">
+<h3 class="anchored" data-anchor-id="a.-exact-simulation-through-successive-changes">A. Exact simulation through successive changes</h3>
 <p>Let <span class="math inline">\(x\)</span> denote a state of the original system and <span class="math inline">\(p(x)\)</span> the distinction retained by the simulation. Let <span class="math inline">\(T_a\)</span> be a change of the original system under an allowed instruction <span class="math inline">\(a\)</span>. A deterministic simulation using only <span class="math inline">\(p(x)\)</span> and <span class="math inline">\(a\)</span> gives the correct next reading exactly when</p>
 <p><span class="math display">\[
 p(x)=p(y)\quad\Longrightarrow\quad p(T_a x)=p(T_a y)
@@ -1158,6 +1161,7 @@ S_a(p(x))=p(T_a x).
 \qquad\text{(181.2)}
 \]</span></p>
 <p>Starting with matching readings, (181.2) restores agreement after one change. Reapplying it proves agreement after any finite sequence. If (181.1) fails, one simulated state requires two different responses to the same instruction.</p>
+<p>For the identity map <span class="math inline">\(p(x)=x\)</span>, (181.1) holds for every deterministic change on the original state space. Every original distinction survives. The criterion for exact simulation therefore holds even when the count boundary stays fixed.</p>
 <p>Write <span class="math inline">\(d\)</span> and <span class="math inline">\(u\)</span> for the two switch positions, <span class="math inline">\(0\)</span> for down and <span class="math inline">\(1\)</span> for up. The light is given by <span class="math inline">\(p(d,u)=d\oplus u\)</span>, where <span class="math inline">\(\oplus\)</span> denotes addition modulo two. Reversing either switch changes <span class="math inline">\(p\)</span> to <span class="math inline">\(1-p\)</span>. Setting the downstairs switch down gives <span class="math inline">\(p(0,u)=u\)</span>.</p>
 <p>The present light and the light after setting the downstairs switch down determine <span class="math inline">\(p\)</span> and <span class="math inline">\(u\)</span>, hence also <span class="math inline">\(d\)</span>. All four initial positions are distinguishable under these tests. Four internal states are necessary and sufficient for the enlarged simulation if it receives only the instructions and has no other record.</p>
 </section>
