@@ -32,6 +32,14 @@ The [eight-switch proof](https://github.com/r2dscience/r2d-lean/blob/b6661a59606
 
 [Read the proof guide](https://github.com/r2dscience/r2d-lean/blob/b6661a5960643a1273def845899b61da5f7afc33/SpectralCompatibility/Guide.md) · [Browse the theorem index](https://github.com/r2dscience/r2d-lean/blob/b6661a5960643a1273def845899b61da5f7afc33/SpectralCompatibility/Index.md) · [Check the verification record](https://github.com/r2dscience/r2d-lean/blob/b6661a5960643a1273def845899b61da5f7afc33/SpectralCompatibility/Verification.txt)
 
+## Recursive replacement and the two readability horizons
+
+[Addendum 185](addenda/addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.md) starts with a counter that must recognize the twelfth closure. If equal records remain equal after the same permitted step, the counter needs thirteen distinguishable positions, including the start. It can lose the identity of every pair of plates that closed the latch.
+
+The [replacement proofs](https://github.com/r2dscience/r2d-lean/tree/1a46306c1eff48e4e1b8e221d9d8ca130a8a1f5e/ReplacementClosure) establish when successive comparisons stop separating classes. The [Lean companion to Addendum 185](https://github.com/r2dscience/r2d-lean/tree/main/Addendum185) gives the minimum resolving power for two separate interval comparisons. It also shows how an enclosing relationship can recover a reading when its direct measurement fails. Identifying a physical horizon requires evidence that the distinction remains unresolved from the complete surviving record.
+
+[Browse the theorem index](https://github.com/r2dscience/r2d-lean/blob/main/Addendum185/Theorems.md) · [Check the verification record](https://github.com/r2dscience/r2d-lean/blob/main/Addendum185/Verification.txt)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
