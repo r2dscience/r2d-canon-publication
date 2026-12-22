@@ -60861,5 +60861,147 @@
       "Addenda",
       "<span class='chapter-number'>164</span>  <span class='chapter-title'>R²D Addendum 182 — Counting Before the Shared Index</span>"
     ]
+  },
+  {
+    "objectID": "formal-verification.html#enclosing-compatibility-and-the-spectral-value",
+    "href": "formal-verification.html#enclosing-compatibility-and-the-spectral-value",
+    "title": "Formal Verification",
+    "section": "Enclosing compatibility and the spectral value",
+    "text": "Enclosing compatibility and the spectral value\nAddendum 183 places the counting geometry of R²D before the spectral valuation of a tensor. Given the permitted comparisons, the geometry of shared indices and the stated spectral hypotheses, enclosing compatibility determines exactly which numerical readings can occur together. A spectral functional is one such projection.\nThe eight-switch proof shows that exactly three positive integer tables agree with all 6,305 partial counts in the example. The Lean companion also proves the joint compatibility criterion and both extremal formulas under their stated hypotheses.\nRead the proof guide · Browse the theorem index · Check the verification record",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Formal Verification</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "",
+    "text": "183.1 Four realizations for any seven fixed switches\nJosh E. Baker · December 22, 2026\nStatus Author-approved for canon publication\nR²D supplies a counting geometry more primitive than the spectral valuation of arithmetic tensor geometry. The general spectral functional is a mathematical projection of enclosing compatibility.\nBefore I can assign a value to a table, I have to establish which realizations count together as One, which choices can vary independently and which alternatives remain distinguishable. Those relationships determine what the entries count and how I can compare them.\nAddendum 182 established this order for shared indices. Here I extend it to any finite list of nonzero tensors. Given the permitted linear maps, the geometry assigned to shared indices and the spectral assumptions in Appendix A, the enclosing comparisons determine exactly which values can occur together. Every incompatible proposal fails at least one finite comparison.\nI count 512 ways to realize the settings of eight switches. I fix any seven switches in any positions and count four ways to complete the setting.\nThose counts leave exactly three ways to distribute the 512 realizations among the 256 settings if every setting is permitted. The three tables give two different spectral values at the same eight sites.\nA complete record gives the position of each switch, off or on, and carries one mark. I count how many marked records realize each setting. Both enclosures permit all 256 settings.\nIn the first enclosure I allow a circle or a square on every record. In the second I allow a circle, a square or a triangle when an even number of switches are on. When an odd number are on I allow only the circle. Zero is even.\nI leave the eighth switch free and count the permitted records.\nI can leave any switch free. It pairs one even setting with one odd setting. If I leave more switches free, I add more of these pairs. I count 512 realizations in either enclosure.\nFor each switch I can specify off, specify on or leave it free. Removing the complete settings leaves \\(3^8-2^8=6{,}305\\) partial specifications, including the one that leaves every switch free. Both enclosures give the same count for each of the 6,305.\nThe last column preserves the total and erases the distinction between two plus two and three plus one.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#four-realizations-for-any-seven-fixed-switches",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#four-realizations-for-any-seven-fixed-switches",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "",
+    "text": "Enclosure\nFirst seven switches\nEighth off\nEighth on\nTotal\n\n\n\n\nFirst\nAll off\n2\n2\n4\n\n\nSecond\nAll off\n3\n1\n4\n\n\nFirst\nExactly one on\n2\n2\n4\n\n\nSecond\nExactly one on\n1\n3\n4",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-three-possible-tables",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-three-possible-tables",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.2 The three possible tables",
+    "text": "183.2 The three possible tables\nLet the setting with all eight switches off have \\(2+c\\) realizations. A setting with exactly one switch on must have \\(2-c\\) realizations. The two counts must add to four. Turning a second switch on restores \\(2+c\\). I can reach every setting this way.\nWith \\(k\\) switches on I therefore have\n\\[\nm(k)=2+c(-1)^k.\n\\qquad (183.1)\n\\]\nEvery setting must have at least one realization. Both \\(2+c\\) and \\(2-c\\) are positive integers. That leaves exactly three tables.\n\n\n\n\n\n\n\n\n\n\n\\(c\\)\nWays per even setting\nWays per odd setting\nEven total\nOdd total\n\n\n\n\n\\(-1\\)\n1\n3\n128\n384\n\n\n\\(0\\)\n2\n2\n256\n256\n\n\n\\(1\\)\n3\n1\n384\n128\n\n\n\nEach table gives all the required smaller counts. The 128 even settings and the 128 odd settings give a difference of \\(256c\\) when I subtract the odd total from the even total. One comparison of the whole recovers the only distinction those counts leave unresolved.\nIn Addendum 174, the even and odd rules permitted disjoint sets of complete records. Here every setting is permitted under every rule. The enclosing distinction can reside entirely in the multiplicity of what is permitted.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#what-counts-as-one",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#what-counts-as-one",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.3 What counts as one",
+    "text": "183.3 What counts as one\nIn the second enclosure the setting with all eight switches off admits a circle, a square or a triangle. If the receiving boundary retains only the setting, those three records count together as one occurrence.\nThree is the multiplicity of this One. At the next boundary I count one.\nNo individual switch tells me whether the complete setting has one realization or three. Fixing any seven still leaves one completion of each kind.\nCounting each permitted setting once erases the difference between one and three. All three tables become the same table of ones.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#three-tables-give-two-spectral-values",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#three-tables-give-two-spectral-values",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.4 Three tables give two spectral values",
+    "text": "183.4 Three tables give two spectral values\nI place one switch at each of eight distinct sites. A tensor here is a table with one coordinate for each switch. The mark contributes to the number in each entry.\nA shared index \\(D_S(d)\\) on the sites \\(S\\) has entry one when all sites carry the same one of \\(d\\) labels and zero otherwise. Arithmetic tensor geometry permits a separate linear map at each site. The maps must work for all entries at once. Two tables are equivalent if each can supply the other by these maps.\nWrite \\(u=(1,1)\\) and \\(v=(1,-1)\\), listing off first. Multiplying the eight selected entries of \\(v\\) gives a minus sign for each switch that is on. Equation (183.1) gives the whole table.\n\\[\nT_c=2u^{\\otimes 8}+c\\,v^{\\otimes 8}.\n\\qquad (183.2)\n\\]\nAt each site I take half the sum and half the difference of the two entries. This sends \\(u\\) to \\((1,0)\\) and \\(v\\) to \\((0,1)\\). The operation is reversible. The only entries that can survive are the one in which every site takes the sum and the one in which every site takes the difference. Their coefficients are \\(2\\) and \\(c\\).\nAt one site I divide the first coordinate by two. If \\(c\\) is nonzero I divide the second by \\(c\\). I now have one shared label when \\(c=0\\) and two when \\(c=1\\) or \\(-1\\). The signs belong to the comparison. Every original count is positive.\nArithmetic tensor geometry assigns a shared index the value \\(H(D_S(d))=\\Delta(S)\\log_2 d\\). Here \\(\\Delta(S)\\) is half the perimeter of the convex hull of the sites, or the length of the segment they span for collinear sites. A single site has extent zero. The value cannot increase under an allowed map. Equivalence therefore gives\n\\[\nH(T_0)=0,\\qquad H(T_{-1})=H(T_1)=\\Delta(S).\n\\qquad (183.3)\n\\]\nFor sites spanning a line segment of length one, the values are zero and one. The table of twos has value zero because it is a single product, even though it counts 512 realizations. The other two tables favor opposite settings. Interchanging off and on at one site converts either table into the other.\nThe smaller counts miss the imbalance. The spectral value distinguishes balance from imbalance. The signed count also distinguishes which settings have the greater multiplicity.\nNo individual switch reads the shared label in this calculation. The linear maps reveal it by comparing entries across the table. Counting each setting once gives a single product of ones, with spectral value zero in all three cases.\nIn Addendum 182 this change of unit increased the equivalent shared index from six labels to nineteen. Here it reduces two labels to one. The direction of the change depends on which realizations the enclosing comparison counts together.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#one-reading-must-serve-every-comparison",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#one-reading-must-serve-every-comparison",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.5 One reading must serve every comparison",
+    "text": "183.5 One reading must serve every comparison\nThe general result applies even when a tensor has no equivalent shared index.\nWrite \\(P\\to Q\\) when one linear map at each site, applied to \\(P\\), gives \\(Q\\). A spectral functional assigns a number to each table in a way that respects all such comparisons. I use two ways of combining tables.\nIndependent choices. If the enclosure permits every realization of one table to occur with every realization of the other, I retain both coordinates at each site. The two entries multiply. I write \\(P\\otimes Q\\).\nDistinguishable alternatives. I mark the choice of alternative at every site. A record in which the marks disagree is excluded. I write \\(P\\oplus Q\\). Two copies with different marks give two alternatives even when their entries are identical.\nI allow complex entries and linear maps. Take a finite set of sites \\(U\\) with \\(\\delta=\\Delta(U)&gt;0\\). At this scale write \\(F_U(T)=2^{H(T)/\\delta}\\) for a nonzero table. Independent choices multiply these numbers. Marked alternatives add them. A binary label shared on a nonempty subset \\(I\\) has a prescribed reading.\n\\[\nF_U(P\\otimes Q)=F_U(P)F_U(Q),\\qquad F_U(P\\oplus Q)=F_U(P)+F_U(Q).\n\\qquad (183.4)\n\\]\n\\[\nF_U(D_I(2))=2^{\\Delta(I)/\\delta}.\n\\qquad (183.5)\n\\]\nAt an unused site there is just one choice. Adding unused sites leaves \\(H\\) unchanged. The scale \\(\\delta\\) and therefore \\(F_U\\) can change. A consistent system respects this relationship in every finite enlargement.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-spectral-functional-as-a-projection",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-spectral-functional-as-a-projection",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.6 The spectral functional as a projection",
+    "text": "183.6 The spectral functional as a projection\nPropose values for any finite list of nonzero tensors at specified sites. I include every binary shared index on the sites available for comparison. From these tensors and indices I form products and marked alternatives, with a single trivial choice as the unit. I insert each proposed value \\(h\\) as \\(2^{h/\\delta}\\). I can now evaluate each expression both as a tensor and as a number.\nTheorem 1. Under the spectral assumptions in Appendix A, the proposed values occur together in one consistent planar system if and only if every permitted comparison in every finite enlargement satisfies\n\\[\nP\\to Q\\quad\\Longrightarrow\\quad F_U(P)\\geq F_U(Q).\n\\qquad (183.6)\n\\]\nFor example, take the six shared directions of Addendum 182 at two sites one unit apart. Give that table a proposed value of \\(5/2\\). Two independent copies can supply 36 shared labels. Keeping 33 of them gives a permitted comparison. The proposal gives the two copies \\(2^{5/2}\\times 2^{5/2}=32\\). This one comparison excludes the proposal.\nOne finite comparison suffices to exclude any incompatible list. Passing a finite selection of tests gives no general guarantee of acceptance.\nThe word together matters. A comparison can involve several proposed values. Theorem 1 recovers the full set of consistent assignments, even when more than one assignment is possible.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-greatest-and-least-compatible-values",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#the-greatest-and-least-compatible-values",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.7 The greatest and least compatible values",
+    "text": "183.7 The greatest and least compatible values\nI can use shared indices as standards of comparison even for a tensor that has no equivalent shared index.\nAt two sites one unit apart, suppose I can supply two independent copies of a table \\(T\\) and a shared index of size three from 108 shared labels. The output includes the three labels independently of the two copies. I subtract their value before dividing by two.\n\\[\nH(T)\\leq\\frac{\\log_2 108-\\log_2 3}{2}=\\log_2 6.\n\\qquad (183.7)\n\\]\nIf I can also perform the reverse comparison, the same calculation gives the lower bound. Both comparisons hold for the six directions of Addendum 182 because \\(108=6\\times6\\times3\\).\nFor the general case let \\(B\\) be a product of independent shared indices. Let \\(A\\) consist of alternatives \\(Y_j\\), each a product of shared indices, with the alternative marked at every site of \\(U\\). The values of these references are known.\n\\[\nw(B)=\\sum_i\\Delta(I_i)\\log_2 d_i,\\qquad\nW_U(A)=\\delta\\log_2\\left(\\sum_j 2^{w(Y_j)/\\delta}\\right).\n\\qquad (183.8)\n\\]\nHere \\(I_i\\) is the set of sites sharing index \\(i\\) of size \\(d_i\\). An empty product supplies just one choice.\nTheorem 2. For any nonzero \\(T\\) at a fixed placement, the greatest and least values among consistent systems are\n\\[\n\\max_H H(T)=\\inf_{A\\to T^{\\otimes n}\\otimes B}\\,\n\\frac{W_U(A)-w(B)}{n},\n\\qquad (183.9)\n\\]\n\\[\n\\min_H H(T)=\\sup_{T^{\\otimes n}\\otimes A\\to B}\n\\frac{w(B)-W_U(A)}{n}.\n\\qquad (183.10)\n\\]\nI allow every positive integer \\(n\\), all references of the indicated kinds and every finite enlargement of positive extent. In (183.9) I subtract the value of the independent output \\(B\\). In (183.10) I subtract the value of the additional input \\(A\\). The first expression measures the net cost per copy of supplying \\(T\\). The second measures the net value per copy recoverable from it.\nEvery comparison gives a bound. Appendix B shows that comparisons with these references alone approach both extremes as closely as desired.\nEach extreme is attained, possibly by different systems. The spectral value of a given tensor is unique exactly when its cost and recovery agree in this limit.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#what-the-counting-geometry-determines",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#what-the-counting-geometry-determines",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.8 What the counting geometry determines",
+    "text": "183.8 What the counting geometry determines\nWith all eight switches off, the smaller counts leave three possible multiplicities. A positive spectral value rules out two realizations. It still leaves one or three. The signed count distinguishes them.\nAdding the counts for a free switch removes the imbalance. Interchanging off and on at one site reverses the imbalance and preserves the spectral value. In each case I can identify the operation that makes a distinction unreadable.\nIn R²D, enclosing compatibility defines which realizations count together as One. Recursive replacement carries that One as one occurrence into a further comparison. The linear maps of arithmetic tensor geometry act on the table after I have specified what its entries count.\nThe enclosing relationships determine which numerical valuations are possible. Each spectral functional is one projection of those relationships. A projection can preserve a distinction of the whole while losing another. The eight switches show exactly how much the spectral value preserves.\nTheorem 1 determines the possible joint readings. Equation (183.9) identifies the pointwise supremum \\(\\mathcal{P}_2(T)\\) in Theorem 1.1 of Arithmetic tensor geometry with the least net cost per copy. Taking a supremum for each tensor separately leaves the joint comparison to be made.\nThis is the priority I claim for R²D. The counting geometry comes before the spectral valuation. Arithmetic tensor geometry supplies the permitted local linear maps and the planar measure. Recursive replacement alone does not select them.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#verification-and-sources",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#verification-and-sources",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "183.9 Verification and sources",
+    "text": "183.9 Verification and sources\nThe Lean companion to Addendum 183 verifies the switch example, the integer balances and both general theorems under their stated hypotheses. The three-table proof covers all 6,305 partial specifications at once. Its classification extends to any positive number of switches. For two-site diagonal tensors the project proves strict comparison over any field.\nThe complex tensor spectrum, strict spectral comparison, planar calibration, restriction to subsets and field extension are inputs. The separate approximation bound in arithmetic tensor geometry lies outside this proof.\n\nJosh E. Baker and Julie A. Ellsworth, R²D, Part I, and Addendum 171. The identity carried across a replacement.\nAddendum 174 and Addendum 175. The eight-entry comparison and a common composition.\nAddendum 182. Shared indices and the two counts of one permission.\nOpenAI, Arithmetic tensor geometry, Theorem 1.1 and spectral comparison and scalar extension.\nOpenAI, Euclidean geometry in the asymptotic spectrum of tensors, Section 2. Restriction and normalization.\nAvi Wigderson and Jeroen Zuiddam, Asymptotic Spectra, Theorem 4.16. Extension of spectral points.\nJosh E. Baker, R²D Formal Foundations. Proof guide, theorem index and verification record.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#appendix-a.-a-finite-witness-against-a-proposed-reading",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#appendix-a.-a-finite-witness-against-a-proposed-reading",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "Appendix A. A finite witness against a proposed reading",
+    "text": "Appendix A. A finite witness against a proposed reading\nFix \\(U\\). Before prescribing the binary readings, assume a compact Hausdorff space of ordinary spectral functionals, continuous positive evaluations on nonzero tensors and monotonicity under permitted comparisons.\nI also use strict spectral comparison. If every such functional gives \\(P\\) a strictly greater value than \\(Q\\), with \\(Q\\) nonzero, there is a fixed positive integer \\(k\\) such that for every positive integer \\(n\\),\n\\[\n\\bigoplus_{j=1}^{k} P^{\\otimes n}\\to Q^{\\otimes n}.\n\\qquad (183.11)\n\\]\nThe key is that \\(k\\) stays fixed as \\(n\\) grows.\nThe joint readings of the tensors and binary indices form a compact set \\(K\\). Let \\(v\\) list the proposal and the required binary readings. If \\(v\\) lies outside \\(K\\), some closed ball with rational center \\(a\\) and rational radius \\(r\\) contains \\(v\\) in its interior and misses \\(K\\). The polynomial\n\\[\np(z)=\\sum_i(z_i-a_i)^2-r^2\n\\qquad (183.12)\n\\]\nis positive on \\(K\\) and negative at \\(v\\). Clear denominators and separate the positive and negative terms. Adding one to both parts gives two positive expressions \\(P\\) and \\(Q\\) built from products and marked alternatives. Every ordinary functional ranks \\(P\\) above \\(Q\\). The proposal reverses that order.\nEquation (183.11) now gives an actual comparison. Eventually \\(Q(v)^n&gt;kP(v)^n\\). The proposed reading fails a finite test. Conversely, any actual spectral functional passes every test by monotonicity.\nAssume continuous, consistent restriction to subsets of positive extent, preserving \\(H\\) after rescaling. Any finite list of agreement conditions fits in one enlargement. Restricting a calibrated reading there satisfies the list. These conditions are closed in the product of the compact spaces. Compactness gives a system satisfying all of them.\n\nInteger multiplicities\nFor rational maps between integer tables, clearing denominators at every site gives integer matrices \\(L_i\\) and one positive integer \\(m\\) such that\n\\[\n\\left(\\bigotimes_{i\\in U}L_i\\right)P=mQ.\n\\qquad (183.13)\n\\]\nOne set of matrices and one multiplier must work for all entries. Dividing one matrix by \\(m\\) restores the rational map. Moving negative terms to the other side of each equality gives balances of nonnegative counts.\nField extension preserves the possible joint readings of rational tables. This separate result concerns the readings. Individual maps may depend on the field.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#appendix-b.-why-the-two-bounds-are-sharp",
+    "href": "addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html#appendix-b.-why-the-two-bounds-are-sharp",
+    "title": "R²D Addendum 183 — Enclosing Compatibility and the Spectral Value",
+    "section": "Appendix B. Why the two bounds are sharp",
+    "text": "Appendix B. Why the two bounds are sharp\nFix \\(U\\). Write \\(z_i\\) for the base-two logarithms of the ordinary readings of the binary indices and \\(a_i\\) for their prescribed logarithms. Calibration requires every \\(z_i=a_i\\) at once. Assume a nonempty finite family of references and a nonempty calibrated space at each stage.\nFor the upper bound put \\(f=\\log_2 F_U(T)\\). For the lower bound put \\(f=-\\log_2 F_U(T)\\). In either case choose \\(r\\) strictly above the maximum of \\(f\\) on the calibrated space.\nBy continuity \\(f&lt;r\\) near that space. On the remaining compact set at least one reference differs from its prescribed value by a uniformly positive amount. Since \\(f\\) is bounded, one positive integer \\(L\\) suffices so that at every point some \\(i\\) satisfies\n\\[\nf&lt;r+L|z_i-a_i|.\n\\qquad (183.14)\n\\]\nTake both signs \\(s=1,-1\\) for each reference. For a positive integer \\(n\\) the corresponding alternative has logarithmic reading\n\\[\nb_{i,s}(z)=\\left\\lceil nr-nLs a_i\\right\\rceil+nLs z_i.\n\\qquad (183.15)\n\\]\nAt every point at least one alternative exceeds \\(nf\\). At calibration every alternative is below \\(nr+1\\). Exponentiating the integer constant gives a power of two. The other term gives a power of a shared binary index. A common product on the opposite side clears all negative exponents. Positive powers of two are furnished by binary labels shared at all sites.\nWith \\(p\\) references there are \\(2p\\) alternatives. Marking them costs at most \\(\\log_2(2p)\\) above the largest logarithmic reading. Rounding and marking together therefore cost at most \\((1+\\log_2(2p))/n\\) per copy in these units.\nWrite the resulting ratio as \\(F_U(A)/F_U(B)\\). For the upper bound the strict inequality compares \\(A\\) with \\(T^{\\otimes n}\\otimes B\\). For the lower bound it compares \\(T^{\\otimes n}\\otimes A\\) with \\(B\\). In both cases the first expression has the larger reading at every ordinary spectral point.\nStrict comparison converts the inequality into an allowed map. Taking further powers makes the fixed cost of the \\(k\\) alternatives in (183.11) arbitrarily small per copy. Let \\(r\\) approach the calibrated maximum and multiply by \\(\\delta\\) to restore the geometric scale. The two signs of \\(f\\) give the two directions in (183.9) and (183.10).\nEnlarging the set of sites can only narrow the possible readings of the original tensor. The compactness argument in Appendix A identifies their intersection with the readings that extend to the whole plane. This gives the two stated extrema.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>165</span>  <span class='chapter-title'>R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span>"
+    ]
   }
 ]
