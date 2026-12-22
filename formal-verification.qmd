@@ -18,7 +18,13 @@ A two-level construction satisfies the five numerical laws and admits an open te
 
 [Read the eight-page report](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/R2D-Six-Postulates.pdf) · [Follow the hypotheses and counterexamples](https://github.com/r2dscience/r2d-lean/blob/v0.1.0/PartI/SixPostulates.md)
 
-## Scope and reproducibility
+## Counting before the shared index
+
+[Addendum 182](addenda/addendum-182-counting-before-the-shared-index.md) compares two readings of the same permissions. The first counts compatible directions and the second records whether any direction works. The [Lean development for Addendum 182](https://github.com/r2dscience/r2d-lean/tree/main/ArithmeticTensorGeometry) verifies the finite counting arguments and the local maps for diagonal sizes six and nineteen. The planar spectral theorem is an external mathematical input.
+
+This project is published separately from the archived v0.1.0 release. The software author is Josh E. Baker.
+
+## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
 
