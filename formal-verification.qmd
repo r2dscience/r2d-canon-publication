@@ -66,6 +66,14 @@ The [Lean project](https://github.com/r2dscience/r2d-lean/tree/10b0ef2f7f8da969f
 
 [Proof guide and assumptions](https://github.com/r2dscience/r2d-lean/blob/10b0ef2f7f8da969faf6864f707932d3b412e0e0/Addendum190/Report.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/10b0ef2f7f8da969faf6864f707932d3b412e0e0/Addendum190/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/10b0ef2f7f8da969faf6864f707932d3b412e0e0/Addendum190/Verification.txt)
 
+## Information does not push
+
+[Addendum 191](addenda/addendum-191-information-does-not-push.md) asks when an enclosed computational system can reconstruct the compatibility that gives its own representations meaning. The [Lean companion](https://github.com/r2dscience/r2d-lean/tree/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191) proves the exact reconstruction criterion, classifies the two parity enclosures, and shows that their proper count profiles are identical even though their required continuations are opposite.
+
+All 33 named theorems were checked locally using Lean 4.19.0 and its standard library. The audit contains only standard Lean axioms. Independent enumeration checks all 6,305 proper partial patterns in dimension eight. The result concerns what is readable from the complete available record, not a categorical exclusion of functional introspection or a proof about phenomenal experience.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/R2D191.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/Verification.txt)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
