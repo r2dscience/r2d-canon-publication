@@ -20,7 +20,7 @@ promotion_basis: "explicit_author_authorization_2026-12-22"
 ---
 
 **Josh E. Baker** · December 22, 2026  
-**Status** Author-approved for canon publication
+**Status** Author-approved for canon publication · Revised December 22, 2026
 
 **I can count steps in both directions at every position on a ring and still be unable to tell whether a single circuit was completed.**
 
@@ -121,6 +121,20 @@ The strongest test makes two predictions on the same set of possibilities. It sp
 **Before I ask for a more accurate count, I can establish whether a perfectly accurate count would answer the question.**
 
 ## 188.7 Where R²D began
+
+**Kepler, Carnot, Boltzmann, Schwarzschild and A. V. Hill all counted the right thing.**
+
+[Kepler](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-040-keplerian-closure-occurs-before-gravitational-force.html#kepler-ii-defines-areal-recurrence) gave me a way to divide a planet’s year into four equal parts. I draw four lines from the Sun to the ellipse so that the four sectors have equal area. The planet takes exactly a quarter of its year to sweep out each sector. On an eccentric orbit it can travel very different distances in those four equal intervals.
+
+[Carnot](https://r2dscience.github.io/r2d-canon-publication/canon/part-ii.html#carnot-provides-the-complementary-calibration) took one complete cycle as the unit. At the end of the cycle the gas in the engine is back in its initial state. The weight it lifted stays up. If I compare the initial and final states of the gas, I miss all the work the engine delivered. If I plot pressure against volume throughout the reversible cycle, the area enclosed by the loop gives me that work.
+
+[Boltzmann](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html#two-distributions-with-the-same-multiplicity) put the distinction in two columns of his 1877 table. In the middle column, rows 9 and 11 describe different distributions of energy among seven molecules. In the last column, both rows give exactly 140 arrangements. Given either distribution, I can calculate 140. Given 140, I cannot tell which distribution he counted.
+
+In [Schwarzschild’s geometry](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html#schwarzschild-geometry-makes-the-distinction-explicit), *area before radius* is literal. The surface area of a sphere defines its areal radius. For circular free fall in the vacuum outside a spherical star, [Kepler’s third law holds exactly](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html#keplerian-compatibility-selects-the-schwarzschild-clock-coefficient) when I use that radius and time normalized at infinity. One such orbit gives me the star’s gravitational mass. Two such stars with the same mass and surface area can have different internal density profiles and [identical exterior geometries](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html#the-complete-exterior-geometry). Measuring every possible exterior circular orbit would still leave those interiors indistinguishable.
+
+In R²D, the enclosing relationship determines which realizations count as one. The EP projection error is to make the count of those realizations determine the relationship that defined them.
+
+I first encountered that inversion in muscle.
 
 **A more detailed count can be less informative than the count it was intended to explain.**
 
