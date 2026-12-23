@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="dcterms.date" content="2026-12-23">
+
+<title>R²D Addendum 192 — When Do Two Rulers Count as One? – R²D Canon and Addenda</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../addenda/addendum-191-information-does-not-push.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-d13cb29826c079aeacee32718fc6dd89.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<style>
+/* Keep a long calculation or a comparison table within the reading column. */
+#quarto-document-content .math.display {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: .12rem;
+}
+#quarto-document-content .math.display mjx-container[display="true"] {
+  min-width: max-content;
+  margin-block: .55em;
+  padding-inline: .2rem;
+}
+@media screen and (max-width: 767px) {
+  #quarto-document-content table.table {
+    display: block;
+    overflow-x: auto;
+    font-size: .9rem;
+  }
+  #quarto-document-content table.table > :is(thead, tbody) > tr > * {
+    padding: .38rem;
+  }
+}
+</style>
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-192-when-do-two-rulers-count-as-one.html"><span class="chapter-title">R²D Addendum 192 — When Do Two Rulers Count as One?</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">R²D Canon and Addenda</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Author’s Note on AI</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../introduction/we-got-counting-backward.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">We’ve been counting backward</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-i.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part I — A Theory of Dimensionless Recursive Counting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-ii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part II — Joint Readability of Recurrence and Distinguishability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iii.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part III — The Recursive Clock and the Horizons of Readability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../canon/part-iv.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Part IV — Projection: The Physics Constructed from What Remains</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../formal-verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Formal Verification</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Addenda</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 1 — Recursive Replacement Precedes the Formal Navier–Stokes Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-002-boundary-mass-occurs-before-relativity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 2 — Boundary Mass Occurs Before Relativity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-003-complementary-readability-occurs-before-phase-and-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 3 — Complementary Readability Occurs Before Phase and Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-004-enclosing-organization-occurs-before-myosin-switch-realization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 4 — Enclosing Organization Occurs Before Myosin Switch Realization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-005-ensemble-replacement-occurs-before-muscle-scale-statehood.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 5 — Ensemble Replacement Occurs Before Muscle-Scale Statehood</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-006-closure-complete-subordinate-dynamics-occur-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 6 — Closure-Complete Subordinate Dynamics Occur Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-007-frequency-selected-readability-occurs-before-cross-scale-spectra.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 7 — Frequency-Selected Readability Occurs Before Cross-Scale Spectra</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-008-biological-function-makes-recursive-replacement-observable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 8 — Biological Function Makes Recursive Replacement Observable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-009-joint-readability-occurs-before-the-quantum-and-gravitational-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 9 — Joint Readability Occurs Before the Quantum and Gravitational Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 10 — Folded Statehood Occurs Before the Folding Trajectory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-011-enclosing-relation-occurs-before-biological-function.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 11 — Enclosing Relation Occurs Before Biological Function</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-035-the-reference-boundary-occurs-before-lorentz-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 35 — The Reference Boundary Occurs Before Lorentz Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-036-invariant-boundary-coupling-occurs-before-mc2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 36 — Invariant Boundary Coupling Occurs Before mc²</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-037-differential-free-fall-rapidity-occurs-before-curvature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 37 — Differential Free-Fall Rapidity Occurs Before Curvature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-038-tidal-rapidity-occurs-before-the-riemann-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 38 — Tidal Rapidity Occurs Before the Riemann Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-039-source-compatibility-occurs-before-the-einstein-tensor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 39 — Source Compatibility Occurs Before the Einstein Tensor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-040-keplerian-closure-occurs-before-gravitational-force.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 40 — Keplerian Closure Occurs Before Gravitational Force</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 41 — Gravitational Area Occurs Before Areal Radius</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 42 — Gravitational Retention Occurs Before Schwarzschild Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-043-horizon-multiplicity-occurs-before-planck-area-calibration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 43 — Horizon Multiplicity Occurs Before Planck-Area Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-044-entropic-well-depth-occurs-before-maximum-gravitational-mass.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 44 — Entropic-Well Depth Occurs Before Maximum Gravitational Mass</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-045-multiplicity-gap-closure-occurs-before-the-nariai-limit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 45 — Multiplicity-Gap Closure Occurs Before the Nariai Limit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-046-boundary-clock-replacement-occurs-before-nariai-temperature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 46 — Boundary-Clock Replacement Occurs Before Nariai Temperature</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-047-horizon-count-clock-calibration-persists-across-boundary-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 47 — Horizon Count–Clock Calibration Persists Across Boundary Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-048-coupled-horizon-retention-occurs-before-kerr-newman-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 48 — Coupled Horizon Retention Occurs Before Kerr–Newman Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-049-horizon-branch-distinguishability-occurs-before-hawking-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 49 — Horizon-Branch Distinguishability Occurs Before Hawking Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-050-recursive-closure-carry-occurs-before-gravitational-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 50 — Recursive Closure Carry Occurs Before Gravitational Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-051-radiative-identity-replacement-occurs-before-the-gravitational-wave-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 51 — Radiative Identity Replacement Occurs Before the Gravitational-Wave Background</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-052-count-to-space-calibration-occurs-before-g.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 52 — Count-to-Space Calibration Occurs Before G</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-053-terminal-nonclosure-occurs-before-cosmological-direction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 53 — Terminal Nonclosure Occurs Before Cosmological Direction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-054-cosmological-state-classification-occurs-before-gravitational-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 54 — Cosmological State Classification Occurs Before Gravitational Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-055-peer-compatibility-occurs-before-gravitational-interaction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 55 — Peer Compatibility Occurs Before Gravitational Interaction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-056-cosmological-boundary-area-occurs-before-the-scale-factor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 56 — Cosmological Boundary Area Occurs Before the Scale Factor</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-057-directional-asymmetry-occurs-before-the-friedmann-branch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 57 — Directional Asymmetry Occurs Before the Friedmann Branch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-058-physical-clock-calibration-occurs-before-the-hubble-rate.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 58 — Physical Clock Calibration Occurs Before the Hubble Rate</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-059-recursive-throughput-occurs-before-the-friedmann-magnitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 59 — Recursive Throughput Occurs Before the Friedmann Magnitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-060-friedmann-partition-occurs-after-recursive-throughput.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 60 — Friedmann Partition Occurs After Recursive Throughput</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-061-peer-energy-and-boundary-support-occur-before-cosmological-energy.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 61 — Peer Energy and Boundary Support Occur Before Cosmological Energy</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-062-boundary-geometry-occurs-before-the-friedmann-curvature-term.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 62 — Boundary Geometry Occurs Before the Friedmann Curvature Term</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-063-fixed-reference-area-occurs-before-dark-energy-attribution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 63 — Fixed Reference Area Occurs Before Dark-Energy Attribution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-064-source-support-work-occurs-before-cosmological-acceleration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 64 — Source-Support Work Occurs Before Cosmological Acceleration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-065-boundary-area-scaling-occurs-before-cosmological-epochs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 65 — Boundary-Area Scaling Occurs Before Cosmological Epochs</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-066-recursive-realization-occurs-before-the-big-bang-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 66 — Recursive Realization Occurs Before the Big-Bang Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-067-sparse-realization-occurs-before-continuum-singularity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 67 — Sparse Realization Occurs Before Continuum Singularity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-068-closure-rate-separation-occurs-before-the-cosmological-ultraviolet-scale.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 68 — Closure-Rate Separation Occurs Before the Cosmological Ultraviolet Scale</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-069-recursive-replacement-occurs-before-the-thermal-quantum-transition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 69 — Recursive Replacement Occurs Before the Thermal–Quantum Transition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-070-subordinate-replacement-occurs-before-blackbody-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 70 — Subordinate Replacement Occurs Before Blackbody Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-071-relative-recurrence-occurs-before-the-compton-shift.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 71 — Relative Recurrence Occurs Before the Compton Shift</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-072-closure-phase-occurs-before-complex-amplitude.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 72 — Closure Phase Occurs Before Complex Amplitude</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-073-normalized-realization-occurs-before-the-born-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 73 — Normalized Realization Occurs Before the Born Rule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-074-boundary-preserving-recurrence-occurs-before-unitary-evolution.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 74 — Boundary-Preserving Recurrence Occurs Before Unitary Evolution</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-075-boundary-preserving-translation-occurs-before-quantum-momentum.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 75 — Boundary-Preserving Translation Occurs Before Quantum Momentum</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-076-residual-mass-recurrence-occurs-before-the-spatial-schrodinger-equation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 76 — Residual Mass Recurrence Occurs Before the Spatial Schrödinger Equation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-077-constraint-phase-bias-occurs-before-the-scalar-potential.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 77 — Constraint Phase Bias Occurs Before the Scalar Potential</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-078-local-phase-comparison-occurs-before-electromagnetic-minimal-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 78 — Local Phase Comparison Occurs Before Electromagnetic Minimal Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-079-connection-curvature-occurs-before-electric-and-magnetic-fields.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 79 — Connection Curvature Occurs Before Electric and Magnetic Fields</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-080-conserved-oriented-coupling-occurs-before-the-maxwell-source-equations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 80 — Conserved Oriented Coupling Occurs Before the Maxwell Source Equations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-081-repeated-subordinate-closure-occurs-before-quantum-interference.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 81 — Repeated Subordinate Closure Occurs Before Quantum Interference</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-082-joint-boundary-statehood-occurs-before-spatial-nonlocality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 82 — Joint Boundary Statehood Occurs Before Spatial Nonlocality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-083-detector-boundary-realization-occurs-before-quantum-measurement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 83 — Detector-Boundary Realization Occurs Before Quantum Measurement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-084-paradox-as-boundary-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 84 - Paradox as Boundary Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-085-local-agency-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 85 - Local Agency and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-086-the-status-of-a-physical-mapping.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 86 - The Status of a Physical Mapping</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-087-possibility-relations-and-the-limits-of-agency-stories.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 87 - Possibility Relations and the Limits of Agency Stories</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-088-sustained-closure-experience-and-recursive-surveying.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 88 - Sustained Closure, Experience, and Recursive Surveying</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-089-logical-consistency-before-physical-comparison.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 89 - Logical Consistency Before Physical Comparison</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-090-ecosystems-and-enclosing-sustenance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 90 - Ecosystems and Enclosing Sustenance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-091-societies-and-enclosing-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 91 - Societies and Enclosing Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-092-markets-compatibility-and-enclosing-dependence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 92 - Markets, Compatibility, and Enclosing Dependence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-093-institutions-roles-and-sustained-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 93 - Institutions, Roles, and Sustained Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-094-life-and-sustained-viable-organization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 94 - Life and Sustained Viable Organization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-095-evolution-as-enclosing-possibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 95 - Evolution as Enclosing Possibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-096-local-laws-and-global-fit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 96: Local Laws and Global Fit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-097-mathematical-structure-before-local-laws.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 97: Mathematical Structure Before Local Laws</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-098-enclosing-compatibility-occurs-before-microscopic-causality.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 98: Enclosing Compatibility Occurs Before Microscopic Causality</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-099-born-rule-consistency-without-primitive-quantum-causation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 99 — Born-Rule Consistency Without Primitive Quantum Causation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-100-the-empty-vessel-recursive-replacement-observation-and-irreversibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 100 — The Empty Vessel: Recursive Replacement, Observation, and Irreversibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-101-the-enclosing-relation-before-quantum-representation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 101 — The Enclosing Relation Before Quantum Representation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-102-particles-are-imagined.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 102 — Particles Are Imagined</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-103-the-causal-implications-of-the-microstate-definition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 103 — The Causal Implications of the Microstate Definition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-104-the-count-relation-survives-before-state-identity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 104 — The Count Relation Survives Before State Identity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-105-the-observational-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 105 — The Observational Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-106-angular-momentum-and-nuclear-spectroscopy-as-boundary-relative-count-projections.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 106 — Angular Momentum and Nuclear Spectroscopy as Boundary-Relative Count Projections</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-107-possibilities-pull-probabilities-do-not-push.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 107 — Possibilities Pull; Probabilities Do Not Push</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-108-a-branch-is-not-an-occupied-world.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 108 — A Branch Is Not an Occupied World</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-109-charge-classification-occurs-before-causal-strings.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 109 — Charge Classification Occurs Before Causal Strings</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-110-the-inferred-gravitational-source-is-not-an-occupied-object.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 110 — The Inferred Gravitational Source Is Not an Occupied Object</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-111-the-objectification-of-the-unreadable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 111 — The Objectification of the Unreadable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-112-sampled-multiplicity-before-thermal-fluctuations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 112 — Sampled Multiplicity Before Thermal Fluctuations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-113-r2d-and-the-black-hole-information-paradox.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 113 — R²D and the Black Hole Information Paradox</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-115-what-sustains-flow.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 115 — What Sustains Flow?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-116-conservation-before-transport.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 116 — Conservation Before Transport</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-117-pressure-and-viscosity-are-enclosing-constraints.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 117 — Pressure and Viscosity Are Enclosing Constraints</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-118-navier-stokes-as-a-boundary-owned-physical-projection.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 118 — Navier–Stokes as a Boundary-Owned Physical Projection</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-119-navier-stokes-singularity-joint-mechanical-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 119 — The Navier–Stokes Singularity Is a Limit of Joint Mechanical Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-120-boundary-owned-identity-and-the-algebra-of-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 120 — Boundary-Owned Identity and the Algebra of Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-121-nested-wells-compatibility-and-harmonic-structure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 121 — Nested Wells, Compatibility, and Harmonic Structure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-122-enclosing-compatibility-before-categorical-composition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 122 — Enclosing Compatibility Before Categorical Composition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-123-enclosing-possibility-before-model-based-decision.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 123 — Enclosing Possibility Before Model-Based Decision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-124-enclosing-recurrence-before-competing-closure-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 124 — Enclosing Recurrence Before Competing Closure Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-125-native-occurrence-before-completed-closure-statistics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 125 — Native Occurrence Before Completed-Closure Statistics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-126-consciousness-free-will-and-the-projection-of-causal-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 126 — Consciousness, Free Will, and the Projection of Causal Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-127-the-readability-horizon-of-conscious-agency.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 127 — The Readability Horizon of Conscious Agency</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-128-the-hidden-torus-and-the-enclosing-well.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 128 — The Hidden Torus and the Enclosing Well</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 129 — Spinorial Sign Reversal as Boundary-Relative Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-130-closure-recorded-occurrence-and-the-quantum-readability-horizon.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 130 — Closure, Recorded Occurrence, and the Quantum Readability Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-131-symmetric-background-before-turbine-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 131 — Symmetric Background Before Turbine Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-132-the-invariant-that-survives-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 132 — The Invariant That Survives Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-133-thermodynamic-doppler-reciprocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 133 — Thermodynamic Doppler Reciprocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-134-symmetric-recurrence-across-the-two-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 134 — Symmetric Recurrence Across the Two Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-135-the-admissible-structures-of-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 135 — The Admissible Structures of Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-136-native-identification-constrains-symmetric-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 136 — Native Identification Constrains Symmetric Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-137-enclosing-compatibility-determines-cross-stage-recurrence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 137 — Enclosing Compatibility Determines Cross-Stage Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-138-enclosing-native-recurrence-before-subordinate-decomposition.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 138 — Enclosing-Native Recurrence Before Subordinate Decomposition</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-139-observational-coherence-across-recursive-backgrounds.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 139 — Observational Coherence Across Recursive Backgrounds</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-140-compatibility-fingerprints-and-relational-persistence.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 140 — Compatibility Fingerprints and Relational Persistence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-141-background-scales-before-motion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 141 — Background Scales Before Motion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-142-relative-motion-before-velocity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 142 — Relative Motion Before Velocity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-143-mass-light-and-kinetic-energy-as-background-defined-physical-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 143 — Mass, Light, and Kinetic Energy as Background-Defined Physical Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-144-from-relative-distinguishability-to-energetic-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 144 — From Relative Distinguishability to Energetic Readability</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-145-propagation-as-enclosing-constraint-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 145 — Propagation as Enclosing Constraint and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-146-enclosing-possibility-before-electromagnetic-radiation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 146 — Enclosing Possibility Before Electromagnetic Radiation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-147-electromagnetic-radiation-as-a-background-defined-physical-read.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 147 — Electromagnetic Radiation as a Background-Defined Physical Read</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-148-bound-closure-across-gravitational-and-quantum-reads.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 148 — Bound Closure Across Gravitational and Quantum Reads</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-149-electric-and-magnetic-reads-of-reciprocal-constraint-possibility-propagation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 149 — Electric and Magnetic Reads of Reciprocal Constraint–Possibility Propagation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-150-one-enclosing-compatibility-across-three-readability-regimes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 150 — One Enclosing Compatibility Across Three Readability Regimes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-151-retained-constraint-as-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 151 — Retained Constraint as Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-152-states-and-processes-as-complementary-reads-of-enclosing-compatibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 152 — States and Processes as Complementary Reads of Enclosing Compatibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-153-symplectic-pairing-from-enclosing-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 153 — Symplectic Pairing from Enclosing Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-154-operational-junction-records-and-two-dimensional-closure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 154 — Operational Junction Records and Two-Dimensional Closure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-155-classical-liouville-measure-from-compatible-finite-counts.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 155 — Classical Liouville Measure from Compatible Finite Counts</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-156-boundary-owned-generator-scale-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 156 — Boundary-Owned Generator-Scale Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-157-what-closure-carries-across-a-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 157 — What Closure Carries Across a Boundary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 158 — Bound Closure Occurs Before Force and Gravitational Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-159-bound-closure-compatibility-occurs-before-physical-coupling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 159 — Bound-Closure Compatibility Occurs Before Physical Coupling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-160-recursive-scaling-before-fundamental-constants.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 160 — Recursive Scaling Before Fundamental Constants</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-161-thermal-fluctuations-before-physical-scaling.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 161 — Thermal Fluctuations Before Physical Scaling</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-162-the-relationship-that-survives-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 162 — The Relationship That Survives the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-163-the-ruler-and-the-clock-across-the-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 163 — The Ruler and the Clock Across the Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-164-where-is-entropy-produced.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 164 — Where Is Entropy Produced?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-165-muscle-contraction-the-experimental-origin-of-r2d.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 165 — Muscle Contraction: The Experimental Origin of R²D</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-166-the-consequences-of-the-causal-inversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 166 — The Consequences of the Causal Inversion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-167-multiplicity-before-geometry.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 167 — Multiplicity Before Geometry</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-168-fracture-the-exhaustion-of-a-retained-multiplicity-landscape.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 168 — Fracture: The Exhaustion of a Retained Multiplicity Landscape</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-169-the-multiplicity-of-no-distinction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Addendum 169 — The Multiplicity of No Distinction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-170-what-a-readability-horizon-conceals.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 170 — Multiplicity at a Readability Horizon</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-171-what-counts-as-one-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 171 — One Replacement and the Relationship It Preserves</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-172-what-does-multiplication-preserve.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 172 — Multiplication Across Count Boundaries</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-173-what-is-a-prime-number.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 173 — Primes and Enclosing Recurrence</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-174-what-makes-a-distinction-readable.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 174 — The Distinctions a Count Preserves</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-175-can-a-count-have-a-height.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 175 — The Geometry of Distinguishable Records</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-176-what-must-agree-across-all-primes.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 176 — A Common Basis Across All Primes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-177-what-did-boltzmann-count.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 177 — Boltzmann’s Table and the Meaning of Multiplicity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-178-information-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 178 — Information and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-179-the-three-body-problem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 179 — The Three-Body Problem</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-180-computation-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 180 — Computation and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-181-simulation-and-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 181 — Simulation and Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-182-counting-before-the-shared-index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 182 — Counting Before the Shared Index</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-183-enclosing-compatibility-and-the-spectral-value.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 183 — Enclosing Compatibility and the Spectral Value</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-184-area-before-radius-in-mathematics-and-physics.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 184 — Area Before Radius in Mathematics and Physics</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 185 — Recursive Replacement, Finite Resolving Power, and the Two Readability Horizons</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-186-enclosing-compatibility-before-compositional-design.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 186 — Enclosing Compatibility Before Compositional Design</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-187-even-a-point-requires-an-explanation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 187 — Even a Point Requires an Explanation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-188-what-counting-cannot-identify.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 188 — What Counting Cannot Identify</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-189-entropy-as-squared-length.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 189 — Entropy as Squared Length</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-190-the-common-reference-and-the-gravitational-factor-of-four.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 190 — The Common Reference and the Gravitational Factor of Four</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-191-information-does-not-push.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 191 — Information Does Not Push</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-192-when-do-two-rulers-count-as-one.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">R²D Addendum 192 — When Do Two Rulers Count as One?</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#which-of-the-thirty-reversed" id="toc-which-of-the-thirty-reversed" class="nav-link active" data-scroll-target="#which-of-the-thirty-reversed">192.1 Which of the thirty reversed?</a></li>
+  <li><a href="#can-i-give-each-new-substitution-a-fixed-weight" id="toc-can-i-give-each-new-substitution-a-fixed-weight" class="nav-link" data-scroll-target="#can-i-give-each-new-substitution-a-fixed-weight">192.2 Can I give each new substitution a fixed weight?</a></li>
+  <li><a href="#a-comparison-that-changes-once" id="toc-a-comparison-that-changes-once" class="nav-link" data-scroll-target="#a-comparison-that-changes-once">192.3 A comparison that changes once</a></li>
+  <li><a href="#holding-the-receiving-answer-fixed" id="toc-holding-the-receiving-answer-fixed" class="nav-link" data-scroll-target="#holding-the-receiving-answer-fixed">192.4 Holding the receiving answer fixed</a></li>
+  <li><a href="#three-settings-of-the-two-rulers" id="toc-three-settings-of-the-two-rulers" class="nav-link" data-scroll-target="#three-settings-of-the-two-rulers">192.5 Three settings of the two rulers</a></li>
+  <li><a href="#subtract-one-unit-from-each" id="toc-subtract-one-unit-from-each" class="nav-link" data-scroll-target="#subtract-one-unit-from-each">192.6 Subtract one unit from each</a></li>
+  <li><a href="#two-and-four-from-the-same-change-of-answer" id="toc-two-and-four-from-the-same-change-of-answer" class="nav-link" data-scroll-target="#two-and-four-from-the-same-change-of-answer">192.7 Two and four from the same change of answer</a></li>
+  <li><a href="#when-does-one-subtraction-settle-every-comparison" id="toc-when-does-one-subtraction-settle-every-comparison" class="nav-link" data-scroll-target="#when-does-one-subtraction-settle-every-comparison">192.8 When does one subtraction settle every comparison?</a></li>
+  <li><a href="#the-next-comparison" id="toc-the-next-comparison" class="nav-link" data-scroll-target="#the-next-comparison">192.9 The next comparison</a></li>
+  <li><a href="#area-before-radius" id="toc-area-before-radius" class="nav-link" data-scroll-target="#area-before-radius">192.10 Area before radius</a>
+  <ul class="collapse">
+  <li><a href="#sources-and-formal-verification" id="toc-sources-and-formal-verification" class="nav-link" data-scroll-target="#sources-and-formal-verification">Sources and formal verification</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../addenda/addendum-001-recursive-replacement-before-navier-stokes-singularity.html">Addenda</a></li><li class="breadcrumb-item"><a href="../addenda/addendum-192-when-do-two-rulers-count-as-one.html"><span class="chapter-title">R²D Addendum 192 — When Do Two Rulers Count as One?</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">R²D Addendum 192 — When Do Two Rulers Count as One?</span></h1>
+<p class="subtitle lead">Recursive replacement, complementary calibration, and the gravitational factor of four</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 23, 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Josh E. Baker</strong> · December 23, 2026<br>
+<strong>Status</strong> Author-approved for canon publication</p>
+<p><strong>I have two rulers of exactly the same length. Can I replace either with the other before I make my next measurement?</strong></p>
+<p>In <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-190-the-common-reference-and-the-gravitational-factor-of-four.html">Addendum 190</a> I reversed a return and held the reference fixed. Here I hold the receiving boundary’s answer fixed and ask which answers change when I replace the ones with One.</p>
+<section id="which-of-the-thirty-reversed" class="level2">
+<h2 class="anchored" data-anchor-id="which-of-the-thirty-reversed">192.1 Which of the thirty reversed?</h2>
+<p>In Section 190.1 I turned on two of four switches at each of three returns. Each switch had to be on at least once and off at least once. The two switches that appeared twice identified the direction. Fifteen triples realize 12. Fifteen realize 34. I first distinguish the two directions. I then permit both directions to realize One.</p>
+<p>Choose a triple from the first fifteen. Can a triple from the other fifteen take its place without changing the result? The first reading says no. The receiving reading says yes.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Proposed substitution</th>
+<th style="text-align: center;">First reading</th>
+<th style="text-align: center;">Receiving reading</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Within 12</td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">Yes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Within 34</td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">Yes</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">From 12 to 34</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">Yes</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">From 34 to 12</td>
+<td style="text-align: center;">No</td>
+<td style="text-align: center;">Yes</td>
+</tr>
+</tbody>
+</table>
+<p>I have reversed none of the thirty triples. I have reversed the answer to a question about each of <span class="math inline">\(2(15)(15)=450\)</span> ordered substitutions.</p>
+<p><strong>Lemma.</strong> Let <span class="math inline">\(X\)</span> be a reading on a finite domain and let <span class="math inline">\(Y=f(X)\)</span>. Write <span class="math inline">\(C_X(i)\)</span> for the set of realizations that can replace realization <span class="math inline">\(i\)</span> without changing <span class="math inline">\(X\)</span>. Then <span class="math inline">\(C_X(i)\subseteq C_Y(i)\)</span>. For a further reading <span class="math inline">\(Z=h(Y)\)</span>, the new substitutes satisfy</p>
+<p><span class="math display">\[
+C_Z(i)\setminus C_X(i)
+=\big(C_Y(i)\setminus C_X(i)\big)
+\sqcup\big(C_Z(i)\setminus C_Y(i)\big).
+\qquad (192.1)
+\]</span></p>
+<p><strong>Proof.</strong> If <span class="math inline">\(X(j)=X(i)\)</span>, applying <span class="math inline">\(f\)</span> gives <span class="math inline">\(Y(j)=Y(i)\)</span>. Apply the same argument to <span class="math inline">\(h\)</span>. Each new substitute belongs to exactly one of the two differences on the right. <span class="math inline">\(\square\)</span></p>
+<p>The enclosing relationship determines which substitutions preserve the occurrence. The table records that permission. No triple has to follow a path into another triple.</p>
+</section>
+<section id="can-i-give-each-new-substitution-a-fixed-weight" class="level2">
+<h2 class="anchored" data-anchor-id="can-i-give-each-new-substitution-a-fixed-weight">192.2 Can I give each new substitution a fixed weight?</h2>
+<p>Give each of <span class="math inline">\(N&gt;0\)</span> realizations one place and keep that domain fixed. Include <span class="math inline">\(i\)</span> among its own substitutes. Write <span class="math inline">\(w_i=|C_X(i)|\)</span> and <span class="math inline">\(v_i=|C_Y(i)|\)</span>. By <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-189-entropy-as-squared-length.html#a-distance-calculated-by-counting-substitutions">Addendum 189, Section 189.3</a>, the mean increase of log multiplicity within the classes is</p>
+<p><span class="math display">\[
+L(X,Y)=\frac1N\sum_i\ln\frac{v_i}{w_i}=H(X)-H(Y).
+\qquad (192.2)
+\]</span></p>
+<p>In Section 192.1 I gained <span class="math inline">\(\ln 2\)</span> within each class and lost <span class="math inline">\(\ln 2\)</span> from the reading. The enclosing domain still contains thirty realizations.</p>
+<p>Each new substitution entered the count once. I might therefore try to assign it a contribution that it carries into every enclosing comparison. Three realizations settle this question.</p>
+<p><strong>Theorem 192.1.</strong> Starting from three separately identified realizations, no fixed assignment of real weights to the six ordered substitutions between different realizations gives <span class="math inline">\(N L(X,Y)\)</span> by addition for every grouping <span class="math inline">\(Y\)</span>.</p>
+<p><strong>Proof.</strong> Start each row of the following table with the same three singletons. Commas separate the receiving classes.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Receiving classes</th>
+<th style="text-align: left;">Newly permitted ordered substitutions</th>
+<th style="text-align: right;"><span class="math inline">\(N L\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(ab,c\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(a\to b,\ b\to a\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(2\ln 2\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(ac,b\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(a\to c,\ c\to a\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(2\ln 2\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(bc,a\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(b\to c,\ c\to b\)</span></td>
+<td style="text-align: right;"><span class="math inline">\(2\ln 2\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(abc\)</span></td>
+<td style="text-align: left;">All six</td>
+<td style="text-align: right;"><span class="math inline">\(3\ln 3\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The first three rows together contain each of the six substitutions exactly once. Adding their weights would make the last row worth <span class="math inline">\(6\ln 2=\ln 64\)</span>. Its count gives <span class="math inline">\(3\ln 3=\ln 27\)</span>. The contradiction holds even if I give opposite substitutions different weights. <span class="math inline">\(\square\)</span></p>
+<p>The first three rows are alternative groupings. I cannot realize them in succession by continuing to combine classes. After I combine <span class="math inline">\(a\)</span> with <span class="math inline">\(b\)</span>, admitting <span class="math inline">\(c\)</span> to the class of <span class="math inline">\(a\)</span> admits it to the class of <span class="math inline">\(b\)</span> as well.</p>
+<p><strong>What a substitution contributes depends on what can already replace what.</strong></p>
+</section>
+<section id="a-comparison-that-changes-once" class="level2">
+<h2 class="anchored" data-anchor-id="a-comparison-that-changes-once">192.3 A comparison that changes once</h2>
+<p>I can retain the exact logarithmic measure by changing what I ask. At each realization I count its substitutes and ask, for <span class="math inline">\(j=1,\ldots,N-1\)</span>, “Are there more than <span class="math inline">\(j\)</span>?”</p>
+<p>For a class of size <span class="math inline">\(w\)</span> I mark yes by <span class="math inline">\(+1\)</span> and no by <span class="math inline">\(-1\)</span>. I give the question at <span class="math inline">\(j\)</span> the weight of the change from <span class="math inline">\(j\)</span> substitutes to <span class="math inline">\(j+1\)</span>.</p>
+<p><span class="math display">\[
+\sigma_w(j)=
+\begin{cases}
++1 &amp; j&lt;w,\\
+-1 &amp; j\geq w,
+\end{cases}
+\qquad
+\lambda_j=\ln\frac{j+1}{j}.
+\qquad (192.3)
+\]</span></p>
+<p>These signs name answers. I have yet to assign a physical length to either answer.</p>
+<p><strong>Theorem 192.2.</strong> When a class grows from <span class="math inline">\(w\)</span> to <span class="math inline">\(v\geq w\)</span>, exactly the questions <span class="math inline">\(w\leq j&lt;v\)</span> change. Each changes from disagreement with the receiving answer to agreement. Their total weight is</p>
+<p><span class="math display">\[
+\boxed{\sum_{j=w}^{v-1}\lambda_j=\ln\frac vw.}
+\qquad (192.4)
+\]</span></p>
+<p>Along any succession of nested readings each question at each realization changes at most once.</p>
+<p><strong>Proof.</strong> Below <span class="math inline">\(w\)</span> both readings say yes. At or above <span class="math inline">\(v\)</span> both say no. Between them the first says no and the receiving reading says yes. The factors <span class="math inline">\((j+1)/j\)</span> telescope. A further increase from <span class="math inline">\(v\)</span> to <span class="math inline">\(z\)</span> changes the questions <span class="math inline">\(v\leq j&lt;z\)</span>. These are precisely the remaining questions in the direct increase from <span class="math inline">\(w\)</span> to <span class="math inline">\(z\)</span>. <span class="math inline">\(\square\)</span></p>
+<p>Take sixty realizations in four classes of fifteen. Combine them in pairs and then combine the two remaining classes. I count the new ordered pairs on the whole domain and list the questions that change at each realization.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 22%">
+<col style="width: 27%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Size of class</th>
+<th style="text-align: right;">New ordered pairs</th>
+<th style="text-align: center;">Changed questions</th>
+<th style="text-align: right;">Weight per realization</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(15\to30\)</span></td>
+<td style="text-align: right;">900</td>
+<td style="text-align: center;">15 through 29</td>
+<td style="text-align: right;"><span class="math inline">\(\ln 2\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(30\to60\)</span></td>
+<td style="text-align: right;">1,800</td>
+<td style="text-align: center;">30 through 59</td>
+<td style="text-align: right;"><span class="math inline">\(\ln 2\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Each step doubles the multiplicity. The second step admits twice as many new substitutions. The two sets of questions have equal total weight.</p>
+<p>If I reverse the same pair of signs twice I recover the original score. Here the second doubling has an entirely new set of answers to change. The questions preserve the sizes of the classes. I still need the substitutions of Section 192.1 to identify their members.</p>
+</section>
+<section id="holding-the-receiving-answer-fixed" class="level2">
+<h2 class="anchored" data-anchor-id="holding-the-receiving-answer-fixed">192.4 Holding the receiving answer fixed</h2>
+<p><a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-052-count-to-space-calibration-occurs-before-g.html#their-product-is-independent-of-the-selected-recurrence">Addendum 52, Sections 38–42</a> gives two length calibrations for the same recurrence. I write <span class="math inline">\(q\)</span> for the reduced recurrence length, <span class="math inline">\(g\)</span> for the gravitational length of the corresponding energetic reading and <span class="math inline">\(U\)</span> for their product.</p>
+<p><span class="math display">\[
+q=\frac{c}{\omega},\qquad
+g=\frac{G\hbar\omega}{c^4},\qquad
+U=qg=\frac{G\hbar}{c^3}=\ell_P^2.
+\qquad (192.5)
+\]</span></p>
+<p>I now specify a comparison. Give the first answer the signed length <span class="math inline">\(q\sigma_w(j)\)</span>. Give the receiving answer <span class="math inline">\(g\sigma_v(j)\)</span> and hold it fixed. Let <span class="math inline">\(J(a,b)\)</span> be a real score for the two signed readings. At a single realization I measure</p>
+<p><span class="math display">\[
+\begin{aligned}
+D_J(w,v)=\sum_{j=1}^{N-1}\lambda_j\big[&amp;
+J(q\sigma_v(j),g\sigma_v(j))\\
+&amp;-J(q\sigma_w(j),g\sigma_v(j))\big].
+\end{aligned}
+\qquad (192.6)
+\]</span></p>
+<p>Let <span class="math inline">\(\overline D_J\)</span> be the mean over the <span class="math inline">\(N\)</span> realizations. I have chosen which ruler to apply to each answer. Whether the horizon reads <span class="math inline">\(\overline D_J\)</span> as an area change requires a physical identification.</p>
+<p><strong>Theorem 192.3.</strong> For every joint score <span class="math inline">\(J\)</span> and every <span class="math inline">\(Y=f(X)\)</span> on this domain,</p>
+<p><span class="math display">\[
+\boxed{\overline D_J=\big[J(q,g)-J(-q,g)\big]L(X,Y).}
+\qquad (192.7)
+\]</span></p>
+<p>The mean changes add through successive nested readings when <span class="math inline">\(J,q,g\)</span> are held fixed.</p>
+<p><strong>Proof.</strong> At an unchanged question the same score occurs twice. At a changed question the two arguments go from <span class="math inline">\((-q,g)\)</span> to <span class="math inline">\((q,g)\)</span>. Theorem 192.2 gives the total weight at that realization. Average and use (192.2). The entropy differences telescope through an intermediate reading. <span class="math inline">\(\square\)</span></p>
+<p>In the four-realization example of Section 189.1, <span class="math inline">\((a,b,c,c)\)</span> becomes <span class="math inline">\((u,u,v,v)\)</span>. Only the first two realizations change their answer at <span class="math inline">\(j=1\)</span>. The mean is half the response to a doubling. A receiving class formed from earlier classes of different sizes can also contain different individual changes. The mean in (192.7) does not assert their equality.</p>
+</section>
+<section id="three-settings-of-the-two-rulers" class="level2">
+<h2 class="anchored" data-anchor-id="three-settings-of-the-two-rulers">192.5 Three settings of the two rulers</h2>
+<p>Suppose I can add the two signed lengths on one scale and read the square of the sum. I have then chosen <span class="math inline">\(J(a,b)=(a+b)^2\)</span>. On a changed question I obtain</p>
+<p><span class="math display">\[
+(q+g)^2-(-q+g)^2=4qg=4U.
+\qquad (192.8)
+\]</span></p>
+<p>In Section 192.3 I supplied opposite signs for the two possible answers. Can the same change of sign be required by the scalar comparison itself?</p>
+<p><strong>Theorem 192.4.</strong> Fix two pairs of real marks <span class="math inline">\((x_0,y_0)\)</span> and <span class="math inline">\((x_1,y_1)\)</span>. Let <span class="math inline">\(q,g&gt;0\)</span>. Suppose the same positive difference</p>
+<p><span class="math display">\[
+D(q,g)=(qx_1+gy_1)^2-(qx_0+gy_0)^2
+\qquad (192.9)
+\]</span></p>
+<p>is obtained at <span class="math inline">\((q,g)\)</span>, <span class="math inline">\((2q,g/2)\)</span> and <span class="math inline">\((q/2,2g)\)</span>. Then both marks retain their magnitudes and their relative orientation changes from opposition to agreement.</p>
+<p><span class="math display">\[
+x_1^2=x_0^2,\qquad y_1^2=y_0^2,\qquad
+x_1y_1=-x_0y_0&gt;0.
+\qquad (192.10)
+\]</span></p>
+<p>If <span class="math inline">\(x_0^2=y_0^2=s\)</span>, the difference is <span class="math inline">\(4Us\)</span>.</p>
+<p><strong>Proof.</strong> Write <span class="math inline">\(a=q^2(x_1^2-x_0^2)\)</span> and <span class="math inline">\(b=g^2(y_1^2-y_0^2)\)</span>. The remaining term <span class="math inline">\(2qg(x_1y_1-x_0y_0)\)</span> has the same value in all three comparisons. Subtract the first difference from the second and third. I obtain <span class="math inline">\(4a=b\)</span> and <span class="math inline">\(4b=a\)</span>. Thus <span class="math inline">\(a=b=0\)</span>. The two products have equal magnitude. A positive difference now requires <span class="math inline">\(x_0y_0&lt;0&lt;x_1y_1\)</span>. The difference is therefore <span class="math inline">\(D=4qg\,x_1y_1\)</span>. For the common squared magnitude <span class="math inline">\(s\)</span>, <span class="math inline">\(x_1y_1=s\)</span>. <span class="math inline">\(\square\)</span></p>
+<p>Two of these settings can agree without a reversal. Put <span class="math inline">\((x_0,y_0)=(1,2)\)</span> and <span class="math inline">\((x_1,y_1)=(2,4)\)</span>. In common length units, the settings <span class="math inline">\((1,1)\)</span> and <span class="math inline">\((2,1/2)\)</span> both give 27. The third, <span class="math inline">\((1/2,2)\)</span>, gives <span class="math inline">\(243/4\)</span>.</p>
+<p>The marks in (192.9) stay fixed while I change the calibrations. If I instead follow the rulers themselves through a frequency change, <span class="math inline">\(\Delta\ln q+\Delta\ln g=0\)</span>. Reversing only one of those two changes preserves the relation only when both vanish.</p>
+</section>
+<section id="subtract-one-unit-from-each" class="level2">
+<h2 class="anchored" data-anchor-id="subtract-one-unit-from-each">192.6 Subtract one unit from each</h2>
+<p>At the crossover in Section 52.47, <span class="math inline">\(q=g=\ell_P\)</span>. Write <span class="math inline">\(P=\ell_P\)</span> so that <span class="math inline">\(P^2=U\)</span>. I can present one length in either of two ways, <span class="math inline">\((P,0)\)</span> and <span class="math inline">\((0,P)\)</span>. I require the separate readings to have their usual squared scores,</p>
+<p><span class="math display">\[
+J(a,0)=a^2,\qquad J(0,b)=b^2.
+\qquad (192.11)
+\]</span></p>
+<p>Both presentations give <span class="math inline">\(P^2\)</span>. Now subtract <span class="math inline">\(P\)</span> from the first entry of each. I use the same operation even if the first entry was initially zero.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Presentation</th>
+<th style="text-align: center;">Initial score</th>
+<th style="text-align: center;">After adding <span class="math inline">\((-P,0)\)</span></th>
+<th style="text-align: center;">Final score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\((P,0)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(P^2\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((0,0)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(0\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\((0,P)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(P^2\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((-P,P)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(R_0\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Here <span class="math inline">\(R_0=J(-P,P)\)</span>. If the operation is permitted, the opening lemma of Addendum 190 requires <span class="math inline">\(R_0=0\)</span> for these two presentations to constitute One under this comparison. A common zero gives <span class="math inline">\(J(0,0)=0\)</span>. The subtraction tests the additional equality <span class="math inline">\(J(-P,P)=J(0,0)\)</span>.</p>
+<p><strong>Theorem 192.5.</strong> Suppose the mean over the two relative orientations at the crossover preserves the sum of the separate scores,</p>
+<p><span class="math display">\[
+\frac{J(P,P)+J(-P,P)}{2}=2P^2.
+\qquad (192.12)
+\]</span></p>
+<p>At the crossover, let <span class="math inline">\(\gamma\)</span> be the coefficient of <span class="math inline">\(L(X,Y)\)</span> in (192.7) measured in units of <span class="math inline">\(P^2\)</span>. Then</p>
+<p><span class="math display">\[
+\boxed{\gamma=\frac{J(P,P)-J(-P,P)}{P^2}
+=4-\frac{2R_0}{P^2}.}
+\qquad (192.13)
+\]</span></p>
+<p>For nonnegative scores <span class="math inline">\(\gamma\leq4\)</span>. Equality holds exactly when the two presentations give equal responses to the subtraction.</p>
+<p><strong>Proof.</strong> Subtract twice the opposed score from the sum in (192.12). The two initial scores in the table are equal, so the changes agree precisely when the final scores agree. <span class="math inline">\(\square\)</span></p>
+<p>Equation (192.12) is a requirement on how I pool the two readings. The equality of the two lengths in Addendum 52 supplies neither that requirement nor the permission to make the subtraction.</p>
+</section>
+<section id="two-and-four-from-the-same-change-of-answer" class="level2">
+<h2 class="anchored" data-anchor-id="two-and-four-from-the-same-change-of-answer">192.7 Two and four from the same change of answer</h2>
+<p>Give each question four comparison positions. At each position I square either the sum or the difference of the two signed lengths. First use the sum at all four positions. Then use the sum at three positions and the difference at one. Retain the mean in each experiment.</p>
+<p>At the crossover the four scores, in units of <span class="math inline">\(U\)</span>, are</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">Positions using the sum</th>
+<th style="text-align: center;">In opposition</th>
+<th style="text-align: center;">In agreement</th>
+<th style="text-align: center;">Change of mean</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">Four</td>
+<td style="text-align: center;"><span class="math inline">\(0,0,0,0\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(4,4,4,4\)</span></td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">Three</td>
+<td style="text-align: center;"><span class="math inline">\(0,0,0,4\)</span></td>
+<td style="text-align: center;"><span class="math inline">\(4,4,4,0\)</span></td>
+<td style="text-align: center;">2</td>
+</tr>
+</tbody>
+</table>
+<p>Every question that changed its answer in Section 192.3 still changes it. In the second experiment the fourth position loses what each of the other three gains.</p>
+<p>The following family includes both experiments. For <span class="math inline">\(0\leq\rho\leq1\)</span>, put</p>
+<p><span class="math display">\[
+\begin{aligned}
+J_\rho(a,b)
+&amp;=\frac{1+\rho}{2}(a+b)^2+\frac{1-\rho}{2}(a-b)^2\\
+&amp;=a^2+b^2+2\rho ab.
+\end{aligned}
+\qquad (192.14)
+\]</span></p>
+<p>The first experiment has <span class="math inline">\(\rho=1\)</span>. The second has <span class="math inline">\(\rho=1/2\)</span>. Each score is nonnegative. Exchanging the readings or reversing them together leaves the score unchanged. Both separate calibrations are preserved. The mean over relative orientations is <span class="math inline">\(a^2+b^2\)</span>.</p>
+<p>At any selected frequency the two lengths belong to the same recurrence. Thus</p>
+<p><span class="math display">\[
+J_\rho(q,g)-J_\rho(-q,g)=4\rho U,\qquad
+J_\rho(-P,P)=2(1-\rho)P^2.
+\qquad (192.15)
+\]</span></p>
+<p>Theorem 192.3 therefore gives <span class="math inline">\(4\rho U L(X,Y)\)</span>. Both experiments compose through successive replacements. For the thirty realizations of Section 192.1, each realization gives the same change as every other realization in its experiment. The first experiment gives <span class="math inline">\(4U\ln 2\)</span> and the second gives <span class="math inline">\(2U\ln 2\)</span>.</p>
+<p><strong>The scalar theorem applies at an individual position.</strong> If I insist that every position give a positive increase, the fourth position in the second experiment fails. If I retain only the mean, that experiment gives a positive increase on every changed question. Which comparison has to survive is an enclosing decision.</p>
+</section>
+<section id="when-does-one-subtraction-settle-every-comparison" class="level2">
+<h2 class="anchored" data-anchor-id="when-does-one-subtraction-settle-every-comparison">192.8 When does one subtraction settle every comparison?</h2>
+<p>In <a href="https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.html#what-counts-as-the-same-position">Addendum 185</a> two positions on a wheel could give the same answer at one cut and separate at the next. Here I let both presentations of a length undergo any common addition <span class="math inline">\((u,v)\)</span>. They constitute One for all such comparisons precisely when</p>
+<p><span class="math display">\[
+J(P+u,v)=J(u,P+v)\quad\text{for every real }u,v.
+\qquad (192.16)
+\]</span></p>
+<p>Can the one subtraction in Section 192.6 settle (192.16)? I first determine how much freedom is left in the joint reading.</p>
+<p><strong>Theorem 192.6.</strong> Let <span class="math inline">\(P&gt;0\)</span>. Suppose <span class="math inline">\(J\)</span> satisfies (192.11), is unchanged by simultaneous reversal and obeys</p>
+<p><span class="math display">\[
+J(ta,tb)=t^2 J(a,b)\quad(t&gt;0).
+\qquad (192.17)
+\]</span></p>
+<p>For every positive <span class="math inline">\(q,g\)</span> with <span class="math inline">\(qg=P^2\)</span>, require that the equally weighted mean preserve the sum of the separate scores and that the difference be independent of the selected recurrence. Write the difference as <span class="math inline">\(\gamma P^2\)</span>. Thus</p>
+<p><span class="math display">\[
+\begin{aligned}
+J(q,g)+J(-q,g)&amp;=2(q^2+g^2),\\
+J(q,g)-J(-q,g)&amp;=\gamma P^2.
+\end{aligned}
+\qquad (192.18)
+\]</span></p>
+<p>These requirements hold exactly for</p>
+<p><span class="math display">\[
+\boxed{J(a,b)=a^2+b^2+2\rho ab,\qquad \rho=\gamma/4.}
+\qquad (192.19)
+\]</span></p>
+<p>If the opposed score at crossover and the increase are nonnegative, then <span class="math inline">\(0\leq\rho\leq1\)</span>.</p>
+<p><strong>Proof.</strong> The sum and difference in (192.18) determine <span class="math inline">\(J(q,g)\)</span> and <span class="math inline">\(J(-q,g)\)</span>. They are the two values of (192.19) since <span class="math inline">\(qg=P^2\)</span>. Given any <span class="math inline">\(x,y&gt;0\)</span>, take <span class="math inline">\(t=P/\sqrt{xy}\)</span>. The pair <span class="math inline">\((tx,ty)\)</span> has product <span class="math inline">\(P^2\)</span>. Apply (192.17) to recover both <span class="math inline">\(J(x,y)\)</span> and <span class="math inline">\(J(-x,y)\)</span>. Simultaneous reversal supplies the other two sign choices. Equation (192.11) supplies both axes. Substitution proves the converse. The bounds follow from (192.15). <span class="math inline">\(\square\)</span></p>
+<p>I used the square under a common change of scale. I did not prescribe a polynomial for <span class="math inline">\(J\)</span> or an angle between the two readings. The two calibrated orientations determine the entire joint score once that scaling is required.</p>
+</section>
+<section id="the-next-comparison" class="level2">
+<h2 class="anchored" data-anchor-id="the-next-comparison">192.9 The next comparison</h2>
+<p><strong>Corollary 192.1.</strong> Under the hypotheses of Theorem 192.6 the following four statements are equivalent.</p>
+<ol type="1">
+<li>The two presentations agree after the common subtraction <span class="math inline">\((-P,0)\)</span>.</li>
+<li>They agree after every common addition <span class="math inline">\((u,v)\)</span>.</li>
+<li>The joint score is <span class="math inline">\(J(a,b)=(a+b)^2\)</span> for every pair of signed readings.</li>
+<li>The coefficient <span class="math inline">\(\gamma\)</span> is four.</li>
+</ol>
+<p><strong>Proof.</strong> Agreement after the subtraction gives <span class="math inline">\(J(-P,P)=0\)</span>. Equation (192.13) gives <span class="math inline">\(\gamma=4\)</span>. Theorem 192.6 then gives <span class="math inline">\(\rho=1\)</span> and the square of the sum. Adding either unit to the same two entries now gives <span class="math inline">\((P+u+v)^2\)</span>. Agreement under every addition includes the stated subtraction. <span class="math inline">\(\square\)</span></p>
+<p>I can test the necessity of the common scaling in (192.17) by making a comparison that passes every calibrated pair in (192.18) with <span class="math inline">\(\gamma=4\)</span>.</p>
+<p>Measure lengths in units of <span class="math inline">\(P\)</span> and scores in units of <span class="math inline">\(P^2\)</span>. Set</p>
+<p><span class="math display">\[
+r(a,b)=\frac{1}{1+(|ab|-1)^2},\qquad
+K(a,b)=a^2+b^2+2r(a,b)ab.
+\qquad (192.20)
+\]</span></p>
+<p>This score is nonnegative, has the same separate calibrations and preserves the same mean over relative orientations. Whenever <span class="math inline">\(|ab|=1\)</span>, <span class="math inline">\(r=1\)</span>. The two presentations therefore pass the subtraction test. Now add two units to the first entry of both presentations.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Common addition</th>
+<th style="text-align: center;">From <span class="math inline">\((1,0)\)</span></th>
+<th style="text-align: right;">Score</th>
+<th style="text-align: center;">From <span class="math inline">\((0,1)\)</span></th>
+<th style="text-align: right;">Score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\((-1,0)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((0,0)\)</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: center;"><span class="math inline">\((-1,1)\)</span></td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\((2,0)\)</span></td>
+<td style="text-align: center;"><span class="math inline">\((3,0)\)</span></td>
+<td style="text-align: right;">9</td>
+<td style="text-align: center;"><span class="math inline">\((2,1)\)</span></td>
+<td style="text-align: right;">7</td>
+</tr>
+</tbody>
+</table>
+<p>At <span class="math inline">\((2,1)\)</span> the coefficient <span class="math inline">\(r\)</span> has fallen to <span class="math inline">\(1/2\)</span>. I can see the failure of (192.17) directly. Doubling both entries of <span class="math inline">\((-1,1)\)</span> takes its score from zero to <span class="math inline">\(36/5\)</span>.</p>
+<p><strong>One subtraction fixes the coefficient under the balanced comparison.</strong> Extending that result to every common addition uses the additional relationship between scales. The table gives a pair of rulers whose measured difference vanishes in the first test and reappears in the second.</p>
+</section>
+<section id="area-before-radius" class="level2">
+<h2 class="anchored" data-anchor-id="area-before-radius">192.10 Area before radius</h2>
+<p>Return to the fifteen realizations of 12 and the fifteen of 34. I can count the 450 new ordered substitutions. I can count the questions that change once. I can determine the weight <span class="math inline">\(\ln 2\)</span> before I give any answer a physical length.</p>
+<p>I can then apply the two complementary length calibrations of one recurrence. Their product is <span class="math inline">\(\ell_P^2\)</span>. At the crossover their lengths agree. If I double the frequency, one becomes <span class="math inline">\(\ell_P/2\)</span> and the other becomes <span class="math inline">\(2\ell_P\)</span>. Whether the receiving boundary can still distinguish their roles depends on the comparisons that remain available there.</p>
+<p><strong>Corollary 192.2.</strong> Take <span class="math inline">\(P=\ell_P\)</span> and positive <span class="math inline">\(q,g\)</span> with <span class="math inline">\(qg=P^2\)</span>. Suppose the mean at the crossover satisfies (192.12) and the chosen recurrence gives the same difference, <span class="math inline">\(J(q,g)-J(-q,g)=J(P,P)-J(-P,P)\)</span>. Let every class size double on a fixed nonempty domain. Identify the area change with the mean in (192.7), counted once. Then</p>
+<p><span class="math display">\[
+\boxed{\Delta A_{\times2}=4\ell_P^2\ln 2
+\quad\Longleftrightarrow\quad J(-\ell_P,\ell_P)=0.}
+\qquad (192.21)
+\]</span></p>
+<p><strong>Proof.</strong> Every ratio in (192.2) is two. By (192.7), the area change is <span class="math inline">\([J(P,P)-J(-P,P)]\ln 2\)</span>. The sum of those two scores is <span class="math inline">\(4P^2\)</span>. Since <span class="math inline">\(\ln 2&gt;0\)</span>, their difference gives the required coefficient exactly when the opposed score vanishes. <span class="math inline">\(\square\)</span></p>
+<p>I used common scaling in Corollary 192.1 to extend one subtraction to every common addition. The area result needs only the two comparisons just stated once I identify the area change with the mean score change.</p>
+<p>In Section 190.9 I used two physical responses referred to the same clock. Here the independent physical question is whether the gravitational horizon admits the signed comparison and allows the two presentations to replace one another under it. I have specified the mathematical consequence of that identification. The count alone leaves the two experiments of Section 192.7 available.</p>
+<p><a href="https://r2dscience.github.io/r2d-canon-publication/canon/part-iii.html#area-is-the-surviving-gravitational-distinguishability">Part III, Sections 9.14–9.17</a> identifies area as the surviving gravitational reading of distinguishability. A law for area increments also leaves the absolute entropy reference to be fixed. I have used no areal radius in deciding which realizations count together.</p>
+<p><strong>Two rulers can have equal length and remain distinguishable. They count as One for a given reading when the enclosing relationship permits me to replace either with the other without changing the result of any permitted comparison.</strong></p>
+<section id="sources-and-formal-verification" class="level3">
+<h3 class="anchored" data-anchor-id="sources-and-formal-verification">Sources and formal verification</h3>
+<p>The linked sections of the R²D canon supply the count and the physical calibrations. The accompanying <a href="https://github.com/r2dscience/r2d-lean/tree/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192">Lean project</a> verifies the opening lemma, Theorems 192.1–192.6, both corollaries and the counterexamples. The <a href="https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Report.md">proof guide</a> identifies the hypotheses of each result. The <a href="https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Index.md">theorem index</a> links to the formal statements and the <a href="https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Verification.txt">verification record</a> reports the checks. The gravitational identification in Corollary 192.2 enters explicitly as a hypothesis.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../addenda/addendum-191-information-does-not-push.html" class="pagination-link" aria-label="R²D Addendum 191 — Information Does Not Push">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">R²D Addendum 191 — Information Does Not Push</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
