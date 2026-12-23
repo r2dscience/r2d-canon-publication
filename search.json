@@ -61381,5 +61381,82 @@
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Formal Verification</span>"
     ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "",
+    "text": "188.1 What counts as one\nJosh E. Baker · December 22, 2026\nStatus Author-approved for canon publication\nI can count steps in both directions at every position on a ring and still be unable to tell whether a single circuit was completed.\nOn November 20, I published two rules for a ring with four positions. Each record specifies a starting position and two independent choices of direction. That gives sixteen records. One rule repeats the first choice four times. The other uses both choices in order, then reverses each in turn.\nBoth rules bring every record back to its starting position. At each stage every position occurs four times. Each move from a position to either neighbor occurs twice. Under the first rule all sixteen records complete a circuit. Under the second, none do.\nCompare the first and third steps within each record. Under the first rule their directions agree sixteen times. Under the second they agree zero times.\nOne count resolves what the entire collection of step counts misses. It preserves which steps belong together.\nRecursively Realized Distinguishability, or R²D, begins with the relationship that defines a unit. I call the many compatible ways of realizing one identity One. When that identity replaces those alternatives at the next boundary, I count one. A return to the starting position counts as one return under either rule. A circuit is a different unit.\nThis is area before radius. The enclosing rule determines which sequences are possible. From those sequences I can count the steps. If I then make the step counts determine the possible sequences, I have reversed the relationship. R²D calls that an epiphenomenological (EP) projection error.\nPart I, Theorem 13 made the loss of identity explicit in the October 7 record of the canon. In early November, Addendum 120 gave the exact test.\nA record identifies a distinction exactly when all realizations compatible with the record agree on that distinction.\nBefore the recent papers on tensors, compositional design, elliptic curves and the Mandelbrot set appeared, R²D had specified how identification through counting can fail. The same test tells me when a distinction can safely disappear.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#arithmetic-tensor-geometry",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#arithmetic-tensor-geometry",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.2 Arithmetic tensor geometry",
+    "text": "188.2 Arithmetic tensor geometry\nThe December geometry distinguishes two tables I published in October. A third table shows exactly what the geometry leaves unresolved.\nAddendum 113 modeled two preparations and two possible radiation records. The totals for each preparation and each record agreed in both tables. Only in the first could I identify the preparation from a single record.\nOpenAI’s Arithmetic tensor geometry (ATG), dated December 11, assigns a geometric cost to sharing a label across sites. The paper gives a lower bound on that cost even when two kinds of approximation are allowed.\nIn their three-site example, split the sites into two groups in every possible way. Each split turns a tensor into a matrix. Two tensors have the same matrix rank across every split. Yet the gap between their geometric values can grow without bound.\n\nThe October tables under the December test\nPlace the preparation and the record one unit apart. At that distance the spectral value of a nonzero matrix is the base-two logarithm of its rank. Rank one gives zero. Rank two gives one.\nI use the October tables with eight realizations per preparation. Each pair counts how many ways preparations A and B can produce the indicated record. The third row is a new test.\n\n\n\n\n\n\n\n\n\n\nTable\nRecord 0 (A, B)\nRecord 1 (A, B)\nATG value\nExact recovery\n\n\n\n\nOctober I\n(8, 0)\n(0, 8)\n1\nYes\n\n\nOctober II\n(4, 4)\n(4, 4)\n0\nNo\n\n\nAdditional test\n(6, 2)\n(2, 6)\n1\nNo\n\n\n\nIn the new table, record 0 admits six realizations of A and two of B. It favors A while still allowing B. The spectral value is the same as in the first table.\nThere are exactly nine nonnegative integer tables with these row and column totals. The number of ways A produces record 0 ranges from zero to eight and fixes the rest. At four the two pairs are identical. Only at zero and eight does each record identify a single preparation.\nEight tables have spectral value one. Only two of those eight permit exact recovery. Exact recovery requires just one nonzero entry in each pair.\nAddendum 183 extends the comparison to eight switches. Three tables agree on all 6,305 counts that leave at least one switch unspecified. Their spectral values on a unit segment are 0, 1 and 1. Count realizations with an even number of switches on and subtract those with an odd number. The results are 0, +256 and −256.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#one-missing-turn-in-the-mandelbrot-set",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#one-missing-turn-in-the-mandelbrot-set",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.3 One missing turn in the Mandelbrot set",
+    "text": "188.3 One missing turn in the Mandelbrot set\nOn December 13, Addendum 167 placed four labels into two pairs in two different ways. Both classifications had the same counts at every level. The relationship lost in the count was which labels belonged together.\nIn the Mandelbrot set, a satellite component attaches to a parent. When the child’s period is five times the parent’s, four different attachments are possible. Their rotations are one, two, three or four fifths of a turn. The period records the factor five. It leaves the numerator undecided.\nKeep every period and omit just that one rotation from an otherwise complete record. Four histories remain, even with infinitely many later entries.\nEach attachment admits the same later relative choices. A count has lost a distinction that no later count of the same kind can restore. A factor of two admits only a half turn. I can omit that rotation and lose nothing. The permitted attachments decide this before I calculate a single coordinate.\nManvir Jaswal’s December 21 manuscript on local connectivity at satellite parameters supplies the decisive geometric result. For the nested satellite copies considered here, starting from the full Mandelbrot set with unbounded period multipliers, the copies along each complete history shrink to one parameter. The Mandelbrot set is locally connected there.\nCorollary 187.3 combines the two results. Nesting, compactness, connectedness and separation give four connected components in the restricted set. Shrinking gives exactly four points. The Lean proofs make Jaswal’s geometric bounds explicit assumptions. With the same counting rules, a different geometry can leave an entire segment.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#when-three-correct-lists-admit-impossible-designs",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#when-three-correct-lists-admit-impossible-designs",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.4 When three correct lists admit impossible designs",
+    "text": "188.4 When three correct lists admit impossible designs\nOn November 20, Addendum 122 showed how joining two correct lists through a shared label can turn two permitted combinations into four. On November 30, Lee Marom and Markus J. Buehler introduced FormalGen, which uses Lean to verify how physical mechanisms fit together. I applied the earlier test to an equation in its bamboo model.\nThe equation requires h = a + b. Give a and b twenty integer values each, from 1 to 20. There are 400 valid triples. Keep every permitted pair of values for each pair of variables, then join the three lists. The joined lists admit 5,340 triples.\nFor instance, a = 1 can occur with h = 3 if b = 2. Likewise, b = 1 can occur with h = 3 if a = 2. The pair a = b = 1 is also permitted. Put all three pairings together and one plus one has to equal three.\nAll three lists are exact. Their recombination admits 4,940 impossible triples. This is my test of what the separate lists preserve. FormalGen itself retains joint constraints.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#what-equality-of-ranks-establishes",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#what-equality-of-ranks-establishes",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.5 What equality of ranks establishes",
+    "text": "188.5 What equality of ranks establishes\nThe Birch and Swinnerton-Dyer conjecture, or BSD, relates two counts. One counts independent rational directions on an elliptic curve. The other gives the order of the first nonzero term in the expansion of the curve’s L-function about s = 1.\nOn December 13, I applied R²D to BSD. I separated the position of the first nonzero term from its coefficient. The expressions 3(s − 1)² and 7(s − 1)² both vanish to order two at one. The count two cannot distinguish three from seven.\nOn December 19, OpenAI reported a proof of the rank equality for elliptic curves over the rationals. The general formula for the leading coefficient remains open in that work. A companion manuscript reports that the Tate–Shafarevich group is finite. This group records arithmetic classes that look trivial in every local comparison but can remain distinct globally. Establishing finiteness still leaves the exact number of classes to determine.\nThe distinction between rank and leading coefficient goes back to the classical conjecture. In July 2025, Asuka Shiga exhibited infinitely many pairs of non-isomorphic elliptic curves sharing even their L-functions and BSD invariants. Shiga’s result predates the public canon. What R²D identified six days before the December announcement was the limit of the conclusion one could draw from rank equality alone.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#what-r²d-predicted",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#what-r²d-predicted",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.6 What R²D predicted",
+    "text": "188.6 What R²D predicted\nR²D anticipated that every count in a description could be correct while the description still failed to identify the whole.\nThe recovery criterion is a familiar fact about functions. In R²D I use it to decide what to measure. Specify what counts as one. Hold the proposed counts fixed. Change the relationship among the things counted. If the answer changes, no improvement in the precision of those counts can recover it.\nI published the criterion and explicit examples of failure before these recent manuscripts appeared. The tensor calculation, the design counts and the four-point result came afterward. The mathematics of each field establishes which alternatives actually exist.\nThe strongest test makes two predictions on the same set of possibilities. It specifies a comparison that will fail and one that will succeed. The ring gives a precise example. Counting every individual move fails. Comparing the first move with the third succeeds in every case. That is the structural predictive power I claim for R²D.\nBefore I ask for a more accurate count, I can establish whether a perfectly accurate count would answer the question.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-188-what-counting-cannot-identify.html#where-r²d-began",
+    "href": "addenda/addendum-188-what-counting-cannot-identify.html#where-r²d-began",
+    "title": "R²D Addendum 188 — What Counting Cannot Identify",
+    "section": "188.7 Where R²D began",
+    "text": "188.7 Where R²D began\nA more detailed count can be less informative than the count it was intended to explain.\nIn 1938, A. V. Hill established the relationship among muscle force, shortening velocity and shortening heat. In 1957, A. F. Huxley reconstructed Hill’s force–velocity relationship from the proposed behavior of individual myosin crossbridges.\nI approached the problem from the opposite direction.\nIn 1998, my colleagues and I resolved two distinct orientations of the myosin light-chain domain. We could distinguish the two states of the switch.\nIn 1999, we held active scallop muscle at a fixed length and simultaneously measured force and the distribution of myosin between the two states. Figure 1 shows the response to adding 50 mM inorganic phosphate. Force fell by an average of 14% while the estimated fraction of strongly bound myosin changed by only 0.3 percentage points (Table 1).\nWithin the resolution of our measurements, the same molecular population count accompanied two very different muscle forces.\nIn 2000, David Thomas and I derived Hill’s force–velocity equation from the thermodynamics of the motor ensemble and the force dependence of the reaction rates. The force of the whole muscle entered the chemical balance of the individual switch.\nFor a given load, Hill’s equation told me the steady shortening velocity of the muscle. Multiplying the force by that velocity told me how much mechanical power the muscle would deliver. I could answer both questions without identifying which myosin molecules were bound.\nHill had already identified the relationship that the molecular mechanisms were required to realize.\nThe scientific advance was recognizing that Hill had counted the right thing.\nThis is where R²D began. The failure of identification we observed in muscle is precisely what R²D anticipated in the mathematical examples described here.\nBefore attempting a more accurate count, establish what counts as one.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>170</span>  <span class='chapter-title'>R²D Addendum 188 — What Counting Cannot Identify</span>"
+    ]
   }
 ]
