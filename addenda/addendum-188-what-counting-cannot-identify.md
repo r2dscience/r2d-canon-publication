@@ -42,7 +42,7 @@ This is *area before radius*. The enclosing rule determines which sequences are 
 
 **A record identifies a distinction exactly when all realizations compatible with the record agree on that distinction.**
 
-Before the recent papers on tensors, compositional design, elliptic curves and the Mandelbrot set appeared, R²D had specified how identification through counting can fail. The same test tells me when a distinction can safely disappear.
+Before the recent papers on tensors, compositional design, elliptic curves, the Mandelbrot set and the Riemann hypothesis appeared, R²D had specified how identification through counting can fail. The same test tells me when a distinction can safely disappear.
 
 ## 188.2 Arithmetic tensor geometry
 
@@ -108,13 +108,37 @@ On December 19, OpenAI [reported a proof of the rank equality](https://github.co
 
 The distinction between rank and leading coefficient goes back to the [classical conjecture](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf). In July 2025, [Asuka Shiga](https://arxiv.org/abs/2507.18574v1) exhibited infinitely many pairs of non-isomorphic elliptic curves sharing even their *L*-functions and BSD invariants. Shiga’s result predates the public canon. What R²D identified six days before the December announcement was the limit of the conclusion one could draw from rank equality alone.
 
+## 188.5a The Riemann hypothesis and Boltzmann’s 140 {#the-riemann-hypothesis-and-boltzmanns-140}
+
+**One infinite list of exact counts identifies every prime. Another can leave the identity of an entire number field unresolved.**
+
+In [Addendum 173](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html#the-minimum-number-of-visits), I marked every second occurrence, every third occurrence and so on through ten. Two counts agree whenever both are marked or both are unmarked. I returned to the same three consecutive positions in the joint cycle and observed only the agreements among larger counts. Eleven visits suffice to recover every pairwise agreement among the counts through ten. Ten visits can fail.
+
+When I include eleven among the smaller counts, I need thirteen visits. Including twelve leaves the requirement at thirteen. Including thirteen raises it to seventeen. **From nine onward the requirement increases exactly at the primes.**
+
+The jump from eleven visits to thirteen counts as one increase. So does the jump from thirteen to seventeen. Through thirty there are six increases, at 11, 13, 17, 19, 23 and 29. Adding the four primes through eight gives ten. Keeping that running total at every integer lets me recover the primes one by one.
+
+The Riemann hypothesis puts every nontrivial zero of the Riemann zeta function on the line with real part one half. In the language of [§173.10](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-173-what-is-a-prime-number.html#the-distribution-of-changes-in-the-recovery-count), it bounds how far the accumulated number of increases can depart from its smooth estimate. The recovery argument identifies the events. The Riemann hypothesis constrains their distribution.
+
+On November 20, Levent Alpöge [announced a formally verified proof](https://www.claymath.org/news/millennium-prize-problems-update/) developed [with Claude](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/). OpenAI’s [December 11 manuscript](https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/README.md) extends the conclusion to the Dedekind zeta function of every number field.
+
+A [Dedekind zeta function](https://math.mit.edu/~drew/ArithmeticEquivalenceLectureNotes.pdf#page=1) records an infinite table. For each positive integer it counts the nonzero integral ideals of that norm. Among the ordinary integers, the multiples of five form an ideal. Its norm is five because division by five leaves five possible remainders.
+
+I can also count ideals by the relationship that makes several of them one class. Two ideals belong to the same class when multiplying one by a nonzero element of the field gives the other. The number of distinct classes is the *class number*.
+
+In 1994, [Bart de Smit and Robert Perlis](https://arxiv.org/pdf/math/9410216#page=2) exhibited two number fields with identical counts in every column. They have the same zeta function and therefore the same zeros. **One field has twice as many ideal classes as the other.**
+
+**This is Boltzmann’s 140 taken to infinity.** Two distributions of energy in Boltzmann’s table give the same count of 140 arrangements. The two number fields agree in every column of an infinite table.
+
+In the first record each increase locates a prime. In the second I can count every ideal at every norm and still lose the relationship that makes many ideals *one* class.
+
 ## 188.6 What R²D predicted
 
 **R²D anticipated that every count in a description could be correct while the description still failed to identify the whole.**
 
 The recovery criterion is a familiar fact about functions. In R²D I use it to decide what to measure. Specify what counts as one. Hold the proposed counts fixed. Change the relationship among the things counted. If the answer changes, no improvement in the precision of those counts can recover it.
 
-I published the criterion and explicit examples of failure before these recent manuscripts appeared. The tensor calculation, the design counts and the four-point result came afterward. The mathematics of each field establishes which alternatives actually exist.
+I published the criterion and explicit examples of failure before these recent manuscripts appeared. The tensor calculation, the design counts and the four-point result came afterward. The example of de Smit and Perlis predates R²D. In December I applied the criterion in Addendum 173 to distinguish the recovery of each prime from the bound on their distribution. The mathematics of each field establishes which alternatives actually exist.
 
 The strongest test makes two predictions on the same set of possibilities. It specifies a comparison that will fail and one that will succeed. The ring gives a precise example. Counting every individual move fails. Comparing the first move with the third succeeds in every case. That is the structural predictive power I claim for R²D.
 
@@ -128,7 +152,7 @@ The strongest test makes two predictions on the same set of possibilities. It sp
 
 [Carnot](https://r2dscience.github.io/r2d-canon-publication/canon/part-ii.html#carnot-provides-the-complementary-calibration) took one complete cycle as the unit. At the end of the cycle the gas in the engine is back in its initial state. The weight it lifted stays up. If I compare the initial and final states of the gas, I miss all the work the engine delivered. If I plot pressure against volume throughout the reversible cycle, the area enclosed by the loop gives me that work.
 
-[Boltzmann](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html#two-distributions-with-the-same-multiplicity) put the distinction in two columns of his 1877 table. In the middle column, rows 9 and 11 describe different distributions of energy among seven molecules. In the last column, both rows give exactly 140 arrangements. Given either distribution, I can calculate 140. Given 140, I cannot tell which distribution he counted.
+[Boltzmann](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html#two-distributions-with-the-same-multiplicity) put the distinction in two columns of his 1877 table. In the middle column, rows 9 and 11 describe different distributions of energy among seven molecules. In the last column, both rows give exactly 140 arrangements. In [Addendum 177](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-177-what-did-boltzmann-count.html#the-distribution-of-the-final-arrangements) I gave one additional unit of energy to any one molecule in each arrangement. Both rows led to 665 distinct final arrangements. When I grouped them by their final energy distributions, the counts were 105, 420 and 140 for one row and 210, 35 and 420 for the other. **Keeping track of which arrangements belonged together identified the starting row.**
 
 In [Schwarzschild’s geometry](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-041-gravitational-area-occurs-before-areal-radius.html#schwarzschild-geometry-makes-the-distinction-explicit), *area before radius* is literal. The surface area of a sphere defines its areal radius. For circular free fall in the vacuum outside a spherical star, [Kepler’s third law holds exactly](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-158-bound-closure-occurs-before-force-and-gravitational-geometry.html#keplerian-compatibility-selects-the-schwarzschild-clock-coefficient) when I use that radius and time normalized at infinity. One such orbit gives me the star’s gravitational mass. Two such stars with the same mass and surface area can have different internal density profiles and [identical exterior geometries](https://r2dscience.github.io/r2d-canon-publication/addenda/addendum-042-gravitational-retention-occurs-before-schwarzschild-geometry.html#the-complete-exterior-geometry). Measuring every possible exterior circular orbit would still leave those interiors indistinguishable.
 
