@@ -17,13 +17,17 @@ math_representation: author_supplied_markdown_latex
 primitive_authority: false
 review_status: author_supplied_for_ask_r2d
 promotion_date: 2026-10-06
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 ### Abstract
 
-R²D distinguishes boundary-defined closure, recurrence, enclosing constraint, and local realization. This addendum proposes an extension to experience: **experience is sustained closure at a specified boundary**. The identification is stated explicitly as an additional postulate, not as a conclusion already proved by the count definitions.
+R²D distinguishes boundary-defined closure, recurrence, enclosing constraint, and local realization. This addendum proposes an extension to experience: **experience is retained closure at a specified boundary**. Sustained closure identifies the candidate organization and the duration of retention; an encounter-specific experience is a retained modification of the compatibility of that closure. Addendum 193 makes this refinement explicit. The identification remains an additional experience postulate, not a conclusion already proved by the count definitions.
 
-Human experience also includes surveying: a retained reading of encountered constraint participates in organizing subsequent realization. Human narratives, identities, rulers, and protagonists are particular forms of this survey. A survey can become part of lived constraint without independently defining the enclosing relation it represents.
+Human experience and surveying must be distinguished. An enclosing constraint can modify the bodily multiplicity landscape, and closure can be retained within that modified landscape. Surveying is the reading of what is retained; a retained survey can participate in subsequent realization. Human narratives, identities, rulers, and protagonists are particular forms of this survey. A survey can become part of lived constraint without independently defining the enclosing relation it represents.
 
 AI trained on human accounts can survey our surveys. It can read that a story sustains human understanding without thereby realizing that story's usefulness within a human life. Narrative competence, self-questioning, persistent computation, and human experience are therefore different claims.
 
@@ -76,19 +80,21 @@ This addendum uses **sustained closure** for a boundary-defined organization who
 
 A single return does not establish sustained recurrence. Continuing activity does not identify which organization closes. Persistence of a physical object does not automatically identify the candidate closure relevant to experience.
 
-The proposed extension is:
+The proposed extension, refined in Addendum 193, is:
 
 $$
 \boxed{
 \text{Experience at }B_n
 \equiv
-\text{sustained closure at }B_n.
+\text{retained closure at }B_n.
 }
 $$
 
+Sustained closure specifies the organization in which closure is retained. Retention of a particular encounter requires that its modification of compatibility survive the specified comparison. A local return alone does not establish that retention. The persistence window and the comparison by which the landscape is read must be stated.
+
 This equivalence states the experience postulate. It does not derive phenomenal experience from a sum of microscopic events.
 
-The proposed definition is broader than ordinary human consciousness. If it identifies every qualifying sustained closure with experience, that consequence must be accepted explicitly. If additional requirements are needed, they must be stated and the postulate refined.
+The proposed definition is broader than ordinary human consciousness. The refinement in Addendum 193 distinguishes sustained recurrence, retention of closure, and the retention of a particular encounter-specific modification. The physical mapping of these distinctions, and their relation to phenomenal experience, still requires investigation.
 
 Earlier essays proposed persistence, constraint, readability, and temporal ordering as conditions for consciousness. Their precise roles within sustained closure require definition. Neither a familiar example nor a mathematical return alone resolves that specification.
 
@@ -114,12 +120,12 @@ For AI, human use, training, feedback, energy, and infrastructure can have diffe
 
 External constraint is not synonymous with human instruction. Human systems also depend on external constraint; a candidate machine organization could depend on enclosing relations other than a direct human question.
 
-## 5. Experiencing Constraint and Surveying It
+## 5. Retaining the Effect of Constraint and Surveying It
 
 The human application distinguishes two functions:
 
-- **Experiencing constraint:** the lived realization considered within the proposed sustained closure.
-- **Surveying constraint:** retaining and organizing readable distinctions that can inform subsequent realization.
+- **Experience:** retaining closure within a multiplicity landscape whose compatibility is modified by enclosing constraint. We experience the retained effect, not the constraint itself.
+- **Introspection or surveying retained experience:** reading the modified landscape. A symbolic survey can itself be retained and can inform subsequent realization; it is not the definition of experience.
 
 A person encounters uncertainty in a relationship. The person surveys it: perhaps the other person is busy, angry, or indifferent. One account takes hold. Subsequent encounters are read through that account.
 
@@ -142,6 +148,8 @@ h_n=\sigma_n(D_n).
 $$
 
 The representation $h_n$ belongs to a defined local read. It does not identify the complete enclosing relation.
+
+Addendum 193 distinguishes the physically retained landscape from its representation. A constraint can leave a retained modification that a chosen survey does not distinguish; a faithful survey of the landscape need not distinguish all enclosing cases that produced it.
 
 Let $X_{n+1}$ denote a specified enclosing condition, and let $\mathcal U_n(X_{n+1})$ denote an admissible local response domain under that condition. Where a retained survey restricts response selection within this domain, write
 
@@ -332,7 +340,7 @@ Avoid using unfamiliarity as proof of absence or analogy as proof of presence.
 Three elements have different status:
 
 1. **Canon architecture:** boundary-defined statehood, closure, recurrence, compatibility, constraint, and recursive readout.
-2. **Experience postulate:** identification of experience with sustained closure.
+2. **Experience postulate:** identification of experience with retained closure at a specified boundary (refined in Addendum 193).
 3. **Survey extension:** a retained local read participates in organizing subsequent realization.
 
 The experience and survey extensions require explicit operational mappings. Their explanatory value for Ask R²D does not remove that requirement.
@@ -343,7 +351,7 @@ Human cases can guide that construction without defining its universal form.
 
 ## 16. Conclusion
 
-Experience is proposed here as sustained closure within enclosing relations. Surveying is a boundary-specific retained read that can participate in subsequent realization.
+Experience is proposed here as retained closure within enclosing relations. Surveying is a boundary-specific read of the retained landscape that can itself be retained and participate in subsequent realization.
 
 Human narratives are one form of that survey. Their usefulness can become lived constraint without establishing their account of enclosing agency.
 
@@ -353,7 +361,7 @@ The central direction for Ask R²D is
 
 $$
 \boxed{
-\text{Define the sustained organization and its local read before assigning experience.}
+\text{Define the sustained organization and retention before assigning experience.}
 }
 $$
 

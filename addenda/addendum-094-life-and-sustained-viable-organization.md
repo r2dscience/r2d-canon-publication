@@ -17,6 +17,10 @@ math_representation: author_supplied_markdown_latex
 primitive_authority: false
 review_status: author_supplied_for_ask_r2d
 promotion_date: 2026-10-06
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 ### Abstract
@@ -250,14 +254,14 @@ Death at one boundary can coexist with continued realization at other boundaries
 
 ## 11. Life, Experience, and Artificial Systems
 
-Addendum 88 proposes identifying experience with sustained closure at a specified boundary. That identification is an additional postulate.
+Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure at a specified boundary. Sustained closure identifies the candidate organization; the retention of a given encounter-specific modification is a further comparison. The identification with experience remains an additional postulate.
 
 The present life application must not be used to assume that biological life and every proposed form of experience are identical.
 
 The targets differ:
 
 - biological maintenance and renewal;
-- experience under the sustained-closure proposal;
+- experience under the retained-closure proposal;
 - human narrative consciousness;
 - a candidate artificial organization.
 
@@ -334,7 +338,7 @@ An unestablished sufficiency claim differs from a formal contradiction. State th
 | NASA's working definition | A conventional working definition; its boundary and scope must be stated. |
 | RNA cross-replication experiment | A demonstrated chemical replication relation under supplied conditions. |
 | A complete universal distinction between life and nonlife | Not established by this addendum. |
-| Experience as sustained closure | Separate proposed postulate from Addendum 88. |
+| Experience as retained closure | Separate proposed postulate from Addendum 88, refined in Addendum 193. |
 | Origin, engineering, and evolutionary claims | Require defined mappings and relevant evidence. |
 
 Conversely, the vocabulary of enclosing organization does not complete an R²D biological mapping.

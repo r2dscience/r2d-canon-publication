@@ -16,6 +16,10 @@ promotion_basis: "explicit_author_authorization_2026-11-20"
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-11-03"
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 # R²D Addendum 127 — The Readability Horizon of Conscious Agency
@@ -47,7 +51,7 @@ $$
 
 These quantities do not depend on an experiencing subordinate system enumerating them. Nor does a world model create a new possibility merely by generating a branch. The native units, the compatible domain, and their readable classes belong to the boundary that defines them.
 
-Addendum 88 proposes experience as sustained closure and distinguishes a retained survey of encountered constraint. Addendum 126 proposes a more specific functional consciousness relation: recorded experience participates in constraining a prospective read and subsequent subordinate realization. This proposal does not claim that all experience is explicit forecasting or that the system possesses a complete read of its world.
+Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure. Experience is retention within the modified landscape; introspection reads that retained modification. Addendum 126 proposes a further functional consciousness relation: a retained read participates in constraining a prospective read and subsequent subordinate realization. This proposal does not claim that all experience is explicit forecasting or that the system possesses a complete read of its world.
 
 The present question is: **When can a finite, record-informed read no longer distinguish enough of the enclosing alternatives to sustain a specified goal through one coherent action?**
 
@@ -194,6 +198,8 @@ $$
 $$
 
 This describes two *fixed comparison maps*, not a rule that a consciousness system must optimize its representation.
+
+Addendum 193 separates retention of a modification from introspective access to it. An added survey may distinguish retained landscapes previously merged by the read. It cannot, solely by processing the same retained landscape, recover an enclosing distinction that the landscape does not retain. Sufficiency is relative to the specified goal, not to reconstruction of the entire enclosure.
 
 **Theorem 2 — Viability is preserved under added readable distinctions.** For fixed $\Gamma_B$, fixed goal $G$, and fixed action repertoire $A$, if a universally goal-compatible policy exists using $r_0$ and (127.6) holds, one also exists using $r_1$.
 

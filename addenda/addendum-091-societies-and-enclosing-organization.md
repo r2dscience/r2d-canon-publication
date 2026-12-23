@@ -17,6 +17,10 @@ math_representation: author_supplied_markdown_latex
 primitive_authority: false
 review_status: author_supplied_for_ask_r2d
 promotion_date: 2026-10-06
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 ### Abstract
@@ -202,7 +206,7 @@ Ask R²D should not replace an unsupported hero story with an unsupported villai
 
 Stories matter to social life. A promise, identity, institutional mission, or historical account can organize expectations and action.
 
-Addendum 88 describes a proposed survey relation: people retain readings of encountered constraint, and those readings participate in organizing subsequent realization.
+Addenda 88 and 193 distinguish retained closure from its survey: encountered constraint modifies compatibility in people's landscapes; people can retain that modification and read it. Retained readings can participate in subsequent realization without reproducing or independently organizing the enclosing relation.
 
 A person can therefore experience a social story as though its protagonist and motives were the enclosing reality itself.
 

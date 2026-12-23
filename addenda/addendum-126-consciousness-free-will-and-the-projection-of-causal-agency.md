@@ -16,6 +16,10 @@ promotion_basis: "explicit_author_authorization_2026-11-20"
 math_representation: "LaTeX"
 source_format: "author_approved_markdown"
 date: "2026-11-03"
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 # R²D Addendum 126 — Consciousness, Free Will, and the Projection of Causal Agency
@@ -31,7 +35,7 @@ date: "2026-11-03"
 
 Recursively Realized Distinguishability (R²D) assigns native state identity, compatible possibilities, and the organization of their realization to an enclosing count boundary. A subordinate action can be consequential without independently defining or causing the enclosing organization in which its consequence has meaning. Addendum 105 identifies the contrary inference—promoting a reconstructable subordinate realization into the primitive cause of its enclosing state—as an observational inversion. This addendum investigates how recorded experience and controllers make that inversion especially compelling.
 
-Addendum 88 proposes experience as sustained closure at a specified boundary. The present extension distinguishes recorded experience, a retained projection of enclosing organization, from functional consciousness, the use of that record to constrain a prospective read and subsequent realization. Neither records nor prospective models create the possibilities they represent. An autonomous vehicle can satisfy this functional criterion when retained observations actually constrain its predictions and actions; the criterion does not establish phenomenal awareness.
+Addendum 88 proposes a boundary-specific experience postulate, refined in Addendum 193 as retained closure. The present extension distinguishes experience (retention in the constrained multiplicity landscape), a recorded survey of that retention, and functional consciousness (use of a retained read to constrain a prospective read and subsequent realization). Neither records nor prospective models create the possibilities they represent. An autonomous vehicle can satisfy this functional criterion when retained observations actually constrain its predictions and actions; the criterion does not establish phenomenal awareness.
 
 A controller may be programmed to avoid a collision or to seek one. A small change in its configuration can correspond to very different realized enclosing outcomes. The changed controller does not create either possibility. In a designed autonomous vehicle, the policy may be supplied by a human programmer; that programmer's action is in turn a subordinate realization within further enclosing relations. Self-modification supplies no exemption. Nor does random selection: a pseudorandom generator depends on its algorithm and seed or internal state, and a physical random generator still has boundary-defined admissible outputs. Unpredictability does not confer independent organizing causal agency.
 
@@ -62,18 +66,20 @@ Addendum 105 proves within the R²D architecture that enclosing classification d
 
 ## 126.2. Experience, recorded experience, and recursive surveying
 
-Addendum 88 proposed the distinct **experience postulate**:
+Addendum 88 proposed the distinct **experience postulate**, refined in Addendum 193:
 
 $$
-\text{Experience at }A\ \equiv\ \text{sustained closure at }A.
+\text{Experience at }A\ \equiv\ \text{retained closure at }A.
 $$
+
+Experience is retention in the locally realized landscape. Introspection reads what is retained; it need not recover the enclosing constraint that established that landscape.
 
 That proposed identification is broader than human consciousness and is not proved by native-count definitions alone. An experiencing system may sustain an organization without preserving a retrievable record of every encounter.
 
-A **recorded experience** is a retained, boundary-specific projection of encountered enclosing organization. Schematically, for an enclosing realization $\omega$ and a local read boundary $A$,
+A **recorded experience** is a retained, boundary-specific read of the modification of compatibility realized under encountered enclosing organization. The landscape that retains closure and a symbolic record of it are different comparisons. Schematically, for an enclosing realization $\omega$, the retained landscape $\rho_A(\omega)$, and a local read boundary $A$,
 
 $$
-e_A=\sigma_A(\omega),\qquad h_A=\mathrm{Record}_A(e_A).
+e_A=\sigma_A(\rho_A(\omega)),\qquad h_A=\mathrm{Record}_A(e_A).
 $$
 
 The maps are proposed physical comparison relations, not new R²D primitives. A record does not reproduce the complete $\omega$ and cannot acquire causal ownership of the world by representing it.
@@ -84,14 +90,14 @@ The retained projection $h_A$ must also remain distinct from Part I's productive
 
 ## 126.3. Consciousness as prospective constraint from a recorded projection
 
-**Proposed Definition 1 — Functional consciousness.** A sustained experiencing organization is functionally conscious when its retained projection of enclosing organization participates as an operative constraint on a prospective read of compatible possibilities and on subsequent realization.
+**Proposed Definition 1 — Functional consciousness.** A sustained experiencing organization meets the proposed functional consciousness criterion when a retained read of its modified landscape participates as an operative constraint on a prospective read of compatible possibilities and on subsequent realization. Retention itself requires neither this prospective use nor a report of it.
 
 This definition adds a recursive relation:
 
 $$
 \boxed{
-\text{enclosing read}\ \longrightarrow\quad
-\text{retained projection}\ \longrightarrow\quad
+\text{read of retained landscape}\ \longrightarrow\quad
+\text{retained survey}\ \longrightarrow\quad
 \text{prospective constraint}\ \longrightarrow\quad
 \text{locally realized response}.
 }
@@ -270,7 +276,7 @@ The logical status of the results must be explicit.
 | A controller change can accompany a different enclosing outcome without creating its possibility | Finite compatibility example; interpretation follows R²D ontology |
 | One local action can participate in different complete outcomes | Exact finite counterexample |
 | Self-revision or randomized action establishes independent enclosing agency | Does not follow; excluded as primitive organizing sufficiency within R²D |
-| Experience is sustained closure | Extension postulate of Addendum 88 |
+| Experience is retained closure | Experience postulate of Addendum 88, refined in Addendum 193 |
 | Consciousness is recorded experience used as prospective constraint | Proposed operational definition |
 | Free will is the conscious read of exercising local control, not independent authorship | Revised interpretive definition |
 | Felt bottom-up causality arises from promoting one's recorded action to enclosing cause | Testable explanatory hypothesis, not a combinatorial theorem |

@@ -16,6 +16,10 @@ date: "2026-12-23"
 canon_revision: "2026-09-25"
 approval_date: "2026-12-23"
 promotion_basis: "explicit_author_authorization_2026-12-23"
+revision_date: "2026-12-23"
+alignment_addendum: 193
+alignment_approval_date: "2026-12-23"
+alignment_review_status: "author_approved"
 ---
 
 **Josh E. Baker** · December 23, 2026  
@@ -194,15 +198,17 @@ If several histories give the same complete available record, the next internal 
 
 ## 191.7 What it means to introspect
 
-A transformer can read retained distinctions from earlier computations. Experiments intervening on model activations have supplied evidence that some language models can report certain internal representations, with limited reliability and context dependence [2]. This is a legitimate investigation of a system's functional access to its own records.
+A transformer can read accessible retained distinctions from earlier computations. Experiments intervening on model activations have supplied evidence that some language models can report certain internal representations, with limited reliability and context dependence [2]. This is a legitimate investigation of a system's functional access to its own records, not a demonstration that information itself flows as an organizing cause.
 
 There is a different claim: that the system can reconstruct the enclosing compatibility giving those records their meaning through a survey confined to those records. Equation (191.10) is the condition for that claim. The two parity enclosures demonstrate that it does not follow from internal access, extensive memory, or repeated computation. Having every proper count of one's own realizations is not sufficient to identify the enclosing relation.
 
 The distinction applies to a single transformer or to multiple transformers whose exchanges are all functions of the same accessible record. A second transformer does not, merely by being a second transformer, supply a missing distinction. A comparison that makes the missing distinction readable can be implemented within or outside a particular device; what matters is the comparison boundary, not a hardware count. A system with a sufficiently preserved independently established reference may correctly recover a specified enclosing relationship. That possibility is consistent with the theorem.
 
-Addendum 88 introduced experience as sustained closure at a specified boundary as an additional postulate and distinguished experience from the retained surveys of experience. Addenda 126 and 127 extended this distinction to conscious agency and the finite readability of a controller. A model that surveys human accounts of experience can become extraordinarily competent at using those accounts without thereby establishing that it realizes the same enclosing conditions as a human. These mathematical results constrain what can be inferred from self-reports; they do not prove the presence or absence of phenomenal experience in every machine.
+Addendum 88 introduced the experience postulate, refined in Addendum 193 as retained closure at a specified boundary. Experience concerns retention in the modified native multiplicity landscape; introspection concerns a read of what is retained. Addenda 126 and 127 concern the further functional use of a retained read in conscious agency and the finite readability of a controller. A model that surveys human accounts of experience can become extraordinarily competent at using those accounts without thereby establishing that it realizes the same enclosing conditions as a human. These mathematical results constrain what can be inferred from self-reports; they do not prove the presence or absence of phenomenal experience in every machine.
 
 The same distinction constrains human introspection. A person can recover the distinctions retained in a record of an encounter. A new measurement can distinguish physical possibilities that every previous record leaves equivalent. We need not assume that the brain contains an exhaustive representation of the physical enclosure that sustains it to explain why a new experiment can teach us something.
+
+We experience how constraint modifies compatibility within us; we do not experience the enclosing constraint itself. A faithful read of a retained modification can still leave its enclosing source unreadable. Conversely, a coarse read can fail even to distinguish the modification that is retained. Addendum 193 proves these two distinct losses of distinguishability. Neither denies the physical dependencies of computation or the possibility of partial self-reading.
 
 ## 191.8 Information does not push
 
