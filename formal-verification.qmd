@@ -74,6 +74,14 @@ All 33 named theorems were checked locally using Lean 4.19.0 and its standard li
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/R2D191.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/adcf2f6d60b68bd670c53d95e1a177b05d46907f/Addendum191/Verification.txt)
 
+## When do two rulers count as One?
+
+[Addendum 192](addenda/addendum-192-when-do-two-rulers-count-as-one.md) asks when two equal lengths can replace one another under a common change. A fixed weight per newly permitted substitution already fails on three realizations. Counting the questions that change as each class grows gives the exact logarithmic increase.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192) verifies the opening lemma, six numbered theorems and two corollaries. Under the balanced comparison at crossover, the coefficient is four exactly when the opposed readings cancel. [Corollary 192.2](https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/R2D192/Main.lean) states the additional assumptions that carry the comparison to the selected recurrence and identify the mean score change with an area increment.
+
+[Proof guide and assumptions](https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Report.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/1384a37685ced7bf6f9dd86372522549ee29b88e/Addendum192/Verification.txt)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
