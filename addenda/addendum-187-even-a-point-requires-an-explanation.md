@@ -22,11 +22,15 @@ promotion_basis: "explicit_author_authorization_2026-12-22"
 **Josh E. Baker** · December 22, 2026  
 **Status** Author-approved for canon publication · Revised December 22, 2026
 
-**I can give you every period in an infinite sequence of satellite components of the Mandelbrot set and still leave as many possible points as there are real numbers. If I tell you how each component attaches to its parent, I can distinguish one.**
+**The first decision in counting is what counts as one unit.** In the Mandelbrot set, four different attachments to the same parent each require five returns. Count the returns and I get five. Count the attachments and I get four. Count the distinct periods they produce and I get one.
 
-Both records are infinite. Both are exact. One preserves a count of returns. The other preserves the relationships that give those returns their identity.
+I can give you every period in an infinite sequence of satellite components and still leave as many possible points as there are real numbers. If I also tell you how each component attaches to its parent, I have specified one complete history.
 
-Manvir Jaswal’s December 21, 2026 manuscript on local connectivity supplies the geometric result I use here [1]. I begin with the full Mandelbrot set and consider successive satellite copies for which the factors multiplying the periods are unbounded. For a given list of periods I will count the ways of satisfying the entire list. The coastline paradox gives a second way to see why the distinction matters. The same refinement that makes an ideal curve infinitely long can locate a point on it with arbitrary precision.
+**One history selects one nested whole. How many points that whole contains is a geometric question.**
+
+Manvir Jaswal’s December 21, 2026 manuscript supplies the geometric result for the satellite nests considered here [1]. I start with the full Mandelbrot set and require the factors multiplying the successive periods to be unbounded. Under these conditions, one complete history singles out one complex parameter.
+
+R²D explains why the unit matters even here. I can count a whole as one while it still has extent. To identify it with a point, I have to establish that its extent vanishes.
 
 ## 187.1 The point at which we start
 
@@ -56,11 +60,11 @@ Let the parent component have period $n$. An attachment has a rotation number $a
 | −1/5 | 0, 4, 3, 2, 1, 0 | 5n |
 | −2/5 | 0, 3, 1, 4, 2, 0 | 5n |
 
-**Five counts the parent returns in one child period. Four counts the distinct attachments to this parent that give that period.**
+**Five returns, four attachments, one period.** Each attachment closes after five parent returns. Their common period is $5n$.
 
-In R²D the second count requires me to say what counts as the same. If I retain only the period, the four attachments are four ways of realizing **One** period class. I carry that class forward as *one* value, $5n$. If I retain the location of the attachment, the four remain distinct.
+For the period comparison, R²D calls the four ways of realizing that identity **One**. When the enclosing count takes $5n$ in place of the four ways of realizing it, the One counts as *one*. The same four attachments count separately when I distinguish where the child joins the parent.
 
-This is the distinction between closure and recursive replacement in Addendum 171. A return completes a cycle. Replacement occurs when the enclosing comparison takes a common result in place of the distinctions among its realizations. Selecting a particular child copy refines the comparison.
+This is the distinction between closure and recursive replacement in Addendum 171. A return completes a cycle. Replacement occurs when the common result takes the place of the separate realizations in the enclosing count. Following one particular attachment into its child copy is a refinement of the record.
 
 Write $P_k$ for the period after $k$ attachments and $A_k$ for the number of distinct attachment histories with that same prescribed list of period factors. At each level the number of reduced rotations with denominator $q$ is Euler’s totient $\varphi(q)$. Every parent admits the same choices [1, §2.1].
 
@@ -90,7 +94,9 @@ The same return, restricted near the critical value, has its own small filled Ju
 
 The rest of the system still matters. Other critical values can distort the induced map. Jaswal bounds that distortion using the infimum of the hyperbolic lengths of loops separating the small filled Julia set from those values. In the estimate for the multiplier, a constant times one plus this length takes the place of the full period $n$ [1, Eq. (1.1)]. In the complementary case, a ray landing at a sibling satellite helps confine the parent cycle’s multiplier throughout the selected copy. The multiplier measures how the return acts on a small displacement near the cycle.
 
-These estimates force the copies to become arbitrarily small at levels where the denominator exceeds every preceding denominator. Unbounded denominators guarantee infinitely many such records. Nesting carries each bound through all later levels. A separate result about parameter separation gives local connectivity.
+At a sufficiently large record denominator $p=q_j$, larger than all preceding denominators, Jaswal obtains one of two bounds [1, Theorems 1.2–1.3]. Either the copy lies in a disk of radius $s_H p^{-1/5}$, or its diameter is at most $C s_H/\lfloor p^{\theta/2}\rfloor$. Here $s_H$ is the conformal radius of the parent component at its center, $s_H\leq 2$, and $C$ and $\theta$ are positive constants.
+
+Unbounded denominators guarantee arbitrarily large records. Both bounds tend to zero along those records. Nesting carries each bound through every later level. A separate result about parameter separation gives local connectivity.
 
 **The accumulated period counts how many iterations enter the return. The enclosing relationship determines which comparison of that return can resolve the point. Jaswal supplies the estimate that makes the resolution possible.**
 
@@ -132,17 +138,21 @@ In mathematical terms the correspondence is a homeomorphism between the product 
 
 ## 187.6 Area before radius
 
-There are three different senses of *one* in this comparison.
+**The enclosing comparison defines what I can count as one before I measure its size.**
 
-One period can represent several attachments. One finite sequence of attachments selects a whole copy of the Mandelbrot set. One complete sequence, under the conditions established by Jaswal, singles out a point.
+Fix the period list and retain all the parameters compatible with it. For each complete attachment history, take the intersection of its successive copies. For the moment use only compactness, connectedness, nesting and separation. Leave the shrinking estimate aside.
 
-The first comparison replaces differences by a common reading. The second preserves a particular relationship through a finite number of refinements. The third specifies every relationship along the nest. Confusing these operations would make it appear that repeating the period count with ever greater accuracy should eventually recover the point. Even the exact infinite period record fails.
+Each intersection is nonempty and connected. At any finite depth the permitted copies are finitely many disjoint compact sets. A connected subset of the parameters with this period list must stay in one of them. This holds at every depth. The largest connected set containing a given parameter, its *connected component*, is therefore exactly the intersection selected by its complete history.
 
-This is also why I distinguish the four ways of realizing the period in Section 187.2 from the continuum of points in Section 187.4. The four belong to a finite comparison with a specified parent and period. The continuum is the cardinality of a mathematical set. It supplies no physical multiplicity or instrument with infinite resolving power.
+That gives me a geometric unit I can count before I know its diameter. **One complete history identifies one connected component of the set with the prescribed periods.** This statement concerns the restricted set of parameters. The same point belongs to the full Mandelbrot set when I remove the restriction.
 
-Consider one of these points. In the full Mandelbrot set it has arbitrarily small connected neighborhoods. Restrict the comparison to the satellite parameters with its exact period record. Every connected component of that Cantor set is a single point, yet no point is isolated. The point has stayed fixed. The enclosing comparison has changed.
+There is a sharp consequence. If two different points $x$ and $y$ belong to the same intersection, the distance from $x$ takes every value between zero and the distance to $y$. The intersection must then contain at least as many points as a real interval. The plane supplies the matching upper bound.
 
-Jaswal notes that $M$ can be locally connected at the selected parameter even when the Julia set for that parameter fails to be locally connected [1, p. 2]. One comparison concerns the organization of parameters. The other concerns the dynamics for a fixed parameter. A property of the enclosing family can be absent from the individual system.
+**A complete history leaves either one point or a continuum of points.** Even a countable upper bound on the number of points in each intersection would suffice to prove shrinking. For nested compact sets a singleton intersection forces the diameters to zero. Otherwise pairs staying a fixed positive distance apart at arbitrarily great depths would have limit points that far apart in the intersection.
+
+Jaswal’s result selects the singleton case. In the full Mandelbrot set the point has arbitrarily small connected neighborhoods. In the set restricted to its period list, its entire connected component is a single point, yet no point is isolated. The parameter has stayed fixed. The enclosing comparison has changed.
+
+Jaswal also notes that $M$ can be locally connected at the selected parameter even when the Julia set for that parameter fails to be locally connected [1, p. 2]. One comparison concerns the organization of parameters. The other concerns the dynamics for a fixed parameter.
 
 ## 187.7 The coastline paradox
 
@@ -175,13 +185,72 @@ The [December 13 text of Addendum 167](https://github.com/r2dscience/r2d-canon-p
 
 The same reasoning applies when distinct choices occupy disjoint regions and admit the same later record. **No number of later counts of that kind can recover the omitted choice.** We can test this here by removing a single attachment from an otherwise complete record.
 
-**Corollary 187.3.** Under the hypotheses of Theorem 187.1, retain every period and every relative rotation except the rotation at level $j$. Exactly $\varphi(q_j)$ distinct parameters remain compatible with the record.
+**Corollary 187.3.** Under the hypotheses of Theorem 187.1, retain every period and every relative rotation except the rotation at level $j$. Exactly $\varphi(q_j)$ complete attachment histories remain. They identify exactly $\varphi(q_j)$ connected components of the set with the prescribed periods. By Jaswal’s shrinking theorem, exactly $\varphi(q_j)$ distinct parameters remain compatible with the record.
 
-*Proof.* The periods determine $q_j$. Each of the $\varphi(q_j)$ permitted rotations gives a different child of the same parent. The prescribed later rotations are relative to their successive parents, so the same continuation is possible inside every child. Compactness gives at least one parameter in each nest. Separation keeps the answers distinct. Jaswal’s shrinking theorem gives exactly one parameter per nest. $\square$
+*Proof.* Successive periods determine $q_j$. Each of the $\varphi(q_j)$ permitted rotations selects a different child of the same parent. The later rotations are relative to their successive parents, so the same prescribed continuation is possible inside every child. Compactness and separation give a distinct nonempty intersection for each history. Section 187.6 identifies each intersection with one connected component. Shrinking gives one parameter per component. $\square$
 
-Omit a rotation with denominator two and the point remains uniquely identifiable. Omit one with denominator five and exactly four points remain, even if I give you every subsequent rotation. The number of omissions is the same. The number of ways of satisfying the surviving relationships is different.
+Omit a rotation with denominator two and the point remains uniquely identifiable. Omit one with denominator five and exactly four points remain, even if I give you every subsequent rotation.
 
-This is the predictive content of area before radius in this example. Before calculating a single coordinate, I can identify which omission will destroy uniqueness. In the second case I can establish a lower bound of four from the permitted continuations and their separation alone. Jaswal’s geometric estimate turns that lower bound into an exact count. Addendum 167 anticipated the loss of identity under counting. The shrinking and local connectivity of the satellite nests required a separate proof.
+| Unit counted for denominator five | Count |
+|:--------------------------------------------------------|------:|
+| Distinct period list | 1 |
+| Complete attachment history | 4 |
+| Connected component for this period list | 4 |
+| Individual complex parameter, using shrinking | 4 |
+
+The last three counts agree for different reasons. The four histories follow from the permitted rotations. The four components follow from the way the copies fit together. If even one of those four components contained two points, the parameter count would jump from four to a continuum.
+
+The converse is useful. Fix just one position $j$. If the individual point count equals $\varphi(q_j)$ for *every* choice of the remaining record, then every complete history must select a single point. Any history with two points would violate that count when its turn at $j$ was removed. Proving the exact point count this way would already prove shrinking.
+
+With several omissions I can recover every missing turn whose denominator is two. For finitely many remaining omissions, multiply their totients. Omitting turns with denominators two, five and six leaves $1\times4\times2=8$ histories. Infinitely many omitted turns with denominators greater than two leave a continuum of histories by the two-sign construction of Section 187.4. Under shrinking these are also the parameter counts.
+
+This is the predictive content of area before radius here. Before calculating a single coordinate, I can identify which omission will destroy uniqueness and how many distinct histories will survive. Addendum 167 anticipated the loss of identity under counting. The geometric estimates that identify each surviving whole with a point required a separate proof.
+
+## 187.9 What counts as one unit
+
+**I can hold both the complete record and the geometry fixed and change the count simply by changing the unit.**
+
+Take a vertical segment of height one. Count the segment as a whole and I get one. Divide its height into four equal bands and count each occupied band once. I get four. Divide it into a thousand bands and I get a thousand. Count every point separately and I get a continuum. In every comparison the two endpoints and everything between them remain exactly where they were.
+
+This segment can be the intersection selected by a complete attachment record. To establish what follows from the counting relationships alone, I can give the very same permitted histories two different geometries. These are constructions in a square. The satellite copies of the Mandelbrot set have the additional structure described in Section 187.3.
+
+Start both constructions with the unit square. Inside each parent rectangle, assign one child to each permitted rotation, leaving horizontal gaps between children. Retain the same choices and the same continuations in both constructions. At step $j$ give each child the following fractions of its parent’s dimensions.
+
+| Construction | Fraction of width | Fraction of height | Fraction of area |
+|:-------------|:-----------------:|:------------------:|:----------------:|
+| First | $1/(2q_j)$ | $1/2$ | $1/(4q_j)$ |
+| Second | $1/(4q_j)$ | $1$ | $1/(4q_j)$ |
+
+The gaps fit because each parent has $\varphi(q_j)<q_j$ children. Each child is a smaller, connected, continuous one-to-one image of the original square. The same histories are compatible. The same finite records agree or disagree. Every earlier history admits the same number of continuations to any given depth, so counting each earlier history once preserves every relative count of the surviving classes.
+
+**The two constructions even agree on the ordinary area of every corresponding rectangle at every depth.** Those areas tend to zero. In the first construction both dimensions tend to zero and every complete history identifies one point. In the second the width tends to zero while the height remains one. Every complete history identifies a full vertical segment.
+
+Even requiring the diameter to decrease at every step is insufficient. Keep the first width rule and set the height at depth $n$ to $(1+2^{-n})/2$. Both dimensions decrease strictly. The limiting height is one half.
+
+In R²D, *area before radius* means that the enclosing relationship defines the unit whose extent I measure. The example shows exactly what would go wrong if I tried to infer that extent from a numerical area alone.
+
+## 187.10 What the record can resolve
+
+In the second construction a complete record determines the horizontal coordinate exactly. It leaves the entire vertical interval possible. Finite records can locate the horizontal coordinate to any specified precision. No depth confines the vertical coordinate to less than a full unit.
+
+**Theorem 187.4.** Consider nonempty nested compact sets with finitely many choices at each level, where each finite record determines its set. Let $f$ be a continuous reading of the parameter, with a distance defined between readings. The following conditions are equivalent.
+
+1. Every complete record determines exactly one value of $f$.
+2. For every positive tolerance there is a finite depth at which any two parameters in the same permitted set give readings closer than that tolerance. The same depth works for every record.
+
+*Proof.* Suppose a complete record determines one value. The parameters whose readings lie within half the tolerance of that value form an open set containing the entire intersection. By compactness some finite copy lies inside that open set. Otherwise the nested copies would retain a point outside it. All the readings in that copy are closer to one another than the tolerance. The finite branching argument of Theorem 187.2 gives a common depth for all records.
+
+Conversely, two different readings in one complete intersection would remain that far apart in every finite copy. Taking their distance as the tolerance contradicts the second condition. $\square$
+
+A band label changes abruptly at a division. Counting the occupied bands in Section 187.9 needs no continuity. The theorem concerns the additional step from an exact reading to finite precision.
+
+For $f(c)=c$ the theorem gives the geometric shrinking question. There is also a test using individual steps. Suppose genuine choices occur infinitely often, as they do for unbounded denominators. Fix a positive length $\varepsilon$. Whenever a selected child at a genuine split is still at least $\varepsilon$ across, require some point of its parent to lie at least a distance $\delta>0$ from the entire child. The same $\delta$ must work for every such split at this $\varepsilon$.
+
+If this condition holds for every $\varepsilon$, the copies shrink. Otherwise a branch would remain at least $\varepsilon$ across through infinitely many splits. Each split would leave behind a point at least $\delta$ from every later one. A finite cover of the compact root by balls of radius $\delta/2$ rules this out. Conversely, under shrinking only finitely many depths can contain such large children. Separation from a sibling supplies a positive minimum distance over those finitely many choices.
+
+This test states precisely what the nested comparison must accomplish geometrically. Jaswal establishes shrinking for the actual satellite copies through the two estimates in Section 187.3. The Lean proofs verify the implication from those estimates and keep the estimates explicit [6].
+
+**The enclosing comparison defines what counts as one. Geometry establishes when the whole I count as one has shrunk to a point.**
 
 The periods belong to the successive components. They need not be periods of the orbit of zero at the limiting parameter. I can measure a coast at many resolutions and count returns at every level of a satellite nest. The epiphenomenological (EP) projection error is to make the measurements generate the coast or the counts generate the attachment relationships. In each case the enclosing relationship defines what I can count.
 
@@ -194,3 +263,4 @@ The periods belong to the successive components. They need not be periods of the
 3. Josh E. Baker, R²D Addenda [167](addendum-167-multiplicity-before-geometry.md), [171](addendum-171-what-counts-as-one-replacement.md) and [172](addendum-172-what-does-multiplication-preserve.md). The Koch curve, nested classifications, recursive replacement and the units of multiplication.
 4. R²D Addenda [185](addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.md), Theorem 185.5, and [186](addendum-186-enclosing-compatibility-before-compositional-design.md), §186.2. Recovery of a distinction from the complete surviving record.
 5. R²D Addenda [41, §29](addendum-041-gravitational-area-occurs-before-areal-radius.md#this-is-the-gravitational-form-of-the-coastline-inversion) and [84, §6](addendum-084-paradox-as-boundary-projection.md#coastline-the-boundary-defines-its-ruler). The enclosing boundary and the ruler used to measure it.
+6. Josh E. Baker, *R²D Formal Foundations*. [Addendum 187 proofs](https://github.com/r2dscience/r2d-lean/tree/8b8250b98703f8ab19b4cc0bacb8f011a4f00347/Addendum187) and [What counts as one unit?](https://github.com/r2dscience/r2d-lean/tree/bf85790b06a2b7506d98a2cf503be039b3d9a2b7/UnitResolution). The [proof guide](https://github.com/r2dscience/r2d-lean/blob/bf85790b06a2b7506d98a2cf503be039b3d9a2b7/UnitResolution/Report.md) distinguishes unit counts, connected components, individual parameters and the geometric hypotheses. The [verification record](https://github.com/r2dscience/r2d-lean/blob/bf85790b06a2b7506d98a2cf503be039b3d9a2b7/UnitResolution/Verification.txt) covers 130 additional named theorems and 18 examples.
