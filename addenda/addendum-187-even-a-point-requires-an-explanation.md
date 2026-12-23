@@ -20,13 +20,13 @@ promotion_basis: "explicit_author_authorization_2026-12-22"
 ---
 
 **Josh E. Baker** · December 22, 2026  
-**Status** Author-approved for canon publication
+**Status** Author-approved for canon publication · Revised December 22, 2026
 
 **I can give you every period in an infinite sequence of satellite components of the Mandelbrot set and still leave as many possible points as there are real numbers. If I tell you how each component attaches to its parent, I can distinguish one.**
 
 Both records are infinite. Both are exact. One preserves a count of returns. The other preserves the relationships that give those returns their identity.
 
-Manvir Jaswal’s December 21, 2026 manuscript on local connectivity supplies the geometric result I use here [1]. I begin with the full Mandelbrot set and consider successive satellite copies for which the factors multiplying the periods are unbounded. For a given list of periods I will count the ways of satisfying the entire list.
+Manvir Jaswal’s December 21, 2026 manuscript on local connectivity supplies the geometric result I use here [1]. I begin with the full Mandelbrot set and consider successive satellite copies for which the factors multiplying the periods are unbounded. For a given list of periods I will count the ways of satisfying the entire list. The coastline paradox gives a second way to see why the distinction matters. The same refinement that makes an ideal curve infinitely long can locate a point on it with arbitrary precision.
 
 ## 187.1 The point at which we start
 
@@ -106,9 +106,9 @@ Two parameter rays landing at the root of $A$ bound an open region called its *w
 
 The root of $B$ therefore lies outside the closed wake of $A$. To enter the wake, the connected copy $B$ would have to meet one of those rays or the root of $A$. It can meet none of them. The two copies are disjoint. All subsequent choices remain in their respective copies.
 
-After any finite initial record there are infinitely many levels with $q_j>2$. At each of those levels choose either sign of $1/q_j$. At a level with denominator two use $1/2$. Every infinite sequence of signs now specifies a nest. By Jaswal’s theorem it identifies one parameter. Two different sign sequences first disagree at some finite level, where their copies are disjoint.
+After any finite initial record there are infinitely many levels with $q_j>2$. At each of those levels choose either sign of $1/q_j$. At a level with denominator two use $1/2$. Every infinite sequence of signs specifies a nest. Its intersection is nonempty by compactness. Two different sign sequences first disagree at some finite level, where their copies are disjoint. Their intersections therefore share no parameter.
 
-There are as many infinite binary sequences as real numbers. The complex plane itself has only that many points. This proves both bounds. For any complete rotation sequence, the distance between two parameters satisfying it could be no greater than the diameter of each successive copy. Those diameters tend to zero, so the two parameters must coincide. $\square$
+There are as many infinite binary sequences as real numbers. The complex plane itself has only that many points. This proves both bounds before we know whether any one nest shrinks to a point. For uniqueness, take any complete rotation sequence. Two parameters satisfying it would be separated by at most the diameter of each successive copy. Jaswal’s theorem makes those diameters tend to zero, so the two parameters must coincide. $\square$
 
 **The period count can be correct at every scale and still fail to distinguish a continuum of different points. The distinction lost at one attachment survives geometrically through every subsequent return.**
 
@@ -144,13 +144,53 @@ Consider one of these points. In the full Mandelbrot set it has arbitrarily smal
 
 Jaswal notes that $M$ can be locally connected at the selected parameter even when the Julia set for that parameter fails to be locally connected [1, p. 2]. One comparison concerns the organization of parameters. The other concerns the dynamics for a fixed parameter. A property of the enclosing family can be absent from the individual system.
 
-The periods belong to the successive components. They need not be periods of the orbit of zero at the limiting parameter. The epiphenomenological (EP) projection error would be to make the period counts the source of the attachment relationships that distinguish the point. A continuum of different points gives exactly those counts.
+## 187.7 The coastline paradox
+
+**In Addendum 84 I had to explain the ruler. Here I have to explain the point at either end of it.**
+
+The relationship between land and water defines the coast. Erosion and sediment transport realize changes in its form. A survey introduces a second boundary. With a long ruler I can step across the mouth of an inlet. With a shorter ruler I can follow the shore into the inlet and back out again. The coast can remain unchanged while its measured length increases. [Addendum 84, §6](addendum-084-paradox-as-boundary-projection.md#coastline-the-boundary-defines-its-ruler) and [Section 167.4](addendum-167-multiplicity-before-geometry.md#the-natural-coastline-and-its-mathematical-representation) distinguish the physical coast from the count a ruler permits.
+
+The Koch curve in [Section 167.3](addendum-167-multiplicity-before-geometry.md#the-geometry-of-an-imposed-recursion) lets me make two measurements under exactly the same rule. Each segment gives way to four connected segments, each a third as long. To measure the polygonal length I include all four. To locate a point on the limiting curve I select one of its four subarcs, then one of the four within that subarc, and continue.
+
+Take the starting segment as my ruler. Its length is $L_0$. Let $D_0$ be the diameter of the completed curve. At depth $n$ the polygon has $4^n$ segments. The selected subarc is a copy of the completed curve scaled by $3^{-n}$. Its diameter is the greatest straight-line distance between two of its points. Hence
+
+$$
+L_n=L_0\left(\frac{4}{3}\right)^n\longrightarrow\infty,
+\qquad
+D_n=D_0\,3^{-n}\longrightarrow 0.
+\qquad (187.4)
+$$
+
+**The same rule makes the total length grow without bound and the diameter of the selected subarc tend to zero.**
+
+Every complete sequence of nested subarcs singles out one point. Adjacent subarcs share an endpoint, so two sequences can sometimes identify the same point.
+
+If I always take the first subarc, I select one end of my ruler. If I always take the last, I select the other. The segment count, the polygonal length and the diameter of the selected subarc agree at every level. **The two points remain a full ruler length apart.**
+
+The Koch construction specifies the factor of one third in advance. For the satellite copies in Section 187.3, proving that the diameters tend to zero is the central difficulty. Neither mathematical limit establishes infinite length or unlimited physical resolution for a natural coast.
+
+## 187.8 What area before radius predicts
+
+The [December 13 text of Addendum 167](https://github.com/r2dscience/r2d-canon-publication/blob/365931dabdec40d1723beda4c414c61cd1b744b9/addenda/addendum-167-multiplicity-before-geometry.md#L184-L199) grouped four labels into two pairs in two different ways. Both classifications gave exactly the same count at every level. In one, $a$ and $b$ belonged together. In the other, they did not. [Section 167.5](addendum-167-multiplicity-before-geometry.md#what-topology-tells-us-and-what-it-does-not) identified the distinction that further counting would miss.
+
+The same reasoning applies when distinct choices occupy disjoint regions and admit the same later record. **No number of later counts of that kind can recover the omitted choice.** We can test this here by removing a single attachment from an otherwise complete record.
+
+**Corollary 187.3.** Under the hypotheses of Theorem 187.1, retain every period and every relative rotation except the rotation at level $j$. Exactly $\varphi(q_j)$ distinct parameters remain compatible with the record.
+
+*Proof.* The periods determine $q_j$. Each of the $\varphi(q_j)$ permitted rotations gives a different child of the same parent. The prescribed later rotations are relative to their successive parents, so the same continuation is possible inside every child. Compactness gives at least one parameter in each nest. Separation keeps the answers distinct. Jaswal’s shrinking theorem gives exactly one parameter per nest. $\square$
+
+Omit a rotation with denominator two and the point remains uniquely identifiable. Omit one with denominator five and exactly four points remain, even if I give you every subsequent rotation. The number of omissions is the same. The number of ways of satisfying the surviving relationships is different.
+
+This is the predictive content of area before radius in this example. Before calculating a single coordinate, I can identify which omission will destroy uniqueness. In the second case I can establish a lower bound of four from the permitted continuations and their separation alone. Jaswal’s geometric estimate turns that lower bound into an exact count. Addendum 167 anticipated the loss of identity under counting. The shrinking and local connectivity of the satellite nests required a separate proof.
+
+The periods belong to the successive components. They need not be periods of the orbit of zero at the limiting parameter. I can measure a coast at many resolutions and count returns at every level of a satellite nest. The epiphenomenological (EP) projection error is to make the measurements generate the coast or the counts generate the attachment relationships. In each case the enclosing relationship defines what I can count.
 
 **A point has no extent. The relationships required to distinguish it can extend through an infinite hierarchy of enclosing comparisons. Even a point requires an explanation.**
 
 ### Sources and canonical connections
 
-1. Manvir Jaswal, *Local connectivity of the Mandelbrot set at satellite parameters with unbounded denominators*, manuscript dated December 21, 2026. Theorems 1.1–1.3, §§2.1 and 2.5, Lemma 2.6 and §22.2. Theorems 187.1 and 187.2 above are deductions using this manuscript.
+1. Manvir Jaswal, *Local connectivity of the Mandelbrot set at satellite parameters with unbounded denominators*, manuscript dated December 21, 2026. Theorems 1.1–1.3, §§2.1 and 2.5, Lemma 2.6 and §22.2. This manuscript supplies the shrinking result used in Theorems 187.1–187.2 and Corollary 187.3.
 2. John Milnor, [Periodic Orbits, External Rays and the Mandelbrot Set](https://arxiv.org/abs/math/9905169), *Astérisque* 261 (2000), 277–333, §§8–9. Parameter rays, wakes and satellite components.
-3. Josh E. Baker, R²D Addenda [167](addendum-167-multiplicity-before-geometry.md), [171](addendum-171-what-counts-as-one-replacement.md) and [172](addendum-172-what-does-multiplication-preserve.md). Nested classifications, recursive replacement and the units of multiplication.
+3. Josh E. Baker, R²D Addenda [167](addendum-167-multiplicity-before-geometry.md), [171](addendum-171-what-counts-as-one-replacement.md) and [172](addendum-172-what-does-multiplication-preserve.md). The Koch curve, nested classifications, recursive replacement and the units of multiplication.
 4. R²D Addenda [185](addendum-185-recursive-replacement-finite-resolving-power-and-the-two-readability-horizons.md), Theorem 185.5, and [186](addendum-186-enclosing-compatibility-before-compositional-design.md), §186.2. Recovery of a distinction from the complete surviving record.
+5. R²D Addenda [41, §29](addendum-041-gravitational-area-occurs-before-areal-radius.md#this-is-the-gravitational-form-of-the-coastline-inversion) and [84, §6](addendum-084-paradox-as-boundary-projection.md#coastline-the-boundary-defines-its-ruler). The enclosing boundary and the ruler used to measure it.
