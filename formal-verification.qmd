@@ -148,6 +148,14 @@ The full lattice-to-continuum threshold limit, determinant-to-measure and direct
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/R2D199.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/README.md)
 
+## What does the gravitational horizon count?
+
+[Addendum 200](addenda/addendum-200-what-does-the-gravitational-horizon-count.md) derives a native logarithmic multiplicity comparison from the same binomial landscape as the projected receiving count in Addenda 198–199. One independently composable elementary native comparison per retained label gives the normalized logarithmic limit, and the reciprocal comparison has the same limit at sublinearly bounded continuations. The coordinatewise replacement criterion specifies when the joint compatibility is rectangular. With the common Planck area calibration, the conditional horizon comparison recovers $\Delta\ln W_H=\Delta A_H/(4\ell_P^2)$ without horizon temperature or an assumed bit density.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200) checks 28 named theorems and 10 examples with only standard Lean axioms. There are 1,014 exact integer comparisons and high-resolution numerical checks at two thresholds. The receiving threshold limit is inherited from Addenda 198–199; the fixed multi-step and weighted Riemann-sum comparisons are manuscript arguments. The physical identification of exactly one independent elementary comparison per retained distinction and the unit reference remain explicit hypotheses.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/R2D200.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/README.md)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
