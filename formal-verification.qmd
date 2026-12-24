@@ -128,6 +128,16 @@ Lean 4.19.0 and Mathlib v4.19.0 checked 115 public theorems and 30 examples. The
 
 [Proof guide and assumptions](https://github.com/r2dscience/r2d-lean/blob/5e02377bbdce32ead13ac38706756023fa73c0cd/Addendum197/Report.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/5e02377bbdce32ead13ac38706756023fa73c0cd/Addendum197/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/5e02377bbdce32ead13ac38706756023fa73c0cd/Addendum197/Verification.txt)
 
+## π before radius
+
+[Addendum 198](addenda/addendum-198-pi-before-radius.md) constructs a Gaussian multiplicity landscape from finite symmetric binary counts, replaces inherited weights by receiving-boundary threshold labels, and develops circular, spherical, and conditional Keplerian shell–area comparisons.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198) verifies finite classification-fiber counts, the binomial/Wallis limit, logarithmic tail bounds, Gamma coefficient identities, shell derivatives, selection of two comparison directions, inherited-weight nonadditivity, oriented area pairing, anomaly integration, and the conditional cubic scale identity. Lean 4.19.0 and pinned Mathlib checked 54 named theorems and nine examples. The dependency audit found only standard Lean axioms.
+
+The full threshold Riemann-sum convergence and product/layer-measure identification are proved in the manuscript, not mechanized end-to-end. The physical ruler/clock mapping and shell and return premises remain explicit conditions.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/R2D198.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/README.md)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
