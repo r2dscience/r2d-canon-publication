@@ -98,6 +98,16 @@ All 30 named theorems checked locally using Lean 4.19.0 and Mathlib v4.19.0, wit
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/R2D194.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/Verification.txt)
 
+## What does the Hopf fibration count?
+
+[Addendum 195](addenda/addendum-195-what-does-the-hopf-fibration-count.md) asks what remains readable when two clocks retain their delay and lose their marks against a third. In the continuous comparison, the Hopf map forgets the common reference. Each fiber gives all the ways to restore it.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195) verifies the finite counts, the coordinate map and its fibers, and the clock test. In the two disk charts, [Theorem 195.4](https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/R2D195/Multiplicity.lean) derives the winding equation and proves that a record of winding $k$ admits a continuous unordered collection of $r>0$ readings of winding $\ell$ exactly when $k\mid r\ell$. The [least size and composition results](https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/R2D195/Recursion.lean) follow from this criterion. The manuscript specifies the continuous realization of the comparison.
+
+Lean 4.19.0 and Mathlib v4.19.0 checked 68 named results and 26 examples. The dependency audit found only standard Lean axioms.
+
+[Proof guide and assumptions](https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Report.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Verification.txt)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
