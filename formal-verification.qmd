@@ -156,6 +156,14 @@ The [Lean project](https://github.com/r2dscience/r2d-lean/tree/8231019db6ff06a3d
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/R2D200.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/8231019db6ff06a3da5eadf12322e44b9f7d9766/Addendum200/README.md)
 
+## Geometry, matter, and motion
+
+[Addendum 201](addenda/addendum-201-geometry-matter-and-motion.md) asks which distinctions survive when the individual realizations are hidden. At the sharp bound on incompatible binary pair answers, the counts determine a cycle, one occupied place per reading and two elementary changes from each place. A complete reversal forces odd circulation even when the occupied place returns. Retaining fewer marks preserves the signed counts at the surviving cuts. For unequal weights, the fifth theorem gives two tests for recognizing the same family from its pair table.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201) verifies all five counting theorems through 123 public theorem declarations and 17 examples. The weighted theorem assumes joint binary readings with positive rational weights. The counts constrain possible changes. Identifying occupancy with matter, selecting a realized history and calibrating physical rulers and clocks require further physical conditions.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/R2D201.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/README.md)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
