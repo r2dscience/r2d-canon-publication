@@ -76,6 +76,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -1008,6 +1037,11 @@ ul.task-list li input[type="checkbox"] {
   <a href="./addenda/addendum-194-deniable-computation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 194 — Deniable Computation</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./addenda/addendum-195-what-does-the-hopf-fibration-count.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 195 — What Does the Hopf Fibration Count?</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1033,6 +1067,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#when-do-two-rulers-count-as-one" id="toc-when-do-two-rulers-count-as-one" class="nav-link" data-scroll-target="#when-do-two-rulers-count-as-one">When do two rulers count as One?</a></li>
   <li><a href="#experience-is-retained-closure" id="toc-experience-is-retained-closure" class="nav-link" data-scroll-target="#experience-is-retained-closure">Experience is retained closure</a></li>
   <li><a href="#deniable-computation" id="toc-deniable-computation" class="nav-link" data-scroll-target="#deniable-computation">Deniable computation</a></li>
+  <li><a href="#what-does-the-hopf-fibration-count" id="toc-what-does-the-hopf-fibration-count" class="nav-link" data-scroll-target="#what-does-the-hopf-fibration-count">What does the Hopf fibration count?</a></li>
   <li><a href="#scope-and-reproducibility-of-v0.1.0" id="toc-scope-and-reproducibility-of-v0.1.0" class="nav-link" data-scroll-target="#scope-and-reproducibility-of-v0.1.0">Scope and reproducibility of v0.1.0</a></li>
   <li><a href="#citation" id="toc-citation" class="nav-link" data-scroll-target="#citation">Citation</a></li>
   </ul>
@@ -1134,6 +1169,13 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="./addenda/addendum-194-deniable-computation.html">Addendum 194</a> applies enclosing compatibility to the capacity for alternative computational accounts. The finite Hall criterion, optimal matching deficit, directed replacement capacity, common-boundary composition, and conditional correctness and recovery results are formalized in the <a href="https://github.com/r2dscience/r2d-lean/tree/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194">Lean project</a>.</p>
 <p>All 30 named theorems checked locally using Lean 4.19.0 and Mathlib v4.19.0, with only standard Lean axioms. Independent enumeration checks 512 three-by-three compatibility relations, 2,303 chain-size/advance comparisons, and 7,100 common-decoder inequalities. These are conditional mathematical results, not a proof of cryptographic security or of the reported Note 129 construction.</p>
 <p><a href="https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/R2D194.lean">Lean source</a> · <a href="https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/Index.md">Theorem index</a> · <a href="https://github.com/r2dscience/r2d-lean/blob/c6e828116c7f82aace703c8cefef03e99cd565a8/Addendum194/Verification.txt">Verification record</a></p>
+</section>
+<section id="what-does-the-hopf-fibration-count" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-the-hopf-fibration-count">What does the Hopf fibration count?</h2>
+<p><a href="./addenda/addendum-195-what-does-the-hopf-fibration-count.html">Addendum 195</a> asks what remains readable when two clocks retain their delay and lose their marks against a third. In the continuous comparison, the Hopf map forgets the common reference. Each fiber gives all the ways to restore it.</p>
+<p>The <a href="https://github.com/r2dscience/r2d-lean/tree/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195">Lean project</a> verifies the finite counts, the coordinate map and its fibers, and the clock test. In the two disk charts, <a href="https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/R2D195/Multiplicity.lean">Theorem 195.4</a> derives the winding equation and proves that a record of winding <span class="math inline">\(k\)</span> admits a continuous unordered collection of <span class="math inline">\(r&gt;0\)</span> readings of winding <span class="math inline">\(\ell\)</span> exactly when <span class="math inline">\(k\mid r\ell\)</span>. The <a href="https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/R2D195/Recursion.lean">least size and composition results</a> follow from this criterion. The manuscript specifies the continuous realization of the comparison.</p>
+<p>Lean 4.19.0 and Mathlib v4.19.0 checked 68 named results and 26 examples. The dependency audit found only standard Lean axioms.</p>
+<p><a href="https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Report.md">Proof guide and assumptions</a> · <a href="https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Index.md">Theorem index</a> · <a href="https://github.com/r2dscience/r2d-lean/blob/9aa287b3dd47e007c54a384aa4446d3af5d944cd/Addendum195/Verification.txt">Verification record</a></p>
 </section>
 <section id="scope-and-reproducibility-of-v0.1.0" class="level2">
 <h2 class="anchored" data-anchor-id="scope-and-reproducibility-of-v0.1.0">Scope and reproducibility of v0.1.0</h2>
