@@ -62538,5 +62538,145 @@
       "Addenda",
       "<span class='chapter-number'>179</span>  <span class='chapter-title'>R²D Addendum 197 — What Counts as One Event?</span>"
     ]
-  }
+  },
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html",
+  "href": "addenda/addendum-198-pi-before-radius.html",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "",
+  "text": "Josh E. Baker · December 24, 2026\nStatus: Author-approved for canon publication\nI can count the area of the possibilities before I assign a\nradius to any of them. What then does π measure?\nIn Addendum\n167 I distinguished enclosing multiplicity from its geometric\nrepresentation. In Addendum\n189 I calculated the count represented by a squared distance before\nassigning a position to either point. Here I ask whether the area of a\nsymmetric multiplicity landscape supplies the constants of circular and\nspherical geometry and the count relationships of Keplerian closure.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#what-did-i-count-under-the-bell-curve",
+  "href": "addenda/addendum-198-pi-before-radius.html#what-did-i-count-under-the-bell-curve",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.1 What did I count under the bell curve?",
+  "text": "198.1 What did I count under the bell curve?\nLet the enclosing relation admit every assignment of two marks to\n\\(2m\\) distinguishable roles, where\n\\(m>0\\). Count the roles bearing one\nmark. The reading \\(k\\) is its\ndifference from \\(m\\). Write\n\\[\nW_m(k)=\\binom{2m}{m+k},\\qquad -m\\leq k\\leq m.\n\\qquad (198.1)\n\\]\nThe possible count of the reading is the cardinality of a\nclassification fiber as in Part I. The comparison, not the realization\nof a particular assignment, supplies this count. Thus \\(W_m(0)\\) is the largest fiber. I compare\nthe multiplicity of each reading with that of the middle reading:\n\\[\nq_m(k)=\\ln\\frac{W_m(0)}{W_m(k)},\\qquad\nR_m(k)=\\frac{W_m(k)}{W_m(0)}=e^{-q_m(k)}.\n\\qquad (198.2)\n\\]\nI have not given either mark a position in space. On four roles the\nmultiplicities of the five readings are \\(1,4,6,4,1\\). At one boundary these are\nsixteen distinct assignments; at a receiving boundary they are five\ndistinguishable readings.\nThe sum of the relative multiplicities is \\(4^m/W_m(0)\\). Take the native imbalance\nspacing \\(1/\\sqrt m\\) and define the\npeak-normalized area\n\\[\nI_m=\\frac{1}{\\sqrt m}\\sum_{k=-m}^m R_m(k)\n=\\frac{4^m}{\\sqrt m\\binom{2m}{m}}.\n\\qquad (198.3)\n\\]\nThe factor \\(1/\\sqrt m\\) is the\nspacing of the nondegenerate quadratic limit below, not a spatial unit.\nThe square of this comparison has the exact finite expression\n\\[\nI_m^2=\\frac{16^m}{m\\binom{2m}{m}^2}\n=\\left(2+\\frac1m\\right)\\prod_{j=1}^{m}\n\\frac{(2j)^2}{(2j-1)(2j+1)}.\n\\qquad (198.4)\n\\]\nThe last identity follows by expanding the factorials. The classical\nWallis product is \\(\\pi/2\\) [1]. Thus\n\\(I_m^2\\to\\pi\\) and \\(I_m\\to\\sqrt{\\pi}\\). I can compute the\nfinite quantities before giving either of the readings a geometric\ninterpretation. The Gaussian is peak normalized; a probability density\nnormalized to unit integral is a different read.\nTheorem 198.1. On compact sets of the scaled\nimbalance \\(x=k/\\sqrt m\\), \\(q_m(k)-x^2\\) tends uniformly to zero. The\npeak-normalized limit is \\(e^{-x^2}\\),\nand its integral is \\(\\sqrt\\pi\\).\nProof. Symmetry reduces the comparison to \\(k\\geq0\\). The ratio of consecutive binomial\ncoefficients gives\n\\[\nq_m(k)=\\sum_{j=1}^{k}\\ln\\frac{m+j}{m-j+1}.\n\\qquad (198.5)\n\\]\nFor \\(k\\leq D\\sqrt m\\) with fixed\n\\(D\\), the summands are \\((2j-1)/m+O_D(j^2/m^2)\\), uniformly for\nlarge \\(m\\). The sum of the first terms\nis \\(k^2/m\\); the error is \\(O_D(m^{-1/2})\\). Also, for all \\(0\\leq k\\leq m\\), \\(\\ln(1+t)\\geq t/(1+t)\\) gives\n\\[\nq_m(k)\\geq\\sum_{j=1}^{k}\\frac{2j-1}{m+j}\n\\geq \\frac{k^2}{2m}.\n\\qquad (198.6)\n\\]\nThe uniform compact limit and the summable Gaussian tail bound\njustify the scaled Riemann-sum limit in (198.3). Equation (198.4) fixes\nits value. \\(\\square\\)",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#how-many-distinguishable-readings-did-i-keep",
+  "href": "addenda/addendum-198-pi-before-radius.html#how-many-distinguishable-readings-did-i-keep",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.2 How many distinguishable readings did I keep?",
+  "text": "198.2 How many distinguishable readings did I keep?\nTake \\(d\\geq1\\) independent copies\nof this complete count. Every combination of their assignments is\nadmitted; the compatible multiplicities multiply. Their logarithmic\ndifferences add:\n\\[\nQ_{d,m}(\\mathbf k)=\\sum_{j=1}^d q_m(k_j).\n\\qquad (198.7)\n\\]\nTake one at the receiving boundary for each joint\nimbalance reading whose difference is no greater than \\(s\\geq0\\). The receiving boundary does not\ncount the earlier ways of giving that reading a second time. Define\n\\[\nB_{d,m}(s)=\n\\{\\mathbf k\\in\\{-m,\\ldots,m\\}^d:Q_{d,m}(\\mathbf k)\\leq s\\},\n\\qquad\nC_{d,m}(s)=m^{-d/2}|B_{d,m}(s)|.\n\\qquad (198.8)\n\\]\nThis is a new count, not the sum of Gaussian weights. The admission\ntest can be performed at finite resolution by comparing the product of\ninteger binomial coefficients with the product of their peak\ncoefficients times \\(e^{-s}\\). For\nrational ratios it uses integer comparisons alone.\nTheorem 198.2 (threshold count). For fixed \\(d\\geq1\\) and \\(s\\geq0\\),\n\\[\n\\boxed{\nC_d(s):=\\lim_{m\\to\\infty}C_{d,m}(s)\n=\\frac{\\pi^{d/2}}{\\Gamma(1+d/2)}s^{d/2}.}\n\\qquad (198.9)\n\\]\nProof. Equation (198.6) bounds the scaled points\nadmitted by any fixed threshold. On that bounded domain equation (198.5)\nconverges uniformly to the sum of the squared scaled imbalances. For\n\\(s>0\\) the limit threshold surface\nhas zero \\(d\\)-dimensional measure: for\nfixed first \\(d-1\\) coordinates at most\ntwo last coordinates meet the equality. Squeezing the sets between\nthresholds \\(s-\\eta\\) and \\(s+\\eta\\), then taking \\(\\eta\\downarrow0\\), justifies the\nRiemann-sum limit. At \\(s=0\\) only the\ncentral tuple is admitted and the scaled count tends to zero.\nDilation of all \\(d\\) scaled\nimbalances by \\(\\sqrt s\\) gives \\(C_d(s)=C_d(1)s^{d/2}\\). To compute the\ncoefficient, use the identity \\(e^{-Q}=\\int_Q^\\infty e^{-t}dt\\) on the\nlimiting comparison and interchange the nonnegative integrals. The\nproduct of the one-direction integrals in Theorem 198.1 gives\n\\[\n\\pi^{d/2}=\\int_0^\\infty e^{-s}C_d(s)\\,ds\n=C_d(1)\\Gamma(1+d/2).\n\\qquad (198.10)\n\\]\nNeither the coefficient of a disk area nor a sphere volume was used\nin the computation. \\(\\square\\)\nOnly now use \\(r=\\sqrt s\\) as a\ncoordinate on the threshold. I obtain\n\\[\n\\begin{array}{c|c|c}\nd& C_d(r^2)&dC_d(r^2)/dr\\\\\n\\hline\n2&\\pi r^2&2\\pi r\\\\\n3&4\\pi r^3/3&4\\pi r^2\n\\end{array}\n\\qquad (198.11)\n\\]\nThe last column counts the limiting measure per unit increment of the\nthreshold coordinate \\(r\\). In the\nselected quadratic Euclidean representation it reads circumference or\nsurface area. Differentiation concerns the continuum count; it does not\nassert that a shell of zero width contains a nonzero finite number of\nlattice points. The dimension \\(d\\) is\nthe number of independent admitted comparisons, not a dimension deduced\nfor physical space.\nThe area and volume coefficients follow from the count before\nradius is introduced. This is the sense of area before\nradius in Addendum 167. The coefficient \\(\\pi\\) belongs to this dimensionless\nsymmetric quadratic comparison. A ruler and a clock, or a different\nchoice of independent comparisons, are not supplied by (198.9).",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#did-i-carry-the-prior-multiplicity-into-the-count",
+  "href": "addenda/addendum-198-pi-before-radius.html#did-i-carry-the-prior-multiplicity-into-the-count",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.3 Did I carry the prior multiplicity into the count?",
+  "text": "198.3 Did I carry the prior multiplicity into the count?\nI have so far discarded the earlier multiplicities when defining what\ncounts as one in (198.8). Suppose instead that I retain their weights.\nIn two directions the total peak-normalized weighted measure is \\(\\pi\\); its fraction admitted by threshold\n\\(s\\) is\n\\[\nF(s)=\\frac1\\pi\\int_{Q_2\\leq s}e^{-Q_2}\\,d^2x\n=\\frac1\\pi\\int_0^s e^{-t}\\,d(\\pi t)\n=1-e^{-s}.\n\\qquad (198.12)\n\\]\nBy contrast the count of new distinguishable readings gives \\(\\pi s\\). At \\(s=1,2,4\\), the latter in units of \\(\\pi\\) gives \\(1,2,4\\); the inherited normalized fractions\nare approximately \\(0.6321,0.8647,0.9817\\).\nThe previous Gaussian landscape has not changed. I have changed the\ncomparison that establishes the unit of the receiving count. This is the\ndistinction of Addendum 189. The many ways of giving one joint reading\nconstitute One. At the next boundary I can count their common identity\nas one. The full lower-level count has not been destroyed; it is not an\nadditional weight on this receiving comparison.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#what-comparison-makes-an-ellipse-a-focus-referenced-closure",
+  "href": "addenda/addendum-198-pi-before-radius.html#what-comparison-makes-an-ellipse-a-focus-referenced-closure",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.4 What comparison makes an ellipse a focus-referenced\nclosure?",
+  "text": "198.4 What comparison makes an ellipse a focus-referenced\nclosure?\nIn Addendum\n158, Sections 158.2–158.4 I began with a cyclic comparison and two\nunequal quadrature reads. Here I use the two-dimensional count in\n(198.9) to construct the conditional recurrence measure specified\nthere.\nLet the phase labels have an ordered cyclic interpolation \\(\\phi\\). Give the two distinguishable reads\nscale parameters \\(u\\geq v>0\\),\nwriting\n\\[\nw(\\phi)=u\\cos\\phi+i v\\sin\\phi.\n\\qquad (198.13)\n\\]\nThe phase interpolation and the choice of these two read amplitudes\nspecify a comparison; neither is an independently moving physical\nobject. At the receiving boundary admit the identification \\(w\\sim-w\\). The quadratic read \\(z=w^2\\) distinguishes precisely the nonzero\npairs up to this identification, with zero a singleton. The half-phase\ninterval already realizes one receiving return.\nIn the quadratic representation,\n\\[\nz=f+a\\cos(2\\phi)+ib\\sin(2\\phi),\\quad\na=(u^2+v^2)/2,\\quad b=uv,\\quad f=(u^2-v^2)/2.\n\\qquad (198.14)\n\\]\nHence \\(a^2-b^2=f^2\\). After\nreversing both coordinate signs and shifting the anomaly, the receiving\norbit has read\n\\[\nx=a(\\cos E-e),\\qquad y=b\\sin E,\\qquad\ne=f/a,\\qquad b=a\\sqrt{1-e^2},\\quad 0\\leq e<1.\n\\qquad (198.15)\n\\]\nThe reference \\(z=0\\) is a focus.\nThe retention of the antipodal identification and the anisotropic\nquadratures are the additional comparison that selects this geometry;\nthe symmetric Gaussian count alone would not select an eccentricity or\nrequire this quotient. The quadratic correspondence is the classical\nBohlin–Levi-Civita representation discussed in Addendum 158.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#what-determines-the-weight-of-a-recurrence",
+  "href": "addenda/addendum-198-pi-before-radius.html#what-determines-the-weight-of-a-recurrence",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.5 What determines the weight of a recurrence?",
+  "text": "198.5 What determines the weight of a recurrence?\nAt each admitted phase of (198.13) retain the threshold\n\\[\ns(\\phi)=|w(\\phi)|^2.\n\\qquad (198.16)\n\\]\nGive that phase precisely the compatible receiving labels in a\nsecond complete two-direction comparison (198.8) with threshold\n\\(s(\\phi)\\). Count each auxiliary label\nonce. At finite resolution the enclosing domain is a disjoint union of\nthese conditional label sets over phase labels. Its cardinality is their\nsum, not the product of marginal counts taken from separately\nunconstrained domains. As the comparisons are refined, a uniform density\n\\(p>0\\) of phase labels per unit\nphase in the continuum count gives\n\\[\nd\\mathcal N_K=p C_2(s(\\phi))\\,d\\phi\n=p\\pi |w(\\phi)|^2d\\phi.\n\\qquad (198.17)\n\\]\nThe earlier distinction-weighted recurrence measure has become an\nexplicitly constructed enclosing count. I have not inferred it from a\nforce or from a preexisting orbital velocity.\nTheorem 198.3 (areal recurrence). In the comparison\nof (198.13)–(198.17), equal increments of the receiving count read equal\noriented swept areas about the focus.\nProof. The quadratic pairing gives\n\\[\n\\frac12\\operatorname{Im}(\\bar z\\,dz)\n=|w|^2\\operatorname{Im}(\\bar w\\,dw)\n=uv|w|^2\\,d\\phi.\n\\]\nThus the ratio of the swept area increment to (198.17) is \\(uv/(p\\pi)\\), independent of phase. The\nnormalized recurrence from closest approach, \\(E=0\\), is\n\\[\n\\frac{\\mathcal N_K(E)}{\\mathcal N_{K,\\mathrm{total}}}\n=\\frac{1}{2\\pi a}\\int_0^E a(1-e\\cos t)\\,dt\n=\\frac{E-e\\sin E}{2\\pi}.\n\\qquad (198.18)\n\\]\nHere \\(E=2\\phi\\) up to the fixed\nanomaly shift. If the background assigns equal durations to equal\nreceiving count increments, (198.18) gives Kepler’s equation and the\nconstant areal recurrence of Kepler II. \\(\\square\\)\nThe count supplies a uniform areal read in the receiving phase, not a\nconstant angular rate about the focus. The physical clock relation is an\nexplicitly separate calibration.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#would-three-directions-do-as-well",
+  "href": "addenda/addendum-198-pi-before-radius.html#would-three-directions-do-as-well",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.6 Would three directions do as well?",
+  "text": "198.6 Would three directions do as well?\nIf I give every phase the complete \\(d\\)-direction comparison of (198.8), its\nconditional count is proportional to \\(s^{d/2}\\). For a noncircular ellipse \\(s\\) varies over an interval of positive\nvalues. The ratio of the swept area to this count is proportional to\n\\(s^{1-d/2}\\); it is constant exactly\nfor \\(d=2\\).\nI can ask an enclosing question without naming an orbit. Suppose I\npermit two conditional thresholds to replace one another provided their\nsum is retained. Require the combined count to survive every such\nreplacement. Write \\(g\\) for the count\nof one threshold with \\(g(0)=0\\).\nCompare \\((s,t)\\) with \\((s+t,0)\\). The requirement is\n\\[\ng(s+t)=g(s)+g(t).\n\\qquad (198.19)\n\\]\nTheorem 198.4 (redistribution selection). A\ncontinuous nonnegative \\(g\\) on the\nnonnegative reals satisfying (198.19) and \\(g(0)=0\\) has \\(g(s)=g(1)s\\). Among the positive\nthreshold-count families \\(C_d(s)\\) of\n(198.9) the only such family has \\(d=2\\).\nProof. Additivity fixes the value on nonnegative\nintegers and then on rationals; continuity gives the result on the\nnonnegative reals. Alternatively, monotonicity follows from\nnonnegativity and suffices. In (198.9), the comparison \\(C_d(2)=2C_d(1)\\) requires \\(2^{d/2}=2\\), hence \\(d=2\\). \\(\\square\\)\nI required the count to survive redistribution, not simply that the\nindividual threshold readings have a given marginal count. This\nrequirement is a particular enclosing comparison, not a consequence of\nthe cardinality of the Gaussian domain alone. The theorem does not\nassign a physical dimension to the world.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#what-fixes-the-complete-recurrence",
+  "href": "addenda/addendum-198-pi-before-radius.html#what-fixes-the-complete-recurrence",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.7 What fixes the complete recurrence?",
+  "text": "198.7 What fixes the complete recurrence?\nFor one fixed phase density \\(p\\),\nthe count in (198.17) integrated over a half-phase interval is \\(p\\pi^2 a\\). This is a linear scale read. It\nis not Kepler III.\nTo specify the phase density across a family of enclosures, use a\nreversible circular reference whose threshold equals the mean retained\nquadratic distinction:\n\\[\n\\frac1\\pi\\int_{\\phi_0}^{\\phi_0+\\pi}|w(\\phi)|^2d\\phi=a,\n\\qquad R=\\sqrt a.\n\\qquad (198.20)\n\\]\nThe shell count in (198.11) is \\(2\\pi\nR\\). The antipodal identification permits half that reference\nmeasure, \\(\\pi R\\). Specify a common\nnative phase resolution on these reference shells, so that the density\nof phase labels per radian is \\(p=R\\)\nin the dimensionless count normalization. The shell is a reference for\nphase counting, not the arc length of the anisotropic ellipse; a\nconstant density per unit ellipse arc would not give (198.17).\nTheorem 198.5 (complete shell–area count). With the\ncomparison of Theorem 198.3, the reference shell condition (198.20), and\n\\(p=\\sqrt a\\),\n\\[\n\\boxed{\n\\mathcal N_K=\\pi^2a^{3/2},\\qquad\n\\mathcal N_K^2=\\pi^4 a^3.}\n\\qquad (198.21)\n\\]\nProof. The admitted half-reference shell count is\n\\(\\pi R\\); the mean compatible\nreceiving label measure is \\(\\pi a\\).\nTheir product is just the integral in (198.17). Their product does not\ndepend on the eccentricity because the complete phase average (198.20)\ndepends only on \\(a\\). Squaring the\nproduct gives (198.21). \\(\\square\\)\nAt finite resolution the sum of the conditional label counts is the\nsize of the joint domain. It can be furnished with a complete reciprocal\nreturn by giving the distinct pairs a common cyclic order and admitting\none visit to each pair in that order. This is a construction of a\ncompatible return, not a proof that every actual recurrence is\ntransitive. A phase-only return, a different ordering with several\ncycles, or a different phase density across scales can read a different\nperiod.\nChoose common background ruler and clock units \\(\\ell_B,t_B>0\\), let \\(a_{\\rm phys}=\\ell_B a\\), and identify the\nperiod with the complete return count, \\(T=t_B\\mathcal N_K\\). Then\n\\[\n\\frac{T^2}{a_{\\rm phys}^3}\n=\\frac{t_B^2\\pi^4}{\\ell_B^3}.\n\\qquad (198.22)\n\\]\nThis recovers the Kepler III exponent and a dimensionless geometric\ncoefficient under the specified normalizations. The physical\ncoefficient, including a representation in terms of gravitational\nparameters, requires the background units. As in Addendum 158, I have\nnot recovered a physical force constant just from counting. A common\nshell resolution and the complete-return/clock comparison have supplied\nthe scale dependence.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#what-if-i-refuse-the-replacement",
+  "href": "addenda/addendum-198-pi-before-radius.html#what-if-i-refuse-the-replacement",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.8 What if I refuse the replacement?",
+  "text": "198.8 What if I refuse the replacement?\nRetain the original Gaussian weights instead of counting each new\nthreshold label once. Equation (198.12) then gives \\(1-e^{-s}\\) in place of \\(s\\) after normalization. In the selected\nfocus-referenced ellipse, the swept area still has a weight proportional\nto \\(s\\). Their ratio \\(s/(1-e^{-s})\\) is strictly increasing for\n\\(s>0\\): its derivative has\nnumerator \\(1-(1+s)e^{-s}>0\\). For a\nnoncircular ellipse it is not constant. So this change alone removes the\nequal-area timing.\nFor the circular family with reference shell density \\(\\sqrt a\\), the total becomes proportional\nto \\(\\sqrt a(1-e^{-a})\\). Its\nsmall-\\(a\\) behavior is \\(a^{3/2}\\), but its large-\\(a\\) behavior is \\(\\sqrt a\\). Holding the phase density fixed\ninstead would give total count proportional to \\(a\\) even with correct replacement. These\nare distinct enclosing comparisons of the same initial Gaussian\nlandscape.\nThe contrast is between what the receiving enclosure counts and which\nearlier multiplicity a description elects to carry. The prior\ncount cannot be attached as an extra weight to the new unit while\nretaining the same recurrence theorem.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#numerical-and-finite-comparison-checks",
+  "href": "addenda/addendum-198-pi-before-radius.html#numerical-and-finite-comparison-checks",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.9 Numerical and finite comparison checks",
+  "text": "198.9 Numerical and finite comparison checks\nThe accompanying checks count integer imbalance labels by the\nbinomial ratio, not by testing membership in a preassigned geometric\ndisk. For rational thresholds they compare integer binomial products\nexactly; the large-resolution calculations use floating-point logarithms\nand integer lattice counts. Shell measures use finite differences with\nwidths tending to zero. The following are dimensionless values at \\(s=1\\):\n\\(m\\)\nTwo-direction count\nCircumference estimate\nThree-direction count\nSurface estimate\n\n\n\n\n64\n3.078125\n6.540738\n4.119141\n13.048330\n\n\n256\n3.113281\n6.187500\n4.169189\n12.589844\n\n\n1024\n3.133789\n6.165087\n4.182892\n12.572897\n\n\n4096\n3.137939\n6.281250\n4.188221\n12.583496\n\n\n16384\n3.139221\n6.256238\n4.187958\n12.570880\n\n\nLimit\n3.141593\n6.283185\n4.188790\n12.566371\nFinite shell estimates need not converge monotonically. The code\nindependently compared expanded and symmetry-compressed exact integer\ncounts in 120 small-domain tests. For the phase experiment it estimates\nthe half-reference shell count from the same two-direction threshold\ncount, sets the number of equally spaced phase labels using common\nresolution, and assigns each label the lattice count up to\nfloating-point comparisons at the threshold \\(a(1-e\\cos E)\\). There are 16\nscale/eccentricity combinations at each resolution.\n\\(m\\)\nMax. normalized timing error\nMax. total relative error\nvs. (198.21)\nMax. spread across eccentricities /\nmean\n\n\n\n\n256\n0.00151742\n0.0466471\n0.0113546\n\n\n1024\n0.000377665\n0.0176749\n0.00261389\n\n\n4096\n0.0000985273\n0.00610978\n0.00136893\n\n\n16384\n0.0000249405\n0.00603248\n0.000786193\nFor \\(e=0.8\\), replacing the\nreceiving count by the inherited weight \\(1-e^{-s}\\) changes the normalized timing by\napproximately 0.004838, 0.042124 and 0.100036 at \\(a=0.1,1,4\\), respectively. These are errors\nof the mathematical counter-comparison, not discrepancies measured in\nplanetary orbits.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#area-before-radius",
+  "href": "addenda/addendum-198-pi-before-radius.html#area-before-radius",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "198.10 Area before radius",
+  "text": "198.10 Area before radius\nI have used the same primitive symmetric binary comparison to define\na Gaussian limit, threshold counts, shell counts, and the conditional\nareas of a quadratic closure. The new comparison makes distinctions that\nwere multiplicities at one boundary count as one at the next. The\nspherical and circular constants then arise as dimensionless measures;\nthe Keplerian recurrence is admitted by a particular complete shell–area\ncomparison. Not every multiplicity has these symmetries, and not every\nphase count has this closure.\nThe result does not make geometry the organizing agent, nor does it\nassign the direction or duration of a physical realization without a\nsustaining background. It identifies the additional comparisons under\nwhich one geometry and one recurrence can be read from the same\nunderlying multiplicity.\nπ need not begin as the ratio of a circumference to its\ndiameter. It can be read as the area of a symmetric two-direction\nmultiplicity landscape. Area comes before radius because enclosing\nmultiplicity comes before the distinctions through which it is\nrealized.",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "addenda/addendum-198-pi-before-radius.html#references-and-formal-verification",
+  "href": "addenda/addendum-198-pi-before-radius.html#references-and-formal-verification",
+  "title": "R²D Addendum 198 — π Before Radius",
+  "section": "References and formal verification",
+  "text": "References and formal verification\n[1] J. Wallis, Arithmetica Infinitorum (1656); the classical\nWallis product. Equations (198.1)–(198.10) give the specific\ncount-to-continuum argument here.\nR²D Part I (September 25, 2026); Addendum\n40, Addendum\n158, Addendum\n167, Addendum\n184, and Addendum\n189.\nThe accompanying Lean development contains 54 named theorems. It\nformalizes the native fiber and conditional counts, factorial and\nadjacent-ratio identities, the logarithmic telescope and tail bound,\nboth binomial/Wallis limits, the Gamma layer integral and coefficients,\nshell derivatives, redistribution linearity, the dimensional selection,\ninherited-weight nonadditivity, antipodal identification, oriented area\npairing, Kepler anomaly integration, and the conditional shell–area\nscale relationship. The count-to-continuum threshold convergence and\nproduct/layer-measure identification in Theorems 198.1–198.2 are proved\nin the manuscript, not mechanized end-to-end. The proof guide,\nindependent checks and axiom audit specify the verification scope.\nLean\nsource · Theorem\nindex · Verification\nrecord · Reproduction\nand scope",
+  "crumbs": [
+    "Addenda",
+    "<span class=\"chapter-title\">R²D Addendum 198 — π Before Radius</span>"
+  ]
+},
+{
+  "objectID": "formal-verification.html#π-before-radius",
+  "href": "formal-verification.html#π-before-radius",
+  "title": "Formal Verification",
+  "section": "π before radius",
+  "text": "\nπ before radius\nAddendum 198\nconstructs a Gaussian multiplicity landscape from finite symmetric\nbinary counts, replaces inherited weights by receiving-boundary\nthreshold labels, and develops circular, spherical, and conditional\nKeplerian shell–area comparisons.\nThe Lean\nproject verifies finite classification-fiber counts, the\nbinomial/Wallis limit, logarithmic tail bounds, Gamma coefficient\nidentities, shell derivatives, selection of two comparison directions,\ninherited-weight nonadditivity, oriented area pairing, anomaly\nintegration, and the conditional cubic scale identity. Lean 4.19.0 and\npinned Mathlib checked 54 named theorems and nine examples. The\ndependency audit found only standard Lean axioms.\nThe full threshold Riemann-sum convergence and product/layer-measure\nidentification are proved in the manuscript, not mechanized end-to-end.\nThe physical ruler/clock mapping and shell and return premises remain\nexplicit conditions.\nLean\nsource · Theorem\nindex · Verification\nrecord · Reproduction\nand scope\n",
+  "crumbs": []
+}
 ]
