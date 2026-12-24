@@ -164,6 +164,14 @@ The [Lean project](https://github.com/r2dscience/r2d-lean/tree/705575c5b30f3a389
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/R2D201.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/705575c5b30f3a3899a3a724cf1000caea675650/Addendum201/README.md)
 
+## Recursive replacement before gravitational entropy
+
+[Addendum 202](addenda/addendum-202-recursive-replacement-before-gravitational-entropy.md) distinguishes the preservation of complete multiplicity ratios from recursive reclassification at the receiving boundary. Shared background symmetry alone does not ensure continuation neutrality. A quantitative bound establishes asymptotic suppression, while a common admissible continuation for every native joint realization guarantees exact receiving count neutrality under the specified replacement identity. The receiving logarithmic comparison inherits the native count limit of Addenda 198–200 without requiring equal or independent excess continuations.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/d63a285a5b0bedf89677711048eaa0d77b2da1c3/Addendum202) verifies five principal counting theorems through 18 new named theorems and nine examples. Independent checks cover 370,356 compatible cyclic pairs, 63 exact ratios, 224 joint-domain cases and all 64 two-by-three relations. The Addendum 200 dependency is unchanged. The physical horizon's native comparison domain, full joint coverage, receiving identity, common physical calibration and absolute entropy reference remain explicit conditions.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/d63a285a5b0bedf89677711048eaa0d77b2da1c3/Addendum202/R2D202.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/d63a285a5b0bedf89677711048eaa0d77b2da1c3/Addendum202/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/d63a285a5b0bedf89677711048eaa0d77b2da1c3/Addendum202/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/d63a285a5b0bedf89677711048eaa0d77b2da1c3/Addendum202/README.md)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
