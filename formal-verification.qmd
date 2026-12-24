@@ -138,6 +138,16 @@ The full threshold Riemann-sum convergence and product/layer-measure identificat
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/R2D198.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/7df2d7c1987d4a67e48a3d944b080626c4bbcc4a/Addendum198/README.md)
 
+## What does π count in physics?
+
+[Addendum 199](addenda/addendum-199-what-does-pi-count-in-physics.md) compares the complete shell count with the projected receiving count on one primitive multiplicity landscape. It establishes an exact finite projection identity, selects three independent comparisons by projected redistribution, and selects quadratic symmetry by reference exchange. The common native resolution gives the quarter; doubled longitudinal resolution gives the eighth.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199) verifies the binomial projection, coefficient and shell identities, Schur completion, symmetric-form selection, calibrated gravitational and radiation coefficient identities, exact finite-cycle variance, and the complete thermal integral yielding $\\pi^4/15$. Lean 4.19.0 and pinned Mathlib checked 57 named theorems and 12 examples; the dependency audit found only standard Lean axioms. Independent tests cover 75 exact projected sets and 519 positive-definite quadratic reference comparisons.
+
+The full lattice-to-continuum threshold limit, determinant-to-measure and direction-cosine identifications, and the independent cyclic Parseval derivation are manuscript arguments. The physical identification of projected horizon count with log multiplicity remains open, as do the particular physical calibrations stated in the text.
+
+[Lean source](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/R2D199.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/eb94f22d15640e46981fb717685d6d7ca3a6622a/Addendum199/README.md)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
