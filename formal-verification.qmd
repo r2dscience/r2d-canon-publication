@@ -196,6 +196,16 @@ The [Lean project](https://github.com/r2dscience/r2d-lean/tree/684139f099e9d542a
 
 [Lean source](https://github.com/r2dscience/r2d-lean/blob/684139f099e9d542a7f6f31849d8d912deff274a/Addendum205/R2D205.lean) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/684139f099e9d542a7f6f31849d8d912deff274a/Addendum205/Index.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/684139f099e9d542a7f6f31849d8d912deff274a/Addendum205/Verification.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/684139f099e9d542a7f6f31849d8d912deff274a/Addendum205/README.md)
 
+## π before geometry
+
+[Addendum 206](addenda/addendum-206-pi-before-geometry.md) begins with sixteen assignments. Six give the middle reading. Two independent copies supply the first comparison in the example. Increasing the number of places gives nested rational intervals whose unique common value is π. Which changes of reference make the area of the available readings equal to that number?
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206) checks two distinct results. Mixed reversal selects the quadratic count on doubled marks, and three calibrations remove the remaining parity freedom on the integer lattice. For two bounded contrasts under the stated symmetries, a nonidentity reversible exchange that preserves pooling and fixes a two-to-one mixture selects the disk. Theorem 206.7 identifies its area with the binary count limit.
+
+The audit covers 113 named theorems and supporting lemmas in ten modules. All ten regression examples passed. Separate exact arithmetic checks reproduce the finite bounds. The manuscript gives the polygon argument and the physical interpretation of repeated occupancy.
+
+[Count and area theorem](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/R2D206/Identification.lean) · [Proof index](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/PROOFS.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/verification/run.txt) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/verification/axioms.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/README.md) · [Print edition](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/text/R2D-Addendum-206-Pi-Before-Geometry.pdf)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
