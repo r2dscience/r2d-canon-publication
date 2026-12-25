@@ -206,6 +206,16 @@ The audit covers 113 named theorems and supporting lemmas in ten modules. All te
 
 [Count and area theorem](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/R2D206/Identification.lean) · [Proof index](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/PROOFS.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/verification/run.txt) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/verification/axioms.txt) · [Reproduction and scope](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/README.md) · [Print edition](https://github.com/r2dscience/r2d-lean/blob/fdf055673c3148617b3a37a3c8f613e6e07d1465/Addendum206/text/R2D-Addendum-206-Pi-Before-Geometry.pdf)
 
+## Occupancy before observation
+
+[Addendum 207](addenda/addendum-207-occupancy-before-observation.md) asks which distinctions an observer can recover from a succession of closures. Two catalogs of three orbits have identical pair counts and the same mean triangle area. Every triangle area in one catalog is absent from the other. Retaining which readings belonged to the same occurrence recovers the joint counts. For the stated pair counts, a single additional total of squared areas also determines the distribution.
+
+The [Lean project](https://github.com/r2dscience/r2d-lean/tree/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207) proves the recovery criterion, the history counts and Wallis bounds, and the exact range of parity and reversal readings under the stated positivity and symmetry conditions. With every smaller state fixed to the normalized identity, the two means fill a disk for three peers and a square for four. Theorem 207.10 gives the sharp error in estimating the three-peer area variance from a reversal reading.
+
+The audit covers 160 named theorems and supporting lemmas in 13 modules, including four adaptations of Addendum 206. All 22 regression examples passed. The manuscript gives the complex-state interpretation, continuous grid limit, translation argument and physical readings.
+
+[Recovery test](https://github.com/r2dscience/r2d-lean/blob/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207/R2D207/Catalogs.lean) · [Variance bound](https://github.com/r2dscience/r2d-lean/blob/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207/R2D207/Inference.lean) · [Proof index](https://github.com/r2dscience/r2d-lean/blob/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207/PROOFS.md) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207/verification/run.txt) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/a83942f7332ae4f159e7e1fda97058310189b4a8/Addendum207/verification/axioms.txt)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
