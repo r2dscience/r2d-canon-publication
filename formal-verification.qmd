@@ -496,6 +496,26 @@ The formal arguments concern the stipulated comparisons. The muscle measurements
 
 [Proof guide](https://github.com/r2dscience/r2d-lean/blob/e06adadb73f1f59fc1a6c9cc1ae00275ea0549a5/Addenda233-235/PROOFS.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/e06adadb73f1f59fc1a6c9cc1ae00275ea0549a5/Addenda233-235/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/e06adadb73f1f59fc1a6c9cc1ae00275ea0549a5/Addenda233-235/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/e06adadb73f1f59fc1a6c9cc1ae00275ea0549a5/Addenda233-235/verification/clean-run.txt) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/e06adadb73f1f59fc1a6c9cc1ae00275ea0549a5/Addenda233-235/SHA256SUMS)
 
+## The form of an atomic orbital
+
+**[Addendum 236 · The Angular Form of an Atomic Orbital](addenda/addendum-236-the-angular-form-of-an-atomic-orbital.md)**
+
+A zero of one axial contribution at the magic angle allows the crystal doublet to retain up to one third of the total weight. Opposite signed occupancy differences give a normalized angular partition for every order before the cap fraction is assigned an angle.
+
+The two modules verify the ordered counts, both angular scans and normalization at every angular order, including the poles. The physical assignment of the manganese spectra and the identification with spherical harmonics are given in the text.
+
+[Partition](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/Partition.lean) · [Contrasts](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/Contrasts.lean) · [Proof map](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/PROOFS.md) · [68 named theorems](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/verification/theorems.csv) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/verification/run.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum236/verification/checks.txt)
+
+**[Addendum 237 · The Radial Form of an Atomic Orbital](addenda/addendum-237-the-radial-form-of-an-atomic-orbital.md)**
+
+The hydrogenic $2s$ and $2p$ states have different radial nodes and the same reciprocal mean length $4a$. The separate weights, common totals and two-mark comparison determine a common replacement rule. Its incidence counts lead to the inverse-count term and a radial difference equation.
+
+The five modules verify the finite replacement and incidence identities, separation of angular orders, the polynomial solution at every radial order, the moment calculation and the independent tests for preservation of radial change. The manuscript supplies the analytic arguments and length calibration.
+
+The [supplement](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/supplement-237-common-response-and-radial-node.md) constructs a comparison with the same ground profile and both second-shell responses but a different positive radial node. Its integrals are checked symbolically.
+
+[Edits](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/Edits.lean) · [Lifts](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/Lifts.lean) · [Channels](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/Channels.lean) · [Shell](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/Shell.lean) · [Routes](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/Routes.lean) · [Proof map](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/PROOFS.md) · [70 named theorems](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/verification/theorems.csv) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/verification/run.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/verification/checks.txt) · [Supplement calculation](https://github.com/r2dscience/r2d-lean/blob/92fd1b58e3ff5b436611f06dcc121b2bb049f0da/Addendum237/tests/check_doublet.py)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
