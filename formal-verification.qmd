@@ -552,6 +552,20 @@ The [shared Lean 4.19.0 project](https://github.com/r2dscience/r2d-lean/tree/bee
 
 [Proof guide](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/PROOFS.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/verification/clean-run.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/verification/examples.txt) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/beedd632551a0f31c8a2ea2f885f21a2ef05dacc/Addenda239-241/SHA256SUMS)
 
+## The Incompatibility of Quantum and Gravitational Readability
+
+**[Addendum 242 · The Incompatibility of Quantum and Gravitational Readability](addenda/addendum-242-the-incompatibility-of-quantum-and-gravitational-readability.md)**
+
+Suppose two quantum energy spacings count enclosing and local cycles under one calibration. If both measurements span the same number of occupation steps, their ratio recovers the directed recurrence even when the observer never sees an enclosing return. A gravitational readability horizon excludes that joint reading for the same observer.
+
+For a readable positive ratio of energy changes, the observer can recover the recurrence exactly when the relative number of occupation steps is readable. Two histories from Addendum 241 give the same sequence of energy readings at every test while their recurrence ratios differ by a factor of two.
+
+[Calibration](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/Calibration.lean) · [Incompatibility](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/Horizon.lean) · [Relative step counts](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/Comparison.lean) · [Occupation and spacing](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/QuantumSpacingAndRecurrence.lean) · [Allowed occupations](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/Selection.lean) · [Area and energy](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/lean/Connection.lean)
+
+Six modules contain 67 named theorems for Addendum 242. Two unchanged modules supply 34 theorems from Addendum 241. The [Lean 4.19.0 project](https://github.com/r2dscience/r2d-lean/tree/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242) records the cycle assignments and the assumptions about available measurements.
+
+[Proof guide](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/PROOFS.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/verification/clean-run.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/verification/examples.txt) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/607a51772607d5fb50c92d391a8e132f1472402a/Addendum242/SHA256SUMS)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
