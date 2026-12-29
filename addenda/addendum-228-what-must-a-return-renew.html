@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-dfb7294178e50a4d3bfd1a2e2241681e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-63a300ac569fd47d2855442b5126d860.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -107,18 +107,6 @@ window.Quarto = {
 };
 </script>
 
-<style id="canon-layout">
-@media screen {
-  #quarto-document-content { min-width: 0; overflow-wrap: anywhere; }
-  #quarto-document-content .math.display { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
-  #quarto-document-content mjx-container[display="true"] { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: .2em; }
-  #quarto-document-content .canon-table { max-width: 100%; overflow-x: auto; margin-bottom: 1rem; }
-  #quarto-document-content .canon-table table { margin-bottom: 0; }
-  #quarto-document-content .canon-table td, #quarto-document-content .canon-table th { overflow-wrap: normal; }
-  #quarto-document-content .canon-table a { overflow-wrap: anywhere; }
-  #quarto-document-content .btn { white-space: normal; }
-}
-</style>
 </head>
 
 <body class="nav-sidebar floating quarto-light">
@@ -1290,6 +1278,26 @@ window.Quarto = {
   <a href="../addenda/addendum-242-the-incompatibility-of-quantum-and-gravitational-readability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 242 — The Incompatibility of Quantum and Gravitational Readability</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-243-enclosing-multiplicity-in-quantum-gravity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 243 — Enclosing Multiplicity in Quantum Gravity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-244-the-ontological-priority-of-enclosing-multiplicity.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 244 — The Ontological Priority of Enclosing Multiplicity</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-245-the-absolute-shtuka-and-the-arithmetic-of-recursive-replacement.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 245 — The Absolute Shtuka and the Arithmetic of Recursive Replacement</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../addenda/addendum-246-the-universality-of-enclosure-and-the-limits-of-mathematical-unification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R²D Addendum 246 — The Universality of Enclosure and the Limits of Mathematical Unification</span></a>
+  </div>
+</li>
       </ul>
   </li>
     </ul>
@@ -1481,7 +1489,7 @@ R_J=\left(\frac{N}{\prod_{i\in J}r_i}\right)^2.
 </section>
 <section id="four-and-five-switches" class="level2">
 <h2 class="anchored" data-anchor-id="four-and-five-switches">228.9. Four and five switches</h2>
-<div class="canon-table"><table class="caption-top table">
+<table class="caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: right;"><span class="math inline">\(N\)</span></th>
@@ -1516,7 +1524,7 @@ R_J=\left(\frac{N}{\prod_{i\in J}r_i}\right)^2.
 <td style="text-align: right;"><span class="math inline">\(4\)</span></td>
 </tr>
 </tbody>
-</table></div>
+</table>
 <p>For four switches, inverting one factor gives <span class="math inline">\(9/4\)</span> or <span class="math inline">\(256/81\)</span>. Inverting two or more gives a product below one. Exactly one of the eight assignments survives the whole-count test. The second row completes one pattern from 32. The next pattern begins with <span class="math inline">\(72,27,243/4\)</span> and fails.</p>
 <p>For five switches let <span class="math inline">\(a\)</span> count inversions among the two factors <span class="math inline">\(5/2\)</span> and <span class="math inline">\(c\)</span> among the two factors <span class="math inline">\(2\)</span>. Equation (228.13) gives the positive square root <span class="math inline">\(5^{1-a}2^{a-c}\)</span>. Integrality requires <span class="math inline">\(a\leq1\)</span> and <span class="math inline">\(c\leq a\)</span>. The choices <span class="math inline">\((a,c)=(0,0),(1,0),(1,1)\)</span> have multiplicities <span class="math inline">\(1,2,4\)</span> and products <span class="math inline">\(25,4,1\)</span>, respectively. Seven of sixteen assignments survive.</p>
 <p>In the last row each successive pattern is obtained by multiplying the displayed counts by a power of four. Its first step decreases the count on every repetition. This establishes the failure of a local sign inference from repeatability of the entire pattern.</p>
@@ -1535,7 +1543,7 @@ R_J=\left(\frac{N}{\prod_{i\in J}r_i}\right)^2.
 <section id="formal-verification" class="level2">
 <h2 class="anchored" data-anchor-id="formal-verification">Formal verification</h2>
 <p>The six Lean 4.19.0 modules contain 91 named theorems. The infimum comparison is proved for ordered maps satisfying the stated division relation. The graph results compare positive ratios by whole products, including the lower-bound test.</p>
-<div class="canon-table"><table class="caption-top table">
+<table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
 <col style="width: 50%">
@@ -1564,7 +1572,7 @@ R_J=\left(\frac{N}{\prod_{i\in J}r_i}\right)^2.
 <td style="text-align: left;">Switches, Experiments</td>
 </tr>
 </tbody>
-</table></div>
+</table>
 <p>Passage to logarithmic coordinates, scaling to an arbitrary real lower bound and the identification of a particular physical requirement are treated in the text.</p>
 
 
