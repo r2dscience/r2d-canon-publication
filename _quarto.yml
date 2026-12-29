@@ -255,4 +255,9 @@ format:
     include-in-header:
       text: |
         \usepackage{mathtools}
+        \usepackage{needspace}
+        \makeatletter
+        \renewcommand*{\@pnumwidth}{3em}
+        \renewcommand*{\@tocrmarg}{3.7em}
+        \makeatother
         \DeclareOldFontCommand{\rm}{\normalfont\rmfamily}{\mathrm}
