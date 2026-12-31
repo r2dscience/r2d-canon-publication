@@ -1,0 +1,30 @@
+name: Verify and stage the complete canon PDF through Addendum 259
+on:
+  push:
+    branches: [canon-build-pdf-259]
+    paths:
+      - 'canon.pdf.part-*'
+      - '.github/workflows/assemble-259.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble the two publication files and verify the PDF against the local build
+        run: |
+          set -euo pipefail
+          cat canon.pdf.part-00 canon.pdf.part-01 > r2d-canon-and-addenda.pdf
+          echo '4ed65c9decbdaf7728f516f90b0eca0ac9e4366b31106de03cf326287c5ce165  r2d-canon-and-addenda.pdf' | sha256sum -c -
+          test "$(git hash-object r2d-canon-and-addenda.pdf)" = cab4ba18d846351133282b9093f34032857762ce
+      - name: Stage the verified PDF on the build branch
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -- canon.pdf.part-00 canon.pdf.part-01
+          git add r2d-canon-and-addenda.pdf
+          git commit -m 'Stage the verified 5,608-page canon and addenda through 259'
+          git push origin HEAD:refs/heads/canon-build-pdf-259
