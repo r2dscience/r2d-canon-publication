@@ -708,6 +708,16 @@ At every interior digit depth, an exchange fixes the finite reference flag exact
 
 [Theorem index](https://github.com/r2dscience/r2d-lean/blob/035fd11a4806d7c513198fad3243cdb047197069/Addenda251-258/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/035fd11a4806d7c513198fad3243cdb047197069/Addenda251-258/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/035fd11a4806d7c513198fad3243cdb047197069/Addenda251-258/verification/verification.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/035fd11a4806d7c513198fad3243cdb047197069/Addenda251-258/verification/examples.txt) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/035fd11a4806d7c513198fad3243cdb047197069/Addenda251-258/SHA256SUMS)
 
+## From Boltzmann to the Absolute Shtuka
+
+**[Addendum 259 · From Boltzmann to the Absolute Shtuka](addenda/addendum-259-from-boltzmann-to-the-absolute-shtuka.md)** · December 30, 2026
+
+One four-position replacement describes both a switch reversal and the action of Frobenius at 7 on two pairs of roots. A detector reading the second sign and one reading whether the signs agree have the same distribution of complete histories under uniform initialization. Under the stated chart laws, exchanging just two positions can distinguish their reference flags and recover the partition.
+
+The [Lean 4.19.0 project](https://github.com/r2dscience/r2d-lean/tree/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259) checks 150 named theorems and supporting lemmas. The [main results](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/R2D/MainResult.lean) concern the finite reference used by the proposed absolute shtuka. The [proof guide](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/PROOFS.md) identifies the inputs from the chart laws and classical reciprocity.
+
+[Illustrated PDF](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/R2D-Addendum-259.pdf) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/verification/axioms.txt) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/verification/verification.txt) · [Independent checks](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/verification/examples.txt) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/cf997fd6e1cea2fe7ec9f2a24154399a4b458924/Addendum259/SHA256SUMS)
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
