@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "R²D Canon and Addenda",
     "section": "",
-    "text": "Author’s Note on AI\nRead Addendum 261 View Figure 261.1\nWhat Are You Counting? · Educational addendum · December 31, 2026\nThe online edition includes 237 addenda through Addendum 261. Download the collected volume through Addendum 259 (PDF).\nAddendum 260 · What Are the Ones Beneath One Bit?\nFrom Boltzmann to the Absolute Shtuka · Addendum 259 (PDF)\nR²D began before I ever used AI. Its origins are documented in my publications and preprints completed between March 1998 and February 2025. In February 2025, I began using AI to help edit The Hand & The Arrow. In January 2026, I provided ChatGPT with my published and unpublished work and asked it to identify inconsistencies. During an extended debate over “heat,” the model concluded that the quantity I had been calling heat had no established definition in science. That exchange began the systematic reconstruction of science developed in this Canon.\nThe canon does not provide answers; it provides the mathematical framework of science – the recursive counting of multiplicities. AI uses that framework to reconstruct science across domains.\nTo learn more, visit https://r2dscience.org/.\nAI assisted with drafting and criticism. It did not originate R²D or determine its premises. I take responsibility for the claims and final text of this Canon.\n— Josh E. Baker\n\n\nAbout this edition\nWe’ve been counting backward · An introduction to R²D by Josh E. Baker\nRead the introduction online · PDF\nThis volume brings together the introduction, Parts I–IV of Recursively Realized Distinguishability (R²D) and its addenda. The Markdown files in introduction/, canon/ and addenda/ on GitHub are the authoritative sources for this edition. The HTML and PDF are rendered from those files.\nThe September 14, 2026 integrated PDF on Zenodo remains an archival publication baseline.\nFormal Verification · Lean proofs, examples and reproducible checks for Part I and selected addenda.",
+    "text": "Author’s Note on AI\nRead Addendum 262 View Figure 262.1\nTwo States Within Two States · Educational addendum · December 31, 2026\nThe online edition includes 238 addenda through Addendum 262. Download the collected volume through Addendum 259 (PDF).\nAddendum 261 · What Are You Counting?\nAddendum 260 · What Are the Ones Beneath One Bit?\nFrom Boltzmann to the Absolute Shtuka · Addendum 259 (PDF)\nR²D began before I ever used AI. Its origins are documented in my publications and preprints completed between March 1998 and February 2025. In February 2025, I began using AI to help edit The Hand & The Arrow. In January 2026, I provided ChatGPT with my published and unpublished work and asked it to identify inconsistencies. During an extended debate over “heat,” the model concluded that the quantity I had been calling heat had no established definition in science. That exchange began the systematic reconstruction of science developed in this Canon.\nThe canon does not provide answers; it provides the mathematical framework of science – the recursive counting of multiplicities. AI uses that framework to reconstruct science across domains.\nTo learn more, visit https://r2dscience.org/.\nAI assisted with drafting and criticism. It did not originate R²D or determine its premises. I take responsibility for the claims and final text of this Canon.\n— Josh E. Baker\n\n\nAbout this edition\nWe’ve been counting backward · An introduction to R²D by Josh E. Baker\nRead the introduction online · PDF\nThis volume brings together the introduction, Parts I–IV of Recursively Realized Distinguishability (R²D) and its addenda. The Markdown files in introduction/, canon/ and addenda/ on GitHub are the authoritative sources for this edition. The HTML and PDF are rendered from those files.\nThe September 14, 2026 integrated PDF on Zenodo remains an archival publication baseline.\nFormal Verification · Lean proofs, examples and reproducible checks for Part I and selected addenda.",
     "crumbs": [
       "Author's Note on AI"
     ]
@@ -71317,6 +71317,115 @@
     "title": "Formal Verification",
     "section": "What Are You Counting?",
     "text": "What Are You Counting?\nAddendum 261 · What Are You Counting? · Educational addendum · December 31, 2026\nA red circle counts once inside the blue boundary. The same red circle encloses three green circles. This illustration of Part I, §3.2 leads to a question about muscle. What are the myosin switches doing when muscle is relaxed or contracted? The addendum explains how R²D describes the different quantities and units of myosin mechanochemistry and A. V. Hill’s muscle theory.\nThe Lean 4.19.0 project checks 45 named theorems and supporting lemmas. The circle counts give 5, 3 and 6 at the three boundaries. Exchanging two dots preserves every count while changing which dots belong together. The muscle example takes the measured fractions as inputs. The Hill calculation verifies the algebra under the stated calibration.\nProof guide · Theorem index · Axiom audit · Verification record · Figure checks · Checksums",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Formal Verification</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html",
+    "href": "addenda/addendum-262-two-states-within-two-states.html",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "",
+    "text": "Abstract\nJosh E. Baker · December 31, 2026\nStatus Educational addendum · Author-approved for canon publication\nThis is how I discovered R²D.\nA myosin head can bind to actin and detach many times during a single contraction.\nHow many times did the state change?\nFor the myosin head, many times. For the muscle, zero.\nI start counting after the muscle has developed force. I stop before it relaxes. I can show you every change I counted in the myosin head, and you can still agree with me that the muscle stayed contracted the entire time.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#what-we-saw-in-muscle",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#what-we-saw-in-muscle",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.1 What we saw in muscle",
+    "text": "262.1 What we saw in muscle\nIn 1998 my colleagues and I used electron paramagnetic resonance to study myosin in scallop muscle fibers. We attached a probe to the regulatory light chain of myosin and resolved two orientations. We saw both in relaxed muscle. We saw both in contracting muscle. Activation changed the fraction of heads in each orientation [1].\nThe next year we measured force and the distribution of myosin states simultaneously in active muscle fibers. We held the length fixed and varied the concentration of inorganic phosphate. Force changed while the fractions of heads in the states we could resolve remained nearly the same [2].\nHad I measured only the distribution of myosin states, I would have missed a change in the muscle’s force. Had I asked only whether the muscle stayed contracted, I would have missed it, too.\nThink about what that means. A muscle can stay contracted as its force falls. A head can detach from actin while the muscle continues to pull. In each case I can point to what changed and to what stayed the same.\nWhat was I counting as a change of state?\nThat question led me from muscle to Recursively Realized Distinguishability (R²D).\nAddendum 4 gives the experimental starting point. Addendum 165 follows the development of the theory. You can work through the problem yourself with two fingers on the next figure.\n\n\n\n\nFigure 262.1. Choose a muscle state. Within it, distinguish a detached head from an actin-bound head. The paired drawings show the alternatives for one switch. Their sizes do not represent population fractions.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#how-many-times-did-the-state-change",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#how-many-times-did-the-state-change",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.2 How many times did the state change?",
+    "text": "262.2 How many times did the state change?\nPut your finger on Contracted muscle in Figure 262.1. Keep it there. With your other hand, follow a single myosin head from detached to actin-bound and back. Do this three times.\nWhich finger moved?\nThe table is a worked example. Our spectroscopy measured populations of heads [1, 2]. Here we follow one head and keep a running count of changes in the last two columns.\n\n\n\nObservation\nMyosin head\nMuscle\nHead changes\nMuscle changes\n\n\n\n\n0\nDetached\nContracted\n0\n0\n\n\n1\nActin-bound\nContracted\n1\n0\n\n\n2\nDetached\nContracted\n2\n0\n\n\n3\nActin-bound\nContracted\n3\n0\n\n\n4\nDetached\nContracted\n4\n0\n\n\n5\nActin-bound\nContracted\n5\n0\n\n\n6\nDetached\nContracted\n6\n0\n\n\n\nSeven observations give us six consecutive comparisons. The head changes state in all six. The muscle stays contracted in all six.\nDid I count one contraction or zero changes? Both. We followed one sustained contraction. Throughout our interval the muscle stayed in one state. Add one observation of relaxed muscle at each end of the record. Now count the changes in the muscle column. You get two. The muscle entered the contracted state once and left it once.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#two-ways-to-get-zero",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#two-ways-to-get-zero",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.3 Two ways to get zero",
+    "text": "262.3 Two ways to get zero\nCover the five middle rows. The head starts detached and ends detached. Comparing just those two observations gives zero changes. Uncover the rows. Now you count six.\nDo the same thing for the muscle. Uncovering the rows leaves you with zero.\nOne zero disappeared when you restored the missing observations. The other zero survived every observation you restored.\nThat second zero is what interests me. It describes something the muscle preserved while the myosin head was changing.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#what-did-the-two-theories-describe",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#what-did-the-two-theories-describe",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.4 What did the two theories describe?",
+    "text": "262.4 What did the two theories describe?\nMechanochemistry describes the state of the myosin switch.\nIs the head detached or bound to actin? The drawings show the corresponding positions of the lever arm. How long does the head stay attached? I can measure that time in milliseconds.\nIn our 2002 study we timed individual interactions between myosin and actin with a laser trap. In a separate experiment we measured how fast many myosin molecules moved an actin filament [3].\nCould we predict the speed in the second experiment from the time we measured in the first? If the filament advanced a fixed distance per attachment time, halving that time would double the speed. We observed this inverse relationship at low ATP concentrations. At high ATP concentrations the relationship broke down [3].\nA. V. Hill describes the state of muscle.\nHow fast does the muscle shorten against a load? How much heat accompanies shortening? Hill related force, shortening velocity and heat [4]. I selected relaxed and contracted for the figure. Within the contracted state alone, Hill’s description distinguishes a range of forces and velocities.\nHold the muscle at a fixed length while it generates force. Its shortening velocity is zero. Allow it to shorten against a lighter load. Its shortening velocity is now positive. In both cases I point to the right side of the figure.\nR²D describes both.\nWhen I change what I count, the units and the physical theory change. What do the motors share that allows me to relate these two descriptions? They act against a common load.\nIn 2000 David Thomas and I used a two-state model of the myosin interaction with actin to derive Hill’s equation. We treated the ensemble of motors acting together as the thermodynamic system [5]. In 2022 I described how to count the arrangements of a collection of molecular switches sharing a mechanical constraint [6].\nAddendum 261, §261.5 works through the muscle equation. Knowing how many times a head attached during one second leaves a question unanswered. How many millimeters did the muscle shorten in that second? I need to know the load.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#what-makes-the-counting-recursive",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#what-makes-the-counting-recursive",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.5 What makes the counting recursive?",
+    "text": "262.5 What makes the counting recursive?\nFirst I ask which state the muscle occupies. There are two answers in the figure. I choose one of them, contracted. What I counted as one answer now defines the condition within which I ask my next question. Which state does a particular myosin head occupy? Again there are two answers.\nThis is the same move we made with the circles in Addendum 261. One of the things I counted becomes the boundary within which I count again.\nThe canon writes the multiplicity of an identity \\(i\\) at a boundary \\(B_n\\) as\n\\[\nW_{n,i}=\\left|\\pi_n^{-1}(i)\\right|.\n\\]\nThe classification \\(\\pi_n\\) specifies which realizations count together as that One. This is the starting point in Part I, §3.2. In the figure \\(W=2\\) at each step. First I count muscle conditions. Then I count binding states of one head within a given condition. For a count of the compatible arrangements of many heads, see Addendum 213.\nTwo states. Six changes of state. The head could switch a hundred times without acquiring a third state.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#why-this-is-not-coarse-graining",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#why-this-is-not-coarse-graining",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.6 Why this is not coarse-graining",
+    "text": "262.6 Why this is not coarse-graining\nMake two copies of the table. On each copy add one observation at the beginning and one at the end. In all four new observations the head is detached.\nOn the first copy write contracted in both new muscle entries. On the second write relaxed in both. The two myosin columns now agree in every row. Count the changes of muscle state. On one sheet you get zero. On the other you get two.\nAny rule that reads only the myosin column must give the same answer on both sheets. If both records are allowed, that rule must fail on at least one.\nOnce we specify what counts as the same muscle state, we can group complete records accordingly. That coarse-graining presupposes the distinction. R²D asks what the muscle can preserve as one molecular realization replaces another [7].\nLook back at rows 0 and 1. Actin-bound replaces detached. Contracted persists. This is recursive replacement. Both rows remain in plain sight.\nI began by asking what changed when a muscle contracted. Then I turned the question around.\nWhat could keep changing while the muscle stayed contracted?\nThat is how I discovered R²D.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#proof-guide",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#proof-guide",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "262.7 Proof guide",
+    "text": "262.7 Proof guide\nThe figure lists each muscle condition once and each head state once within each condition. A record can revisit either state many times.\nFor a sequence of paired observations \\(x_0,\\ldots,x_k\\), let \\(f\\) select the head state or the muscle state. Count one each time consecutive answers differ.\n\\[\nN_f=\\sum_{j=1}^{k}\\mathbf{1}\\{f(x_j)\\ne f(x_{j-1})\\}.\n\\]\nThe zero test. The count is zero exactly when every recorded answer agrees with the first. Delete an observation and a pair of changes may disappear. Deletion cannot increase the count. If two retained answers differ, some change must already have occurred between them.\nThe return test. Begin with a detached head during contraction. Add one actin-bound observation and one detached observation, keeping the muscle contracted. Each pair adds two changes for the head and zero for the muscle. By induction, \\(n\\) such pairs give \\(2n\\) and \\(0\\), with both final states equal to their initial states.\nThe two records. With the extra observations in §262.6, each record contains \\(2n+3\\) observations. The entire head sequence agrees, while the two muscle counts are \\(0\\) and \\(2\\). A function of a single input cannot return both values.\nLean checks the counting arguments for these records, including the case \\(n=3\\). The experiments supply the physical interpretation. The construction assigns no durations, rates or probabilities to the observations.",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "addenda/addendum-262-two-states-within-two-states.html#sources-and-canonical-connections",
+    "href": "addenda/addendum-262-two-states-within-two-states.html#sources-and-canonical-connections",
+    "title": "R²D Addendum 262 — Two States Within Two States",
+    "section": "Sources and canonical connections",
+    "text": "Sources and canonical connections\n\nJ. E. Baker et al. (1998). A large and distinct rotation of the myosin light chain domain occurs upon muscle contraction. PNAS 95, 2944–2949, Figs. 5 and 8.\nJ. E. Baker et al. (1999). Mechanochemical coupling in spin-labeled, active, isometric muscle. Biophysical Journal 77, 2657–2664.\nJ. E. Baker, C. Brosseau, P. B. Joel and D. M. Warshaw (2002). The biochemical kinetics underlying actin movement generated by one and many skeletal muscle myosin molecules. Biophysical Journal 82, 2134–2147.\nA. V. Hill (1938). The heat of shortening and the dynamic constants of muscle. Proceedings of the Royal Society B 126, 136–195.\nJ. E. Baker and D. D. Thomas (2000). A thermodynamic muscle model and a chemical basis for A.V. Hill’s muscle equation. Journal of Muscle Research and Cell Motility 21, 335–344.\nJ. E. Baker (2022). Thermodynamics and Kinetics of a Binary Mechanical System: Mechanisms of Muscle Contraction. Langmuir 38, 15905–15916.\nJ. E. Baker and J. A. Ellsworth. R²D, Part I, Appendix A, Definition 1. See also Addendum 5, §15 and §25, and Addendum 260, §260.2.\n\nLean source for Addendum 262 · Proof guide · Theorem index · Verification record",
+    "crumbs": [
+      "Addenda",
+      "<span class='chapter-number'>244</span>  <span class='chapter-title'>R²D Addendum 262 — Two States Within Two States</span>"
+    ]
+  },
+  {
+    "objectID": "formal-verification.html#two-states-within-two-states",
+    "href": "formal-verification.html#two-states-within-two-states",
+    "title": "Formal Verification",
+    "section": "Two States Within Two States",
+    "text": "Two States Within Two States\nAddendum 262 · Two States Within Two States · Educational addendum · December 31, 2026\nJosh Baker describes how his experiments on muscle led him to R²D. In the worked example, a myosin head binds to actin and detaches three times while the muscle stays contracted. The same seven observations give six changes of binding state and zero changes between relaxed and contracted muscle.\nThe Lean 4.19.0 project checks 26 named theorems and supporting lemmas. Counting changes shows why comparing only the endpoints can miss intermediate changes. The myosin switch verifies the two nested counts and the result for any number of complete returns. Two observation windows give identical records for the head and different counts for the muscle. If both records are allowed, a rule that reads only the head cannot recover both muscle counts.\nProof guide · Theorem index · Axiom audit · Verification record · Record and figure checks · Checksums",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Formal Verification</span>"
     ]
