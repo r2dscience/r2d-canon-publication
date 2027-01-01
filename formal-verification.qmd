@@ -768,6 +768,12 @@ The [Lean 4.19.0 companion](https://github.com/r2dscience/r2d-lean/tree/5507f366
 
 [Proof guide](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/PROOFS.md) · [Theorem index](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/THEOREMS.md) · [Axiom audit](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/verification/axioms.log) · [Verification record](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/verification/verification.txt) · [Coefficient check](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/verification/authors-comparison.log) · [Checksums](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/Addenda264-266/SHA256SUMS)
 
+## A Grand Unification {#a-grand-unification}
+
+[Addendum 267, A Grand Unification](addenda/addendum-267-a-grand-unification.md) follows one change of sign through different ways of counting. The same replacement preserves a row, changes a column and reduces the number of plus signs by one.
+
+[Section 267.5](addenda/addendum-267-a-grand-unification.md#guide-to-the-formal-results) connects the thirteen branches of the figure to existing Lean results. Its 29 cited addenda account for 2,175 named theorems and supporting lemmas after shared results are counted once. The guide lists the 878 results in the [Part I project](https://github.com/r2dscience/r2d-lean/blob/5507f3665a968e712874d819c4c5f588371b60f6/PartI/Theorems.md) separately. This educational addendum introduces no new Lean declarations.
+
 ## Scope and reproducibility of v0.1.0
 
 The release contains 878 named theorems and 88 examples for Part I and selected addenda, plus 28 named theorems and 10 examples for the [Addendum 181 model](https://github.com/r2dscience/r2d-lean/tree/v0.1.0/Addendum181). The totals include supporting lemmas. Five separate Python enumerations supplement the formal proofs.
